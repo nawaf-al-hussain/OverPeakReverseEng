@@ -1,0 +1,4520 @@
+[
+ {
+  "name": "Crow_Scared",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Impact_Avalanche",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "Pidegon_Scared",
+  "samples": null,
+  "channels": 1,
+  "freq": 32000
+ },
+ {
+  "name": "Over the Wounds [Short] [Loop]",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "Confetti",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "Over the Wounds",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "DailyReward_Collect",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "QuestDialogue1_MC",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Seq8_MiraStart",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "TrainFall_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "M02_Cursing_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "M02_Cursing_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Seq5_AfterHelichaseMid",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "M02_T_Bump_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "M02_WhileDriving_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "ReactToNPC_Bad5",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Seq4_BeforeSpaceTalk",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "ReactToNPC_Bad2",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Leaves_1",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Seq9_Starting",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "M02_Praising_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "M02_T_Bump_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Thunder_01",
+  "samples": null,
+  "channels": 2,
+  "freq": 22050
+ },
+ {
+  "name": "Seq1_LabTalk1",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "M02_Panicing_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Seq10_Start",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Truck_Engine",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Seq6_EndSkellyBoss",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "TrainFall_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "Jeep_Engine",
+  "samples": null,
+  "channels": 1,
+  "freq": 32000
+ },
+ {
+  "name": "Airplane_Loop",
+  "samples": null,
+  "channels": 2,
+  "freq": 22050
+ },
+ {
+  "name": "ParkAmb_Morning",
+  "samples": null,
+  "channels": 2,
+  "freq": 32000
+ },
+ {
+  "name": "Seq7_BeforeNullumBoss",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Seq5_BeforeBeach",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "M02_Cursing_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "TrainLoop",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "BloodTrailScratch",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "PeopleAmb",
+  "samples": null,
+  "channels": 1,
+  "freq": 22050
+ },
+ {
+  "name": "Seq6_StartSkellyBoss",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Seq9AfterAlieninvasionStart",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Taxi_Engine",
+  "samples": null,
+  "channels": 1,
+  "freq": 22050
+ },
+ {
+  "name": "TrainFall_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Seq4_AfterSpaceTalk",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "QuestDialogue3_MC",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Police_Siren_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "OverPower",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "Brake_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 32000
+ },
+ {
+  "name": "ParkAmb_Night",
+  "samples": null,
+  "channels": 2,
+  "freq": 32000
+ },
+ {
+  "name": "CityAmb_Night",
+  "samples": null,
+  "channels": 2,
+  "freq": 32000
+ },
+ {
+  "name": "Helicopter",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "BuildingCrashTrails",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Seq6A_BeforeSkellyStart",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "M02_Panicing_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "M02_Struggling_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "InstructionPopUp",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "Slide_Ground",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Kooper_Engine",
+  "samples": null,
+  "channels": 1,
+  "freq": 32000
+ },
+ {
+  "name": "FluxLineGT_Engine",
+  "samples": null,
+  "channels": 1,
+  "freq": 32000
+ },
+ {
+  "name": "M02_WhileDriving_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Seq8_Start",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Seagull_Scared",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "CityAmb_Morning",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "Thunder_03",
+  "samples": null,
+  "channels": 2,
+  "freq": 22050
+ },
+ {
+  "name": "Ponziac_Engine",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "ReactToNPC_Bad3",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "M02_Praising_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Thunder_02",
+  "samples": null,
+  "channels": 2,
+  "freq": 22050
+ },
+ {
+  "name": "Truck2_Engine",
+  "samples": null,
+  "channels": 2,
+  "freq": 22050
+ },
+ {
+  "name": "Seq9_BeforeAlieninvasionStart",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Slide_Terrain_Sand",
+  "samples": null,
+  "channels": 1,
+  "freq": 22050
+ },
+ {
+  "name": "Police_Siren_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "QuestDialogue5_MC",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "AMB_HELICARRIEREXT",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Brake_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 32000
+ },
+ {
+  "name": "Panda_Engine",
+  "samples": null,
+  "channels": 1,
+  "freq": 32000
+ },
+ {
+  "name": "M02_B_Bump_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "M02_Praising_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "M02_Struggling_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "M02_T_Bump_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "InfantMama",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "M02_B_Bump_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Brake_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 32000
+ },
+ {
+  "name": "M02_WhileDriving_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Wind",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Seq7_BeforeNullum",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Van_Engine",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "ReactToNPC_Bad4",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Krish300c_Engine",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Seq8_BeforeMira",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Seq7_NullemStones",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Seq10_AfterAlienBoss",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Seq7_AfterSkellyTalkend",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "M02_Panicing_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "FerrisWheelSpinning_Loop",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "Seq8_AfterMira",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "QuestDialogue2_MC",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "M02_F_Bump_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Leaves_2",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "QuestDialogue4_MC",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "M02_B_Bump_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Seq10A_StartLab",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Boat",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Seq3B_Talk",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "M02_Struggling_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "HeatUp",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "M02_F_Bump_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "WaterSurface",
+  "samples": null,
+  "channels": 1,
+  "freq": 22050
+ },
+ {
+  "name": "ReactToNPC_Bad1",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Jetski",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Seq5_AfterBeach",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Seq5_AfterHelichaseEnd",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "M02_F_Bump_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "F01_B_Bump_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Thug_Struggle_05",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "F02_B_Bump_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Impact_Metal_1",
+  "samples": null,
+  "channels": 1,
+  "freq": 22050
+ },
+ {
+  "name": "GiganticThud",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Male_Scream_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 32000
+ },
+ {
+  "name": "F01_F_Bump_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "TargetLocked",
+  "samples": null,
+  "channels": 2,
+  "freq": 24000
+ },
+ {
+  "name": "MudFall",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Impact_MediumMetal_05",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "swing",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "M01_F_Bump_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Ice 1",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "AlienLarva_Impact",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "Player_Footstep_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "BloodBash_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "M_Scream3",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Bridge_destruct_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 22050
+ },
+ {
+  "name": "Signal Emit",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "Thug_Struggle_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Ice 2",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "M01_Grunt_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Cape",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Dead",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "Player_Footstep_Dirt_06",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "MeteorLoop",
+  "samples": null,
+  "channels": 1,
+  "freq": 22050
+ },
+ {
+  "name": "hugepunch1",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Explosion4",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "Impact_Rock_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "F02_Stuggle_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "GlassCrack",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "BodyFall_2",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "PetrolExplosion",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "Impact_SmallMetal_04",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "SharpBassDrop",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "LogBreak",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Default_Laser_Start",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "ChargePunch_Loop",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Cape_Down (1)",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "F03_Praise_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "M01_Cursing_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "GenericExplosion_1",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "M01_Cursing_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "BRK_GLASSLRG2",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Walk_Ground_Loop",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "Impact_Pole_3",
+  "samples": null,
+  "channels": 1,
+  "freq": 32000
+ },
+ {
+  "name": "BloodExplode_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Signs_Destruction_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 22050
+ },
+ {
+  "name": "WaterSplash_S_1",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "M01_T_Bump_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Nullem_Dead",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "F01_Stuggle_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Horn_4B",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "magiaz-crianca_faland-414993 (1)",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "Bridge_Fall_1",
+  "samples": null,
+  "channels": 1,
+  "freq": 22050
+ },
+ {
+  "name": "FireBlow_Start",
+  "samples": null,
+  "channels": 1,
+  "freq": 32000
+ },
+ {
+  "name": "F01_Panic_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "M03_F_Bump_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "F_Scream1",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "F01_Praise_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "WaterSplash_S_2",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Seq_Hit_2",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "Thug_Bump_05",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Impact_Pole_1",
+  "samples": null,
+  "channels": 1,
+  "freq": 32000
+ },
+ {
+  "name": "brk_wood_large_04",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Bullet Flyby 1",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "Rifle_Seq_Loop",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "F02_Praise_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Thug_Cursing_06",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "hugepunch2",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Thug_Cursing_08",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "MoneyCelebrationBox",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "WaterSplash_S_3",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Metal 2",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "Vehicle_Brake_Long",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "Metal_Bullet_Impacts",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "explosion_small_015",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "M01_Grunt_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "SWAT_Struggling_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Cape_Up (4)",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "F02_Panic_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Player_Slide_Sand_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "F02_F_Bump_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "M03_Cursing_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "GenericExplosion_3",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "InfantSkel_Loop",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "BodyFall_3",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Horn_2B",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "OutOfBounds",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "Tension_Long_02",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "Billboard_Destruction_3",
+  "samples": null,
+  "channels": 1,
+  "freq": 22050
+ },
+ {
+  "name": "M01_Panicing_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "F01_Grunt_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "HVAC_Explode_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Crime3",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "DrawFinal",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Nullite_Explode",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "Freeze 1",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Folewy_2_Shake",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "distantexplosion2",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "Radio_Button",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "AlienLarva_Spit_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "CarCrash_SM1",
+  "samples": null,
+  "channels": 1,
+  "freq": 22050
+ },
+ {
+  "name": "F01_Panic_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Rifle_Seq_End",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Cape_Up (2)",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "M01_Struggling_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "BassDrop",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "M03_Struggling_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Doctor1_TalkEnd",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Missile_Loop",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "SilenceTone",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "M03_WhileDriving_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "HeatDown",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "AlienLarva_Explode_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Clench",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Lightpole_Des01",
+  "samples": null,
+  "channels": 1,
+  "freq": 32000
+ },
+ {
+  "name": "RainAmbience",
+  "samples": null,
+  "channels": 6,
+  "freq": 44100
+ },
+ {
+  "name": "WhatWasTheSignal_Borah",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "F03_Grunt_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Impact_Wood_3",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Scream",
+  "samples": null,
+  "channels": 2,
+  "freq": 24000
+ },
+ {
+  "name": "Impact_Wood_4",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "WaterTower_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "Impact_SmallMetal_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Tree_Break_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Impact_MediumMetal_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "crash_derail_2_squeaks",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "QTE_Fail",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "M02_Grunt_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "BuildingHole_03",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "Impact_Rock_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "TraversalCheckPoint",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "OverDrive",
+  "samples": null,
+  "channels": 2,
+  "freq": 24000
+ },
+ {
+  "name": "F01_WhileDriving_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Ragdoll_Tumble",
+  "samples": null,
+  "channels": 2,
+  "freq": 32000
+ },
+ {
+  "name": "TrafficHorn",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "hugeimpact",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "F_Scream4",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "M02_Grunt_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Tension - Short 11",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "BloodExplode_04",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Whoosh_Slow",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "ChargePunch_Start",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "Nullem_Step_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "Player_Footstep_05",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "BigFlesh (2)",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Over the Pain",
+  "samples": null,
+  "channels": 2,
+  "freq": 24000
+ },
+ {
+  "name": "F02_Praise_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Bridge_Fall_2",
+  "samples": null,
+  "channels": 1,
+  "freq": 22050
+ },
+ {
+  "name": "Trashbin",
+  "samples": null,
+  "channels": 1,
+  "freq": 32000
+ },
+ {
+  "name": "Whoosh- jet pass- cripsly",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "DrB_Fall",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Thug_Bump_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Impact_SmallMetal_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Signs_Destruction_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 22050
+ },
+ {
+  "name": "F01_Panic_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "SM_FLYCAPE_LP (1)",
+  "samples": null,
+  "channels": 1,
+  "freq": 32000
+ },
+ {
+  "name": "Container_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "F01_Praise_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "WaterTower_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "MC2_TalkEnd",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Thug_Struggle_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "DSGNStngr_PUNCH-Stubby_B00M_CSDS",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "Player_Footstep_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "F01_Grunt_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "M01_Cursing_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "F02_F_Bump_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Fire_Loop",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "M03_Praising_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Ca_Explosion_2",
+  "samples": null,
+  "channels": 1,
+  "freq": 32000
+ },
+ {
+  "name": "Impact_OhMyGod",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "F02_Stuggle_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "BuildingHole_02",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "F01_Praise_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "ChargePunch_End",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "F03_B_Bump_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Building_Fall_Loop",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "heli_blackhawk_stereo_rattles_v5",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "Blood_Hit_1",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "Player_Footstep_Dirt_05",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Container_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Impact_Rock_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "NulliteStone_Start_Loop",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Generic_Footstep_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "AlienLarva_Projectile_Loop",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "OverPeak_ Unfaced Hero [Destruction in the City]",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "AlienLarva_Explode_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "SWAT_Bump_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "TelekinesisPull",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "Punch_02",
+  "samples": null,
+  "channels": 2,
+  "freq": 32000
+ },
+ {
+  "name": "Umbrella_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Combat_Woosh (4)",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "F01_B_Bump_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "HELICOPTER_START",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Horn_1B",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "M01_Struggling_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Bullet Flyby 3",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "Tension_Short_04",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "M03_Grunt_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Billboard_Destruction_1",
+  "samples": null,
+  "channels": 1,
+  "freq": 22050
+ },
+ {
+  "name": "IceBreak",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "MetalRail_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Nullem_Move_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "BeachAmb",
+  "samples": null,
+  "channels": 2,
+  "freq": 24000
+ },
+ {
+  "name": "M03_Struggling_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "M03_Struggling_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Sonic_Boom_2",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "Explosion3",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "Concreteslide",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Horn_3B",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "Whyalive_MC",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "F03_Panic_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "MemoriesBG",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "Player_Footstep_Sand_04",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "Chicksy",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "F03_F_Bump_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Impact_WhooshHit06",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "Impact - Big Bang",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "DrawTick",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "ProgressBarFill",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "F02_WhileDriving_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "hugepunch3",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "CarCrash_M1",
+  "samples": null,
+  "channels": 1,
+  "freq": 32000
+ },
+ {
+  "name": "CountDown_End",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "Cape_Down (2)",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "F02_Grunt_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "IceBeam_Loop",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "M01_Struggling_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Whoosh 1",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "WhatWasTheSignal_MC",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "ScientisTalk",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "GORE - WEAP - Punch_Wet_2",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "GORE - WEAP - Punch_Wet_4",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "F03_T_Bump_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "PassedCelebrationBox",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "F02_Praise_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "SWAT_Bump_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "MudDebriLoop",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "WaterSplash_L_2",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "MissionFailed",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "Female_Scream_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 32000
+ },
+ {
+  "name": "Whooshe_Modern_12",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "Car_Throw",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "PhotoClick",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "F02_Curse_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Player_Slide_Dirt_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "ElectricBillboard_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Combat_Woosh (2)",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "HVAC_Explode_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "MC_Intro",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "Player_Slide_Dirt_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "UI_Whoosh",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Omega_DrawTick",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "Thug_Struggle_04",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Default_Laser_Loop",
+  "samples": null,
+  "channels": 1,
+  "freq": 32000
+ },
+ {
+  "name": "MachineGunShoot",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "Nullem_Move_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "Foley_Med",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "FerrisWheel_Start",
+  "samples": null,
+  "channels": 1,
+  "freq": 22050
+ },
+ {
+  "name": "Rocks 2",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "UI_Back",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "ElectricBillboard_Hole_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "ElectricBillboard_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "HelicopterChase_Start",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "M03_T_Bump_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Horn_1A",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "Thug_Struggle_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "F01_F_Bump_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Player_Slide_Sand_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "weapon_blaster_003",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "BigFlesh (3)",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Thug_Cursing_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Thug_Bump_04",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "AlienLarva_Explode_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "F02_B_Bump_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Lightpole_Des02",
+  "samples": null,
+  "channels": 1,
+  "freq": 32000
+ },
+ {
+  "name": "Pause_Out",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "Player_Slide_Sand_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "F01_Curse_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "ElectricBillboard_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Crowd Scream",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "Room_1",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "F03_T_Bump_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "M01_T_Bump_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Victim_2",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "swoosh",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "land",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Asylum Slaughter",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "Elevator_Seq",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "Horn_3A",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "Metal 1",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "Truck Horn",
+  "samples": null,
+  "channels": 1,
+  "freq": 11000
+ },
+ {
+  "name": "Explosion2",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "M03_Cursing_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "StatueBreak_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Impact_Wood_1",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Impact_SmallMetal_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Folewy_2_Fast2",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Impact_MediumMetal_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Folewy_2_Sudden2",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Player_Footstep_Dirt_04",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "SWAT_Struggling_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Impact_Glass_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "AlienLarva_Idle_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "CarCrash_SM2",
+  "samples": null,
+  "channels": 1,
+  "freq": 22050
+ },
+ {
+  "name": "longwhoosh",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Crime4_F",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "F02_T_Bump_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Malevolent Design",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "MC_PainMoan",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "M02_Grunt_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Thug_Bump_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Over All",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "M03_T_Bump_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Doctor3_TalkEnd",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Whoosh - Mini Jet",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "Generated Audio August 18, 2026 - 4_54PM",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Foley_SlowMed",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "F03_Stuggle_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Concrete 2",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "Female_Scream_07",
+  "samples": null,
+  "channels": 1,
+  "freq": 32000
+ },
+ {
+  "name": "IceBeam_Scorch",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Propeller",
+  "samples": null,
+  "channels": 1,
+  "freq": 16000
+ },
+ {
+  "name": "Radio_Static2",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Impact_MediumMetal_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "M03_B_Bump_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "AlienLarva_Idle_04",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Default_Laser_Impact",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "F03_WhileDriving_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "M01_F_Bump_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "GroundImpact",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Nullem_Move_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "PistolShot",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "CountDown",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "F02_Curse_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "brk_wood_large_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "FireBlow_Loop",
+  "samples": null,
+  "channels": 1,
+  "freq": 32000
+ },
+ {
+  "name": "F03_Panic_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "SonicBoom_1",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "SWAT_Bump_05",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Thug_Cursing_05",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Player_Footstep_Dirt_08",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "ReputationCelebrationBox",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "F01_T_Bump_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "CarCrash_SM3",
+  "samples": null,
+  "channels": 1,
+  "freq": 22050
+ },
+ {
+  "name": "brk_wood_large_07",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "M03_Praising_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Impact_MediumMetal_04",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Distant_Explode",
+  "samples": null,
+  "channels": 2,
+  "freq": 24000
+ },
+ {
+  "name": "WhereStarBridgeHiding_MC",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "ElectricBillboard_Hole_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "Impact_WhooshHit04",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "Bullet Flyby 4",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "Braam - This One Is Massive",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "SWAT_Struggling_05",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "GoreBodyExplode",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "UI_Click",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "Cape_Up (3)",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "M01_Grunt_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "BloodBash_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "SkellyStart2",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "AlienLarva_Idle_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "HELICOPTER_IDLE",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "M01_T_Bump_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "ProgressBarReveal",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "Horror Signature 2",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "Thug_Cursing_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Combat_Woosh (1)",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Ice 3",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "spinopel-run-fast-345728",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "WaterSpray",
+  "samples": null,
+  "channels": 1,
+  "freq": 32000
+ },
+ {
+  "name": "Tension Riser 02",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "QTE",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "Ca_Explosion_3",
+  "samples": null,
+  "channels": 1,
+  "freq": 32000
+ },
+ {
+  "name": "F02_WhileDriving_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "M03_F_Bump_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "M01_Praising_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "M01_WhileDriving_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "M03_Cursing_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "M_Scream2",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Cape_Up (1)",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "SWAT_Cursing_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "F_Scream3",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "GORE - WEAP - Punch_Wet_3",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "GenericExplosion_4",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "SuitPurchase",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "Nullem_Scream",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "Cape Seq",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "CarCrash_M2",
+  "samples": null,
+  "channels": 1,
+  "freq": 32000
+ },
+ {
+  "name": "Player_Footstep_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Player_Footstep_Dirt_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "M03_Grunt_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "M03_F_Bump_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "BRK_GLASSLRG1",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "WindBlow_Loop",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Blood_Hit_3",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "Player_Footstep_06",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Impact_Stone_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "F03_Curse_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Room_3",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "Blood_Hit_2",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "M01_B_Bump_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Male_Scream_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 32000
+ },
+ {
+  "name": "Folewy_2_MidSlow",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "ChargePunch_Max",
+  "samples": null,
+  "channels": 1,
+  "freq": 32000
+ },
+ {
+  "name": "explosion_med_014_Gain2.0",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "CreepyInsect_Move",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Player_Footstep_Sand_05",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "F02_Panic_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Impact_Metal_2",
+  "samples": null,
+  "channels": 1,
+  "freq": 22050
+ },
+ {
+  "name": "F03_Grunt_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Victim2_2",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "M01_B_Bump_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "F01_Stuggle_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "ProgressBarDissappear",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "Player_Footstep_Sand_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "F03_F_Bump_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "F03_Curse_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "F03_Stuggle_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Punch_01",
+  "samples": null,
+  "channels": 2,
+  "freq": 32000
+ },
+ {
+  "name": "Female_Scream_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 32000
+ },
+ {
+  "name": "M03_WhileDriving_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "M01_WhileDriving_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Missile_Launch",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "BodyFall_1",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "F03_Curse_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Vehicle_Brake_Short",
+  "samples": null,
+  "channels": 1,
+  "freq": 32000
+ },
+ {
+  "name": "distantexplosion3",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "Earthquake_loop",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Typing",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "StatueBreak_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "MinimapMark",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "SWAT_Bump_04",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "whooshepic",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "MetalRail_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "F02_WhileDriving_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Impact_SmallMetal_05",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Horn_2A",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "F01_Curse_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "AlienLarva_Spit_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Player_Footstep_Sand_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "Player_Footstep_Sand_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "F03_Stuggle_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "SWAT_Cursing_05",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "RIFLEFIRE1",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "M01_Praising_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "F02_Grunt_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Rocks 3",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "F02_Grunt_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "SFX_Impact_Dumpster_02",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "Fire_Large_Loop",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "WaterSplash_S_3",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Building_Fall_Start",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Doctor4_TalkEnd",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "GarbageBag_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "WhereStarBridgeHiding_Borah",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Silence",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "Whoosh_Panoramed_12",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "F03_Praise_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "F01_Curse_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "SWAT_Struggling_04",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Ca_Explosion_1",
+  "samples": null,
+  "channels": 1,
+  "freq": 32000
+ },
+ {
+  "name": "F01_WhileDriving_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "TensionShort1",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "CarCrash_M3",
+  "samples": null,
+  "channels": 1,
+  "freq": 32000
+ },
+ {
+  "name": "SWAT_Cursing_08",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "AlienLarva_Spit_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Billboard_Destruction_2",
+  "samples": null,
+  "channels": 1,
+  "freq": 22050
+ },
+ {
+  "name": "IceBeam_Start",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Thug_Cursing_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Thug_Bump_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "M03_T_Bump_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Tree_Break_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Female_Scream_06",
+  "samples": null,
+  "channels": 1,
+  "freq": 32000
+ },
+ {
+  "name": "ElectricBillboard_Hole_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "WaterSplash_S_1",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "M03_B_Bump_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Male_Scream_06",
+  "samples": null,
+  "channels": 1,
+  "freq": 32000
+ },
+ {
+  "name": "Combat_Woosh (5)",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "MeteorExplosion",
+  "samples": null,
+  "channels": 1,
+  "freq": 32000
+ },
+ {
+  "name": "Player_Slide_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "BRK_GLASSLRG3",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "M03_Panicing_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "M03_Panicing_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "FerrisWheel_Destruction",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Player_Footstep_04",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "F01_Stuggle_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Impact_Wood_2",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "SkillPurchase",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "Impact_Pole_2",
+  "samples": null,
+  "channels": 1,
+  "freq": 32000
+ },
+ {
+  "name": "SWAT_Cursing_07",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Nullem_Step_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "FailedCelebrationBox",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "Machete",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "Fireball (1)",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "WaterGaint_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "freesound_community-microwave-button-82493",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "BuildingHole_01",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "Pause_In",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "MarkerBlink",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Nullem_RockGrab",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "GarbageBag_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Umbrella_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "F02_F_Bump_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "F01_T_Bump_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "F03_WhileDriving_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "QTE_Appear",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "Cape_Down (3)",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "Rocks 1",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "FerrisWheel_Tail",
+  "samples": null,
+  "channels": 1,
+  "freq": 22050
+ },
+ {
+  "name": "SWAT_Cursing_04",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "F03_Panic_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Braam_NoImpact_Ominous",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "Concrete 1",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "Signs_Destruction_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 22050
+ },
+ {
+  "name": "Generic_Footstep_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "F01_T_Bump_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Victim_1",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "WaterSplash_L_1",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "M03_Panicing_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Impact_Glass_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "Victim1_1",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "GORE - WEAP - Punch_Wet_5",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "Male_Scream_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 32000
+ },
+ {
+  "name": "AlienLarva_Spit_04",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Bullet Flyby 2",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "F02_B_Bump_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Player_Footstep_Dirt_07",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "F02_Stuggle_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Scientist",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "F01_B_Bump_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "M01_F_Bump_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Male_Scream_04",
+  "samples": null,
+  "channels": 1,
+  "freq": 32000
+ },
+ {
+  "name": "F01_WhileDriving_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "M03_Praising_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "WaterSplash_S_2",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "BloodExplode_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Generic_Footstep_04",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Thug_Cursing_04",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Female_Scream_04",
+  "samples": null,
+  "channels": 1,
+  "freq": 32000
+ },
+ {
+  "name": "F03_Praise_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "GenericExplosion_2",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "GarbageBag_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "M03_Grunt_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "WaterTower_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "Seq_Hit_1",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "Bodyfall",
+  "samples": null,
+  "channels": 1,
+  "freq": 32000
+ },
+ {
+  "name": "Grab_Body",
+  "samples": null,
+  "channels": 1,
+  "freq": 32000
+ },
+ {
+  "name": "SWAT_Cursing_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "M03_B_Bump_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "SWAT_Bump_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Horn_4A",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "PhoneDialing",
+  "samples": null,
+  "channels": 2,
+  "freq": 24000
+ },
+ {
+  "name": "M01_Praising_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Fireball (3)",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "HydrantFull",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Folewy_2_Slow",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "M01_B_Bump_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Generic_Footstep_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "RIFLEFIRE3",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "MC1_TalkEnd",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "HandFromMud",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "F01_F_Bump_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Foley_Slow",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Room_2",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "Sonic_Boom_3",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "Mira_Start",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Player_Footstep_Dirt_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Braam 2",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "Fireball (2)",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "F02_Panic_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "MissileLaunch",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "BloodExplode_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "M01_WhileDriving_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Tension - Meltdown A",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "Impact_Stone_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "F03_B_Bump_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Whyalive_Borah",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "F03_WhileDriving_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Crime2",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Folewy_Rifle",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "Omega_DrawReward",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "BigFlesh (1)",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Female_Scream_05",
+  "samples": null,
+  "channels": 1,
+  "freq": 32000
+ },
+ {
+  "name": "F03_B_Bump_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "WaterGaint_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "Player_Slide_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "SWAT_Struggling_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Impact_Glass_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "Bullet Flyby 5",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "M_Scream1",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Generic_Footstep_05",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "BalloonPop",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "Explosion1",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "EvilReverb",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "FlyingSFX_1",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "NpcFemaleCry",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Mira_End",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "WaterSplash_Big",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "hugepunch4",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "BloodBash_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "M03_WhileDriving_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "F03_Grunt_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "SkellyStart1",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Nullem_Throw",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "F03_T_Bump_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "F_Scream2",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "F01_Grunt_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Female_Scream_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 32000
+ },
+ {
+  "name": "Player_Footstep_Sand_06",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "MC_PainMoan02",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "Folewy_Object_Take",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Sonic_Boom_1",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "Room_4",
+  "samples": null,
+  "channels": 2,
+  "freq": 44100
+ },
+ {
+  "name": "F02_T_Bump_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "SuitEquip",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "OverTake",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "MC3_TalkEnd",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Impact_Metal_3",
+  "samples": null,
+  "channels": 1,
+  "freq": 22050
+ },
+ {
+  "name": "freesound_community-footsteps-in-a-hallway-47842_Gain2.0_Gain2.5",
+  "samples": null,
+  "channels": 2,
+  "freq": 24000
+ },
+ {
+  "name": "F03_F_Bump_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "SWAT_Cursing_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "SWAT_Cursing_06",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "F02_T_Bump_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Male_Scream_05",
+  "samples": null,
+  "channels": 1,
+  "freq": 32000
+ },
+ {
+  "name": "Thug_Cursing_07",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Player_Footstep_Dirt_01",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "AlienLarva_Idle_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "darkamb",
+  "samples": null,
+  "channels": 1,
+  "freq": 48000
+ },
+ {
+  "name": "Freeze 2",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Combat_Woosh (3)",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "RIFLEFIRE2",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Tree_Break_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Victim2_1",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "Braam 4",
+  "samples": null,
+  "channels": 2,
+  "freq": 48000
+ },
+ {
+  "name": "Impact_Stone_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 44100
+ },
+ {
+  "name": "Doctor2_TalkEnd",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "F02_Curse_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "M01_Panicing_02",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ },
+ {
+  "name": "M01_Panicing_03",
+  "samples": null,
+  "channels": 1,
+  "freq": 24000
+ }
+]

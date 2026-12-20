@@ -1,16 +1,62 @@
 # OverPeakReverseEng
 
 Reverse engineering of **OverPeak : Action Game** (`com.rusergames.overpeak`,
-R-USER Games) — Unity IL2CPP APK recon, IL2CPP code recovery, asset
-extraction, animation mapping, and native disassembly of gameplay logic.
+R-USER Games, v0.6 / versionCode 2 — APKPure latest; Google Play has 0.72,
+documented delta).
 
-## Status
-Session 1 in progress. See `logs/progress.log`.
+## Key findings
+
+1. **Engine**: Unity 6000.3.20f1, IL2CPP, arm64-v8a, metadata v39 — dumped
+   with the patched Il2CppDumper; strides independently verified
+   (`code/il2cpp_dump/`).
+2. **RUSRTEX1 encrypted texture pack** (53 MB `assets/7nMInqmA6YzXrqkatyLJ5Q`):
+   ChaCha20-variant cipher fully recovered from disassembly
+   (`docs/FILE_FORMATS.md`), 32-byte key extracted from the
+   `TextureBundleBindings` SO, 475-texture manifest parsed — **final
+   KeyMask/CheckPlain statics are runtime-only** (partial break, honest
+   status in FILE_FORMATS.md §RUSRTEX1).
+3. **Hero gameplay constants** (docs/GAMEPLAY_LOGIC.md): `MaxHealth=100`,
+   Energy 0-100, `CHARGE_PUNCH=40`, `ENERGY_RECOVERY_SPEED=10`, laser types
+   (Normal/Air/Fire/Freeze/Poison), lift-target enums, SWAT/crime constants
+   (`SWAT_CALL_TIME=8`, `CRIME_RESET_DISTANCE=400`, `GRAVITY=20`).
+4. **Animations**: `PeakController` (player) = 10 layers, 230 states, 195
+   transitions; 11 controllers + 10 overrides mapped (docs/ANIMATIONS.md).
+5. **Assets**: 386 PNGs, 753 WAVs, 592 OBJs extracted + inventories
+   (docs/ASSETS.md; extractors in `scripts/`).
 
 ## Layout
+
 - `docs/` — APK_RECON, ASSETS, ANIMATIONS, GAMEPLAY_LOGIC, FILE_FORMATS
-- `code/il2cpp_dump/` — dump.cs, script.json, DummyDlls
-- `code/ghidra_project/` — native analysis (Ghidra scripts or capstone .asm)
-- `assets/` — extracted assets by type
-- `scripts/` — extractors, decryptors, verifiers
-- `logs/progress.log` — action log
+- `code/il2cpp_dump/` — dump.cs, script.json.gz, stringliteral.json,
+  il2cpp.h.gz, rva_map.json, DummyDlls
+- `asm/` — capstone disassemblies (TextureBundleCipher chain)
+- `assets/monobehaviours/TextureBundleBindings.json` — the parsed SO
+- `assets/extract/` — extraction outputs + inventories (not committed; sizes)
+- `scripts/` — extractors (`op_extract_all.py`, `op_controllers.py`,
+  `disasm_one.py`)
+- `logs/progress.log` — full session narrative
+
+## Reproduction
+
+```bash
+apkeep -a com.rusergames.overpeak -d apk-pure -o 'acknowledge_dangers=true' .  # XAPK
+unzip <xapk> && merge splits into merged/ (base + config.arm64_v8a)
+dotnet Il2CppDumper.dll merged/lib/arm64-v8a/libil2cpp.so \
+  merged/assets/bin/Data/Managed/Metadata/global-metadata.dat out/
+python3 scripts/op_extract_all.py     # textures/audio/meshes/clips/scripts
+python3 scripts/op_controllers.py      # animator state machines
+```
+
+## Limitations
+
+- RUSRTEX1 payload decryption blocked on runtime-only KeyMask/CheckPlain
+  (needs emulator+frida or il2cpp FieldInfo data recovery) — the 475-texture
+  manifest and cipher math are complete.
+- 75 DXT1 flipbook textures undecoded (odd widths; decoder limitation).
+- Per-attack damage numbers not yet extracted (MonoBehaviour typetree pass
+  pending).
+- Analyzed v0.6 (APKPure latest), not Google Play 0.72.
+
+## LFS
+
+None needed (all committed artifacts < 40 MB).

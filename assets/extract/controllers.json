@@ -1,0 +1,118 @@
+{
+ "Logo": {
+  "type": "AnimatorController",
+  "path_id": 74,
+  "layers": [],
+  "parameters": []
+ },
+ "CameraMenu": {
+  "type": "AnimatorController",
+  "path_id": 97,
+  "layers": [],
+  "parameters": []
+ },
+ "Peak MainMenu": {
+  "type": "AnimatorController",
+  "path_id": 98,
+  "layers": [],
+  "parameters": []
+ },
+ "Nullem": {
+  "type": "AnimatorController",
+  "path_id": 660,
+  "layers": [],
+  "parameters": []
+ },
+ "SkinlessMutant": {
+  "type": "AnimatorController",
+  "path_id": 661,
+  "layers": [],
+  "parameters": []
+ },
+ "Peak Menu": {
+  "type": "AnimatorController",
+  "path_id": 662,
+  "layers": [],
+  "parameters": []
+ },
+ "DecorPed": {
+  "type": "AnimatorController",
+  "path_id": 663,
+  "layers": [],
+  "parameters": []
+ },
+ "AnimatedAeroplane": {
+  "type": "AnimatorController",
+  "path_id": 664,
+  "layers": [],
+  "parameters": []
+ },
+ "Female_05": {
+  "type": "AnimatorOverrideController",
+  "path_id": 734,
+  "clips": "[AnimationClipOverride(m_OriginalClip=PPtr(m_FileI"
+ },
+ "Male_05": {
+  "type": "AnimatorOverrideController",
+  "path_id": 735,
+  "clips": "[AnimationClipOverride(m_OriginalClip=PPtr(m_FileI"
+ },
+ "Camera": {
+  "type": "AnimatorController",
+  "path_id": 2975,
+  "layers": [],
+  "parameters": []
+ },
+ "PeakController": {
+  "type": "AnimatorController",
+  "path_id": 2976,
+  "layers": [],
+  "parameters": []
+ },
+ "BasePed": {
+  "type": "AnimatorController",
+  "path_id": 2977,
+  "layers": [],
+  "parameters": []
+ },
+ "Female_01": {
+  "type": "AnimatorOverrideController",
+  "path_id": 3063,
+  "clips": "[AnimationClipOverride(m_OriginalClip=PPtr(m_FileI"
+ },
+ "Female_02": {
+  "type": "AnimatorOverrideController",
+  "path_id": 3064,
+  "clips": "[AnimationClipOverride(m_OriginalClip=PPtr(m_FileI"
+ },
+ "Female_03": {
+  "type": "AnimatorOverrideController",
+  "path_id": 3065,
+  "clips": "[AnimationClipOverride(m_OriginalClip=PPtr(m_FileI"
+ },
+ "Male_01": {
+  "type": "AnimatorOverrideController",
+  "path_id": 3066,
+  "clips": "[AnimationClipOverride(m_OriginalClip=PPtr(m_FileI"
+ },
+ "Male_02": {
+  "type": "AnimatorOverrideController",
+  "path_id": 3067,
+  "clips": "[AnimationClipOverride(m_OriginalClip=PPtr(m_FileI"
+ },
+ "Male_03": {
+  "type": "AnimatorOverrideController",
+  "path_id": 3068,
+  "clips": "[AnimationClipOverride(m_OriginalClip=PPtr(m_FileI"
+ },
+ "Male_04": {
+  "type": "AnimatorOverrideController",
+  "path_id": 3069,
+  "clips": "[AnimationClipOverride(m_OriginalClip=PPtr(m_FileI"
+ },
+ "Thug_01": {
+  "type": "AnimatorOverrideController",
+  "path_id": 3070,
+  "clips": "[AnimationClipOverride(m_OriginalClip=PPtr(m_FileI"
+ }
+}
