@@ -1,0 +1,1756 @@
+{
+ "bundle": "decrypted.unity3d",
+ "texture_count": 469,
+ "saved_png": 469,
+ "manifest_names": 443,
+ "files": [
+  {
+   "file": "01_Normal.png",
+   "size": 397116
+  },
+  {
+   "file": "1.png",
+   "size": 26441
+  },
+  {
+   "file": "1_N.png",
+   "size": 11317
+  },
+  {
+   "file": "2.png",
+   "size": 8554
+  },
+  {
+   "file": "2_N.png",
+   "size": 8526
+  },
+  {
+   "file": "3.png",
+   "size": 22609
+  },
+  {
+   "file": "4.png",
+   "size": 25023
+  },
+  {
+   "file": "5.png",
+   "size": 50507
+  },
+  {
+   "file": "6.png",
+   "size": 45992
+  },
+  {
+   "file": "7.png",
+   "size": 48113
+  },
+  {
+   "file": "8.png",
+   "size": 45216
+  },
+  {
+   "file": "Aeroplane Map.png",
+   "size": 13098
+  },
+  {
+   "file": "Aeroplane_D.png",
+   "size": 828673
+  },
+  {
+   "file": "Aeroplane_D_LOD.png",
+   "size": 63880
+  },
+  {
+   "file": "AlertLight.png",
+   "size": 11186
+  },
+  {
+   "file": "AlienBlood.png",
+   "size": 98602
+  },
+  {
+   "file": "AlienLarva_D.png",
+   "size": 570436
+  },
+  {
+   "file": "AlienLarva_E.png",
+   "size": 8353
+  },
+  {
+   "file": "AlienMotherShip_D.png",
+   "size": 1682960
+  },
+  {
+   "file": "AlienMotherShip_E.png",
+   "size": 20174
+  },
+  {
+   "file": "AngelStatueCutscene_D.png",
+   "size": 346108
+  },
+  {
+   "file": "Animated_Atlas1.png",
+   "size": 516749
+  },
+  {
+   "file": "Animated_Atlas2.png",
+   "size": 485182
+  },
+  {
+   "file": "Apple.png",
+   "size": 34516
+  },
+  {
+   "file": "Asteroid_D.png",
+   "size": 363196
+  },
+  {
+   "file": "BaseAtlas3.png",
+   "size": 10781463
+  },
+  {
+   "file": "Bench_D.png",
+   "size": 309049
+  },
+  {
+   "file": "BigSmoke_8x4.png",
+   "size": 637081
+  },
+  {
+   "file": "BillBoard_Atlas.png",
+   "size": 1171853
+  },
+  {
+   "file": "BillboardMap.png",
+   "size": 147769
+  },
+  {
+   "file": "Billboard_D.png",
+   "size": 1591550
+  },
+  {
+   "file": "Biplane Map.png",
+   "size": 1144
+  },
+  {
+   "file": "Biplane.png",
+   "size": 1858663
+  },
+  {
+   "file": "Blood Leak 1 N.png",
+   "size": 165185
+  },
+  {
+   "file": "Blood Leak 1.png",
+   "size": 72698
+  },
+  {
+   "file": "Blood Leak 2 N.png",
+   "size": 148499
+  },
+  {
+   "file": "Blood Leak 2.png",
+   "size": 64655
+  },
+  {
+   "file": "Blood Leak 3 N.png",
+   "size": 217810
+  },
+  {
+   "file": "Blood Leak 3.png",
+   "size": 89008
+  },
+  {
+   "file": "BloodDecal_01.png",
+   "size": 218967
+  },
+  {
+   "file": "BloodDecal_01_Normal.png",
+   "size": 222979
+  },
+  {
+   "file": "BloodDecal_02.png",
+   "size": 210864
+  },
+  {
+   "file": "BloodDecal_02_Normal.png",
+   "size": 259488
+  },
+  {
+   "file": "BloodDecal_03.png",
+   "size": 146026
+  },
+  {
+   "file": "BloodDecal_03_Normal.png",
+   "size": 157586
+  },
+  {
+   "file": "BloodDecal_04.png",
+   "size": 126191
+  },
+  {
+   "file": "BloodDecal_04_Normal.png",
+   "size": 119056
+  },
+  {
+   "file": "Blood_02.png",
+   "size": 143278
+  },
+  {
+   "file": "Blood_02_Normal.png",
+   "size": 149875
+  },
+  {
+   "file": "Blood_06.png",
+   "size": 88300
+  },
+  {
+   "file": "Blood_06_Normal.png",
+   "size": 82602
+  },
+  {
+   "file": "Blood_Albedo.png",
+   "size": 53582
+  },
+  {
+   "file": "Blood_Normal blurred.png",
+   "size": 115943
+  },
+  {
+   "file": "Breifcase.png",
+   "size": 77010
+  },
+  {
+   "file": "Brick.png",
+   "size": 29392
+  },
+  {
+   "file": "BuildingAtlas.png",
+   "size": 5077450
+  },
+  {
+   "file": "BuildingAtlas_Emission.png",
+   "size": 13626
+  },
+  {
+   "file": "BuildingFacade.png",
+   "size": 4075119
+  },
+  {
+   "file": "BuildingFacade_Emission.png",
+   "size": 6368
+  },
+  {
+   "file": "BuildingSurface.png",
+   "size": 3626720
+  },
+  {
+   "file": "BuildingsLOD2.png",
+   "size": 1560929
+  },
+  {
+   "file": "BulletTracerNoise.png",
+   "size": 47543
+  },
+  {
+   "file": "BulletTrail.png",
+   "size": 864
+  },
+  {
+   "file": "Bunker_D.png",
+   "size": 305802
+  },
+  {
+   "file": "Bunker_N.png",
+   "size": 279836
+  },
+  {
+   "file": "Burger_D.png",
+   "size": 655012
+  },
+  {
+   "file": "Bush.png",
+   "size": 311382
+  },
+  {
+   "file": "CasualFit_D.png",
+   "size": 982031
+  },
+  {
+   "file": "CasualFit_N.png",
+   "size": 1505833
+  },
+  {
+   "file": "Chicksy_D.png",
+   "size": 1469471
+  },
+  {
+   "file": "Child1.png",
+   "size": 156788
+  },
+  {
+   "file": "Clown_Fire.png",
+   "size": 340447
+  },
+  {
+   "file": "CoffeeCup.png",
+   "size": 82471
+  },
+  {
+   "file": "Computer1.png",
+   "size": 343423
+  },
+  {
+   "file": "Computer2.png",
+   "size": 245686
+  },
+  {
+   "file": "Concrete_Pillar_C.png",
+   "size": 265894
+  },
+  {
+   "file": "Container.png",
+   "size": 361030
+  },
+  {
+   "file": "Corner_Atlas_1.png",
+   "size": 243146
+  },
+  {
+   "file": "Corner_Atlas_2.png",
+   "size": 248025
+  },
+  {
+   "file": "Corridor_Atlas.png",
+   "size": 242871
+  },
+  {
+   "file": "CrackMap.png",
+   "size": 234351
+  },
+  {
+   "file": "Cutout_Mask.png",
+   "size": 14005
+  },
+  {
+   "file": "DeadBody.png",
+   "size": 1132390
+  },
+  {
+   "file": "Debrie_Base.png",
+   "size": 29913
+  },
+  {
+   "file": "Debries.png",
+   "size": 142868
+  },
+  {
+   "file": "DebrisChunks4x1.png",
+   "size": 22633
+  },
+  {
+   "file": "Debris_8x1.png",
+   "size": 19759
+  },
+  {
+   "file": "DeckChair_ColorMask.png",
+   "size": 3170
+  },
+  {
+   "file": "DeckChair_D.png",
+   "size": 92146
+  },
+  {
+   "file": "Diffuse.png",
+   "size": 119720
+  },
+  {
+   "file": "DistantTraffic.png",
+   "size": 26683
+  },
+  {
+   "file": "DistantTrafficMap.png",
+   "size": 9324
+  },
+  {
+   "file": "DocterB_D.png",
+   "size": 158701
+  },
+  {
+   "file": "Doctor.png",
+   "size": 153531
+  },
+  {
+   "file": "Doctor2.png",
+   "size": 166872
+  },
+  {
+   "file": "Doctor3.png",
+   "size": 160831
+  },
+  {
+   "file": "DoctorB.png",
+   "size": 8429
+  },
+  {
+   "file": "DoctorB_C_Map.png",
+   "size": 10699
+  },
+  {
+   "file": "Doctor_C_Map.png",
+   "size": 4118
+  },
+  {
+   "file": "Doctorb_C_Map.png",
+   "size": 9063
+  },
+  {
+   "file": "Doom_Lower.png",
+   "size": 186275
+  },
+  {
+   "file": "Doom_LowerN.png",
+   "size": 240059
+  },
+  {
+   "file": "Doom_Upper.png",
+   "size": 598327
+  },
+  {
+   "file": "Doom_UpperN.png",
+   "size": 1611880
+  },
+  {
+   "file": "DoomedMc_Skin.png",
+   "size": 193465
+  },
+  {
+   "file": "Dumpster_D.png",
+   "size": 355940
+  },
+  {
+   "file": "Earth2.png",
+   "size": 5023339
+  },
+  {
+   "file": "Earth_N2.png",
+   "size": 3127483
+  },
+  {
+   "file": "Electric_Charge.png",
+   "size": 27819
+  },
+  {
+   "file": "Electric_Splat.png",
+   "size": 20068
+  },
+  {
+   "file": "Electric_Splat_Red.png",
+   "size": 16657
+  },
+  {
+   "file": "Explosion.png",
+   "size": 258808
+  },
+  {
+   "file": "ExplosionSpike.png",
+   "size": 10715
+  },
+  {
+   "file": "FL_reflect_31.png",
+   "size": 1366
+  },
+  {
+   "file": "Facade+Decal.png",
+   "size": 389409
+  },
+  {
+   "file": "FeatherSequence.png",
+   "size": 26458
+  },
+  {
+   "file": "Female_01.png",
+   "size": 159071
+  },
+  {
+   "file": "Female_01_C_Map.png",
+   "size": 6460
+  },
+  {
+   "file": "Female_02.png",
+   "size": 157745
+  },
+  {
+   "file": "Female_02_C_Map.png",
+   "size": 5990
+  },
+  {
+   "file": "Female_03.png",
+   "size": 173873
+  },
+  {
+   "file": "Female_03_C_Map.png",
+   "size": 7194
+  },
+  {
+   "file": "Female_04.png",
+   "size": 138122
+  },
+  {
+   "file": "Female_04_C_Map.png",
+   "size": 3591
+  },
+  {
+   "file": "Female_05.png",
+   "size": 162855
+  },
+  {
+   "file": "Female_05_C_Map.png",
+   "size": 6671
+  },
+  {
+   "file": "Female_06.png",
+   "size": 8418
+  },
+  {
+   "file": "Female_06_C_Map.png",
+   "size": 6468
+  },
+  {
+   "file": "Female_07.png",
+   "size": 165276
+  },
+  {
+   "file": "Female_07_C_Map.png",
+   "size": 8874
+  },
+  {
+   "file": "Female_08.png",
+   "size": 8574
+  },
+  {
+   "file": "Female_08_C_Map.png",
+   "size": 10900
+  },
+  {
+   "file": "Fence.png",
+   "size": 5065321
+  },
+  {
+   "file": "FerrisWheel_D.png",
+   "size": 235150
+  },
+  {
+   "file": "FilesD.png",
+   "size": 298799
+  },
+  {
+   "file": "Fire1_SmokeT.png",
+   "size": 139601
+  },
+  {
+   "file": "FireTrail.png",
+   "size": 12151
+  },
+  {
+   "file": "Flakes.png",
+   "size": 118871
+  },
+  {
+   "file": "Flare2.png",
+   "size": 696
+  },
+  {
+   "file": "Flare4.png",
+   "size": 5589
+  },
+  {
+   "file": "Fleks_Shiny.png",
+   "size": 31996
+  },
+  {
+   "file": "Floor.png",
+   "size": 372256
+  },
+  {
+   "file": "Floor_D.png",
+   "size": 233810
+  },
+  {
+   "file": "FluxLine GT Map.png",
+   "size": 14295
+  },
+  {
+   "file": "FluxLine GT.png",
+   "size": 600205
+  },
+  {
+   "file": "Font1.png",
+   "size": 214731
+  },
+  {
+   "file": "Font2.png",
+   "size": 503305
+  },
+  {
+   "file": "Font_Emission.png",
+   "size": 36945
+  },
+  {
+   "file": "FormalSuit_Df.png",
+   "size": 542173
+  },
+  {
+   "file": "FormalSuit_N.png",
+   "size": 1248477
+  },
+  {
+   "file": "Fountain_D.png",
+   "size": 372345
+  },
+  {
+   "file": "GarbageDebrie.png",
+   "size": 26661
+  },
+  {
+   "file": "GasPump_D.png",
+   "size": 857104
+  },
+  {
+   "file": "GasStation_D.png",
+   "size": 1020748
+  },
+  {
+   "file": "Glass_2X2.png",
+   "size": 56354
+  },
+  {
+   "file": "Glass_5x5.png",
+   "size": 56948
+  },
+  {
+   "file": "Glitch.png",
+   "size": 1249235
+  },
+  {
+   "file": "Globe_D.png",
+   "size": 417772
+  },
+  {
+   "file": "Globe_N.png",
+   "size": 241547
+  },
+  {
+   "file": "GloryMc_Skin.png",
+   "size": 193578
+  },
+  {
+   "file": "Glow.png",
+   "size": 1282
+  },
+  {
+   "file": "Glowball.png",
+   "size": 6711
+  },
+  {
+   "file": "Gore.png",
+   "size": 84105
+  },
+  {
+   "file": "Gradient_maker_simple_round_radial.png",
+   "size": 2438
+  },
+  {
+   "file": "Grass_4x1.png",
+   "size": 29279
+  },
+  {
+   "file": "GraveMud.png",
+   "size": 81124
+  },
+  {
+   "file": "GraveMud_N.png",
+   "size": 494347
+  },
+  {
+   "file": "Gravestone.png",
+   "size": 411829
+  },
+  {
+   "file": "GrouncCrack_N.png",
+   "size": 113360
+  },
+  {
+   "file": "GroundCrack_RHA.png",
+   "size": 113533
+  },
+  {
+   "file": "Ground_Misc_Map.png",
+   "size": 254149
+  },
+  {
+   "file": "HVAC.png",
+   "size": 1509124
+  },
+  {
+   "file": "Hair_D.png",
+   "size": 203303
+  },
+  {
+   "file": "Hair_N.png",
+   "size": 10708
+  },
+  {
+   "file": "Head_Explode_D.png",
+   "size": 126586
+  },
+  {
+   "file": "Head_Explode_N.png",
+   "size": 121782
+  },
+  {
+   "file": "Hedge_A.png",
+   "size": 616719
+  },
+  {
+   "file": "Hedge_N.png",
+   "size": 229366
+  },
+  {
+   "file": "Hedge_Tex.png",
+   "size": 1068608
+  },
+  {
+   "file": "Helicopter Map.png",
+   "size": 2938
+  },
+  {
+   "file": "Helipad_D.png",
+   "size": 1450756
+  },
+  {
+   "file": "HeroCape_D.png",
+   "size": 144415
+  },
+  {
+   "file": "HeroCape_D1.png",
+   "size": 132791
+  },
+  {
+   "file": "HeroCape_N.png",
+   "size": 190405
+  },
+  {
+   "file": "HighNeckCape.png",
+   "size": 146370
+  },
+  {
+   "file": "HighNeckCape_N.png",
+   "size": 146789
+  },
+  {
+   "file": "HighwaySign.png",
+   "size": 359269
+  },
+  {
+   "file": "HoloCape_02.png",
+   "size": 129936
+  },
+  {
+   "file": "Hood_Cape.png",
+   "size": 199386
+  },
+  {
+   "file": "Hood_CapeN.png",
+   "size": 147289
+  },
+  {
+   "file": "HotAirBalloon1_D.png",
+   "size": 381871
+  },
+  {
+   "file": "HotAirBalloon2_D.png",
+   "size": 378534
+  },
+  {
+   "file": "HotAirBalloon3_D.png",
+   "size": 376280
+  },
+  {
+   "file": "HotAirBalloon4_D.png",
+   "size": 374456
+  },
+  {
+   "file": "HotAirBalloon_N.png",
+   "size": 471664
+  },
+  {
+   "file": "Hydrant_D.png",
+   "size": 381833
+  },
+  {
+   "file": "InfantSkel.png",
+   "size": 1402732
+  },
+  {
+   "file": "InteriorLightmap.png",
+   "size": 333064
+  },
+  {
+   "file": "InteriorMapping.png",
+   "size": 342897
+  },
+  {
+   "file": "Jeep.png",
+   "size": 501050
+  },
+  {
+   "file": "JeepMap.png",
+   "size": 15843
+  },
+  {
+   "file": "JetSki Map.png",
+   "size": 1496
+  },
+  {
+   "file": "JetSki.png",
+   "size": 109461
+  },
+  {
+   "file": "Kooper Map.png",
+   "size": 11613
+  },
+  {
+   "file": "Kooper.png",
+   "size": 392856
+  },
+  {
+   "file": "Krish 300c Map.png",
+   "size": 10996
+  },
+  {
+   "file": "Krish 300c.png",
+   "size": 410363
+  },
+  {
+   "file": "LED.png",
+   "size": 13181
+  },
+  {
+   "file": "LODRe_1k.png",
+   "size": 1253708
+  },
+  {
+   "file": "Lab_Wall.png",
+   "size": 408190
+  },
+  {
+   "file": "Lab_Wall_N.png",
+   "size": 119450
+  },
+  {
+   "file": "LargeProps_D.png",
+   "size": 223098
+  },
+  {
+   "file": "LaserNoise.png",
+   "size": 9290
+  },
+  {
+   "file": "LaserScorchTrails.png",
+   "size": 6666
+  },
+  {
+   "file": "Leaf.png",
+   "size": 5602
+  },
+  {
+   "file": "LifeguardBooth.png",
+   "size": 353717
+  },
+  {
+   "file": "LightCookie.png",
+   "size": 3005
+  },
+  {
+   "file": "LightHouse.png",
+   "size": 1079452
+  },
+  {
+   "file": "LightHouse_AlphaMap.png",
+   "size": 8691
+  },
+  {
+   "file": "LightPole_DSpec.png",
+   "size": 88283
+  },
+  {
+   "file": "Limb_D.png",
+   "size": 29112
+  },
+  {
+   "file": "Limb_N.png",
+   "size": 40656
+  },
+  {
+   "file": "Line3 1.png",
+   "size": 491
+  },
+  {
+   "file": "Liquid01.png",
+   "size": 104339
+  },
+  {
+   "file": "LockerDoors_D.png",
+   "size": 60516
+  },
+  {
+   "file": "Locker_D.png",
+   "size": 135288
+  },
+  {
+   "file": "Locket_D.png",
+   "size": 117057
+  },
+  {
+   "file": "M4.png",
+   "size": 70349
+  },
+  {
+   "file": "MR_N.png",
+   "size": 77448
+  },
+  {
+   "file": "Mailbox_D.png",
+   "size": 380537
+  },
+  {
+   "file": "Male_01.png",
+   "size": 153716
+  },
+  {
+   "file": "Male_01_C_Map.png",
+   "size": 7604
+  },
+  {
+   "file": "Male_02.png",
+   "size": 159713
+  },
+  {
+   "file": "Male_02_C_Map.png",
+   "size": 5571
+  },
+  {
+   "file": "Male_03.png",
+   "size": 134068
+  },
+  {
+   "file": "Male_03_C_Map.png",
+   "size": 6685
+  },
+  {
+   "file": "Male_04.png",
+   "size": 133561
+  },
+  {
+   "file": "Male_04_C_Map.png",
+   "size": 2336
+  },
+  {
+   "file": "Male_05.png",
+   "size": 154069
+  },
+  {
+   "file": "Male_05_C_Map.png",
+   "size": 4750
+  },
+  {
+   "file": "Male_06.png",
+   "size": 159346
+  },
+  {
+   "file": "Male_06_C_Map.png",
+   "size": 11660
+  },
+  {
+   "file": "Male_07.png",
+   "size": 159112
+  },
+  {
+   "file": "Male_07_C_Map.png",
+   "size": 9050
+  },
+  {
+   "file": "Male_08.png",
+   "size": 166518
+  },
+  {
+   "file": "Male_08_C_Map.png",
+   "size": 7947
+  },
+  {
+   "file": "Mask.png",
+   "size": 15349
+  },
+  {
+   "file": "McHand_Cutout.png",
+   "size": 2519
+  },
+  {
+   "file": "Mc_Skin1.png",
+   "size": 3041154
+  },
+  {
+   "file": "Mc_Skin_LaserMask.png",
+   "size": 31419
+  },
+  {
+   "file": "MetalCrackMap.png",
+   "size": 33987
+  },
+  {
+   "file": "Meteor.png",
+   "size": 447467
+  },
+  {
+   "file": "MightyPeak_D.png",
+   "size": 1114518
+  },
+  {
+   "file": "MightyPeak_N.png",
+   "size": 2164205
+  },
+  {
+   "file": "MilitaryHelicopter.png",
+   "size": 209169
+  },
+  {
+   "file": "Moai_D.png",
+   "size": 343944
+  },
+  {
+   "file": "MuzzleFlash.png",
+   "size": 23482
+  },
+  {
+   "file": "MuzzleSmoke.png",
+   "size": 12275
+  },
+  {
+   "file": "NoiseMapNPC.png",
+   "size": 523370
+  },
+  {
+   "file": "NoiseTile_Lizzy.png",
+   "size": 47743
+  },
+  {
+   "file": "Noise_Soft.png",
+   "size": 9780
+  },
+  {
+   "file": "Noisetile02.png",
+   "size": 159691
+  },
+  {
+   "file": "Normals1.png",
+   "size": 38737
+  },
+  {
+   "file": "Normals2.png",
+   "size": 41276
+  },
+  {
+   "file": "Nullem_D.png",
+   "size": 3152933
+  },
+  {
+   "file": "NulliteCrate.png",
+   "size": 1598081
+  },
+  {
+   "file": "NulliteCrystal.png",
+   "size": 213502
+  },
+  {
+   "file": "Nullite_E.png",
+   "size": 103685
+  },
+  {
+   "file": "NulltieRock_D.png",
+   "size": 410513
+  },
+  {
+   "file": "OPAlive.png",
+   "size": 151476
+  },
+  {
+   "file": "OP_Suit2.png",
+   "size": 1280028
+  },
+  {
+   "file": "OP_Suit_NM.png",
+   "size": 1946707
+  },
+  {
+   "file": "OldMan_D.png",
+   "size": 152373
+  },
+  {
+   "file": "Outlander_D.png",
+   "size": 799704
+  },
+  {
+   "file": "Outlander_N.png",
+   "size": 1302188
+  },
+  {
+   "file": "OverPeak_White.png",
+   "size": 11550
+  },
+  {
+   "file": "PalmTree.png",
+   "size": 583745
+  },
+  {
+   "file": "PalmTreeLOD.png",
+   "size": 76915
+  },
+  {
+   "file": "Panda Map.png",
+   "size": 11683
+  },
+  {
+   "file": "Panda.png",
+   "size": 324159
+  },
+  {
+   "file": "Paper_6x3.png",
+   "size": 43776
+  },
+  {
+   "file": "ParadiseClub_D.png",
+   "size": 72845
+  },
+  {
+   "file": "ParticleCloudWhite.png",
+   "size": 42686
+  },
+  {
+   "file": "PeakBurn.png",
+   "size": 344561
+  },
+  {
+   "file": "PeakBurnCape2.png",
+   "size": 931532
+  },
+  {
+   "file": "PeakburnMC_Skin.png",
+   "size": 189974
+  },
+  {
+   "file": "Peaky_Casual.png",
+   "size": 623801
+  },
+  {
+   "file": "PeirWood.png",
+   "size": 384750
+  },
+  {
+   "file": "Phone.png",
+   "size": 36939
+  },
+  {
+   "file": "Pistol.png",
+   "size": 84626
+  },
+  {
+   "file": "Point5.png",
+   "size": 19366
+  },
+  {
+   "file": "Police.png",
+   "size": 644316
+  },
+  {
+   "file": "PoliceMap.png",
+   "size": 10509
+  },
+  {
+   "file": "Ponziac Map.png",
+   "size": 11024
+  },
+  {
+   "file": "Ponziac.png",
+   "size": 373052
+  },
+  {
+   "file": "PrismHills_D.png",
+   "size": 530195
+  },
+  {
+   "file": "PropsLOD_ColorMap.png",
+   "size": 826
+  },
+  {
+   "file": "Rainbow_ColorRamp.png",
+   "size": 314
+  },
+  {
+   "file": "RedButton.png",
+   "size": 3253662
+  },
+  {
+   "file": "RedLensFlare.png",
+   "size": 27617
+  },
+  {
+   "file": "RippedPaper_4X2.png",
+   "size": 11872
+  },
+  {
+   "file": "RockNullite_Emission.png",
+   "size": 197712
+  },
+  {
+   "file": "RockParticle.png",
+   "size": 557633
+  },
+  {
+   "file": "Rock_D.png",
+   "size": 32449
+  },
+  {
+   "file": "Rocket.png",
+   "size": 67470
+  },
+  {
+   "file": "Romaro.png",
+   "size": 1701
+  },
+  {
+   "file": "Romaro_SG.png",
+   "size": 3703
+  },
+  {
+   "file": "Roof.png",
+   "size": 38954
+  },
+  {
+   "file": "Rooftop.png",
+   "size": 1968280
+  },
+  {
+   "file": "RooftopEntry_DiffuseSpec.png",
+   "size": 1454704
+  },
+  {
+   "file": "Rooftop_Low.png",
+   "size": 6662
+  },
+  {
+   "file": "Rooftops_Clolth_Normal.png",
+   "size": 38693
+  },
+  {
+   "file": "Room1.png",
+   "size": 474398
+  },
+  {
+   "file": "Room2.png",
+   "size": 482524
+  },
+  {
+   "file": "Room3.png",
+   "size": 566499
+  },
+  {
+   "file": "Rope.png",
+   "size": 394
+  },
+  {
+   "file": "Rusty.png",
+   "size": 456624
+  },
+  {
+   "file": "SBM65Peakhawk_D.png",
+   "size": 45381
+  },
+  {
+   "file": "SWAT.png",
+   "size": 8511
+  },
+  {
+   "file": "Sand.png",
+   "size": 597624
+  },
+  {
+   "file": "Satelite_D.png",
+   "size": 313590
+  },
+  {
+   "file": "Satelite_N.png",
+   "size": 181218
+  },
+  {
+   "file": "Scientist_Body.png",
+   "size": 172187
+  },
+  {
+   "file": "Scientist_Body_N.png",
+   "size": 149502
+  },
+  {
+   "file": "Scifi1_DF.png",
+   "size": 1470455
+  },
+  {
+   "file": "Scifi1_R.png",
+   "size": 480707
+  },
+  {
+   "file": "Scifi1_n.png",
+   "size": 1641612
+  },
+  {
+   "file": "Scifi2_D.png",
+   "size": 1371070
+  },
+  {
+   "file": "Scifi2_N.png",
+   "size": 1632407
+  },
+  {
+   "file": "Scifi2_R.png",
+   "size": 448351
+  },
+  {
+   "file": "SheildNoise.png",
+   "size": 60581
+  },
+  {
+   "file": "Shimmers01.png",
+   "size": 16930
+  },
+  {
+   "file": "Shore.png",
+   "size": 89855
+  },
+  {
+   "file": "SignAtlas_LOD.png",
+   "size": 98789
+  },
+  {
+   "file": "SignLOD_AlphaMap.png",
+   "size": 72304
+  },
+  {
+   "file": "Signs_Atlas.png",
+   "size": 274885
+  },
+  {
+   "file": "Signs_Emit.png",
+   "size": 261110
+  },
+  {
+   "file": "SkeletonStatueD.png",
+   "size": 1692070
+  },
+  {
+   "file": "SkeletonStatueN.png",
+   "size": 1583964
+  },
+  {
+   "file": "SkinRamp.png",
+   "size": 601
+  },
+  {
+   "file": "SkinlessMutant_N.png",
+   "size": 1197329
+  },
+  {
+   "file": "Skylight_D.png",
+   "size": 247394
+  },
+  {
+   "file": "SmallProps_D.png",
+   "size": 383893
+  },
+  {
+   "file": "Smoke5.png",
+   "size": 194437
+  },
+  {
+   "file": "Smoke5x5.png",
+   "size": 55422
+  },
+  {
+   "file": "Smoke_Oil.png",
+   "size": 66269
+  },
+  {
+   "file": "Specials_LOD.png",
+   "size": 377282
+  },
+  {
+   "file": "Specials_LOD_Emission.png",
+   "size": 24403
+  },
+  {
+   "file": "SpeedBoat.png",
+   "size": 715908
+  },
+  {
+   "file": "SpeedBoatMap.png",
+   "size": 4330
+  },
+  {
+   "file": "SportBoat_Albedo.png",
+   "size": 787247
+  },
+  {
+   "file": "SportBoat_Map.png",
+   "size": 5221
+  },
+  {
+   "file": "StoreFront.png",
+   "size": 170018
+  },
+  {
+   "file": "StoreFront_Emission.png",
+   "size": 2214
+  },
+  {
+   "file": "Swat.png",
+   "size": 109415
+  },
+  {
+   "file": "T-BeamSmall.png",
+   "size": 404
+  },
+  {
+   "file": "TVNoise.png",
+   "size": 360282
+  },
+  {
+   "file": "TX_Noise_21.png",
+   "size": 36738
+  },
+  {
+   "file": "T_Hair1.png",
+   "size": 84691
+  },
+  {
+   "file": "Taxi Map.png",
+   "size": 13924
+  },
+  {
+   "file": "Taxi.png",
+   "size": 494447
+  },
+  {
+   "file": "Terrain_Grass.png",
+   "size": 1901348
+  },
+  {
+   "file": "Terrain_Mud.png",
+   "size": 1807883
+  },
+  {
+   "file": "Texture Trailer.1.png",
+   "size": 206353
+  },
+  {
+   "file": "Texture Trailer.2.png",
+   "size": 189625
+  },
+  {
+   "file": "ThicknessMap.png",
+   "size": 83517
+  },
+  {
+   "file": "Thug1_D.png",
+   "size": 149422
+  },
+  {
+   "file": "Thug2_D.png",
+   "size": 161540
+  },
+  {
+   "file": "Thug_01.png",
+   "size": 8648
+  },
+  {
+   "file": "Thug_01_C_Map.png",
+   "size": 5568
+  },
+  {
+   "file": "Thug_02_C_Map.png",
+   "size": 4575
+  },
+  {
+   "file": "TombstoneSet.png",
+   "size": 495829
+  },
+  {
+   "file": "Trace.png",
+   "size": 1229
+  },
+  {
+   "file": "TrainTrack_D.png",
+   "size": 310191
+  },
+  {
+   "file": "TrainTrack_LowD.png",
+   "size": 5797
+  },
+  {
+   "file": "Train_D.png",
+   "size": 139233
+  },
+  {
+   "file": "Train_Map.png",
+   "size": 14033
+  },
+  {
+   "file": "Trash_DSpec.png",
+   "size": 341570
+  },
+  {
+   "file": "Tree.png",
+   "size": 383524
+  },
+  {
+   "file": "Tree_Billboard.png",
+   "size": 75513
+  },
+  {
+   "file": "Tree_Noise.png",
+   "size": 81260
+  },
+  {
+   "file": "Truck Map.png",
+   "size": 11673
+  },
+  {
+   "file": "Truck.png",
+   "size": 520654
+  },
+  {
+   "file": "Truck2 Map.png",
+   "size": 136969
+  },
+  {
+   "file": "Truck2.png",
+   "size": 2959405
+  },
+  {
+   "file": "Tx_Noise_35.png",
+   "size": 42638
+  },
+  {
+   "file": "Umbrella2_D.png",
+   "size": 56461
+  },
+  {
+   "file": "Umbrella_ColorMask.png",
+   "size": 5899
+  },
+  {
+   "file": "Van Map.png",
+   "size": 9530
+  },
+  {
+   "file": "Van.png",
+   "size": 467093
+  },
+  {
+   "file": "Vehicle_ColorPallet.png",
+   "size": 99
+  },
+  {
+   "file": "VehiclesLOD.png",
+   "size": 213980
+  },
+  {
+   "file": "VehiclesLODMap.png",
+   "size": 53666
+  },
+  {
+   "file": "Walkietalkie.png",
+   "size": 86728
+  },
+  {
+   "file": "WallAutopsyTable_D.png",
+   "size": 1200341
+  },
+  {
+   "file": "WarriorCape_D.png",
+   "size": 149412
+  },
+  {
+   "file": "WarriorCape_N.png",
+   "size": 155039
+  },
+  {
+   "file": "Warrior_D.png",
+   "size": 1345987
+  },
+  {
+   "file": "Warrior_N.png",
+   "size": 1186457
+  },
+  {
+   "file": "Warrior_R.png",
+   "size": 799954
+  },
+  {
+   "file": "WaterBump_1.png",
+   "size": 523199
+  },
+  {
+   "file": "WaterBump_2.png",
+   "size": 142862
+  },
+  {
+   "file": "WaterJet.png",
+   "size": 120067
+  },
+  {
+   "file": "WaterTower.png",
+   "size": 1801559
+  },
+  {
+   "file": "WaterVehiclesLOD.png",
+   "size": 252623
+  },
+  {
+   "file": "WaterVehiclesLODMap.png",
+   "size": 5591
+  },
+  {
+   "file": "Water_Foam.png",
+   "size": 139190
+  },
+  {
+   "file": "Water_LOW_Q.png",
+   "size": 91995
+  },
+  {
+   "file": "Water_SplashUp_4x2.png",
+   "size": 56237
+  },
+  {
+   "file": "Water_Splash_4x2.png",
+   "size": 47272
+  },
+  {
+   "file": "Water_Wake.png",
+   "size": 10649
+  },
+  {
+   "file": "Wind.png",
+   "size": 22251
+  },
+  {
+   "file": "WindBlastMask.png",
+   "size": 7864
+  },
+  {
+   "file": "Zapit_D.png",
+   "size": 1007641
+  },
+  {
+   "file": "blood particle 2 normal.png",
+   "size": 3025
+  },
+  {
+   "file": "blood particle 2.png",
+   "size": 1329
+  },
+  {
+   "file": "clouds.png",
+   "size": 360199
+  },
+  {
+   "file": "crystals_albedo.png",
+   "size": 487948
+  },
+  {
+   "file": "decal_meash_decal_AlbedoTransparency (1).png",
+   "size": 89722
+  },
+  {
+   "file": "decal_meash_decal_Normal.png",
+   "size": 180710
+  },
+  {
+   "file": "editedc.png",
+   "size": 1169669
+  },
+  {
+   "file": "exclamation-mark-icon-seamless-pattern-background-danger-alarm-illustration-caution-risk-symbol-pattern-vector.png",
+   "size": 34343
+  },
+  {
+   "file": "eye_IrisNormal.png",
+   "size": 5287
+  },
+  {
+   "file": "eye_lens_Normal.png",
+   "size": 1333
+  },
+  {
+   "file": "flare.png",
+   "size": 2405
+  },
+  {
+   "file": "flicker_hard.png",
+   "size": 186
+  },
+  {
+   "file": "gfx_debris_plastic_01_6x1_da_med.png",
+   "size": 16369
+  },
+  {
+   "file": "groundImpactPlaneTex.png",
+   "size": 24075
+  },
+  {
+   "file": "jet_pack_cov_metal_baseColor.png",
+   "size": 333615
+  },
+  {
+   "file": "noise.png",
+   "size": 23293
+  },
+  {
+   "file": "optimized_sprite_sheet (1).png",
+   "size": 13547
+  },
+  {
+   "file": "rain.png",
+   "size": 716
+  },
+  {
+   "file": "rotor.png",
+   "size": 30060
+  },
+  {
+   "file": "smokeImpact.png",
+   "size": 11959
+  },
+  {
+   "file": "smoke_mask.png",
+   "size": 57160
+  },
+  {
+   "file": "snow01.png",
+   "size": 384
+  },
+  {
+   "file": "window_03.png",
+   "size": 319
+  }
+ ]
+}

@@ -59,18 +59,50 @@ path_id 28324 in resources.assets):
 The SO also carries the full manifest (see ASSETS.md; JSON committed at
 `assets/monobehaviours/TextureBundleBindings.json`).
 
-### Status: PARTIAL BREAK
+### Status: FULL BREAK (solved 2026-12-20, static analysis only)
 
-Algorithm 100% recovered; key material located; **`KeyMask` (32 B) and
-`CheckPlain` (16 B) static arrays remain unresolved** — they are
-`.cctor`-initialized via `InitializeArray` from runtime `FieldInfo` data
-(verified absent from metadata `fieldDefaultValues` — binary-searched
-fields 16150-16152, neighbors present — and absent from the .so raw and
-UTF-16 scans and from string literals). Test-decryption of the payload with
-mask=0 / i31+7-only / candidate masks did not produce a parseable container,
-confirming the mask is non-trivial. Closing the last step requires a dynamic
-run (emulator + frida hook on `Unmask` return) or recovering the il2cpp
-runtime FieldInfo data blob.
+The `.cctor` InitializeArray data was located in `global-metadata.dat`:
+the string-default-value / RVA-data blob contains a run of the three
+InitializeArray'd arrays. Anchor: literal `RUSRTEX1` (the `Magic` byte[8]
+RVA data) at metadata offset **6787080**, adjacent to the other RVA
+arrays. Layout around the anchor:
+
+| rel to anchor | content |
+|---|---|
+| −32..−8 | float[6] `50,45,40,35,30,25` (skill cost ladder) |
+| 0..8 | `Magic` byte[8] = `RUSRTEX1` |
+| +16..+32 | (16 B array, not CheckPlain) |
+| +32..+176 | int[36] small-int table |
+| +176..+208 | **`KeyMask` byte[32]** (high-entropy) |
+
+Solve method (scripts/op_rusrtex_solve3.py): for each 32 B candidate mask
+in the region, `key = Unmask(masked)`, compute
+`cp = ChaCha_block0(key,nonce)[0:16] ^ header_keycheck`, and search the
+metadata for those exact 16 bytes — a 128-bit exact oracle, no false
+positives. Hit:
+
+- `KeyMask    = 4bd9176ea230fc851dc4790eb356e8219a42d7603bee08c5712f96bd4a13dc67`
+- `Key        = f3174e60e2b592a2f93a1d3e512303af1cee14af086bb2e2a723c14c7e3c3fa3`
+- `CheckPlain = "R-USER TEXTURES!"` (found verbatim in the metadata at
+  offset 6745800 — the developer reused a studio-name string as the
+  key-check constant; earlier sessions' content scans missed it because
+  they searched for `RUSRTEX1`, not this phrase).
+
+State layout confirmed from `TextureBundleCipher__Block.asm`: state =
+sigma + key(8 LE words via `ReadUInt`) + `[ctr_lo, n0 ^ ctr_hi, n1, n2]`
+with `ctr = position >> 6` (64-bit); Transform XORs at `position & 0x3f`.
+At position 0 this reduces to an RFC 8439 ChaCha20 block.
+
+**Payload**: bytes 96.. of the blob XOR keystream starting at position
+**64** (`PayloadKeystreamOffset 64` const) = a **UnityFS bundle**
+(Unity 6000.3.20f1, `032f2854` = 53,422,164 BE in its size field).
+`scripts/op_rusrtex_decrypt.py` (self-check asserts `CheckPlain`) and
+`op_rusrtex_extract.py` decrypt to
+`assets/extract/rusrtex_pack/decrypted.unity3d` and extract via UnityPy:
+**469 Texture2D, 469/469 saved, 0 decode failures, 437 unique names —
+every name matches the bindings manifest**; verification
+(`op_verify_pack.py`): 0 blank/bad, all RGBA, 164 MB total,
+8×1 .. 2048×4096. Contact sheet committed: `contact_sheet.png`.
 
 ## Protection inventory
 

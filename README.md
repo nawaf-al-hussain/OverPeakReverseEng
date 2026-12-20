@@ -10,19 +10,28 @@ documented delta).
    with the patched Il2CppDumper; strides independently verified
    (`code/il2cpp_dump/`).
 2. **RUSRTEX1 encrypted texture pack** (53 MB `assets/7nMInqmA6YzXrqkatyLJ5Q`):
-   ChaCha20-variant cipher fully recovered from disassembly
-   (`docs/FILE_FORMATS.md`), 32-byte key extracted from the
-   `TextureBundleBindings` SO, 475-texture manifest parsed — **final
-   KeyMask/CheckPlain statics are runtime-only** (partial break, honest
-   status in FILE_FORMATS.md §RUSRTEX1).
+   **FULLY BROKEN (static analysis, no emulator needed)** — ChaCha20-variant
+   cipher + exact state layout from disassembly; `KeyMask` recovered from the
+   metadata RVA blob (anchor: literal `RUSRTEX1` @6787080); `CheckPlain` =
+   `"R-USER TEXTURES!"` (128-bit oracle hit); payload decrypts at keystream
+   position 64 to a UnityFS bundle: **469 textures extracted, 0 failures**
+   (docs/FILE_FORMATS.md §RUSRTEX1).
 3. **Hero gameplay constants** (docs/GAMEPLAY_LOGIC.md): `MaxHealth=100`,
    Energy 0-100, `CHARGE_PUNCH=40`, `ENERGY_RECOVERY_SPEED=10`, laser types
    (Normal/Air/Fire/Freeze/Poison), lift-target enums, SWAT/crime constants
    (`SWAT_CALL_TIME=8`, `CRIME_RESET_DISTANCE=400`, `GRAVITY=20`).
-4. **Animations**: `PeakController` (player) = 10 layers, 230 states, 195
+4. **Combat/economy constants** (port_data/damage_constants.json, from a
+   98.1%-resolved typetree pass over 16,102 MonoBehaviours): prop HP tiers
+   1/5/10 (5,118 destructibles), target HP tiers 10/20/100/500/600/1500,
+   laser energy ladder 60→30, Nullem boss AI, daily coins 100→1000,
+   health restore 250 coins, 18 skill costs.
+5. **Animations**: `PeakController` (player) = 10 layers, 230 states, 195
    transitions; 11 controllers + 10 overrides mapped (docs/ANIMATIONS.md).
-5. **Assets**: 386 PNGs, 753 WAVs, 592 OBJs extracted + inventories
+6. **Assets**: 386 PNGs, 753 WAVs, 592 OBJs extracted + inventories
    (docs/ASSETS.md; extractors in `scripts/`).
+7. **Browser-port kit** (docs/BROWSER_PORT.md, port_data/): stack
+   recommendation, dump.cs→TS module mapping, `convert_to_web.py`
+   (OBJ→GLB, WAV→OGG, PNG→WebP; subset measured 81 MB→12 MB).
 
 ## Layout
 
