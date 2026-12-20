@@ -36,10 +36,21 @@ Texture formats (`_meta.json`): 50=ETC2_RGB (170), 51=ETC2_RGBA8 (136),
 
 ## Verified failure classes
 
-1. **75 `*_Fracture_AnimTex` Texture2D (format 20)** — DXT1 flipbook anim
-   textures with non-multiple-of-4 widths; UnityPy's DXT1 decoder rejects
-   odd widths ("unknown raw mode"). Failure is a decoder limitation, data is
-   present — recoverable with a padded DXT1 decoder if ever needed.
+1. **RESOLVED 2026-12-20 — `*_Fracture_AnimTex` Texture2D (format 20)**:
+   these are NOT DXT1 flipbooks. Format 20 = **RGBAFloat** (Unity
+   TextureFormat.RGBAFloat, 16 B/px — exactly matches every data size
+   `w×h×16`). They are **Vertex Animation Textures** for the
+   `FractureCellVAT` system ("Combined VAT Texture" on
+   `FractureCellVATAsset`, consumed by `FractureCellVATPlayer` through the
+   AnimTex/CellCount/FrameCount/AnimFrame material properties): verified
+   **width == cellCount and height == frameCount×2** (two texel rows per
+   frame: position/rotation) against the 78 serialized `FractureCellVATAsset`
+   SOs for all **46 unique VAT textures** — every texture matched its SO by
+   PPtr, all floats finite. Extracted as raw float data +
+   metadata + sign-normalized previews under `assets/extract/vat/`
+   (`scripts/op_vat_extract.py`). Noise-like appearance is inherent to VAT
+   data. (Earlier "75 DXT1 flipbooks" was a mislabel + miscount from the
+   first extraction pass; the earlier "odd widths" were per-frame dims.)
 2. **40 mesh failures** — 16× "cannot iteratively unpack with a struct of
    length 0" (empty vertex streams — placeholder/LOD meshes with no data,
    same class as the heroes' empty Font textures) + 24× OBJ export wrote
@@ -54,5 +65,7 @@ Texture formats (`_meta.json`): 50=ETC2_RGB (170), 51=ETC2_RGBA8 (136),
 the whole `bin/Data` directory into UnityPy.
 
 The 53 MB `assets/7nMInqmA6YzXrqkatyLJ5Q` RUSRTEX1 blob (the texture-pack
-container, see FILE_FORMATS.md) is separate and still encrypted; its 475-texture
-manifest is what `TextureBundleBindings.json` records.
+container, see FILE_FORMATS.md) was **fully broken 2026-12-20**: its
+payload decrypts (ChaCha20 keystream @position 64) to a UnityFS bundle
+from which **469 textures** were extracted — see FILE_FORMATS.md
+§RUSRTEX1 and `port_data/texture_pack.json`.

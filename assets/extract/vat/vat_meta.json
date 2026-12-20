@@ -1,0 +1,1758 @@
+{
+ "format": "RGBAFloat (TextureFormat 20, 16 B/px) \u2014 VAT data",
+ "count": 46,
+ "decoded": 46,
+ "textures": [
+  {
+   "name": "AlienLarva_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 510,
+   "w": 9,
+   "h": 28,
+   "bytes": 4032,
+   "size_ok": true,
+   "asset": "AlienLarva_Fracture_VAT",
+   "cellCount": 9,
+   "frameCount": 14,
+   "fps": 5.0,
+   "duration": 2.5,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -15.6796875,
+     "max": 5.8834228515625,
+     "mean": -1.0842671581758334
+    },
+    {
+     "min": -41.69241714477539,
+     "max": 3.8328285217285156,
+     "mean": -4.293002978329444
+    },
+    {
+     "min": -22.732421875,
+     "max": 21.32781982421875,
+     "mean": -0.982196119351549
+    },
+    {
+     "min": -0.9997788667678833,
+     "max": 1.0,
+     "mean": 0.6092099490176354
+    }
+   ]
+  },
+  {
+   "name": "AngelStatue_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 497,
+   "w": 32,
+   "h": 32,
+   "bytes": 16384,
+   "size_ok": true,
+   "asset": "AngelStatue_Fracture_VATAsset",
+   "cellCount": 32,
+   "frameCount": 16,
+   "fps": 5.0,
+   "duration": 3.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -25.1123046875,
+     "max": 21.965087890625,
+     "mean": -0.24776015581485922
+    },
+    {
+     "min": -10.367158889770508,
+     "max": 21.0759220123291,
+     "mean": 0.5116573422841952
+    },
+    {
+     "min": -64.08599090576172,
+     "max": 4.39045524597168,
+     "mean": -2.439330542232483
+    },
+    {
+     "min": -0.9959099292755127,
+     "max": 1.0,
+     "mean": 0.5403334353692344
+    }
+   ]
+  },
+  {
+   "name": "AnimatedBillboard_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 712,
+   "w": 44,
+   "h": 32,
+   "bytes": 22528,
+   "size_ok": true,
+   "asset": "AnimatedBillboard_Fracture_VATAsset",
+   "cellCount": 44,
+   "frameCount": 16,
+   "fps": 5.0,
+   "duration": 3.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -24.121871948242188,
+     "max": 26.901641845703125,
+     "mean": -0.7533187212377677
+    },
+    {
+     "min": -69.40232849121094,
+     "max": 10.383552551269531,
+     "mean": -8.654210102265552
+    },
+    {
+     "min": -32.35782241821289,
+     "max": 0.5559369325637817,
+     "mean": -2.981672751421353
+    },
+    {
+     "min": -0.9997524619102478,
+     "max": 1.0,
+     "mean": 0.5764230771324658
+    }
+   ]
+  },
+  {
+   "name": "Asteroid2_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 493,
+   "w": 48,
+   "h": 52,
+   "bytes": 39936,
+   "size_ok": true,
+   "asset": "Asteroid2_Fracture_VATAsset",
+   "cellCount": 48,
+   "frameCount": 26,
+   "fps": 5.0,
+   "duration": 5.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -28.8876953125,
+     "max": 18.916015625,
+     "mean": -0.49550571471896476
+    },
+    {
+     "min": -31.50995635986328,
+     "max": 41.30613327026367,
+     "mean": -0.08259168282026873
+    },
+    {
+     "min": -34.9075927734375,
+     "max": 39.67109680175781,
+     "mean": -0.3066231731568573
+    },
+    {
+     "min": -0.9985936880111694,
+     "max": 1.0,
+     "mean": 0.5200342082554972
+    }
+   ]
+  },
+  {
+   "name": "Asteroid3_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 501,
+   "w": 43,
+   "h": 52,
+   "bytes": 35776,
+   "size_ok": true,
+   "asset": "Asteroid3_Fracture_VATAsset",
+   "cellCount": 43,
+   "frameCount": 26,
+   "fps": 5.0,
+   "duration": 5.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -36.2147216796875,
+     "max": 25.3778076171875,
+     "mean": -0.23281668048568643
+    },
+    {
+     "min": -26.83600425720215,
+     "max": 45.222145080566406,
+     "mean": 1.0857998271980402
+    },
+    {
+     "min": -29.646804809570312,
+     "max": 39.52854919433594,
+     "mean": 0.3196866194842045
+    },
+    {
+     "min": -0.999482274055481,
+     "max": 1.0,
+     "mean": 0.5376485613881142
+    }
+   ]
+  },
+  {
+   "name": "Asteroid4_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 512,
+   "w": 40,
+   "h": 52,
+   "bytes": 33280,
+   "size_ok": true,
+   "asset": "Asteroid4_Fracture_VATAsset",
+   "cellCount": 40,
+   "frameCount": 26,
+   "fps": 5.0,
+   "duration": 5.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -33.3577880859375,
+     "max": 34.4490966796875,
+     "mean": -0.690962411635657
+    },
+    {
+     "min": -23.526325225830078,
+     "max": 25.96596336364746,
+     "mean": 0.6447912160253999
+    },
+    {
+     "min": -29.35511589050293,
+     "max": 33.12227249145508,
+     "mean": -0.9704603842950151
+    },
+    {
+     "min": -0.9986520409584045,
+     "max": 1.0,
+     "mean": 0.5005239394090705
+    }
+   ]
+  },
+  {
+   "name": "BigBIte_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 516,
+   "w": 15,
+   "h": 122,
+   "bytes": 29280,
+   "size_ok": true,
+   "asset": "BigBIte_Fracture_VATAsset",
+   "cellCount": 15,
+   "frameCount": 61,
+   "fps": 15.0,
+   "duration": 4.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -8.9056396484375,
+     "max": 8.273040771484375,
+     "mean": -0.21070182205572077
+    },
+    {
+     "min": -12.557960510253906,
+     "max": 21.87646484375,
+     "mean": 1.7123523400199692
+    },
+    {
+     "min": -4.1041412353515625,
+     "max": 36.344024658203125,
+     "mean": 2.9705451130083618
+    },
+    {
+     "min": -0.9780116081237793,
+     "max": 1.0,
+     "mean": 0.6633377045875192
+    }
+   ]
+  },
+  {
+   "name": "BigBite_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 507,
+   "w": 12,
+   "h": 62,
+   "bytes": 11904,
+   "size_ok": true,
+   "asset": "BigBite_Fracture_VATAsset",
+   "cellCount": 12,
+   "frameCount": 31,
+   "fps": 10.0,
+   "duration": 3.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -24.05902862548828,
+     "max": 19.66741943359375,
+     "mean": 0.1327790286655551
+    },
+    {
+     "min": -74.86750030517578,
+     "max": 1.2098753452301025,
+     "mean": -10.196450895955286
+    },
+    {
+     "min": -0.6511118412017822,
+     "max": 41.218997955322266,
+     "mean": 7.956847790520862
+    },
+    {
+     "min": -0.9989558458328247,
+     "max": 1.0,
+     "mean": 0.4802137023490955
+    }
+   ]
+  },
+  {
+   "name": "Billboard_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 721,
+   "w": 127,
+   "h": 32,
+   "bytes": 65024,
+   "size_ok": true,
+   "asset": "Billboard_Fracture_VATAsset",
+   "cellCount": 127,
+   "frameCount": 16,
+   "fps": 5.0,
+   "duration": 3.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -22.3955078125,
+     "max": 21.4971923828125,
+     "mean": -0.3052204461424383
+    },
+    {
+     "min": -66.29412841796875,
+     "max": 12.498359680175781,
+     "mean": -2.596424697555048
+    },
+    {
+     "min": -19.934600830078125,
+     "max": 21.334320068359375,
+     "mean": 0.2670831311156667
+    },
+    {
+     "min": -0.9993733763694763,
+     "max": 1.0,
+     "mean": 0.6650638635612096
+    }
+   ]
+  },
+  {
+   "name": "Brick_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 504,
+   "w": 72,
+   "h": 92,
+   "bytes": 105984,
+   "size_ok": true,
+   "asset": "Brick_Fracture_O_VATAsset",
+   "cellCount": 72,
+   "frameCount": 46,
+   "fps": 15.0,
+   "duration": 3.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -27.556350708007812,
+     "max": 25.125770568847656,
+     "mean": 0.35816204650936395
+    },
+    {
+     "min": -71.1839599609375,
+     "max": 5.860027313232422,
+     "mean": -7.598393483662953
+    },
+    {
+     "min": -0.9014301300048828,
+     "max": 48.12564468383789,
+     "mean": 5.600368223068057
+    },
+    {
+     "min": -0.9999048113822937,
+     "max": 1.0,
+     "mean": 0.49093485185318314
+    }
+   ]
+  },
+  {
+   "name": "Bridge_1_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 18,
+   "w": 87,
+   "h": 72,
+   "bytes": 100224,
+   "size_ok": true,
+   "asset": "Bridge_1_Fracture_VATAsset",
+   "cellCount": 87,
+   "frameCount": 36,
+   "fps": 5.0,
+   "duration": 7.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -69.84527587890625,
+     "max": 29.053478240966797,
+     "mean": -14.868175731853281
+    },
+    {
+     "min": -247.32821655273438,
+     "max": 36.35945129394531,
+     "mean": -1.275380531077639
+    },
+    {
+     "min": -61.770145416259766,
+     "max": 83.4158935546875,
+     "mean": 11.687914568741762
+    },
+    {
+     "min": -0.9971675872802734,
+     "max": 1.0,
+     "mean": 0.9093335342314273
+    }
+   ]
+  },
+  {
+   "name": "Bridge_2_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 114,
+   "w": 157,
+   "h": 72,
+   "bytes": 180864,
+   "size_ok": true,
+   "asset": "Bridge_2_Fracture_VATAsset",
+   "cellCount": 157,
+   "frameCount": 36,
+   "fps": 5.0,
+   "duration": 7.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -14.085760116577148,
+     "max": 66.47119903564453,
+     "mean": 16.54370577208899
+    },
+    {
+     "min": -160.19619750976562,
+     "max": 53.03644943237305,
+     "mean": 4.755616843483529
+    },
+    {
+     "min": -97.97169494628906,
+     "max": 44.770751953125,
+     "mean": -15.297229849832519
+    },
+    {
+     "min": -0.9926404356956482,
+     "max": 1.0,
+     "mean": 0.8447357202643093
+    }
+   ]
+  },
+  {
+   "name": "Bridge_L_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 19,
+   "w": 208,
+   "h": 62,
+   "bytes": 206336,
+   "size_ok": true,
+   "asset": "Bridge_L_Fracture_VATAsset",
+   "cellCount": 208,
+   "frameCount": 31,
+   "fps": 5.0,
+   "duration": 6.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -60.750980377197266,
+     "max": 66.84716796875,
+     "mean": -0.35291212440790676
+    },
+    {
+     "min": -182.2252960205078,
+     "max": 187.3080291748047,
+     "mean": 29.15546033540402
+    },
+    {
+     "min": -1.113718032836914,
+     "max": 150.45648193359375,
+     "mean": 42.855888363555344
+    },
+    {
+     "min": -0.9996128678321838,
+     "max": 1.0,
+     "mean": 0.8216769764680174
+    }
+   ]
+  },
+  {
+   "name": "Bridge_M_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 119,
+   "w": 311,
+   "h": 62,
+   "bytes": 308512,
+   "size_ok": true,
+   "asset": "Bridge_M_Fracture_VATAsset",
+   "cellCount": 311,
+   "frameCount": 31,
+   "fps": 5.0,
+   "duration": 6.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -77.2576904296875,
+     "max": 77.13616180419922,
+     "mean": -0.12340193720374096
+    },
+    {
+     "min": -182.39230346679688,
+     "max": 208.67884826660156,
+     "mean": 32.5229485097527
+    },
+    {
+     "min": -64.10102844238281,
+     "max": 66.75495147705078,
+     "mean": 0.4095062877400681
+    },
+    {
+     "min": -0.9998513460159302,
+     "max": 1.0,
+     "mean": 0.8085748780647768
+    }
+   ]
+  },
+  {
+   "name": "Bridge_R_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 15,
+   "w": 271,
+   "h": 62,
+   "bytes": 268832,
+   "size_ok": true,
+   "asset": "Bridge_R_Fracture_VATAsset",
+   "cellCount": 271,
+   "frameCount": 31,
+   "fps": 5.0,
+   "duration": 6.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -67.09210205078125,
+     "max": 67.82645416259766,
+     "mean": 0.09258656409864814
+    },
+    {
+     "min": -169.7786102294922,
+     "max": 186.82839965820312,
+     "mean": 28.846284541037832
+    },
+    {
+     "min": -134.7985382080078,
+     "max": 0.9953423738479614,
+     "mean": -40.84614077041533
+    },
+    {
+     "min": -0.9997509121894836,
+     "max": 1.0,
+     "mean": 0.8317184338783484
+    }
+   ]
+  },
+  {
+   "name": "Building_11_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 13,
+   "w": 56,
+   "h": 82,
+   "bytes": 73472,
+   "size_ok": true,
+   "asset": "Building_11_Fracture_VATAsset",
+   "cellCount": 56,
+   "frameCount": 41,
+   "fps": 5.0,
+   "duration": 8.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -54.058013916015625,
+     "max": 55.7794189453125,
+     "mean": 1.2735604567644756
+    },
+    {
+     "min": -192.71534729003906,
+     "max": 31.666664123535156,
+     "mean": -4.13940354457327
+    },
+    {
+     "min": -55.814903259277344,
+     "max": 66.718017578125,
+     "mean": 0.05990066962563979
+    },
+    {
+     "min": -0.998198926448822,
+     "max": 1.0,
+     "mean": 0.8352628362224922
+    }
+   ]
+  },
+  {
+   "name": "Building_12_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 20,
+   "w": 27,
+   "h": 82,
+   "bytes": 35424,
+   "size_ok": true,
+   "asset": "Building_12_Fracture_VATAsset",
+   "cellCount": 27,
+   "frameCount": 41,
+   "fps": 5.0,
+   "duration": 8.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -52.648040771484375,
+     "max": 39.7069091796875,
+     "mean": 1.1157660682397648
+    },
+    {
+     "min": -239.40670776367188,
+     "max": 20.920623779296875,
+     "mean": -8.050704899946098
+    },
+    {
+     "min": -59.54970932006836,
+     "max": 41.47015380859375,
+     "mean": 0.14874171258170993
+    },
+    {
+     "min": -0.997079074382782,
+     "max": 1.0,
+     "mean": 0.7888798842547535
+    }
+   ]
+  },
+  {
+   "name": "Building_13_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 16,
+   "w": 165,
+   "h": 92,
+   "bytes": 242880,
+   "size_ok": true,
+   "asset": "Building_13_Fracture_VATAsset",
+   "cellCount": 165,
+   "frameCount": 46,
+   "fps": 5.0,
+   "duration": 9.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -88.64532470703125,
+     "max": 108.55694580078125,
+     "mean": 0.0004533998031342419
+    },
+    {
+     "min": -290.76776123046875,
+     "max": 79.66667175292969,
+     "mean": -1.2846587009608121
+    },
+    {
+     "min": -85.87593078613281,
+     "max": 98.15481567382812,
+     "mean": -0.3107965523714578
+    },
+    {
+     "min": -0.9902797341346741,
+     "max": 1.0,
+     "mean": 0.8125245595664523
+    }
+   ]
+  },
+  {
+   "name": "Building_14_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 113,
+   "w": 155,
+   "h": 102,
+   "bytes": 252960,
+   "size_ok": true,
+   "asset": "Building_14_Fracture_VATAsset",
+   "cellCount": 155,
+   "frameCount": 51,
+   "fps": 5.0,
+   "duration": 10.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -105.24658203125,
+     "max": 86.08163452148438,
+     "mean": -0.5480520836289496
+    },
+    {
+     "min": -371.4041442871094,
+     "max": 63.66667175292969,
+     "mean": -2.409387809036349
+    },
+    {
+     "min": -104.17523956298828,
+     "max": 111.8978271484375,
+     "mean": -0.024727634167666376
+    },
+    {
+     "min": -0.9836165904998779,
+     "max": 1.0,
+     "mean": 0.8079866497058684
+    }
+   ]
+  },
+  {
+   "name": "Building_15_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 118,
+   "w": 202,
+   "h": 102,
+   "bytes": 329664,
+   "size_ok": true,
+   "asset": "Building_15_Fracture_VATAsset",
+   "cellCount": 202,
+   "frameCount": 51,
+   "fps": 5.0,
+   "duration": 10.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -111.9964599609375,
+     "max": 116.72903442382812,
+     "mean": -0.834989428605775
+    },
+    {
+     "min": -386.44061279296875,
+     "max": 95.66665649414062,
+     "mean": -1.8077362369039298
+    },
+    {
+     "min": -99.68939208984375,
+     "max": 101.46923065185547,
+     "mean": 0.22841312444738332
+    },
+    {
+     "min": -0.9897220134735107,
+     "max": 1.0,
+     "mean": 0.8156220796265269
+    }
+   ]
+  },
+  {
+   "name": "Building_16_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 120,
+   "w": 307,
+   "h": 82,
+   "bytes": 402784,
+   "size_ok": true,
+   "asset": "Building_16_Fracture_VATAsset",
+   "cellCount": 307,
+   "frameCount": 41,
+   "fps": 5.0,
+   "duration": 8.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -96.75439453125,
+     "max": 102.74771118164062,
+     "mean": 0.5747830729330142
+    },
+    {
+     "min": -223.60389709472656,
+     "max": 63.66667175292969,
+     "mean": 3.2409169462538685
+    },
+    {
+     "min": -85.0722427368164,
+     "max": 90.38524627685547,
+     "mean": 0.5386339614619778
+    },
+    {
+     "min": -0.9860703945159912,
+     "max": 1.0,
+     "mean": 0.8604360812005144
+    }
+   ]
+  },
+  {
+   "name": "Building_17_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 17,
+   "w": 58,
+   "h": 102,
+   "bytes": 94656,
+   "size_ok": true,
+   "asset": "Building_17_Fracture_VATAsset",
+   "cellCount": 58,
+   "frameCount": 51,
+   "fps": 5.0,
+   "duration": 10.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -68.28280639648438,
+     "max": 78.38916015625,
+     "mean": 0.6511722281094481
+    },
+    {
+     "min": -414.9497375488281,
+     "max": 31.666662216186523,
+     "mean": -8.614009411979401
+    },
+    {
+     "min": -70.94123840332031,
+     "max": 64.4253158569336,
+     "mean": 0.06946743149002851
+    },
+    {
+     "min": -0.9982816576957703,
+     "max": 1.0,
+     "mean": 0.7855629255363725
+    }
+   ]
+  },
+  {
+   "name": "Building_18_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 14,
+   "w": 29,
+   "h": 92,
+   "bytes": 42688,
+   "size_ok": true,
+   "asset": "Building_18_Fracture_VATAsset",
+   "cellCount": 29,
+   "frameCount": 46,
+   "fps": 5.0,
+   "duration": 9.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -45.454833984375,
+     "max": 47.69061279296875,
+     "mean": -0.7547049728245048
+    },
+    {
+     "min": -262.4360656738281,
+     "max": 23.666669845581055,
+     "mean": -5.638792740737895
+    },
+    {
+     "min": -42.842529296875,
+     "max": 29.216501235961914,
+     "mean": -0.9943709265524968
+    },
+    {
+     "min": -0.9958820343017578,
+     "max": 1.0,
+     "mean": 0.7820330082191569
+    }
+   ]
+  },
+  {
+   "name": "Building_20_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 26,
+   "w": 27,
+   "h": 82,
+   "bytes": 35424,
+   "size_ok": true,
+   "asset": "Building_20_Fracture_VATAsset",
+   "cellCount": 27,
+   "frameCount": 41,
+   "fps": 5.0,
+   "duration": 8.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -35.114501953125,
+     "max": 22.533416748046875,
+     "mean": 0.46195035268864354
+    },
+    {
+     "min": -145.8694305419922,
+     "max": 15.666666984558105,
+     "mean": 0.25333881519279544
+    },
+    {
+     "min": -19.484567642211914,
+     "max": 52.06462860107422,
+     "mean": 1.6013464051299564
+    },
+    {
+     "min": -0.9951430559158325,
+     "max": 1.0,
+     "mean": 0.8819367721219998
+    }
+   ]
+  },
+  {
+   "name": "Building_4_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 25,
+   "w": 198,
+   "h": 92,
+   "bytes": 291456,
+   "size_ok": true,
+   "asset": "Building_4_Fracture_VATAsset",
+   "cellCount": 198,
+   "frameCount": 46,
+   "fps": 5.0,
+   "duration": 9.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -144.48452758789062,
+     "max": 95.76248168945312,
+     "mean": -0.005670105865725095
+    },
+    {
+     "min": -310.68194580078125,
+     "max": 63.66667175292969,
+     "mean": -3.1716814339055057
+    },
+    {
+     "min": -95.02088165283203,
+     "max": 98.81876373291016,
+     "mean": -0.757044152989787
+    },
+    {
+     "min": -0.9974431991577148,
+     "max": 1.0,
+     "mean": 0.8070687996463896
+    }
+   ]
+  },
+  {
+   "name": "Building_5_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 112,
+   "w": 28,
+   "h": 82,
+   "bytes": 36736,
+   "size_ok": true,
+   "asset": "Building_5_Fracture_VATAsset",
+   "cellCount": 28,
+   "frameCount": 41,
+   "fps": 5.0,
+   "duration": 8.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -32.513763427734375,
+     "max": 38.617889404296875,
+     "mean": 1.3977310413763997
+    },
+    {
+     "min": -147.42977905273438,
+     "max": 15.666666984558105,
+     "mean": -0.9049244562706731
+    },
+    {
+     "min": -33.385189056396484,
+     "max": 36.606327056884766,
+     "mean": -0.3011382011552173
+    },
+    {
+     "min": -0.9990293383598328,
+     "max": 1.0,
+     "mean": 0.8361047649817831
+    }
+   ]
+  },
+  {
+   "name": "Building_8_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 111,
+   "w": 59,
+   "h": 88,
+   "bytes": 83072,
+   "size_ok": true,
+   "asset": "Building_8_Fracture_VATAsset",
+   "cellCount": 59,
+   "frameCount": 44,
+   "fps": 5.0,
+   "duration": 8.5,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -50.00762939453125,
+     "max": 55.838409423828125,
+     "mean": -0.39980720926790797
+    },
+    {
+     "min": -220.2375030517578,
+     "max": 31.56804656982422,
+     "mean": -2.26997776913303
+    },
+    {
+     "min": -55.35123825073242,
+     "max": 80.08023834228516,
+     "mean": -0.04813832928146743
+    },
+    {
+     "min": -0.99759441614151,
+     "max": 1.0,
+     "mean": 0.8258614376287909
+    }
+   ]
+  },
+  {
+   "name": "ChicksyFloor_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 731,
+   "w": 16,
+   "h": 62,
+   "bytes": 15872,
+   "size_ok": true,
+   "asset": "ChicksyFloor_Fracture_VATAsset",
+   "cellCount": 16,
+   "frameCount": 31,
+   "fps": 10.0,
+   "duration": 3.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -15.188126564025879,
+     "max": 21.194351196289062,
+     "mean": 0.9818214503224586
+    },
+    {
+     "min": -33.71775436401367,
+     "max": 3.496260166168213,
+     "mean": -1.671817909484213
+    },
+    {
+     "min": -3.1584672927856445,
+     "max": 47.92616653442383,
+     "mean": 4.504743444631282
+    },
+    {
+     "min": -0.9827465415000916,
+     "max": 1.0,
+     "mean": 0.7214985822980863
+    }
+   ]
+  },
+  {
+   "name": "Chicksy_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 518,
+   "w": 16,
+   "h": 62,
+   "bytes": 15872,
+   "size_ok": true,
+   "asset": "Chicksy_Fracture_VATAsset",
+   "cellCount": 16,
+   "frameCount": 31,
+   "fps": 10.0,
+   "duration": 3.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -28.567611694335938,
+     "max": 35.44097137451172,
+     "mean": 1.142005765471338
+    },
+    {
+     "min": -50.012115478515625,
+     "max": 3.5743792057037354,
+     "mean": -8.25398723073698
+    },
+    {
+     "min": -4.445986270904541,
+     "max": 40.72733688354492,
+     "mean": 4.276819784407933
+    },
+    {
+     "min": -0.999798059463501,
+     "max": 1.0,
+     "mean": 0.48111527946152377
+    }
+   ]
+  },
+  {
+   "name": "Computer1_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 711,
+   "w": 27,
+   "h": 52,
+   "bytes": 22464,
+   "size_ok": true,
+   "asset": "Computer1_Fracture_VATAsset",
+   "cellCount": 27,
+   "frameCount": 26,
+   "fps": 5.0,
+   "duration": 5.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -9.4937744140625,
+     "max": 8.6903076171875,
+     "mean": -0.2652574081766614
+    },
+    {
+     "min": -138.63619995117188,
+     "max": 3.277616500854492,
+     "mean": -1.161142853339853
+    },
+    {
+     "min": -6.488114356994629,
+     "max": 40.63650894165039,
+     "mean": 0.30144056309824047
+    },
+    {
+     "min": -0.9995911121368408,
+     "max": 1.0,
+     "mean": 0.6065301876042524
+    }
+   ]
+  },
+  {
+   "name": "Computer2_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 713,
+   "w": 30,
+   "h": 52,
+   "bytes": 24960,
+   "size_ok": true,
+   "asset": "Computer2_Fracture_VATAsset",
+   "cellCount": 30,
+   "frameCount": 26,
+   "fps": 5.0,
+   "duration": 5.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -4.343841552734375,
+     "max": 29.84051513671875,
+     "mean": 0.4064867119603756
+    },
+    {
+     "min": -139.85194396972656,
+     "max": 4.143326759338379,
+     "mean": -2.041044029064804
+    },
+    {
+     "min": -6.53948974609375,
+     "max": 37.857215881347656,
+     "mean": 0.3744385059346081
+    },
+    {
+     "min": -0.9951159954071045,
+     "max": 1.0,
+     "mean": 0.6147183127802773
+    }
+   ]
+  },
+  {
+   "name": "CornerAnimated_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 520,
+   "w": 84,
+   "h": 32,
+   "bytes": 43008,
+   "size_ok": true,
+   "asset": "CornerAnimated_Fracture_VATAsset",
+   "cellCount": 84,
+   "frameCount": 16,
+   "fps": 5.0,
+   "duration": 3.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -17.554931640625,
+     "max": 30.7398681640625,
+     "mean": 0.5507196702147515
+    },
+    {
+     "min": -75.657958984375,
+     "max": 0.9988746643066406,
+     "mean": -13.257323679868998
+    },
+    {
+     "min": -18.75297737121582,
+     "max": 21.011323928833008,
+     "mean": -0.04987848985349176
+    },
+    {
+     "min": -0.999689519405365,
+     "max": 1.0,
+     "mean": 0.5728622981086595
+    }
+   ]
+  },
+  {
+   "name": "Crystal_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 509,
+   "w": 54,
+   "h": 32,
+   "bytes": 27648,
+   "size_ok": true,
+   "asset": "Crystal_Fracture_VATAsset",
+   "cellCount": 54,
+   "frameCount": 16,
+   "fps": 5.0,
+   "duration": 3.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -31.25048065185547,
+     "max": 30.61913299560547,
+     "mean": 0.19706415263094848
+    },
+    {
+     "min": -62.326080322265625,
+     "max": 7.056943893432617,
+     "mean": -4.344763653273368
+    },
+    {
+     "min": -27.83050537109375,
+     "max": 36.791259765625,
+     "mean": -0.5284556650811796
+    },
+    {
+     "min": -0.9968940019607544,
+     "max": 1.0,
+     "mean": 0.5534693278461873
+    }
+   ]
+  },
+  {
+   "name": "FerrisWheel_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 726,
+   "w": 129,
+   "h": 72,
+   "bytes": 148608,
+   "size_ok": true,
+   "asset": "FerrisWheel_Fracture_VATAsset",
+   "cellCount": 129,
+   "frameCount": 36,
+   "fps": 5.0,
+   "duration": 7.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -56.9644775390625,
+     "max": 47.456298828125,
+     "mean": 0.39623618583641074
+    },
+    {
+     "min": -166.26431274414062,
+     "max": 63.884185791015625,
+     "mean": 1.5687283481566263
+    },
+    {
+     "min": -27.7757568359375,
+     "max": 115.6876220703125,
+     "mean": 6.575233346237319
+    },
+    {
+     "min": -0.9972773790359497,
+     "max": 1.0,
+     "mean": 0.7771405016604812
+    }
+   ]
+  },
+  {
+   "name": "InfantSkel_Body_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 724,
+   "w": 107,
+   "h": 182,
+   "bytes": 311584,
+   "size_ok": true,
+   "asset": "InfantSkel_Body_Fracture_VATAsset",
+   "cellCount": 107,
+   "frameCount": 91,
+   "fps": 15.0,
+   "duration": 6.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -101.644287109375,
+     "max": 83.39166259765625,
+     "mean": -1.0095731238524457
+    },
+    {
+     "min": -133.98629760742188,
+     "max": 136.95999145507812,
+     "mean": -5.782410112382765
+    },
+    {
+     "min": -257.1761474609375,
+     "max": 22.2137508392334,
+     "mean": -26.278376033108117
+    },
+    {
+     "min": -0.9998313188552856,
+     "max": 1.0,
+     "mean": 0.8201596507435525
+    }
+   ]
+  },
+  {
+   "name": "InfantSkel_Head_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 503,
+   "w": 87,
+   "h": 242,
+   "bytes": 336864,
+   "size_ok": true,
+   "asset": "InfantSkel_Head_Fracture_VATAsset",
+   "cellCount": 87,
+   "frameCount": 121,
+   "fps": 15.0,
+   "duration": 8.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -1670.591796875,
+     "max": 1417.32275390625,
+     "mean": -13.40250223453223
+    },
+    {
+     "min": -990.0923461914062,
+     "max": 2344.420166015625,
+     "mean": 147.69694323440444
+    },
+    {
+     "min": -387.9548034667969,
+     "max": 1992.0595703125,
+     "mean": 296.5237697451663
+    },
+    {
+     "min": -0.9999603033065796,
+     "max": 1.0,
+     "mean": 0.5046484218193492
+    }
+   ]
+  },
+  {
+   "name": "Moai_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 729,
+   "w": 30,
+   "h": 32,
+   "bytes": 15360,
+   "size_ok": true,
+   "asset": "Moai_Fracture_VATAsset",
+   "cellCount": 30,
+   "frameCount": 16,
+   "fps": 5.0,
+   "duration": 3.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -35.2332763671875,
+     "max": 38.46478271484375,
+     "mean": -0.9750647856673822
+    },
+    {
+     "min": -78.41184997558594,
+     "max": 7.211825847625732,
+     "mean": -6.213978869189487
+    },
+    {
+     "min": -34.22490692138672,
+     "max": 27.3818416595459,
+     "mean": -1.0438048206263677
+    },
+    {
+     "min": -0.9982150793075562,
+     "max": 1.0,
+     "mean": 0.6772117908054497
+    }
+   ]
+  },
+  {
+   "name": "Nullem_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 506,
+   "w": 145,
+   "h": 32,
+   "bytes": 74240,
+   "size_ok": true,
+   "asset": "Nullem_Fracture_VATAsset",
+   "cellCount": 145,
+   "frameCount": 16,
+   "fps": 5.0,
+   "duration": 3.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -15.4461669921875,
+     "max": 18.06494140625,
+     "mean": -3.5317733912184126e-05
+    },
+    {
+     "min": -52.158817291259766,
+     "max": 4.612815856933594,
+     "mean": -1.6759016029850156
+    },
+    {
+     "min": -27.088624954223633,
+     "max": 16.189817428588867,
+     "mean": -1.2298191739570636
+    },
+    {
+     "min": -0.9968492984771729,
+     "max": 1.0,
+     "mean": 0.6991571087840557
+    }
+   ]
+  },
+  {
+   "name": "Nullite_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 519,
+   "w": 99,
+   "h": 32,
+   "bytes": 50688,
+   "size_ok": true,
+   "asset": "Nullite_Fracture_VATAsset",
+   "cellCount": 99,
+   "frameCount": 16,
+   "fps": 5.0,
+   "duration": 3.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -18.260360717773438,
+     "max": 15.359298706054688,
+     "mean": -0.41298669206025806
+    },
+    {
+     "min": -54.883644104003906,
+     "max": 4.576300621032715,
+     "mean": -3.911826558996652
+    },
+    {
+     "min": -18.435989379882812,
+     "max": 15.854211807250977,
+     "mean": 0.02188069877675761
+    },
+    {
+     "min": -0.9935887455940247,
+     "max": 1.0,
+     "mean": 0.6439778263967516
+    }
+   ]
+  },
+  {
+   "name": "Palm_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 498,
+   "w": 27,
+   "h": 146,
+   "bytes": 63072,
+   "size_ok": true,
+   "asset": "Palm_Fracture_VATAsset",
+   "cellCount": 27,
+   "frameCount": 73,
+   "fps": 24.0,
+   "duration": 3.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -26.008949279785156,
+     "max": 30.770816802978516,
+     "mean": 0.2445472082179596
+    },
+    {
+     "min": -34.26622772216797,
+     "max": 36.29177474975586,
+     "mean": 4.29809148826207
+    },
+    {
+     "min": -47.59611129760742,
+     "max": 27.400941848754883,
+     "mean": -0.5682054826952442
+    },
+    {
+     "min": -0.9986634254455566,
+     "max": 1.0,
+     "mean": 0.5364406525487723
+    }
+   ]
+  },
+  {
+   "name": "ParadiseClub_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 738,
+   "w": 48,
+   "h": 62,
+   "bytes": 47616,
+   "size_ok": true,
+   "asset": "ParadiseClub_Fracture_VATAsset",
+   "cellCount": 48,
+   "frameCount": 31,
+   "fps": 10.0,
+   "duration": 3.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -42.317626953125,
+     "max": 24.114990234375,
+     "mean": -2.324321032488457
+    },
+    {
+     "min": -44.881927490234375,
+     "max": 17.17987632751465,
+     "mean": -1.747757722329596
+    },
+    {
+     "min": -25.67120361328125,
+     "max": 47.51812744140625,
+     "mean": -0.8447714755415271
+    },
+    {
+     "min": -0.9980981349945068,
+     "max": 1.0,
+     "mean": 0.6157686617464837
+    }
+   ]
+  },
+  {
+   "name": "Police_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 732,
+   "w": 11,
+   "h": 62,
+   "bytes": 10912,
+   "size_ok": true,
+   "asset": "Police_Fracture_VATAsset",
+   "cellCount": 11,
+   "frameCount": 31,
+   "fps": 10.0,
+   "duration": 3.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -24.317840576171875,
+     "max": 32.541282653808594,
+     "mean": 0.29661782768888184
+    },
+    {
+     "min": -49.15235137939453,
+     "max": 1.1743642091751099,
+     "mean": -8.173610261319508
+    },
+    {
+     "min": -0.9997384548187256,
+     "max": 36.442298889160156,
+     "mean": 4.721188743254805
+    },
+    {
+     "min": -0.998639702796936,
+     "max": 1.0,
+     "mean": 0.46737298270744815
+    }
+   ]
+  },
+  {
+   "name": "Satelite_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 714,
+   "w": 229,
+   "h": 52,
+   "bytes": 190528,
+   "size_ok": true,
+   "asset": "Satelite_Fracture_VATAsset",
+   "cellCount": 229,
+   "frameCount": 26,
+   "fps": 5.0,
+   "duration": 5.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -57.9208984375,
+     "max": 59.7940673828125,
+     "mean": 0.5403838509731018
+    },
+    {
+     "min": -65.990234375,
+     "max": 74.50084686279297,
+     "mean": 0.5668985148081158
+    },
+    {
+     "min": -57.06060791015625,
+     "max": 62.41162109375,
+     "mean": 0.15722552714990196
+    },
+    {
+     "min": -0.9995123744010925,
+     "max": 1.0,
+     "mean": 0.5446902079240319
+    }
+   ]
+  },
+  {
+   "name": "TrainTrack_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 708,
+   "w": 12,
+   "h": 62,
+   "bytes": 11904,
+   "size_ok": true,
+   "asset": "TrainTrack_Fracture_VATAsset",
+   "cellCount": 12,
+   "frameCount": 31,
+   "fps": 5.0,
+   "duration": 6.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -69.492919921875,
+     "max": 23.2276611328125,
+     "mean": -5.284952175645602
+    },
+    {
+     "min": -263.4704895019531,
+     "max": 14.69422435760498,
+     "mean": -39.26208456609425
+    },
+    {
+     "min": -115.98799896240234,
+     "max": 36.55516815185547,
+     "mean": -11.228850022424325
+    },
+    {
+     "min": -0.9999972581863403,
+     "max": 1.0,
+     "mean": 0.5246754013476342
+    }
+   ]
+  },
+  {
+   "name": "Voidex_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 505,
+   "w": 26,
+   "h": 62,
+   "bytes": 25792,
+   "size_ok": true,
+   "asset": "Voidex_Fracture_VATAsset",
+   "cellCount": 26,
+   "frameCount": 31,
+   "fps": 10.0,
+   "duration": 3.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -29.335529327392578,
+     "max": 28.056730270385742,
+     "mean": 0.29462495968138647
+    },
+    {
+     "min": -68.75534057617188,
+     "max": 2.524223804473877,
+     "mean": -9.278186681905737
+    },
+    {
+     "min": -6.256323337554932,
+     "max": 41.96579360961914,
+     "mean": 4.009489756087657
+    },
+    {
+     "min": -0.9998952150344849,
+     "max": 1.0,
+     "mean": 0.5306162227610614
+    }
+   ]
+  },
+  {
+   "name": "Zapit_Fracture_AnimTex",
+   "file": "data.unity3d",
+   "path_id": 500,
+   "w": 10,
+   "h": 62,
+   "bytes": 9920,
+   "size_ok": true,
+   "asset": "Zapit_Fracture_VATAsset",
+   "cellCount": 10,
+   "frameCount": 31,
+   "fps": 10.0,
+   "duration": 3.0,
+   "dims_match_so": true,
+   "finite_frac": 1.0,
+   "channels": [
+    {
+     "min": -35.18678283691406,
+     "max": 32.40668487548828,
+     "mean": -0.18844772132015938
+    },
+    {
+     "min": -51.75480270385742,
+     "max": 3.013639450073242,
+     "mean": -7.130207044724375
+    },
+    {
+     "min": -0.9754790663719177,
+     "max": 44.740745544433594,
+     "mean": 8.28510300775292
+    },
+    {
+     "min": -0.9998562932014465,
+     "max": 1.0,
+     "mean": 0.43149566502730935
+    }
+   ]
+  }
+ ],
+ "layout": "Combined FractureCellVAT: width=cellCount, height=frameCount*2 (two texel rows per frame: position/rotation), RGBAFloat 16B/px, consumed by FractureCellVATPlayer via AnimTex/CellCount/FrameCount/AnimFrame material properties",
+ "dims_match_so_count": 46,
+ "assets_matched": 46
+}

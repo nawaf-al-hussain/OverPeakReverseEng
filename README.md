@@ -19,7 +19,10 @@ documented delta).
 3. **Hero gameplay constants** (docs/GAMEPLAY_LOGIC.md): `MaxHealth=100`,
    Energy 0-100, `CHARGE_PUNCH=40`, `ENERGY_RECOVERY_SPEED=10`, laser types
    (Normal/Air/Fire/Freeze/Poison), lift-target enums, SWAT/crime constants
-   (`SWAT_CALL_TIME=8`, `CRIME_RESET_DISTANCE=400`, `GRAVITY=20`).
+   (`SWAT_CALL_TIME=8`, `CRIME_RESET_DISTANCE=400`, `GRAVITY=20`); skill
+   ladders attributed **[D]**: `FLIGHT_BOOST_LEVEL=[50,45,40,35,30,25]`,
+   `CHARGE_PUNCH_LEVEL=[0.12..0.2]` (metadata RVA blob + usage-stub
+   encoding calibrated on the cipher rows; scripts/op_ladder_attribute.py).
 4. **Combat/economy constants** (port_data/damage_constants.json, from a
    98.1%-resolved typetree pass over 16,102 MonoBehaviours): prop HP tiers
    1/5/10 (5,118 destructibles), target HP tiers 10/20/100/500/600/1500,
@@ -27,8 +30,10 @@ documented delta).
    health restore 250 coins, 18 skill costs.
 5. **Animations**: `PeakController` (player) = 10 layers, 230 states, 195
    transitions; 11 controllers + 10 overrides mapped (docs/ANIMATIONS.md).
-6. **Assets**: 386 PNGs, 753 WAVs, 592 OBJs extracted + inventories
-   (docs/ASSETS.md; extractors in `scripts/`).
+6. **Assets**: 386 PNGs, 753 WAVs, 592 OBJs + 469 pack textures + **46
+   FractureCellVAT textures** (format 20 = RGBAFloat — vertex animation,
+   width=cellCount, height=frameCount×2, verified 46/46 against their
+   serialized assets; docs/ASSETS.md).
 7. **Browser-port kit** (docs/BROWSER_PORT.md, port_data/): stack
    recommendation, dump.cs→TS module mapping, `convert_to_web.py`
    (OBJ→GLB, WAV→OGG, PNG→WebP; subset measured 81 MB→12 MB).

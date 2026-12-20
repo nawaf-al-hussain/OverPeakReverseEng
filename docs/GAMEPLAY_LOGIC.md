@@ -23,9 +23,17 @@ assets, cited); `[D-disasm]` = capstone disassembly of libil2cpp.so (cited
 - `PeakState.LiftObject` enum **[D]**: `None, Pedestrain, Vehicle` — the
   hero can lift and throw pedestrians/vehicles (`CarLift_Impact` anim state).
 - `PeakState.EnergyConsumption` **[D]**: `CHARGE_PUNCH = 40` energy cost;
-  skill IDs `_flight`, `_charge_punch`; `FLIGHT_BOOST_LEVEL` /
-  `CHARGE_PUNCH_LEVEL` cost ladders (readonly arrays, values in .cctor
-  code — not serialized).
+  skill IDs `_flight`, `_charge_punch`; `FLIGHT_BOOST_LEVEL = [50, 45, 40,
+  35, 30, 25]` and `CHARGE_PUNCH_LEVEL = [0.12, 0.135, 0.145, 0.16, 0.18,
+  0.2]` **[D — solved 2026-12-20]**: both are `static readonly float[6]`
+  initialized from RVA data in the metadata default-value blob. Attribution
+  chain: `EnergyConsumption$$.cctor` (asm/EnergyConsumption__cctor.asm)
+  stores array#1 (handle stub 0x21) at static offset 0x0 = FLIGHT and
+  array#2 (stub 0x3d) at 0x8 = CHARGE (dump.cs 374210-374211); the stub
+  encoding `stub = 29 + 2*(fieldRow − 17732)` was calibrated on the three
+  known TextureBundleCipher rows (17732→0x1d, 17735→0x23, 17742→0x31) and
+  predicts row 17734 → `[50..25]` (independently confirmed by content scan)
+  and row 17748 → `[0.12..0.2]` (scripts/op_ladder_attribute.py).
 
 ## 2. World/crime constants (`PeakConstants`) [D]
 
