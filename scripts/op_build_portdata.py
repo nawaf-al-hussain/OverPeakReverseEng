@@ -107,15 +107,21 @@ if os.path.exists(DC):
 
 # ---------------- 2. skill ladders ----------------
 ladders = {
-    "float_ladder_blob": [50.0, 45.0, 40.0, 35.0, 30.0, 25.0],
-    "source": "global-metadata.dat RVA blob @6787056-6787080 (adjacent to "
-              "TextureBundleCipher InitializeArray data)",
-    "attribution": "probable PeakState.FLIGHT_BOOST_LEVEL or "
-                   "CHARGE_PUNCH_LEVEL (both static readonly float[], "
-                   "dump.cs 374210-374211); cctor order pending "
-                   "disassembly — grade [I] until attributed",
-    "interpretation": "6 entries = 6 skill levels; monotonic decrease "
-                      "suggests higher levels cost LESS energy",
+    "FLIGHT_BOOST_LEVEL": [50.0, 45.0, 40.0, 35.0, 30.0, 25.0],
+    "CHARGE_PUNCH_LEVEL": [0.12, 0.135, 0.145, 0.16, 0.18, 0.2],
+    "grade": "[D]",
+    "attribution": ("EnergyConsumption$$.cctor (asm/EnergyConsumption__cctor.asm): "
+                    "array#1 (usage stub 0x21) -> static offset 0x0 = "
+                    "FLIGHT_BOOST_LEVEL (dump.cs 374210); array#2 (stub 0x3d) -> "
+                    "0x8 = CHARGE_PUNCH_LEVEL (374211). Stub encoding "
+                    "stub = 29 + 2*(fieldRow-17732) calibrated on the three known "
+                    "TextureBundleCipher rows; predicted rows 17734/17748 -> data "
+                    "in the metadata RVA blob. FLIGHT independently confirmed by "
+                    "content scan (scripts/op_ladder_attribute.py)."),
+    "interpretation": ("FLIGHT: flight-boost energy cost, decreasing per skill "
+                       "level (6 levels). CHARGE: sub-second timing ladder "
+                       "(charge-time/force factor per level) — semantic check "
+                       "against the consumer method pending."),
 }
 json.dump(ladders, open(os.path.join(PD, 'skill_ladders.json'), 'w'), indent=1)
 
@@ -160,6 +166,7 @@ manifest = {
     "game": "com.rusergames.overpeak v0.6 (APKPure; Google Play 0.72 delta documented)",
     "textures_decoded": count_dir(os.path.join(EX, 'textures'), ('.png',)),
     "rusrtex_pack": count_dir(os.path.join(EX, 'rusrtex_pack'), ('.png',)),
+    "vat_data": count_dir(os.path.join(EX, 'vat'), ('.bin',)),
     "meshes_obj": count_dir(os.path.join(EX, 'meshes'), ('.obj',)),
     "audio_wav": count_dir(os.path.join(EX, 'audio'), ('.wav',)),
     "sprites": count_dir(os.path.join(EX, 'sprites'), ('.png',)),

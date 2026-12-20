@@ -10,7 +10,7 @@ decompiled code is a reference, not recompilable source).
 | Kit file (port_data/) | Content |
 |---|---|
 | `gameplay_constants.json` | every hero/world constant extracted `[D]`: MaxHealth 100, Energy 0–100, ENERGY_RECOVERY_SPEED 10, CHARGE_PUNCH 40, WALL_HIT_LOCK_DURATION 0.25, GRAVITY 20, SWAT loop times, save prefixes, enums (Locomotion/Hover/Flight, LaserType, LiftObject) |
-| `skill_ladders.json` | the float[6] cost ladder (50→25) from the metadata RVA blob — probable FLIGHT_BOOST_LEVEL/CHARGE_PUNCH_LEVEL (grade [I] until cctor-attributed) |
+| `skill_ladders.json` | **[D]** attributed 2026-12-20: `FLIGHT_BOOST_LEVEL = [50,45,40,35,30,25]` (energy per level), `CHARGE_PUNCH_LEVEL = [0.12,0.135,0.145,0.16,0.18,0.2]` (charge timing ladder) — resolved via the metadata-usage stub encoding calibrated on the cipher constants |
 | `texture_pack.json` | the fully-decrypted RUSRTEX1 pack: 469 textures (437 unique names, all RGBA, verified 0 bad), 475-entry manifest, **412 material bindings** (material → property → texture name) for re-shading |
 | `animation_controllers.json` | all 11 AnimatorControllers as state graphs — player `PeakController`: 10 layers, 230 states, 195 transitions, 105 clips |
 | `asset_manifest.json` | counts/sizes of every extracted asset family |
@@ -59,10 +59,14 @@ python3 scripts/convert_to_web.py --types meshes --limit 100   # partial
   are placeholder meshes (16 empty-vertex Unity placeholders + 24 empty
   bool-export artifacts) — skip them (the converter does).
 - Audio: 753 WAV (536 MB) → OGG q4 (~10× smaller). All decodable.
-- Textures: regular assets 386 PNG + the decrypted pack 437 unique PNG.
+- Textures: regular assets 386 PNG + the decrypted pack 437 unique PNG +
+  **46 VAT textures** (`assets/extract/vat/*.bin`, RGBAFloat 16 B/px —
+  `FractureCellVAT` vertex animation: width=cellCount,
+  height=frameCount×2; verified 46/46 against the serialized VAT assets).
+  For WebGL2 upload them as `RGBA32F` float textures and reproduce the
+  `FractureCellVATPlayer` vertex-shader sampling (AnimFrame selects the
+  row pair). PNG previews committed for reference.
   Lossless WebP for normal/mask/emissive/alpha names, lossy q85 otherwise.
-  75 DXT1 `*_Fracture_AnimTex` flipbooks remain undecoded (odd widths;
-  data present — a custom DXT1 row-decoder would recover them).
 - Loader manifest `web/assets_index.json` lists every file with source and
   web sizes — drive a loading screen from it.
 
@@ -85,7 +89,7 @@ replace assets.
 
 ## 7. Open items
 
-1. Skill-ladder attribution (one capstone run on PeakState..cctor — which
-   of FLIGHT_BOOST_LEVEL/CHARGE_PUNCH_LEVEL owns the 50→25 float ladder).
-2. Google Play 0.72 vs APKPure 0.6 tuning delta.
-3. 75 DXT1 fracture flipbook textures need a custom odd-width DXT1 decoder.
+1. Google Play 0.72 vs APKPure 0.6 tuning delta.
+2. Skill-ladder semantics: CHARGE_PUNCH_LEVEL's exact shader/gameplay
+   meaning (charge-time vs force multiplier) — read the charge-punch
+   consumer method if faithfulness matters.
