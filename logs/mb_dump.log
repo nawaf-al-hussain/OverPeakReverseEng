@@ -1,0 +1,30 @@
+loading merged/assets/bin/Data ...
+  136551 objects
+loading dummy dlls ...
+  97 dlls loaded into TypeTreeGenerator
+  ... 1000 MonoBehaviours processed (892 ok, 108 failed)
+  ... 2000 MonoBehaviours processed (1854 ok, 146 failed)
+  ... 3000 MonoBehaviours processed (2797 ok, 203 failed)
+  ... 4000 MonoBehaviours processed (3795 ok, 205 failed)
+  ... 5000 MonoBehaviours processed (4793 ok, 207 failed)
+  ... 6000 MonoBehaviours processed (5792 ok, 208 failed)
+  ... 7000 MonoBehaviours processed (6788 ok, 212 failed)
+  ... 8000 MonoBehaviours processed (7788 ok, 212 failed)
+  ... 9000 MonoBehaviours processed (8787 ok, 213 failed)
+  ... 10000 MonoBehaviours processed (9783 ok, 217 failed)
+  ... 11000 MonoBehaviours processed (10783 ok, 217 failed)
+  ... 12000 MonoBehaviours processed (11783 ok, 217 failed)
+Error generating tree nodes:
+The given key 'Unity.LevelPlay.Editor.dll' was not present in the dictionary.
+  ... 13000 MonoBehaviours processed (12780 ok, 220 failed)
+  ... 14000 MonoBehaviours processed (13780 ok, 220 failed)
+  ... 15000 MonoBehaviours processed (14746 ok, 254 failed)
+  ... 16000 MonoBehaviours processed (15700 ok, 300 failed)
+Error generating tree nodes:
+Object reference not set to an instance of an object.
+{
+ "total": 16103,
+ "resolved": 15797,
+ "failed": 306
+}
+resolution rate: 98.1%

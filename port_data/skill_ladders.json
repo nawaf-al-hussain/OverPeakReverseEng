@@ -1,0 +1,13 @@
+{
+ "float_ladder_blob": [
+  50.0,
+  45.0,
+  40.0,
+  35.0,
+  30.0,
+  25.0
+ ],
+ "source": "global-metadata.dat RVA blob @6787056-6787080 (adjacent to TextureBundleCipher InitializeArray data)",
+ "attribution": "probable PeakState.FLIGHT_BOOST_LEVEL or CHARGE_PUNCH_LEVEL (both static readonly float[], dump.cs 374210-374211); cctor order pending disassembly \u2014 grade [I] until attributed",
+ "interpretation": "6 entries = 6 skill levels; monotonic decrease suggests higher levels cost LESS energy"
+}
