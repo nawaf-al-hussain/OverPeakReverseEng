@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_01 (Panicing) (2) (0)",
+ "DefaultText": "We're fucked!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6211\u4eec\u5b8c\u86cb\u4e86\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1Estamos jodidos!"
+  },
+  {
+   "Language": 3,
+   "Text": "Estamos fodidos!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041d\u0430\u043c \u043a\u043e\u043d\u0435\u0446!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u3081\u3061\u3083\u304f\u3061\u3083\u3067\u3059\uff01"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc6b0\ub9ac\ub294 \ub9dd\ud588\uc5b4!"
+  },
+  {
+   "Language": 7,
+   "Text": "Wir sind am Arsch!"
+  },
+  {
+   "Language": 8,
+   "Text": "On est foutus !"
+  },
+  {
+   "Language": 9,
+   "Text": "Kita kacau!"
+  },
+  {
+   "Language": 10,
+   "Text": "Ba\u015f\u0131m\u0131z belada!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e23\u0e32\u0e41\u0e22\u0e48\u0e41\u0e25\u0e49\u0e27!"
+  },
+  {
+   "Language": 12,
+   "Text": "Ch\u00fang ta ti\u00eau r\u1ed3i!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0644\u0642\u062f \u0642\u0636\u064a\u0646\u0627!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0939\u092e \u0917\u0921\u093c\u092c\u0921\u093c \u0939\u094b \u0917\u090f \u0939\u0948\u0902!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bbe\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b8f\u0bae\u0bbe\u0bb1\u0bcd\u0bb1\u0baa\u0bcd\u0baa\u0b9f\u0bcd\u0b9f\u0bcb\u0bae\u0bcd!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05e0\u05d7\u05e0\u05d5 \u05d3\u05e4\u05d5\u05e7\u05d9\u05dd!"
+  },
+  {
+   "Language": 17,
+   "Text": "Siamo fottuti!"
+  },
+  {
+   "Language": 18,
+   "Text": "Mamy przejebane!"
+  },
+  {
+   "Language": 19,
+   "Text": "Kami kacau!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09ae\u09b0\u09be \u099a\u09cb\u09a6\u09be\u099a\u09c1\u09a6\u09bf \u0995\u09b0\u099b\u09bf!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1004\u102b\u1010\u102d\u102f\u1037 \u1021\u101b\u1030\u1038\u1015\u1032\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Sjebani smo!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0393\u03b1\u03bc\u03ae\u03c3\u03b1\u03bc\u03b5!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d1e\u0d19\u0d4d\u0d19\u0d7e \u0d15\u0d41\u0d34\u0d1e\u0d4d\u0d1e\u0d41\u0d35\u0d40\u0d23\u0d41!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0939\u093e\u092e\u0940 \u092c\u0915\u0935\u093e\u0938 \u091b\u094c\u0902!"
+  },
+  {
+   "Language": 26,
+   "Text": "Suntem dracu\u021bi!"
+  },
+  {
+   "Language": 27,
+   "Text": "We're fucked!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041c\u0438 \u043d\u0430\u0445\u0440\u0435\u043d\u0456!"
+  }
+ ]
+}

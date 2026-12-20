@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "LOGOUT",
+ "DefaultText": "LOGOUT",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u9000\u51fa"
+  },
+  {
+   "Language": 2,
+   "Text": "CERRAR SESI\u00d3N"
+  },
+  {
+   "Language": 3,
+   "Text": "SAIR"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0412\u042b\u0425\u041e\u0414"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30ed\u30b0\u30a2\u30a6\u30c8"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub85c\uadf8\uc544\uc6c3"
+  },
+  {
+   "Language": 7,
+   "Text": "Abmelden"
+  },
+  {
+   "Language": 8,
+   "Text": "D\u00c9CONNEXION"
+  },
+  {
+   "Language": 9,
+   "Text": "KELUAR"
+  },
+  {
+   "Language": 10,
+   "Text": "OTURUMU KAPAT"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2d\u0e2d\u0e01\u0e08\u0e32\u0e01\u0e23\u0e30\u0e1a\u0e1a\n\u0e1a\u0e31\u0e19\u0e17\u0e36\u0e01\u0e14\u0e49\u0e27\u0e22\u0e15\u0e19\u0e40\u0e2d\u0e07"
+  },
+  {
+   "Language": 12,
+   "Text": "\u0110\u0102NG NH\u1eacP\nL\u01afU TH\u1ee6 C\u00d4NG"
+  },
+  {
+   "Language": 13,
+   "Text": "\u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062e\u0631\u0648\u062c"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0932\u0949\u0917\u0906\u0909\u091f"
+  },
+  {
+   "Language": 15,
+   "Text": "LOGOUT"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d9\u05e6\u05d9\u05d0\u05d4"
+  },
+  {
+   "Language": 17,
+   "Text": "LOGOUT"
+  },
+  {
+   "Language": 18,
+   "Text": "WYLOGUJ"
+  },
+  {
+   "Language": 19,
+   "Text": "LOG OUT"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b2\u0997\u0986\u0989\u099f"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1011\u103d\u1000\u103a\u1001\u103d\u102c\u1001\u103c\u1004\u103a\u1038\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "ODJAVA"
+  },
+  {
+   "Language": 23,
+   "Text": "LOGOUT"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d32\u0d4b\u0d17\u0d57\u0d1f\u0d4d\u0d1f\u0d4d"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0932\u0917\u0906\u0909\u091f"
+  },
+  {
+   "Language": 26,
+   "Text": "LOGOUT"
+  },
+  {
+   "Language": 27,
+   "Text": "LOGOUT"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u0418\u0425\u0406\u0414"
+  }
+ ]
+}

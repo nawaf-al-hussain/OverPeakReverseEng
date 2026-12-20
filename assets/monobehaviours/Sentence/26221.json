@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "SWAT (BumpReaction) (Timid) (2) (0)",
+ "DefaultText": "KEEP SHOOTING!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u7ee7\u7eed\u62cd\u6444\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1SIGUE DISPARANDO!"
+  },
+  {
+   "Language": 3,
+   "Text": "CONTINUE DISPARANDO!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041f\u0420\u041e\u0414\u041e\u041b\u0416\u0410\u0419\u0422\u0415 \u0421\u0422\u0420\u0415\u041b\u042f\u0422\u042c!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u6483\u3061\u7d9a\u3051\u3066\u304f\u3060\u3055\u3044!"
+  },
+  {
+   "Language": 6,
+   "Text": "\uacc4\uc18d \ucd2c\uc601\ud558\uc138\uc694!"
+  },
+  {
+   "Language": 7,
+   "Text": "WEITER SCHIESSEN!"
+  },
+  {
+   "Language": 8,
+   "Text": "CONTINUEZ \u00c0 TIR\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "TERUS TEMBAK!"
+  },
+  {
+   "Language": 10,
+   "Text": "\u00c7EKMEYE DEVAM ED\u0130N!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e22\u0e34\u0e07\u0e15\u0e48\u0e2d\u0e44\u0e1b!"
+  },
+  {
+   "Language": 12,
+   "Text": "TI\u1ebeP T\u1ee4C CH\u1ee4P!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0648\u0627\u0635\u0644 \u0627\u0644\u062a\u0635\u0648\u064a\u0631!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0936\u0942\u091f\u093f\u0902\u0917 \u091c\u093e\u0930\u0940 \u0930\u0916\u0947\u0902!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0baa\u0b9f\u0baa\u0bcd\u0baa\u0bbf\u0b9f\u0bbf\u0baa\u0bcd\u0baa\u0bc8\u0ba4\u0bcd \u0ba4\u0bca\u0b9f\u0bb0\u0bb5\u0bc1\u0bae\u0bcd!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05de\u05e9\u05da \u05dc\u05e6\u05dc\u05dd!"
+  },
+  {
+   "Language": 17,
+   "Text": "CONTINUA A SCATTARE!"
+  },
+  {
+   "Language": 18,
+   "Text": "GRAJ DALEJ!"
+  },
+  {
+   "Language": 19,
+   "Text": "TERUS MENEMBAK!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b6\u09c1\u099f\u09bf\u0982 \u099a\u09be\u09b2\u09bf\u09af\u09bc\u09c7 \u09af\u09be\u09a8!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1006\u1000\u103a\u101b\u102d\u102f\u1000\u103a\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "NASTAVITE SNIMATI!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a3\u03a5\u039d\u0395\u03a7\u0399\u03a3\u03a4\u0395 \u039d\u0391 \u03a0\u03a5\u03a1\u039f\u0392\u039f\u039b\u0395\u03a4\u0395!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d37\u0d42\u0d1f\u0d4d\u0d1f\u0d3f\u0d02\u0d17\u0d4d \u0d24\u0d41\u0d1f\u0d30\u0d41\u0d15!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0938\u0941\u091f\u093f\u0919 \u091c\u093e\u0930\u0940 \u0930\u093e\u0916\u094d\u0928\u0941\u0939\u094b\u0938\u094d!"
+  },
+  {
+   "Language": 26,
+   "Text": "CONTINU\u0102 FUC\u0102\u021aI!"
+  },
+  {
+   "Language": 27,
+   "Text": "PATULOY ANG PAGSHOOTING!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041f\u0420\u041e\u0414\u041e\u0412\u0416\u0423\u0419\u0422\u0415 \u0417\u041d\u0406\u041c\u0410\u0422\u0418!"
+  }
+ ]
+}

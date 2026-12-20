@@ -1,0 +1,37 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 125
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 5066719232
+ },
+ "m_Name": "",
+ "BackButton": {
+  "m_FileID": 0,
+  "m_PathID": 229
+ },
+ "Template": {
+  "m_FileID": 0,
+  "m_PathID": 220
+ },
+ "OnLanguageSelect": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "OnClose": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "Container": {
+  "m_FileID": 0,
+  "m_PathID": 149
+ },
+ "CloseOnSelect": 1,
+ "DestroyOnClose": 1,
+ "FocusSelected": 1
+}

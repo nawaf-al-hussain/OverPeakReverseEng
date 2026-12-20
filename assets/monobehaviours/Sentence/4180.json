@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Seq9AfterAlieninvasionStart (2)",
+ "DefaultText": "What the hell...",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4ec0\u4e48\u9b3c..."
+  },
+  {
+   "Language": 2,
+   "Text": "\u00bfQu\u00e9 diablos...?"
+  },
+  {
+   "Language": 3,
+   "Text": "Que diabos..."
+  },
+  {
+   "Language": 4,
+   "Text": "\u041a\u0430\u043a\u043e\u0433\u043e \u0447\u0435\u0440\u0442\u0430..."
+  },
+  {
+   "Language": 5,
+   "Text": "\u4e00\u4f53\u4f55\u3060..."
+  },
+  {
+   "Language": 6,
+   "Text": "\ub3c4\ub300\uccb4 \ubb34\uc2a8..."
+  },
+  {
+   "Language": 7,
+   "Text": "Was zum Teufel..."
+  },
+  {
+   "Language": 8,
+   "Text": "Qu'est-ce que c'est..."
+  },
+  {
+   "Language": 9,
+   "Text": "Apa-apaan ini..."
+  },
+  {
+   "Language": 10,
+   "Text": "Ne oluyor..."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2d\u0e30\u0e44\u0e23\u0e27\u0e30\u0e40\u0e19\u0e35\u0e48\u0e22..."
+  },
+  {
+   "Language": 12,
+   "Text": "C\u00e1i qu\u00e1i g\u00ec v\u1eady..."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0645\u0627\u0630\u0627 \u0628\u062d\u0642 \u0627\u0644\u062c\u062d\u064a\u0645..."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0915\u094d\u092f\u093e \u092c\u0915\u0935\u093e\u0938 \u0939\u0948..."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b8e\u0ba9\u0bcd\u0ba9 \u0b95\u0bca\u0b9f\u0bc1\u0bae\u0bc8..."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05de\u05d4 \u05dc\u05e2\u05d6\u05d0\u05d6\u05dc..."
+  },
+  {
+   "Language": 17,
+   "Text": "Che diavolo..."
+  },
+  {
+   "Language": 18,
+   "Text": "Co do cholery..."
+  },
+  {
+   "Language": 19,
+   "Text": "Apa kejadahnya..."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0995\u09bf \u09b0\u09c7..."
+  },
+  {
+   "Language": 21,
+   "Text": "\u1018\u102c\u1000\u103c\u102e\u1038\u101c\u1032..."
+  },
+  {
+   "Language": 22,
+   "Text": "\u0160to dovraga..."
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a4\u03b9 \u03c3\u03c4\u03bf \u03b4\u03b9\u03ac\u03bf\u03bb\u03bf..."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d0e\u0d28\u0d4d\u0d24\u0d3e\u0d23\u0d4d \u0d28\u0d30\u0d15\u0d02..."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0915\u0947 \u0939\u094b..."
+  },
+  {
+   "Language": 26,
+   "Text": "Ce naiba..."
+  },
+  {
+   "Language": 27,
+   "Text": "Ano ba..."
+  },
+  {
+   "Language": 28,
+   "Text": "\u042f\u043a\u043e\u0433\u043e \u0431\u0456\u0441\u0430..."
+  }
+ ]
+}

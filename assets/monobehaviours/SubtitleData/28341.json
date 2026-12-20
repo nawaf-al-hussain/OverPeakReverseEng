@@ -1,0 +1,144 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "WhereStarBridgeHiding_Borah",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 2764
+ },
+ "subtitles": [
+  {
+   "_time": 0.08684210479259491,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 28614
+   }
+  },
+  {
+   "_time": 0.13324709236621857,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.21414212882518768,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29324
+   }
+  },
+  {
+   "_time": 0.24191461503505707,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.35361769795417786,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27270
+   }
+  },
+  {
+   "_time": 0.3951350152492523,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29877
+   }
+  },
+  {
+   "_time": 0.42963600158691406,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.4460526406764984,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29186
+   }
+  },
+  {
+   "_time": 0.507066011428833,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.5263158082962036,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29256
+   }
+  },
+  {
+   "_time": 0.5853344202041626,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.699999988079071,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 28858
+   }
+  },
+  {
+   "_time": 0.7382197380065918,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27077
+   }
+  },
+  {
+   "_time": 0.7813211679458618,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.8736842274665833,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 28818
+   }
+  },
+  {
+   "_time": 0.9157894849777222,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26272
+   }
+  },
+  {
+   "_time": 0.9476040601730347,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.9644736647605896,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27239
+   }
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Default",
+ "DefaultText": "Default",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u9ed8\u8ba4"
+  },
+  {
+   "Language": 2,
+   "Text": "Predeterminado"
+  },
+  {
+   "Language": 3,
+   "Text": "Padr\u00e3o"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041f\u043e \u0443\u043c\u043e\u043b\u0447\u0430\u043d\u0438\u044e"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30c7\u30d5\u30a9\u30eb\u30c8"
+  },
+  {
+   "Language": 6,
+   "Text": "\uae30\ubcf8\uac12"
+  },
+  {
+   "Language": 7,
+   "Text": "Standard"
+  },
+  {
+   "Language": 8,
+   "Text": "Par d\u00e9faut"
+  },
+  {
+   "Language": 9,
+   "Text": "Bawaan"
+  },
+  {
+   "Language": 10,
+   "Text": "Varsay\u0131lan"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e04\u0e48\u0e32\u0e40\u0e23\u0e34\u0e48\u0e21\u0e15\u0e49\u0e19"
+  },
+  {
+   "Language": 12,
+   "Text": "M\u1eb7c \u0111\u1ecbnh"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u0627\u0641\u062a\u0631\u0627\u0636\u064a"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0921\u093f\u092b\u093c\u0949\u0932\u094d\u091f"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b87\u0baf\u0bb2\u0bcd\u0baa\u0bc1\u0ba8\u0bbf\u0bb2\u0bc8"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d1\u05e8\u05d9\u05e8\u05ea \u05de\u05d7\u05d3\u05dc"
+  },
+  {
+   "Language": 17,
+   "Text": "Predefinito"
+  },
+  {
+   "Language": 18,
+   "Text": "Domy\u015blne"
+  },
+  {
+   "Language": 19,
+   "Text": "Lalai"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a1\u09bf\u09ab\u09b2\u09cd\u099f"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1019\u1030\u101b\u1004\u103a\u1038"
+  },
+  {
+   "Language": 22,
+   "Text": "Zadano"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a0\u03c1\u03bf\u03b5\u03c0\u03b9\u03bb\u03bf\u03b3\u03ae"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d21\u0d3f\u0d2b\u0d4b\u0d7e\u0d1f\u0d4d\u0d1f\u0d4d"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092a\u0942\u0930\u094d\u0935\u0928\u093f\u0930\u094d\u0927\u093e\u0930\u093f\u0924"
+  },
+  {
+   "Language": 26,
+   "Text": "Implicit"
+  },
+  {
+   "Language": 27,
+   "Text": "Default"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0417\u0430 \u0437\u0430\u043c\u043e\u0432\u0447\u0443\u0432\u0430\u043d\u043d\u044f\u043c"
+  }
+ ]
+}

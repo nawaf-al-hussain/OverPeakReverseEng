@@ -1,0 +1,26 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 651
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 28806479872
+ },
+ "m_Name": "",
+ "cullingCompute": {
+  "m_FileID": 2,
+  "m_PathID": 513
+ },
+ "haloMaterial": {
+  "m_FileID": 3,
+  "m_PathID": 402
+ },
+ "quadMesh": {
+  "m_FileID": 4,
+  "m_PathID": 10210
+ },
+ "maxHalos": 20000,
+ "maxVisibleDistance": 1500.0
+}

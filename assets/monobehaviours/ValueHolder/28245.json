@@ -1,0 +1,126 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 6861881344
+ },
+ "m_Name": "ReputationLookup",
+ "entries": [
+  {
+   "Key": "Kill_Ped",
+   "Type": 1,
+   "Number": -5.0,
+   "Text": "",
+   "Flag": 0,
+   "Group": "Chaos"
+  },
+  {
+   "Key": "Blast_Vehicle",
+   "Type": 1,
+   "Number": -8.0,
+   "Text": "",
+   "Flag": 0,
+   "Group": "Chaos"
+  },
+  {
+   "Key": "Building_Fall",
+   "Type": 1,
+   "Number": -20.0,
+   "Text": "",
+   "Flag": 0,
+   "Group": "Chaos"
+  },
+  {
+   "Key": "BridgePart_Fall",
+   "Type": 1,
+   "Number": -15.0,
+   "Text": "",
+   "Flag": 0,
+   "Group": "Chaos"
+  },
+  {
+   "Key": "FerrisWheel_Fall",
+   "Type": 1,
+   "Number": -30.0,
+   "Text": "",
+   "Flag": 0,
+   "Group": "Chaos"
+  },
+  {
+   "Key": "Interaction_Good",
+   "Type": 1,
+   "Number": 20.0,
+   "Text": "",
+   "Flag": 0,
+   "Group": "Interaction"
+  },
+  {
+   "Key": "Interaction_Evil",
+   "Type": 1,
+   "Number": -25.0,
+   "Text": "",
+   "Flag": 0,
+   "Group": "Interaction"
+  },
+  {
+   "Key": "Ripper_Defeat",
+   "Type": 1,
+   "Number": 45.0,
+   "Text": "",
+   "Flag": 0,
+   "Group": "Sequence"
+  },
+  {
+   "Key": "PrismNews_Kid",
+   "Type": 1,
+   "Number": 60.0,
+   "Text": "",
+   "Flag": 0,
+   "Group": "Sequence"
+  },
+  {
+   "Key": "Skelly_Defeat",
+   "Type": 1,
+   "Number": 70.0,
+   "Text": "",
+   "Flag": 0,
+   "Group": "Sequence"
+  },
+  {
+   "Key": "Nullem_Defeat",
+   "Type": 1,
+   "Number": 55.0,
+   "Text": "",
+   "Flag": 0,
+   "Group": "Sequence"
+  },
+  {
+   "Key": "Mira_Chase",
+   "Type": 1,
+   "Number": 30.0,
+   "Text": "",
+   "Flag": 0,
+   "Group": "Sequence"
+  },
+  {
+   "Key": "Alien_Defeat",
+   "Type": 1,
+   "Number": 90.0,
+   "Text": "",
+   "Flag": 0,
+   "Group": "Sequence"
+  },
+  {
+   "Key": "Lab_Peaky",
+   "Type": 1,
+   "Number": 100.0,
+   "Text": "",
+   "Flag": 0,
+   "Group": "Sequence"
+  }
+ ]
+}

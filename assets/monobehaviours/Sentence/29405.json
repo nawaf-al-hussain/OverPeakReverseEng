@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_03 (BumpReaction) (Bold) (0) (0)",
+ "DefaultText": "Whoa, easy there.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u54c7\uff0c\u5f88\u7b80\u5355\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Vaya, tranquilo."
+  },
+  {
+   "Language": 3,
+   "Text": "Uau, calma a\u00ed."
+  },
+  {
+   "Language": 4,
+   "Text": "\u041e\u0433\u043e, \u043f\u043e\u043b\u0435\u0433\u0447\u0435."
+  },
+  {
+   "Language": 5,
+   "Text": "\u304a\u3063\u3068\u3001\u7c21\u5358\u3067\u3059\u306d\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc6b0\uc640, \uc9c4\uc815\ud558\uc138\uc694."
+  },
+  {
+   "Language": 7,
+   "Text": "Whoa, ganz einfach."
+  },
+  {
+   "Language": 8,
+   "Text": "Whoa, c'est facile."
+  },
+  {
+   "Language": 9,
+   "Text": "Wah, santai saja."
+  },
+  {
+   "Language": 10,
+   "Text": "Vay, kolay gelsin."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e42\u0e2d\u0e49\u0e42\u0e2b \u0e07\u0e48\u0e32\u0e22\u0e40\u0e25\u0e22"
+  },
+  {
+   "Language": 12,
+   "Text": "Ch\u00e0, d\u1ec5 th\u00f4i."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0642\u0641\u060c \u0647\u0630\u0627 \u0633\u0647\u0644."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0935\u093e\u0939, \u092f\u0939 \u0906\u0938\u093e\u0928 \u0939\u0948\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b90\u0baf\u0bcb, \u0b8e\u0bb3\u0bbf\u0ba4\u0bbe\u0ba9\u0ba4\u0bc1."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d5\u05d5\u05d0\u05d5, \u05e7\u05dc \u05e9\u05dd."
+  },
+  {
+   "Language": 17,
+   "Text": "Whoa, vacci piano."
+  },
+  {
+   "Language": 18,
+   "Text": "Oj, spokojnie."
+  },
+  {
+   "Language": 19,
+   "Text": "Wah, mudah."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0993\u09b9\u09cb, \u09b8\u09c7\u0996\u09be\u09a8\u09c7 \u09b8\u09b9\u099c\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u102d\u102f\u1038\u104a \u101c\u103d\u101a\u103a\u101c\u103d\u101a\u103a\u101c\u1031\u1038\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Vau, polako."
+  },
+  {
+   "Language": 23,
+   "Text": "\u039f\u03c5\u03ac\u03bf\u03c5, \u03b5\u03cd\u03ba\u03bf\u03bb\u03bf."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d39\u0d42, \u0d05\u0d35\u0d3f\u0d1f\u0d46 \u0d0e\u0d33\u0d41\u0d2a\u0d4d\u0d2a\u0d2e\u0d3e\u0d23\u0d4d."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0913\u0939\u094b, \u0924\u094d\u092f\u0939\u093e\u0901 \u0938\u091c\u093f\u0932\u094b \u091b\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Uau, u\u0219or acolo."
+  },
+  {
+   "Language": 27,
+   "Text": "Whoa, easy there."
+  },
+  {
+   "Language": 28,
+   "Text": "\u041e\u0433\u043e, \u043b\u0435\u0433\u043a\u043e \u0442\u0443\u0442."
+  }
+ ]
+}

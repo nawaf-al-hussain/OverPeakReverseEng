@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Victim (2)",
+ "DefaultText": "I\u2019ll give you whatever you want!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4f60\u8981\u4ec0\u4e48\u6211\u90fd\u7ed9\u4f60\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1Te dar\u00e9 lo que quieras!"
+  },
+  {
+   "Language": 3,
+   "Text": "Vou te dar o que voc\u00ea quiser!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u042f \u0434\u0430\u043c \u0442\u0435\u0431\u0435 \u0432\u0441\u0435, \u0447\u0442\u043e \u0442\u044b \u043f\u043e\u0436\u0435\u043b\u0430\u0435\u0448\u044c!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u6b32\u3057\u3044\u3082\u306e\u306f\u4f55\u3067\u3082\u3042\u3052\u307e\u3059\uff01"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub2f9\uc2e0\uc774 \uc6d0\ud558\ub294 \uac83\uc740 \ubb34\uc5c7\uc774\ub4e0 \ub4e4\uc5b4\uc904\uac8c\uc694!"
+  },
+  {
+   "Language": 7,
+   "Text": "Ich gebe dir, was immer du willst!"
+  },
+  {
+   "Language": 8,
+   "Text": "Je te donnerai tout ce que tu veux\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "Saya akan memberikan apa pun yang Anda inginkan!"
+  },
+  {
+   "Language": 10,
+   "Text": "Sana ne istersen verece\u011fim!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e09\u0e31\u0e19\u0e08\u0e30\u0e43\u0e2b\u0e49\u0e17\u0e38\u0e01\u0e2a\u0e34\u0e48\u0e07\u0e17\u0e35\u0e48\u0e04\u0e38\u0e13\u0e15\u0e49\u0e2d\u0e07\u0e01\u0e32\u0e23!"
+  },
+  {
+   "Language": 12,
+   "Text": "T\u00f4i s\u1ebd cho b\u1ea1n b\u1ea5t c\u1ee9 th\u1ee9 g\u00ec b\u1ea1n mu\u1ed1n!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0633\u0623\u0639\u0637\u064a\u0643 \u0645\u0627 \u062a\u0631\u064a\u062f!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0924\u0941\u092e \u091c\u094b \u091a\u093e\u0939\u094b \u092e\u0948\u0902 \u0924\u0941\u092e\u094d\u0939\u0947\u0902 \u0926\u0942\u0901\u0917\u093e!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b8e\u0ba9\u0bcd\u0ba9 \u0bb5\u0bc7\u0ba3\u0bcd\u0b9f\u0bc1\u0bae\u0bbe\u0ba9\u0bbe\u0bb2\u0bc1\u0bae\u0bcd \u0ba4\u0bb0\u0bc1\u0b95\u0bbf\u0bb1\u0bc7\u0ba9\u0bcd!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05e0\u05d9 \u05d0\u05ea\u05df \u05dc\u05da \u05db\u05dc \u05de\u05d4 \u05e9\u05ea\u05e8\u05e6\u05d4!"
+  },
+  {
+   "Language": 17,
+   "Text": "Ti dar\u00f2 tutto quello che vuoi!"
+  },
+  {
+   "Language": 18,
+   "Text": "Dam ci, co chcesz!"
+  },
+  {
+   "Language": 19,
+   "Text": "Saya akan berikan apa sahaja yang anda mahu!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09aa\u09a8\u09bf \u09af\u09be \u099a\u09be\u09a8 \u09a4\u09be \u0986\u09ae\u09bf \u0986\u09aa\u09a8\u09be\u0995\u09c7 \u09a6\u09c7\u09ac!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1004\u102b\u1019\u1004\u103a\u1038\u1000\u102d\u102f \u1019\u1004\u103a\u1038\u1021\u101c\u102d\u102f\u101b\u103e\u102d\u1010\u1032\u1037\u1021\u1010\u102d\u102f\u1004\u103a\u1038 \u1015\u1031\u1038\u1019\u101a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Dat \u0107u ti \u0161to god \u017eeli\u0161!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0398\u03b1 \u03c3\u03bf\u03c5 \u03b4\u03ce\u03c3\u03c9 \u03cc,\u03c4\u03b9 \u03b8\u03ad\u03bb\u03b5\u03b9\u03c2!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d7e \u0d06\u0d17\u0d4d\u0d30\u0d39\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d28\u0d4d\u0d28\u0d24\u0d46\u0d28\u0d4d\u0d24\u0d41\u0d02 \u0d1e\u0d3e\u0d7b \u0d24\u0d30\u0d3e\u0d02!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092e \u0924\u093f\u092e\u0940\u0932\u093e\u0908 \u091c\u0947 \u091a\u093e\u0939\u093e\u0928\u094d\u091b\u0941 \u0926\u093f\u0928\u094d\u091b\u0941!"
+  },
+  {
+   "Language": 26,
+   "Text": "\u00ce\u021bi dau tot ce vrei!"
+  },
+  {
+   "Language": 27,
+   "Text": "Ibibigay ko sa iyo ang anumang gusto mo!"
+  },
+  {
+   "Language": 28,
+   "Text": "I\u2019ll give you whatever you want!"
+  }
+ ]
+}

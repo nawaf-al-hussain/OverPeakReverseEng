@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Researcher_1 (0)",
+ "DefaultText": "HQ, do you copy?",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u603b\u90e8\uff0c\u6536\u5230\u4e86\u5417\uff1f"
+  },
+  {
+   "Language": 2,
+   "Text": "HQ, \u00bfcopias?"
+  },
+  {
+   "Language": 3,
+   "Text": "HQ, voc\u00ea copia?\nQG"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0428\u0442\u0430\u0431-\u043a\u0432\u0430\u0440\u0442\u0438\u0440\u0430, \u0432\u044b \u043a\u043e\u043f\u0438\u0440\u0443\u0435\u0442\u0435?"
+  },
+  {
+   "Language": 5,
+   "Text": "\u672c\u793e\u3001\u30b3\u30d4\u30fc\u3057\u307e\u3059\u304b?"
+  },
+  {
+   "Language": 6,
+   "Text": "\ubcf8\ubd80, \ub4e4\ub9ac\ub098\uc694?"
+  },
+  {
+   "Language": 7,
+   "Text": "HQ, kopieren Sie?"
+  },
+  {
+   "Language": 8,
+   "Text": "HQ, copiez-vous\u00a0?\nQG"
+  },
+  {
+   "Language": 9,
+   "Text": "HQ, apakah Anda menyalin?"
+  },
+  {
+   "Language": 10,
+   "Text": "Genel Merkez, duyuyor musunuz?"
+  },
+  {
+   "Language": 11,
+   "Text": "HQ \u0e04\u0e38\u0e13\u0e25\u0e2d\u0e01\u0e40\u0e25\u0e35\u0e22\u0e19\u0e41\u0e1a\u0e1a\u0e2b\u0e23\u0e37\u0e2d\u0e40\u0e1b\u0e25\u0e48\u0e32?"
+  },
+  {
+   "Language": 12,
+   "Text": "HQ, b\u1ea1n c\u00f3 sao ch\u00e9p kh\u00f4ng?"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u0645\u0642\u0631 \u0627\u0644\u0631\u0626\u064a\u0633\u064a\u060c \u0647\u0644 \u062a\u0642\u0648\u0645 \u0628\u0627\u0644\u0646\u0633\u062e\u061f"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092e\u0941\u0916\u094d\u092f\u093e\u0932\u092f, \u0915\u094d\u092f\u093e \u0906\u092a \u0928\u0915\u0932 \u0915\u0930\u0924\u0947 \u0939\u0948\u0902?"
+  },
+  {
+   "Language": 15,
+   "Text": "HQ, \u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0ba8\u0b95\u0bb2\u0bc6\u0b9f\u0bc1\u0b95\u0bcd\u0b95\u0bbf\u0bb1\u0bc0\u0bb0\u0bcd\u0b95\u0bb3\u0bbe?"
+  },
+  {
+   "Language": 16,
+   "Text": "HQ, \u05d4\u05d0\u05dd \u05d0\u05ea\u05d4 \u05de\u05e2\u05ea\u05d9\u05e7?"
+  },
+  {
+   "Language": 17,
+   "Text": "HQ, copi?"
+  },
+  {
+   "Language": 18,
+   "Text": "HQ, czy kopiujesz?\nSiedziba"
+  },
+  {
+   "Language": 19,
+   "Text": "HQ, adakah anda menyalin?"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b8\u09a6\u09b0 \u09a6\u09aa\u09cd\u09a4\u09b0, \u0986\u09aa\u09a8\u09bf \u0995\u09bf \u0985\u09a8\u09c1\u09b2\u09bf\u09aa\u09bf \u0995\u09b0\u09ac\u09c7\u09a8?"
+  },
+  {
+   "Language": 21,
+   "Text": "HQ\u104a \u1019\u1004\u103a\u1038 \u1000\u1031\u102c\u103a\u1015\u102e\u101c\u102c\u1038\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "HQ, \u010dujete li?"
+  },
+  {
+   "Language": 23,
+   "Text": "HQ, \u03b1\u03bd\u03c4\u03b9\u03b3\u03c1\u03ac\u03c6\u03b5\u03c4\u03b5;"
+  },
+  {
+   "Language": 24,
+   "Text": "HQ, \u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d7e \u0d2a\u0d15\u0d7c\u0d24\u0d4d\u0d24\u0d41\u0d2e\u0d4b?"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092e\u0941\u0916\u094d\u092f\u093e\u0932\u092f, \u0915\u0947 \u0924\u092a\u093e\u0907\u0901 \u092a\u094d\u0930\u0924\u093f\u0932\u093f\u092a\u093f \u0917\u0930\u094d\u0928\u0941\u0939\u0941\u0928\u094d\u091b?"
+  },
+  {
+   "Language": 26,
+   "Text": "HQ, copia\u021bi?"
+  },
+  {
+   "Language": 27,
+   "Text": "HQ, kinokopya mo ba?"
+  },
+  {
+   "Language": 28,
+   "Text": "HQ, \u0432\u0438 \u0447\u0443\u0454\u0442\u0435?"
+  }
+ ]
+}

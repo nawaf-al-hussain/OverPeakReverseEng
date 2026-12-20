@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Master Volume (Label)",
+ "DefaultText": "Master Volume",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4e3b\u97f3\u91cf"
+  },
+  {
+   "Language": 2,
+   "Text": "Volumen maestro"
+  },
+  {
+   "Language": 3,
+   "Text": "Volume mestre"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041e\u0441\u043d\u043e\u0432\u043d\u043e\u0439 \u0442\u043e\u043c"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30de\u30b9\u30bf\u30fc\u30dc\u30ea\u30e5\u30fc\u30e0"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub9c8\uc2a4\ud130 \ubcfc\ub968"
+  },
+  {
+   "Language": 7,
+   "Text": "Master-Volume"
+  },
+  {
+   "Language": 8,
+   "Text": "Volume principal"
+  },
+  {
+   "Language": 9,
+   "Text": "Jilid Utama"
+  },
+  {
+   "Language": 10,
+   "Text": "Ana Cilt"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e23\u0e30\u0e14\u0e31\u0e1a\u0e40\u0e2a\u0e35\u0e22\u0e07\u0e2b\u0e25\u0e31\u0e01"
+  },
+  {
+   "Language": 12,
+   "Text": "Kh\u1ed1i l\u01b0\u1ee3ng ch\u00ednh"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u0645\u062c\u0644\u062f \u0627\u0644\u0631\u0626\u064a\u0633\u064a"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092e\u093e\u0938\u094d\u091f\u0930 \u0935\u0949\u0932\u094d\u092f\u0942\u092e"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bae\u0bc1\u0ba4\u0ba9\u0bcd\u0bae\u0bc8 \u0ba4\u0bca\u0b95\u0bc1\u0ba4\u0bbf"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05de\u05d0\u05e1\u05d8\u05e8 \u05e0\u05e4\u05d7"
+  },
+  {
+   "Language": 17,
+   "Text": "Volume principale"
+  },
+  {
+   "Language": 18,
+   "Text": "G\u0142o\u015bno\u015b\u0107 g\u0142\u00f3wna"
+  },
+  {
+   "Language": 19,
+   "Text": "Isipadu Induk"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09ae\u09be\u09b8\u09cd\u099f\u09be\u09b0 \u09ad\u09b2\u09bf\u0989\u09ae"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1019\u102c\u1005\u1010\u102c\u1021\u1010\u103d\u1032"
+  },
+  {
+   "Language": 22,
+   "Text": "Glavni volumen"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039a\u03cd\u03c1\u03b9\u03bf\u03c2 \u03c4\u03cc\u03bc\u03bf\u03c2"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2e\u0d3e\u0d38\u0d4d\u0d31\u0d4d\u0d31\u0d7c \u0d35\u0d4b\u0d33\u0d3f\u0d2f\u0d02"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092e\u093e\u0938\u094d\u091f\u0930 \u092d\u094b\u0932\u094d\u092f\u0941\u092e"
+  },
+  {
+   "Language": 26,
+   "Text": "Master Volume"
+  },
+  {
+   "Language": 27,
+   "Text": "Master Volume"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041e\u0441\u043d\u043e\u0432\u043d\u0438\u0439 \u0442\u043e\u043c"
+  }
+ ]
+}

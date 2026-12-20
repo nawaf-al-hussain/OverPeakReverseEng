@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Thugs (Cursing) (1) (0)",
+ "DefaultText": "WATCH OUT!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5c0f\u5fc3\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1CUIDADO!"
+  },
+  {
+   "Language": 3,
+   "Text": "CUIDADO!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041e\u0421\u0422\u041e\u0420\u041e\u0416\u041d\u041e!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u6c17\u3092\u3064\u3051\u3066\u304f\u3060\u3055\u3044!"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc870\uc2ec\ud558\uc138\uc694!"
+  },
+  {
+   "Language": 7,
+   "Text": "ACHTUNG!"
+  },
+  {
+   "Language": 8,
+   "Text": "ATTENTION\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "HATI-HATI!"
+  },
+  {
+   "Language": 10,
+   "Text": "D\u0130KKATL\u0130 OLUN!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e23\u0e30\u0e27\u0e31\u0e07!"
+  },
+  {
+   "Language": 12,
+   "Text": "H\u00c3Y TH\u1eacN TR\u1eccNG!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0646\u062a\u0628\u0647!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0938\u093e\u0935\u0927\u093e\u0928 \u0930\u0939\u0947\u0902!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b95\u0bb5\u0ba9\u0bbf\u0b95\u0bcd\u0b95\u0bb5\u0bc1\u0bae\u0bcd!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05d9\u05d6\u05d4\u05e8\u05d5!"
+  },
+  {
+   "Language": 17,
+   "Text": "ATTENZIONE!"
+  },
+  {
+   "Language": 18,
+   "Text": "UWAGA!"
+  },
+  {
+   "Language": 19,
+   "Text": "AWAS!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b8\u09be\u09ac\u09a7\u09be\u09a8!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1005\u1031\u102c\u1004\u1037\u103a\u1000\u103c\u100a\u1037\u103a\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "PAZI!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a0\u03a1\u039f\u03a3\u039f\u03a7\u0397!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d36\u0d4d\u0d30\u0d26\u0d4d\u0d27\u0d3f\u0d15\u0d4d\u0d15\u0d42!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0938\u093e\u0935\u0927\u093e\u0928!"
+  },
+  {
+   "Language": 26,
+   "Text": "ATEN\u021aIE!"
+  },
+  {
+   "Language": 27,
+   "Text": "MAG-INGAT!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0423\u0412\u0410\u0413\u0410!"
+  }
+ ]
+}

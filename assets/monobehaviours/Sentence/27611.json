@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "WhatWasTheSignal_Borah (10)",
+ "DefaultText": "That depends on what hears it.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u8fd9\u53d6\u51b3\u4e8e\u542c\u5230\u7684\u5185\u5bb9\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Eso depende de lo que lo escuche."
+  },
+  {
+   "Language": 3,
+   "Text": "Isso depende de quem ouve."
+  },
+  {
+   "Language": 4,
+   "Text": "\u042d\u0442\u043e \u0437\u0430\u0432\u0438\u0441\u0438\u0442 \u043e\u0442 \u0442\u043e\u0433\u043e, \u043a\u0442\u043e \u044d\u0442\u043e \u0441\u043b\u044b\u0448\u0438\u0442."
+  },
+  {
+   "Language": 5,
+   "Text": "\u305d\u308c\u306f\u4f55\u3092\u805e\u304f\u304b\u306b\u3088\u3063\u3066\u6c7a\u307e\u308a\u307e\u3059\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uadf8\uac83\uc740 \ub4e3\ub294 \uc0ac\ub78c\uc5d0 \ub530\ub77c \ub2e4\ub985\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "Das h\u00e4ngt davon ab, was es h\u00f6rt."
+  },
+  {
+   "Language": 8,
+   "Text": "Cela d\u00e9pend de ce qui l'entend."
+  },
+  {
+   "Language": 9,
+   "Text": "Itu tergantung yang mendengarnya."
+  },
+  {
+   "Language": 10,
+   "Text": "Bu onu kimin duydu\u011funa ba\u011fl\u0131."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e02\u0e36\u0e49\u0e19\u0e2d\u0e22\u0e39\u0e48\u0e01\u0e31\u0e1a\u0e2a\u0e34\u0e48\u0e07\u0e17\u0e35\u0e48\u0e44\u0e14\u0e49\u0e22\u0e34\u0e19"
+  },
+  {
+   "Language": 12,
+   "Text": "\u0110i\u1ec1u \u0111\u00f3 ph\u1ee5 thu\u1ed9c v\u00e0o nh\u1eefng g\u00ec nghe \u0111\u01b0\u1ee3c."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0647\u0630\u0627 \u064a\u0639\u062a\u0645\u062f \u0639\u0644\u0649 \u0645\u0627 \u064a\u0633\u0645\u0639\u0647."
+  },
+  {
+   "Language": 14,
+   "Text": "\u092f\u0939 \u0907\u0938 \u092a\u0930 \u0928\u093f\u0930\u094d\u092d\u0930 \u0915\u0930\u0924\u093e \u0939\u0948 \u0915\u093f \u092f\u0939 \u0915\u094d\u092f\u093e \u0938\u0941\u0928\u0924\u093e \u0939\u0948\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b85\u0ba4\u0bc1 \u0b8e\u0ba9\u0bcd\u0ba9 \u0b95\u0bc7\u0b9f\u0bcd\u0b95\u0bbf\u0bb1\u0ba4\u0bc1 \u0b8e\u0ba9\u0bcd\u0baa\u0ba4\u0bc8\u0baa\u0bcd \u0baa\u0bca\u0bb1\u0bc1\u0ba4\u0bcd\u0ba4\u0ba4\u0bc1."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d6\u05d4 \u05ea\u05dc\u05d5\u05d9 \u05d1\u05de\u05d4 \u05e9\u05d5\u05de\u05e2 \u05d0\u05ea \u05d6\u05d4."
+  },
+  {
+   "Language": 17,
+   "Text": "Dipende da cosa lo sente."
+  },
+  {
+   "Language": 18,
+   "Text": "To zale\u017cy od tego, co us\u0142yszy."
+  },
+  {
+   "Language": 19,
+   "Text": "Itu bergantung pada apa yang mendengarnya."
+  },
+  {
+   "Language": 20,
+   "Text": "\u098f\u099f\u09be \u0995\u09bf \u09b6\u09c1\u09a8\u099b\u09c7 \u09a4\u09be\u09b0 \u0989\u09aa\u09b0 \u09a8\u09bf\u09b0\u09cd\u09ad\u09b0 \u0995\u09b0\u09c7\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u1032\u1012\u102b\u1000 \u1021\u1032\u1012\u102b\u1000\u102d\u102f \u1000\u103c\u102c\u1038\u1010\u1032\u1037\u1021\u1015\u1031\u102b\u103a\u1019\u1030\u1010\u100a\u103a\u1010\u101a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Ovisi o tome \u0161to \u010duje."
+  },
+  {
+   "Language": 23,
+   "Text": "\u0391\u03c5\u03c4\u03cc \u03b5\u03be\u03b1\u03c1\u03c4\u03ac\u03c4\u03b1\u03b9 \u03b1\u03c0\u03cc \u03c4\u03bf \u03c4\u03b9 \u03c4\u03bf \u03b1\u03ba\u03bf\u03cd\u03b5\u03b9."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d05\u0d24\u0d4d \u0d15\u0d47\u0d7e\u0d15\u0d4d\u0d15\u0d41\u0d28\u0d4d\u0d28\u0d24\u0d3f\u0d28\u0d46 \u0d06\u0d36\u0d4d\u0d30\u0d2f\u0d3f\u0d1a\u0d4d\u0d1a\u0d3f\u0d30\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d28\u0d4d\u0d28\u0d41."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u094d\u092f\u094b \u0915\u0947 \u0938\u0941\u0928\u093f\u0928\u094d\u091b \u0924\u094d\u092f\u0938\u092e\u093e \u092d\u0930 \u092a\u0930\u094d\u091b\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Asta depinde de ceea ce \u00eel aude."
+  },
+  {
+   "Language": 27,
+   "Text": "Depende yan sa maririnig nito."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0426\u0435 \u0437\u0430\u043b\u0435\u0436\u0438\u0442\u044c \u0432\u0456\u0434 \u0442\u043e\u0433\u043e, \u0445\u0442\u043e \u0446\u0435 \u0447\u0443\u0454."
+  }
+ ]
+}

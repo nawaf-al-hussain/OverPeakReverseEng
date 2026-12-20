@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "Male_02 (WhileDriving) (0)",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 553
+ },
+ "subtitles": [
+  {
+   "_time": 0.06283856928348541,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4456
+   }
+  },
+  {
+   "_time": 0.7313109636306763,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4244
+   }
+  }
+ ]
+}

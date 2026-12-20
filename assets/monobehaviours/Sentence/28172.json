@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "FXAA",
+ "DefaultText": "FXAA",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "FXAA"
+  },
+  {
+   "Language": 2,
+   "Text": "FXAA"
+  },
+  {
+   "Language": 3,
+   "Text": "FXAA"
+  },
+  {
+   "Language": 4,
+   "Text": "FXAA"
+  },
+  {
+   "Language": 5,
+   "Text": "FXAA"
+  },
+  {
+   "Language": 6,
+   "Text": "FXAA"
+  },
+  {
+   "Language": 7,
+   "Text": "FXAA"
+  },
+  {
+   "Language": 8,
+   "Text": "FXAA"
+  },
+  {
+   "Language": 9,
+   "Text": "FXAA"
+  },
+  {
+   "Language": 10,
+   "Text": "FXAA"
+  },
+  {
+   "Language": 11,
+   "Text": "FXAA"
+  },
+  {
+   "Language": 12,
+   "Text": "FXAA"
+  },
+  {
+   "Language": 13,
+   "Text": "FXAA"
+  },
+  {
+   "Language": 14,
+   "Text": "FXAA"
+  },
+  {
+   "Language": 15,
+   "Text": "FXAA"
+  },
+  {
+   "Language": 16,
+   "Text": "FXAA"
+  },
+  {
+   "Language": 17,
+   "Text": "FXAA"
+  },
+  {
+   "Language": 18,
+   "Text": "FXAA"
+  },
+  {
+   "Language": 19,
+   "Text": "FXAA"
+  },
+  {
+   "Language": 20,
+   "Text": "FXAA"
+  },
+  {
+   "Language": 21,
+   "Text": "FXAA"
+  },
+  {
+   "Language": 22,
+   "Text": "FXAA"
+  },
+  {
+   "Language": 23,
+   "Text": "FXAA"
+  },
+  {
+   "Language": 24,
+   "Text": "FXAA"
+  },
+  {
+   "Language": 25,
+   "Text": "FXAA"
+  },
+  {
+   "Language": 26,
+   "Text": "FXAA"
+  },
+  {
+   "Language": 27,
+   "Text": "FXAA"
+  },
+  {
+   "Language": 28,
+   "Text": "FXAA"
+  }
+ ]
+}

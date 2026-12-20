@@ -1,0 +1,124 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2097
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 42379247616
+ },
+ "m_Name": "",
+ "Presets": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 1182
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 984
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1096
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1078
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1058
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1691
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1841
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1658
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1403
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1165
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1153
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 889
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1196
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1809
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1541
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1507
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1564
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1557
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 907
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 833
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1458
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1422
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1577
+  }
+ ],
+ "PresetIndices": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15
+ ]
+}

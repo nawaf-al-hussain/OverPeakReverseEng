@@ -1,0 +1,112 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 25182601216
+ },
+ "m_Name": "MessageHolder[General]",
+ "containers": [
+  {
+   "ID": "Test",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 28000
+    }
+   ]
+  },
+  {
+   "ID": "Game Settings",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 27987
+    }
+   ]
+  },
+  {
+   "ID": "General Messages",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 27997
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 27996
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 27988
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 27998
+    }
+   ]
+  },
+  {
+   "ID": "Graphics Preset",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 27990
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 27992
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 27993
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 27995
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 27994
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 27991
+    }
+   ]
+  },
+  {
+   "ID": "Ads",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 27986
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 27984
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 27985
+    }
+   ]
+  },
+  {
+   "ID": "Suits",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 27989
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 27999
+    }
+   ]
+  }
+ ]
+}

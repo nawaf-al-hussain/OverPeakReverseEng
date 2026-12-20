@@ -1,0 +1,102 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 21139292160
+ },
+ "m_Name": "Settings",
+ "gameKey": [
+  "d0b36e2d1bd18524b81daf6e4735b14a",
+  "9cdd3c61c1c3c7a491a31f38070ec1eb"
+ ],
+ "secretKey": [
+  "4a3acbc194a7171152f089b431724c5a10a81103",
+  "380f29c4ba61dc2c3917bd7829a87085238f8510"
+ ],
+ "Build": [
+  "0.1",
+  "0.1"
+ ],
+ "SelectedPlatformOrganization": [
+  "R-USER Games",
+  "R-USER Games"
+ ],
+ "SelectedPlatformStudio": [
+  "R-USER Games",
+  "R-USER Games"
+ ],
+ "SelectedPlatformGame": [
+  "OverPeak",
+  "OverPeak"
+ ],
+ "SelectedPlatformGameID": [
+  351981,
+  351982
+ ],
+ "SelectedOrganization": [
+  1,
+  1
+ ],
+ "SelectedStudio": [
+  1,
+  1
+ ],
+ "SelectedGame": [
+  2,
+  1
+ ],
+ "NewVersion": "",
+ "Changes": "",
+ "StudioName": "R-USER Games",
+ "GameName": "OverPeak",
+ "EmailGA": "rahuluser123@gmail.com",
+ "InfoLogEditor": 1,
+ "InfoLogBuild": 1,
+ "VerboseLogBuild": 0,
+ "UseManualSessionHandling": 0,
+ "CustomDimensions01": [
+  "StoryMode",
+  "StoryModePlus",
+  "FreeMode",
+  "Menus"
+ ],
+ "CustomDimensions02": [],
+ "CustomDimensions03": [],
+ "ResourceItemTypes": [
+  "SideQuest",
+  "Story",
+  "Traversal",
+  "Suit",
+  "Skill",
+  "Health"
+ ],
+ "ResourceCurrencies": [
+  "Credits"
+ ],
+ "LastCreatedGamePlatform": -1,
+ "Platforms": [
+  11,
+  8
+ ],
+ "UsePlayerSettingsBuildNumber": 0,
+ "BuildNumberAutoDetect": [
+  1,
+  1
+ ],
+ "SubmitErrors": 1,
+ "NativeErrorReporting": 0,
+ "MaxErrorCount": 10,
+ "SubmitFpsAverage": 0,
+ "SubmitFpsCritical": 0,
+ "FpsCriticalThreshold": 20,
+ "FpsCirticalSubmitInterval": 1,
+ "EnableMemoryHistogram": 0,
+ "EnableFPSHistogram": 0,
+ "EnableSDKInitEvent": 0,
+ "EnableHardwareTracking": 0,
+ "EnableMemoryTracking": 0
+}

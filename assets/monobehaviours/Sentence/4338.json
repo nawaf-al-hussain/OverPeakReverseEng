@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "USE FORCE BLOW",
+ "DefaultText": "<b>USE FORCE BLOW</b>",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "<b>\u7528\u529b\u5439</b>"
+  },
+  {
+   "Language": 2,
+   "Text": "<b> USAR GOLPE DE FUERZA</b>"
+  },
+  {
+   "Language": 3,
+   "Text": "<b>USE FOR\u00c7A SOPRO</b>\nCapa personalizada"
+  },
+  {
+   "Language": 4,
+   "Text": "<b>\u0418\u0421\u041f\u041e\u041b\u042c\u0417\u041e\u0412\u0410\u0422\u042c \u0421\u0418\u041b\u042c\u041d\u042b\u0419 \u0423\u0414\u0410\u0420</b>"
+  },
+  {
+   "Language": 5,
+   "Text": "<b>USE \u30d5\u30a9\u30fc\u30b9\u30d6\u30ed\u30fc</b>"
+  },
+  {
+   "Language": 6,
+   "Text": "<b>USE \ud3ec\uc2a4 \ube14\ub85c\uc6b0</b>"
+  },
+  {
+   "Language": 7,
+   "Text": "<b>USE FORCE BLOW</b>"
+  },
+  {
+   "Language": 8,
+   "Text": "<b>USE FORCE COUP</b>"
+  },
+  {
+   "Language": 9,
+   "Text": "<b>USE KEKUATAN BLOW</b>"
+  },
+  {
+   "Language": 10,
+   "Text": "<b> KUVVET VURU\u015eUNU KULLANIN</b>"
+  },
+  {
+   "Language": 11,
+   "Text": "<b>\u0e43\u0e0a\u0e49\u0e41\u0e23\u0e07\u0e40\u0e1b\u0e48\u0e32</b>"
+  },
+  {
+   "Language": 12,
+   "Text": "<b>USE L\u1ef0C L\u01af\u1ee2NG TH\u1ed4I</b>\n\u00c1o cho\u00e0ng t\u00f9y ch\u1ec9nh"
+  },
+  {
+   "Language": 13,
+   "Text": "<b>\u0627\u0633\u062a\u062e\u062f\u0627\u0645 \u0627\u0644\u0642\u0648\u0629 BLOW</b>"
+  },
+  {
+   "Language": 14,
+   "Text": "<b>USE \u092b\u094b\u0930\u094d\u0938 \u092c\u094d\u0932\u094b</b>"
+  },
+  {
+   "Language": 15,
+   "Text": "<b>USE \u0b83\u0baa\u0bcb\u0bb0\u0bcd\u0bb8\u0bcd BLOW</b>"
+  },
+  {
+   "Language": 16,
+   "Text": "<b>USE FORCE BLOW</b>"
+  },
+  {
+   "Language": 17,
+   "Text": "<b>UTILIZZARE IL COLPO FORZATO</b>"
+  },
+  {
+   "Language": 18,
+   "Text": "<b>U\u017bYJ SI\u0141Y UDERZENIA</b>"
+  },
+  {
+   "Language": 19,
+   "Text": "<b>USE FORCE BLOW</b>"
+  },
+  {
+   "Language": 20,
+   "Text": "<b>USE \u09ab\u09cb\u09b0\u09cd\u09b8 BLOW</b>"
+  },
+  {
+   "Language": 21,
+   "Text": "<b>USE FORCE BLOW</b>"
+  },
+  {
+   "Language": 22,
+   "Text": "<b>UPOTREBITI SILAN UDARAC</b>"
+  },
+  {
+   "Language": 23,
+   "Text": "<b>USE FORCE BLOW</b>"
+  },
+  {
+   "Language": 24,
+   "Text": "<b>USE \u0d2b\u0d4b\u0d34\u0d4d\u0d38\u0d4d BLOW</b>"
+  },
+  {
+   "Language": 25,
+   "Text": "<b>USE FORCE BLOW</b>"
+  },
+  {
+   "Language": 26,
+   "Text": "<b>USE FORCE BLOW</b>"
+  },
+  {
+   "Language": 27,
+   "Text": "<b>USE FORCE BLOW</b>"
+  },
+  {
+   "Language": 28,
+   "Text": "<b>USE FORCE BLOW</b>"
+  }
+ ]
+}

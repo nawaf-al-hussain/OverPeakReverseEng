@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_02 (Panicing) (2) (0)",
+ "DefaultText": "GOOOO!!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u597d\uff01\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1\u00a1GOOOOO!!"
+  },
+  {
+   "Language": 3,
+   "Text": "GOOOO!!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0413\u041e\u041e\u041e\u041e!!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u3059\u3054\u3044!!"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub9d9\uc18c\uc0ac!!"
+  },
+  {
+   "Language": 7,
+   "Text": "GOOOO!!"
+  },
+  {
+   "Language": 8,
+   "Text": "GOOOO!!"
+  },
+  {
+   "Language": 9,
+   "Text": "BAIK!!"
+  },
+  {
+   "Language": 10,
+   "Text": "GOOOO!!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e01\u0e39\u0e4a!!"
+  },
+  {
+   "Language": 12,
+   "Text": "TUY\u1ec6T V\u1edcI!!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u062c\u0648\u0648\u0648!!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0905\u091a\u094d\u091b\u093e!!"
+  },
+  {
+   "Language": 15,
+   "Text": "GOOOO!!"
+  },
+  {
+   "Language": 16,
+   "Text": "GOOOO!!"
+  },
+  {
+   "Language": 17,
+   "Text": "GOOOO!!"
+  },
+  {
+   "Language": 18,
+   "Text": "GOOOO!!"
+  },
+  {
+   "Language": 19,
+   "Text": "GOOOO!!"
+  },
+  {
+   "Language": 20,
+   "Text": "GOOOO!!"
+  },
+  {
+   "Language": 21,
+   "Text": "GOOOO!!"
+  },
+  {
+   "Language": 22,
+   "Text": "GOOOO!!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0393\u039a\u039f\u039f\u039f\u039f!!"
+  },
+  {
+   "Language": 24,
+   "Text": "GOOOO!!"
+  },
+  {
+   "Language": 25,
+   "Text": "GOOOO!!"
+  },
+  {
+   "Language": 26,
+   "Text": "GOOOO!!"
+  },
+  {
+   "Language": 27,
+   "Text": "GOOOO!!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0413\u041e\u041e\u041e\u041e\u041e!!"
+  }
+ ]
+}

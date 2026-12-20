@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Balanced",
+ "DefaultText": "Balanced",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5e73\u8861"
+  },
+  {
+   "Language": 2,
+   "Text": "Equilibrado"
+  },
+  {
+   "Language": 3,
+   "Text": "Balanceado"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0421\u0431\u0430\u043b\u0430\u043d\u0441\u0438\u0440\u043e\u0432\u0430\u043d\u043d\u044b\u0439"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30d0\u30e9\u30f3\u30b9\u578b"
+  },
+  {
+   "Language": 6,
+   "Text": "\ubc38\ub7f0\uc2a4\ub4dc"
+  },
+  {
+   "Language": 7,
+   "Text": "Ausgeglichen"
+  },
+  {
+   "Language": 8,
+   "Text": "\u00c9quilibr\u00e9"
+  },
+  {
+   "Language": 9,
+   "Text": "Seimbang"
+  },
+  {
+   "Language": 10,
+   "Text": "Dengeli"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2a\u0e21\u0e14\u0e38\u0e25"
+  },
+  {
+   "Language": 12,
+   "Text": "\u0110\u00e3 c\u00e2n b\u1eb1ng\nT\u00f9y ch\u1ec9nh"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0645\u062a\u0648\u0627\u0632\u0646"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0938\u0902\u0924\u0941\u0932\u093f\u0924"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b9a\u0bae\u0baa\u0bcd\u0baa\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4\u0baa\u0bcd\u0baa\u0b9f\u0bcd\u0b9f\u0ba4\u0bc1"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05de\u05d0\u05d5\u05d6\u05df"
+  },
+  {
+   "Language": 17,
+   "Text": "Equilibrato"
+  },
+  {
+   "Language": 18,
+   "Text": "Zr\u00f3wnowa\u017cony"
+  },
+  {
+   "Language": 19,
+   "Text": "Seimbang"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09ac\u09cd\u09af\u09be\u09b2\u09c7\u09a8\u09cd\u09b8\u09a1"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101f\u1014\u103a\u1001\u103b\u1000\u103a\u100a\u102e\u101e\u100a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Uravnote\u017een"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0399\u03c3\u03bf\u03c1\u03c1\u03bf\u03c0\u03b7\u03bc\u03ad\u03bd\u03bf"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d38\u0d2e\u0d24\u0d41\u0d32\u0d3f\u0d24\u0d2e\u0d3e\u0d2f"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0938\u0928\u094d\u0924\u0941\u0932\u093f\u0924"
+  },
+  {
+   "Language": 26,
+   "Text": "Echilibrat"
+  },
+  {
+   "Language": 27,
+   "Text": "Balanse"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0417\u0431\u0430\u043b\u0430\u043d\u0441\u043e\u0432\u0430\u043d\u0438\u0439"
+  }
+ ]
+}

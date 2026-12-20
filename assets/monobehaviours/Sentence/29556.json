@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Researcher_1 (12)",
+ "DefaultText": "Send backup immedia-",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u7acb\u5373\u53d1\u9001\u5907\u4efd-"
+  },
+  {
+   "Language": 2,
+   "Text": "Enviar copia de seguridad inmediatamente"
+  },
+  {
+   "Language": 3,
+   "Text": "Enviar backup imediatamente"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041d\u0435\u043c\u0435\u0434\u043b\u0435\u043d\u043d\u043e \u043e\u0442\u043f\u0440\u0430\u0432\u0438\u0442\u044c \u0440\u0435\u0437\u0435\u0440\u0432\u043d\u0443\u044e \u043a\u043e\u043f\u0438\u044e"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30d0\u30c3\u30af\u30a2\u30c3\u30d7\u3092\u5373\u6642\u306b\u9001\u4fe1\u3057\u307e\u3059-"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc989\uc2dc \ubc31\uc5c5 \ubcf4\ub0b4\uae30-"
+  },
+  {
+   "Language": 7,
+   "Text": "Backup sofort senden"
+  },
+  {
+   "Language": 8,
+   "Text": "Envoyer la sauvegarde imm\u00e9diatement"
+  },
+  {
+   "Language": 9,
+   "Text": "Kirim cadangan segera-"
+  },
+  {
+   "Language": 10,
+   "Text": "Yedeklemeyi an\u0131nda g\u00f6nder-"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2a\u0e48\u0e07\u0e01\u0e32\u0e23\u0e2a\u0e33\u0e23\u0e2d\u0e07\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e17\u0e31\u0e19\u0e17\u0e35"
+  },
+  {
+   "Language": 12,
+   "Text": "G\u1eedi b\u1ea3n sao l\u01b0u ngay l\u1eadp t\u1ee9c-"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0625\u0631\u0633\u0627\u0644 \u0627\u0644\u0646\u0633\u062e \u0627\u0644\u0627\u062d\u062a\u064a\u0627\u0637\u064a\u0629 \u0641\u0648\u0631\u064b\u0627-"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0924\u0941\u0930\u0902\u0924 \u092c\u0948\u0915\u0905\u092a \u092d\u0947\u091c\u0947\u0902-"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b95\u0bbe\u0baa\u0bcd\u0baa\u0bc1\u0baa\u0bcd\u0baa\u0bbf\u0bb0\u0ba4\u0bbf\u0baf\u0bc8 \u0b89\u0b9f\u0ba9\u0b9f\u0bbf\u0baf\u0bbe\u0b95 \u0b85\u0ba9\u0bc1\u0baa\u0bcd\u0baa\u0bb5\u0bc1\u0bae\u0bcd-"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e9\u05dc\u05d7 \u05d2\u05d9\u05d1\u05d5\u05d9 \u05de\u05d9\u05d9\u05d3\u05d9-"
+  },
+  {
+   "Language": 17,
+   "Text": "Invia backup immediato"
+  },
+  {
+   "Language": 18,
+   "Text": "Wy\u015blij natychmiast kopi\u0119 zapasow\u0105-"
+  },
+  {
+   "Language": 19,
+   "Text": "Hantar sandaran segera-"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0985\u09ac\u09bf\u09b2\u09ae\u09cd\u09ac\u09c7 \u09ac\u09cd\u09af\u09be\u0995\u0986\u09aa \u09aa\u09be\u09a0\u09be\u09a8-"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u101b\u1014\u103a\u101e\u102d\u1019\u103a\u1038\u1001\u103c\u1004\u103a\u1038\u1000\u102d\u102f \u1001\u103b\u1000\u103a\u1001\u103b\u1004\u103a\u1038\u1015\u102d\u102f\u1037\u1015\u102b-"
+  },
+  {
+   "Language": 22,
+   "Text": "Po\u0161alji sigurnosnu kopiju odmah-"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0391\u03c0\u03bf\u03c3\u03c4\u03bf\u03bb\u03ae \u03b1\u03bd\u03c4\u03b9\u03b3\u03c1\u03ac\u03c6\u03c9\u03bd \u03b1\u03c3\u03c6\u03b1\u03bb\u03b5\u03af\u03b1\u03c2 \u03ac\u03bc\u03b5\u03c3\u03b1-"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d09\u0d1f\u0d28\u0d1f\u0d3f \u0d2c\u0d3e\u0d15\u0d4d\u0d15\u0d2a\u0d4d\u0d2a\u0d4d \u0d05\u0d2f\u0d2f\u0d4d\u200c\u0d15\u0d4d\u0d15\u0d41\u0d15-"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092c\u094d\u092f\u093e\u0915\u0905\u092a \u0924\u0924\u094d\u0915\u093e\u0932 \u092a\u0920\u093e\u0909\u0928\u0941\u0939\u094b\u0938\u094d-"
+  },
+  {
+   "Language": 26,
+   "Text": "Trimite\u021bi imediat backup-"
+  },
+  {
+   "Language": 27,
+   "Text": "Magpadala ng backup na immedia-"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041d\u0430\u0434\u0456\u0441\u043b\u0430\u0442\u0438 \u0440\u0435\u0437\u0435\u0440\u0432\u043d\u0443 \u043a\u043e\u043f\u0456\u044e \u043d\u0435\u0433\u0430\u0439\u043d\u043e-"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6580
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 45466255360
+ },
+ "m_Name": "",
+ "Target": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_LayerMask": {
+  "id": "Missile_Projectile"
+ },
+ "Speed": 20.0,
+ "AngularSpeed": 75.0,
+ "Timeout": 6.0,
+ "DamageLookup": "Ripper_Fireball",
+ "Offset": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "Distance": 1.0,
+ "destroyParticle": {
+  "category": "Effects",
+  "id": "Explosion",
+  "index": 0
+ }
+}

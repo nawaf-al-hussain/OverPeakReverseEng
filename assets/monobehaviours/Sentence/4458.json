@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Seq6A_BeforeSkellyStart (1)",
+ "DefaultText": "Something\u2019s not right.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6709\u70b9\u4e0d\u5bf9\u52b2\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Algo no est\u00e1 bien."
+  },
+  {
+   "Language": 3,
+   "Text": "Algo n\u00e3o est\u00e1 certo."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0427\u0442\u043e-\u0442\u043e \u043d\u0435 \u0442\u0430\u043a."
+  },
+  {
+   "Language": 5,
+   "Text": "\u4f55\u304b\u304c\u304a\u304b\u3057\u3044\u3067\u3059\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\ubb54\uac00 \uc798\ubabb\ub418\uc5c8\uc2b5\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "Etwas stimmt nicht."
+  },
+  {
+   "Language": 8,
+   "Text": "Quelque chose ne va pas."
+  },
+  {
+   "Language": 9,
+   "Text": "Ada yang tidak beres."
+  },
+  {
+   "Language": 10,
+   "Text": "Bir \u015feyler do\u011fru de\u011fil."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e21\u0e35\u0e1a\u0e32\u0e07\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e44\u0e21\u0e48\u0e16\u0e39\u0e01\u0e15\u0e49\u0e2d\u0e07"
+  },
+  {
+   "Language": 12,
+   "Text": "\u0110\u00e3 x\u1ea3y ra s\u1ef1 c\u1ed1."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0647\u0646\u0627\u0643 \u062e\u0637\u0623 \u0645\u0627."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0915\u0941\u091b \u0920\u0940\u0915 \u0928\u0939\u0940\u0902 \u0939\u0948\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b8f\u0ba4\u0bcb \u0b9a\u0bb0\u0bbf\u0baf\u0bbe\u0b95 \u0b87\u0bb2\u0bcd\u0bb2\u0bc8."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05de\u05e9\u05d4\u05d5 \u05dc\u05d0 \u05d1\u05e1\u05d3\u05e8."
+  },
+  {
+   "Language": 17,
+   "Text": "Qualcosa non va."
+  },
+  {
+   "Language": 18,
+   "Text": "Co\u015b jest nie tak."
+  },
+  {
+   "Language": 19,
+   "Text": "Ada yang tidak kena."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0995\u09bf\u099b\u09c1 \u09a0\u09bf\u0995 \u09b9\u09af\u09bc\u09a8\u09bf\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1010\u1005\u103a\u1001\u102f\u1001\u102f \u1019\u1019\u103e\u1014\u103a\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Ne\u0161to nije u redu."
+  },
+  {
+   "Language": 23,
+   "Text": "\u039a\u03ac\u03c4\u03b9 \u03b4\u03b5\u03bd \u03c0\u03ac\u03b5\u03b9 \u03ba\u03b1\u03bb\u03ac."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d0e\u0d28\u0d4d\u0d24\u0d4b \u0d36\u0d30\u0d3f\u0d2f\u0d32\u0d4d\u0d32."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0915\u0947\u0939\u093f \u0920\u0940\u0915 \u091b\u0948\u0928\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Ceva nu este \u00een regul\u0103."
+  },
+  {
+   "Language": 27,
+   "Text": "May hindi tama."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0429\u043e\u0441\u044c \u043d\u0435 \u0442\u0430\u043a."
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "MAP UNLOCKED",
+ "DefaultText": "<b>MAP UNLOCKED</b>",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "<b>\u5730\u56fe\u89e3\u9501</b>"
+  },
+  {
+   "Language": 2,
+   "Text": "<b>MAPA DESBLOQUEADO</b>"
+  },
+  {
+   "Language": 3,
+   "Text": "<b>MAPA DESBLOQUEADO</b>"
+  },
+  {
+   "Language": 4,
+   "Text": "<b>\u041a\u0410\u0420\u0422\u0410 \u0420\u0410\u0417\u0411\u041b\u041e\u041a\u0418\u0420\u041e\u0412\u0410\u041d\u0410</b>"
+  },
+  {
+   "Language": 5,
+   "Text": "<b>MAP \u30ed\u30c3\u30af\u89e3\u9664</b>"
+  },
+  {
+   "Language": 6,
+   "Text": "<b>MAP \uc7a0\uae08 \ud574\uc81c</b>"
+  },
+  {
+   "Language": 7,
+   "Text": "<b>MAP UNLOCKED</b>"
+  },
+  {
+   "Language": 8,
+   "Text": "<b>MAP D\u00c9VERROUILL\u00c9E</b>"
+  },
+  {
+   "Language": 9,
+   "Text": "<b>MAP DIBUKA</b>"
+  },
+  {
+   "Language": 10,
+   "Text": "<b>MAP K\u0130L\u0130D\u0130 A\u00c7ILMI\u015e</b>"
+  },
+  {
+   "Language": 11,
+   "Text": "<b>\u0e1b\u0e25\u0e14\u0e25\u0e47\u0e2d\u0e04\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48</b>"
+  },
+  {
+   "Language": 12,
+   "Text": "<b>MAP M\u1ede KH\u00d3A</b>"
+  },
+  {
+   "Language": 13,
+   "Text": "<b>MAP \u063a\u064a\u0631 \u0645\u0642\u0641\u0644\u0629</b>"
+  },
+  {
+   "Language": 14,
+   "Text": "<b>MAP \u0905\u0928\u0932\u0949\u0915</b>"
+  },
+  {
+   "Language": 15,
+   "Text": "<b>MAP UNLOCKED</b>"
+  },
+  {
+   "Language": 16,
+   "Text": "<b>MAP UNLOCKED</b>"
+  },
+  {
+   "Language": 17,
+   "Text": "<b>MAPPA SBLOCCATA</b>"
+  },
+  {
+   "Language": 18,
+   "Text": "<b>MAP ODBLOKOWANA</b>"
+  },
+  {
+   "Language": 19,
+   "Text": "<b>MAP UNLOCKED</b>"
+  },
+  {
+   "Language": 20,
+   "Text": "<b>MAP UNLOCKED</b>"
+  },
+  {
+   "Language": 21,
+   "Text": "<b>MAP UnLOCKED</b>"
+  },
+  {
+   "Language": 22,
+   "Text": "<b>KARTA OTKLJU\u010cANA</b>"
+  },
+  {
+   "Language": 23,
+   "Text": "<b>MAP UNLOCKED</b>"
+  },
+  {
+   "Language": 24,
+   "Text": "<b>MAP \u0d05\u0d7a\u0d32\u0d4b\u0d15\u0d4d\u0d15\u0d4d\u0d21\u0d4d</b>"
+  },
+  {
+   "Language": 25,
+   "Text": "<b>MAP UNLOCKED</b>"
+  },
+  {
+   "Language": 26,
+   "Text": "<b>MAP DEBLOCAT</b>"
+  },
+  {
+   "Language": 27,
+   "Text": "<b>MAP UNLOCKED</b>"
+  },
+  {
+   "Language": 28,
+   "Text": "<b>\u041c\u0410\u041f\u0410 \u0420\u0415\u0417\u041b\u041e\u041a\u0423\u0412\u0410\u041d\u0410</b>"
+  }
+ ]
+}

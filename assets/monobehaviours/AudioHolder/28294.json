@@ -1,0 +1,140 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 17431527424
+ },
+ "m_Name": "AudioHolder[Effects]",
+ "containers": [
+  {
+   "ID": "Telekinesis",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 2856
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2497
+    }
+   ]
+  },
+  {
+   "ID": "Impact",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 26023
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 26022
+    }
+   ]
+  },
+  {
+   "ID": "Building",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 2761
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2485
+    }
+   ]
+  },
+  {
+   "ID": "BulletPassby",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 26007
+    }
+   ]
+  },
+  {
+   "ID": "Shoot",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 2564
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 26025
+    }
+   ]
+  },
+  {
+   "ID": "Sonic",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 26026
+    }
+   ]
+  },
+  {
+   "ID": "ScreenEffects",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 26004
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2338
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2421
+    }
+   ]
+  },
+  {
+   "ID": "Bridge",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 25967
+    }
+   ]
+  },
+  {
+   "ID": "FerrisWheel",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 2567
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2818
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2485
+    }
+   ]
+  },
+  {
+   "ID": "Miscs",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 2312
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2396
+    }
+   ]
+  }
+ ]
+}

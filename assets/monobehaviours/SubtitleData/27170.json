@@ -1,0 +1,39 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "Female_03 (Praising) (0)",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 2849
+ },
+ "subtitles": [
+  {
+   "_time": 0.08342362195253372,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29612
+   }
+  },
+  {
+   "_time": 0.3109425902366638,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 28612
+   }
+  },
+  {
+   "_time": 0.6793382167816162,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27439
+   }
+  }
+ ]
+}

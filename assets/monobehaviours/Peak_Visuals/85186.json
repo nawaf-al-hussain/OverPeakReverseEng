@@ -1,0 +1,111 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 215
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 46204452864
+ },
+ "m_Name": "",
+ "RadialBlur": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "RadialBlurStrength": 0.10000000149011612,
+ "RadialBlueModifier": {
+  "pulseEvents": [],
+  "lerpSpeed": 20.0,
+  "onValueChanged": {
+   "m_PersistentCalls": {
+    "m_Calls": []
+   }
+  }
+ },
+ "SpeedLines": {
+  "m_FileID": 0,
+  "m_PathID": 83771
+ },
+ "SpeedLineWeight": 0.0,
+ "SpeedLineMaxEmission": 25.0,
+ "CrashLandShake": {
+  "m_FileID": 2,
+  "m_PathID": 4250
+ },
+ "FlightImpactSmokeTrail": {
+  "m_FileID": 0,
+  "m_PathID": 83773
+ },
+ "FloorCracks": [
+  {
+   "Prefab": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Tag": "",
+   "MultipleTags": 0,
+   "TagList": []
+  },
+  {
+   "Prefab": {
+    "m_FileID": 2,
+    "m_PathID": 3885
+   },
+   "Tag": "Ground",
+   "MultipleTags": 1,
+   "TagList": [
+    "Ground",
+    "Building",
+    "Special Building"
+   ]
+  },
+  {
+   "Prefab": {
+    "m_FileID": 2,
+    "m_PathID": 3887
+   },
+   "Tag": "Terrain",
+   "MultipleTags": 0,
+   "TagList": []
+  },
+  {
+   "Prefab": {
+    "m_FileID": 2,
+    "m_PathID": 3884
+   },
+   "Tag": "BeachSand",
+   "MultipleTags": 0,
+   "TagList": []
+  }
+ ],
+ "WallCrack": {
+  "m_FileID": 2,
+  "m_PathID": 3886
+ },
+ "VegetationLeaves": {
+  "m_FileID": 0,
+  "m_PathID": 83803
+ },
+ "ChargePunchVFX": {
+  "m_FileID": 2,
+  "m_PathID": 3953
+ },
+ "BoostWind": {
+  "m_FileID": 0,
+  "m_PathID": 83801
+ },
+ "localWind": {
+  "m_FileID": 0,
+  "m_PathID": 85471
+ },
+ "sequenceWind": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "WaterSplash": {
+  "category": "Effects",
+  "id": "Water",
+  "index": 2
+ }
+}

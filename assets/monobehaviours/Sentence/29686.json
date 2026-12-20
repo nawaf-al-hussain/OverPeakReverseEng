@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Crime4 (3)",
+ "DefaultText": "is REALLY about.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u786e\u5b9e\u5982\u6b64\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "REALMENTE se trata de."
+  },
+  {
+   "Language": 3,
+   "Text": "\u00e9 REALMENTE sobre."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0414\u0415\u0419\u0421\u0422\u0412\u0418\u0422\u0415\u041b\u042c\u041d\u041e \u043f\u0440\u0438\u043c\u0435\u0440\u043d\u043e \u0442\u0430\u043a\u043e\u0439."
+  },
+  {
+   "Language": 5,
+   "Text": "\u306f\u672c\u5f53\u306b\u7d04\u3067\u3059\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub294 \uc815\ub9d0 \uadf8\ub807\uc2b5\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "geht es WIRKLICH darum."
+  },
+  {
+   "Language": 8,
+   "Text": "concerne VRAIMENT."
+  },
+  {
+   "Language": 9,
+   "Text": "BENAR-BENAR tentang."
+  },
+  {
+   "Language": 10,
+   "Text": "GER\u00c7EKTEN ilgili."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e1b\u0e47\u0e19\u0e40\u0e23\u0e37\u0e48\u0e2d\u0e07\u0e40\u0e01\u0e35\u0e48\u0e22\u0e27\u0e01\u0e31\u0e1a\u0e08\u0e23\u0e34\u0e07\u0e46"
+  },
+  {
+   "Language": 12,
+   "Text": "TH\u1ef0C S\u1ef0 l\u00e0 v\u1ec1."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0647\u0648 \u062d\u0642\u064b\u0627."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0935\u093e\u0938\u094d\u0924\u0935 \u092e\u0947\u0902 \u0907\u0938\u0915\u0947 \u092c\u093e\u0930\u0947 \u092e\u0947\u0902 \u0939\u0948\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b89\u0ba3\u0bcd\u0bae\u0bc8\u0baf\u0bbf\u0bb2\u0bcd \u0baa\u0bb1\u0bcd\u0bb1\u0bbf."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05d5\u05d0 \u05d1\u05d0\u05de\u05ea \u05e2\u05dc."
+  },
+  {
+   "Language": 17,
+   "Text": "riguarda VERAMENTE."
+  },
+  {
+   "Language": 18,
+   "Text": "NAPRAWD\u0118 dotyczy."
+  },
+  {
+   "Language": 19,
+   "Text": "BENAR-BENAR tentang."
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b8\u09a4\u09cd\u09af\u09bf\u0987 \u09b8\u09ae\u09cd\u09aa\u09b0\u09cd\u0995\u09c7."
+  },
+  {
+   "Language": 21,
+   "Text": "\u101e\u100a\u103a \u1021\u1019\u103e\u1014\u103a\u1010\u1000\u101a\u103a \u1021\u1000\u103c\u1031\u102c\u1004\u103a\u1038\u1016\u103c\u1005\u103a\u101e\u100a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "je STVARNO o tome."
+  },
+  {
+   "Language": 23,
+   "Text": "\u03b5\u03af\u03bd\u03b1\u03b9 \u03a0\u03a1\u0391\u0393\u039c\u0391\u03a4\u0399\u039a\u0391 \u03c0\u03b5\u03c1\u03af\u03c0\u03bf\u03c5."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d36\u0d30\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d02 \u0d0f\u0d15\u0d26\u0d47\u0d36\u0d02."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0938\u093e\u0901\u091a\u094d\u091a\u0948\u0915\u094b \u092c\u093e\u0930\u0947\u092e\u093e \u0939\u094b\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "este \u00eentr-adev\u0103r despre."
+  },
+  {
+   "Language": 27,
+   "Text": "ay TALAGANG tungkol sa."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0414\u0406\u0419\u0421\u041d\u041e \u043f\u0440\u043e \u0446\u0435."
+  }
+ ]
+}

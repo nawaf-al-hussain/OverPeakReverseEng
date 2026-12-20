@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_01 (Panicing) (1) (0)",
+ "DefaultText": "Run!!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5feb\u8dd1\uff01\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1\u00a1Corre!!"
+  },
+  {
+   "Language": 3,
+   "Text": "Corra!!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0411\u0435\u0433\u0438!!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u8d70\u308c!!"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub2ec\ub824\ub77c!!"
+  },
+  {
+   "Language": 7,
+   "Text": "Lauf!!"
+  },
+  {
+   "Language": 8,
+   "Text": "Courez !!"
+  },
+  {
+   "Language": 9,
+   "Text": "Lari!!"
+  },
+  {
+   "Language": 10,
+   "Text": "Ko\u015f!!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e27\u0e34\u0e48\u0e07!!"
+  },
+  {
+   "Language": 12,
+   "Text": "Ch\u1ea1y \u0111i!!"
+  },
+  {
+   "Language": 13,
+   "Text": "!!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092d\u093e\u0917\u094b!!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bb0\u0ba9\u0bcd!!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05e8\u05e5!!"
+  },
+  {
+   "Language": 17,
+   "Text": "Corri!!"
+  },
+  {
+   "Language": 18,
+   "Text": "Uruchom!!"
+  },
+  {
+   "Language": 19,
+   "Text": "Lari!!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u099a\u09be\u09b2\u09be\u09a8!!"
+  },
+  {
+   "Language": 21,
+   "Text": "Run!!"
+  },
+  {
+   "Language": 22,
+   "Text": "Tr\u010di!!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a4\u03c1\u03ad\u03be\u03c4\u03b5!!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d31\u0d7a!!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0930\u0928 !!"
+  },
+  {
+   "Language": 26,
+   "Text": "Alerga!!"
+  },
+  {
+   "Language": 27,
+   "Text": "Takbo!!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0411\u0456\u0436\u0438!!"
+  }
+ ]
+}

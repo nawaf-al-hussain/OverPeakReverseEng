@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Doctor4_TalkEnd (10)",
+ "DefaultText": "All that power...",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6240\u6709\u8fd9\u4e9b\u529b\u91cf......"
+  },
+  {
+   "Language": 2,
+   "Text": "Todo ese poder..."
+  },
+  {
+   "Language": 3,
+   "Text": "Todo esse poder..."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0412\u0441\u044f \u044d\u0442\u0430 \u043c\u043e\u0449\u044c..."
+  },
+  {
+   "Language": 5,
+   "Text": "\u305d\u306e\u3059\u3079\u3066\u306e\u529b..."
+  },
+  {
+   "Language": 6,
+   "Text": "\uadf8 \ubaa8\ub4e0 \ud798..."
+  },
+  {
+   "Language": 7,
+   "Text": "All diese Power..."
+  },
+  {
+   "Language": 8,
+   "Text": "Toute cette puissance..."
+  },
+  {
+   "Language": 9,
+   "Text": "Semua kekuatan itu..."
+  },
+  {
+   "Language": 10,
+   "Text": "T\u00fcm bu g\u00fc\u00e7..."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e02\u0e38\u0e21\u0e1e\u0e25\u0e31\u0e07\u0e17\u0e31\u0e49\u0e07\u0e2b\u0e21\u0e14\u0e19\u0e31\u0e49\u0e19..."
+  },
+  {
+   "Language": 12,
+   "Text": "T\u1ea5t c\u1ea3 s\u1ee9c m\u1ea1nh \u0111\u00f3..."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0643\u0644 \u062a\u0644\u0643 \u0627\u0644\u0642\u0648\u0629..."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0935\u0939 \u0938\u093e\u0930\u0940 \u0936\u0915\u094d\u0924\u093f..."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b85\u0ba9\u0bc8\u0ba4\u0bcd\u0ba4\u0bc1 \u0b9a\u0b95\u0bcd\u0ba4\u0bbf\u0baf\u0bc1\u0bae\u0bcd..."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05db\u05dc \u05d4\u05db\u05d5\u05d7 \u05d4\u05d6\u05d4..."
+  },
+  {
+   "Language": 17,
+   "Text": "Tutta quella potenza..."
+  },
+  {
+   "Language": 18,
+   "Text": "Ca\u0142a ta moc..."
+  },
+  {
+   "Language": 19,
+   "Text": "Semua kuasa itu..."
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b8\u09c7\u0987 \u09b8\u09ae\u09b8\u09cd\u09a4 \u09b6\u0995\u09cd\u09a4\u09bf..."
+  },
+  {
+   "Language": 21,
+   "Text": "\u1015\u102b\u101d\u102b\u1021\u102c\u1038\u101c\u102f\u1036\u1038..."
+  },
+  {
+   "Language": 22,
+   "Text": "Sva ta mo\u0107..."
+  },
+  {
+   "Language": 23,
+   "Text": "\u038c\u03bb\u03b7 \u03b1\u03c5\u03c4\u03ae \u03b7 \u03b4\u03cd\u03bd\u03b1\u03bc\u03b7..."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d0e\u0d32\u0d4d\u0d32\u0d3e \u0d36\u0d15\u0d4d\u0d24\u0d3f\u0d2f\u0d41\u0d02..."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u094d\u092f\u094b \u0938\u092c\u0948 \u0936\u0915\u094d\u0924\u093f..."
+  },
+  {
+   "Language": 26,
+   "Text": "Toat\u0103 puterea asta..."
+  },
+  {
+   "Language": 27,
+   "Text": "Lahat ng kapangyarihang iyon..."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u0441\u044f \u0446\u044f \u0441\u0438\u043b\u0430..."
+  }
+ ]
+}

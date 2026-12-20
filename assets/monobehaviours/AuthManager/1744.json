@@ -1,0 +1,154 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 214
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 3707764736
+ },
+ "m_Name": "",
+ "CloudSave": {
+  "m_FileID": 0,
+  "m_PathID": 1743
+ },
+ "AutoSaveCooldownHours": 12.0,
+ "ManualSaveCooldownHours": 2.0,
+ "ReloadMenuAfterLoad": 1,
+ "SaveCloudButton": {
+  "m_FileID": 0,
+  "m_PathID": 1948
+ },
+ "SaveCloudIcon": {
+  "m_FileID": 0,
+  "m_PathID": 1881
+ },
+ "SaveCloudStatus": {
+  "m_FileID": 0,
+  "m_PathID": 1384
+ },
+ "SaveCloudId": {
+  "m_FileID": 0,
+  "m_PathID": 1636
+ },
+ "LoginOutButton": {
+  "m_FileID": 0,
+  "m_PathID": 1900
+ },
+ "LoginOutLabel": {
+  "m_FileID": 0,
+  "m_PathID": 1534
+ },
+ "LoginOutBackground": {
+  "m_FileID": 0,
+  "m_PathID": 2054
+ },
+ "NameLabel": {
+  "m_FileID": 0,
+  "m_PathID": 1757
+ },
+ "NameId": {
+  "m_FileID": 0,
+  "m_PathID": 1639
+ },
+ "ManualSaveButton": {
+  "m_FileID": 0,
+  "m_PathID": 1850
+ },
+ "ManualSaveBackground": {
+  "m_FileID": 0,
+  "m_PathID": 1868
+ },
+ "ManualSaveTimestamp": {
+  "m_FileID": 0,
+  "m_PathID": 1430
+ },
+ "BackButton": {
+  "m_FileID": 0,
+  "m_PathID": 1839
+ },
+ "ConnectedSentence": {
+  "m_FileID": 3,
+  "m_PathID": 358
+ },
+ "NotLinkedSentence": {
+  "m_FileID": 3,
+  "m_PathID": 366
+ },
+ "GuestSentence": {
+  "m_FileID": 3,
+  "m_PathID": 360
+ },
+ "LoginSentence": {
+  "m_FileID": 3,
+  "m_PathID": 361
+ },
+ "LogoutSentence": {
+  "m_FileID": 3,
+  "m_PathID": 362
+ },
+ "LocalSaveSentence": {
+  "m_FileID": 3,
+  "m_PathID": 363
+ },
+ "LinkedColor": {
+  "r": 1.0,
+  "g": 0.0,
+  "b": 0.0,
+  "a": 1.0
+ },
+ "UnlinkedColor": {
+  "r": 0.5,
+  "g": 0.5,
+  "b": 0.5,
+  "a": 1.0
+ },
+ "LogoutLabelColor": {
+  "r": 1.0,
+  "g": 0.0,
+  "b": 0.0,
+  "a": 1.0
+ },
+ "ManualSaveReadyColor": {
+  "r": 1.0,
+  "g": 1.0,
+  "b": 1.0,
+  "a": 1.0
+ },
+ "ManualSaveCooldownColor": {
+  "r": 0.5,
+  "g": 0.5,
+  "b": 0.5,
+  "a": 1.0
+ },
+ "TimestampColor": "#FF0000",
+ "ConfirmLogoutMessage": {
+  "m_FileID": 3,
+  "m_PathID": 309
+ },
+ "SignInFailedMessage": {
+  "m_FileID": 3,
+  "m_PathID": 312
+ },
+ "ConnectionErrorMessage": {
+  "m_FileID": 3,
+  "m_PathID": 310
+ },
+ "UnexpectedErrorMessage": {
+  "m_FileID": 3,
+  "m_PathID": 313
+ },
+ "AlreadySavedMessage": {
+  "m_FileID": 3,
+  "m_PathID": 308
+ },
+ "SaveCooldownMessage": {
+  "m_FileID": 3,
+  "m_PathID": 311
+ },
+ "AccountConflictMessage": {
+  "m_FileID": 3,
+  "m_PathID": 307
+ }
+}

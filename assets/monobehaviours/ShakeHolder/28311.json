@@ -1,0 +1,100 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 28387049472
+ },
+ "m_Name": "ShakeHolder[Foley]",
+ "containers": [
+  {
+   "ID": "Sonic",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 27921
+    }
+   ]
+  },
+  {
+   "ID": "Hit",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 27915
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 27939
+    }
+   ]
+  },
+  {
+   "ID": "Miscs",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 27929
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 27932
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 27934
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 27941
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 27942
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 27933
+    }
+   ]
+  },
+  {
+   "ID": "Land",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 27928
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 27946
+    }
+   ]
+  },
+  {
+   "ID": "Nullem",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 27918
+    }
+   ]
+  },
+  {
+   "ID": "Punch",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 27914
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 27913
+    }
+   ]
+  }
+ ]
+}

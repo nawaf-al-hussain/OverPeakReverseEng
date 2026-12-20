@@ -1,0 +1,36 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1627389952
+ },
+ "m_Name": "Doomed",
+ "Name": {
+  "m_FileID": 0,
+  "m_PathID": 29027
+ },
+ "Description": {
+  "m_FileID": 0,
+  "m_PathID": 27298
+ },
+ "Icon": {
+  "m_FileID": 0,
+  "m_PathID": 3018
+ },
+ "Template": {
+  "m_FileID": 0,
+  "m_PathID": 30984
+ },
+ "UnlockByDefault": 0,
+ "CustomUnlock": 0,
+ "UnlockMessage": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "Credits": 10000,
+ "TryUsingAds": 1
+}

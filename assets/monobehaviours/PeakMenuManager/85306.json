@@ -1,0 +1,115 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 321
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 15669919744
+ },
+ "m_Name": "",
+ "PeakMenuSelected": 0,
+ "PeakMenu": {
+  "m_FileID": 0,
+  "m_PathID": 505
+ },
+ "RightPanel": {
+  "m_FileID": 0,
+  "m_PathID": 84922
+ },
+ "PowerMenu": {
+  "m_FileID": 0,
+  "m_PathID": 584
+ },
+ "BeamList": {
+  "m_FileID": 0,
+  "m_PathID": 618
+ },
+ "InteractionList": {
+  "m_FileID": 0,
+  "m_PathID": 644
+ },
+ "PreviewContainer": {
+  "m_FileID": 0,
+  "m_PathID": 559
+ },
+ "GoodEvilToggle": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 85504
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 85116
+  }
+ ],
+ "PeakBeamButton": {
+  "m_FileID": 0,
+  "m_PathID": 85002
+ },
+ "PeakProjectileInstance": {
+  "m_FileID": 0,
+  "m_PathID": 85451
+ },
+ "InteractionButton": {
+  "m_FileID": 0,
+  "m_PathID": 85229
+ },
+ "InteractionInstance_Template": {
+  "m_FileID": 0,
+  "m_PathID": 85264
+ },
+ "InteractionContainer": {
+  "m_FileID": 0,
+  "m_PathID": 386
+ },
+ "RandomInteractionIcon": {
+  "m_FileID": 2,
+  "m_PathID": 731
+ },
+ "RandomInteractionName": {
+  "m_FileID": 2,
+  "m_PathID": 4367
+ },
+ "RandomInteractionDescription": {
+  "m_FileID": 2,
+  "m_PathID": 4366
+ },
+ "GoodShufflePreview": {
+  "m_FileID": 2,
+  "m_PathID": 742
+ },
+ "EvilShufflePreview": {
+  "m_FileID": 2,
+  "m_PathID": 741
+ },
+ "NoInteractionIcon": {
+  "m_FileID": 2,
+  "m_PathID": 732
+ },
+ "PreviewTitle": {
+  "m_FileID": 0,
+  "m_PathID": 85125
+ },
+ "PreviewDescription": {
+  "m_FileID": 0,
+  "m_PathID": 85137
+ },
+ "PreviewVideo": {
+  "m_FileID": 0,
+  "m_PathID": 85633
+ },
+ "UnlockButton": {
+  "m_FileID": 0,
+  "m_PathID": 85454
+ },
+ "EquipButton": {
+  "m_FileID": 0,
+  "m_PathID": 85680
+ },
+ "MenuRoot": {
+  "m_FileID": 0,
+  "m_PathID": 84774
+ }
+}

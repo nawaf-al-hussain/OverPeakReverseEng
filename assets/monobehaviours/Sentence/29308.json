@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "WhatWasTheSignal_MC (5)",
+ "DefaultText": "And what happens when they respond?",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5f53\u4ed6\u4eec\u54cd\u5e94\u65f6\u4f1a\u53d1\u751f\u4ec0\u4e48\uff1f"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00bfY qu\u00e9 pasa cuando responden?"
+  },
+  {
+   "Language": 3,
+   "Text": "E o que acontece quando eles respondem?"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0418 \u0447\u0442\u043e \u043f\u0440\u043e\u0438\u0441\u0445\u043e\u0434\u0438\u0442, \u043a\u043e\u0433\u0434\u0430 \u043e\u043d\u0438 \u043e\u0442\u0432\u0435\u0447\u0430\u044e\u0442?"
+  },
+  {
+   "Language": 5,
+   "Text": "\u305d\u3057\u3066\u3001\u5f7c\u3089\u304c\u5fdc\u7b54\u3059\u308b\u3068\u4f55\u304c\u8d77\u3053\u308b\u3067\u3057\u3087\u3046\u304b?"
+  },
+  {
+   "Language": 6,
+   "Text": "\uadf8\ub9ac\uace0 \uadf8\ub4e4\uc774 \uc751\ub2f5\ud558\uba74 \uc5b4\ub5bb\uac8c \ub420\uae4c\uc694?"
+  },
+  {
+   "Language": 7,
+   "Text": "Und was passiert, wenn sie antworten?"
+  },
+  {
+   "Language": 8,
+   "Text": "Et que se passe-t-il lorsqu'ils r\u00e9pondent\u00a0?"
+  },
+  {
+   "Language": 9,
+   "Text": "Dan apa yang terjadi jika mereka merespons?"
+  },
+  {
+   "Language": 10,
+   "Text": "Peki yan\u0131t verdiklerinde ne olacak?"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e41\u0e25\u0e30\u0e08\u0e30\u0e40\u0e01\u0e34\u0e14\u0e2d\u0e30\u0e44\u0e23\u0e02\u0e36\u0e49\u0e19\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e1e\u0e27\u0e01\u0e40\u0e02\u0e32\u0e15\u0e2d\u0e1a\u0e2a\u0e19\u0e2d\u0e07?"
+  },
+  {
+   "Language": 12,
+   "Text": "V\u00e0 \u0111i\u1ec1u g\u00ec x\u1ea3y ra khi h\u1ecd ph\u1ea3n h\u1ed3i?"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0648\u0645\u0627\u0630\u0627 \u064a\u062d\u062f\u062b \u0639\u0646\u062f\u0645\u0627 \u064a\u0633\u062a\u062c\u064a\u0628\u0648\u0646\u061f"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0914\u0930 \u091c\u092c \u0935\u0947 \u092a\u094d\u0930\u0924\u093f\u0915\u094d\u0930\u093f\u092f\u093e \u0926\u0947\u0924\u0947 \u0939\u0948\u0902 \u0924\u094b \u0915\u094d\u092f\u093e \u0939\u094b\u0924\u093e \u0939\u0948?"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b85\u0bb5\u0bb0\u0bcd\u0b95\u0bb3\u0bcd \u0baa\u0ba4\u0bbf\u0bb2\u0bb3\u0bbf\u0b95\u0bcd\u0b95\u0bc1\u0bae\u0bcd\u0baa\u0bcb\u0ba4\u0bc1 \u0b8e\u0ba9\u0bcd\u0ba9 \u0ba8\u0b9f\u0b95\u0bcd\u0b95\u0bc1\u0bae\u0bcd?"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d5\u05de\u05d4 \u05e7\u05d5\u05e8\u05d4 \u05db\u05e9\u05d4\u05dd \u05de\u05d2\u05d9\u05d1\u05d9\u05dd?"
+  },
+  {
+   "Language": 17,
+   "Text": "E cosa succede quando rispondono?"
+  },
+  {
+   "Language": 18,
+   "Text": "A co si\u0119 stanie, gdy zareaguj\u0105?"
+  },
+  {
+   "Language": 19,
+   "Text": "Dan apa yang berlaku apabila mereka bertindak balas?"
+  },
+  {
+   "Language": 20,
+   "Text": "\u098f\u09ac\u0982 \u09af\u0996\u09a8 \u09a4\u09be\u09b0\u09be \u09aa\u09cd\u09b0\u09a4\u09bf\u0995\u09cd\u09b0\u09bf\u09af\u09bc\u09be \u099c\u09be\u09a8\u09be\u09af\u09bc \u09a4\u0996\u09a8 \u0995\u09c0 \u09b9\u09af\u09bc?"
+  },
+  {
+   "Language": 21,
+   "Text": "\u104e\u1004\u103a\u1038\u1010\u102d\u102f\u1037\u1010\u102f\u1036\u1037\u1015\u103c\u1014\u103a\u101e\u1031\u102c\u1021\u1001\u102b \u1018\u102c\u1016\u103c\u1005\u103a\u101e\u103d\u102c\u1038\u101e\u1014\u100a\u103a\u1038\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "I \u0161to se doga\u0111a kada odgovore?"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039a\u03b1\u03b9 \u03c4\u03b9 \u03c3\u03c5\u03bc\u03b2\u03b1\u03af\u03bd\u03b5\u03b9 \u03cc\u03c4\u03b1\u03bd \u03b1\u03c0\u03b1\u03bd\u03c4\u03bf\u03cd\u03bd;"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d05\u0d35\u0d7c \u0d2a\u0d4d\u0d30\u0d24\u0d3f\u0d15\u0d30\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d2e\u0d4d\u0d2a\u0d4b\u0d7e \u0d0e\u0d28\u0d4d\u0d24\u0d4d \u0d38\u0d02\u0d2d\u0d35\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d02?"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0930 \u0924\u093f\u0928\u0940\u0939\u0930\u0942\u0932\u0947 \u091c\u0935\u093e\u092b \u0926\u093f\u0901\u0926\u093e \u0915\u0947 \u0939\u0941\u0928\u094d\u091b?"
+  },
+  {
+   "Language": 26,
+   "Text": "\u0218i ce se \u00eent\u00e2mpl\u0103 c\u00e2nd r\u0103spund?"
+  },
+  {
+   "Language": 27,
+   "Text": "At ano ang mangyayari kapag tumugon sila?"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0410 \u0449\u043e \u0432\u0456\u0434\u0431\u0443\u0432\u0430\u0454\u0442\u044c\u0441\u044f, \u043a\u043e\u043b\u0438 \u0432\u043e\u043d\u0438 \u0432\u0456\u0434\u043f\u043e\u0432\u0456\u0434\u0430\u044e\u0442\u044c?"
+  }
+ ]
+}

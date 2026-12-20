@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "MC_Intro (17)",
+ "DefaultText": "People just pretend not to see the rot.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4eba\u4eec\u53ea\u662f\u5047\u88c5\u6ca1\u6709\u770b\u5230\u8150\u70c2\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "La gente simplemente finge no ver la podredumbre."
+  },
+  {
+   "Language": 3,
+   "Text": "As pessoas apenas fingem n\u00e3o ver a podrid\u00e3o."
+  },
+  {
+   "Language": 4,
+   "Text": "\u041b\u044e\u0434\u0438 \u043f\u0440\u043e\u0441\u0442\u043e \u0434\u0435\u043b\u0430\u044e\u0442 \u0432\u0438\u0434, \u0447\u0442\u043e \u043d\u0435 \u0432\u0438\u0434\u044f\u0442 \u0433\u043d\u0438\u043b\u0438."
+  },
+  {
+   "Language": 5,
+   "Text": "\u4eba\u3005\u306f\u8150\u3092\u898b\u3066\u898b\u306c\u3075\u308a\u3092\u3057\u3066\u3044\u308b\u3060\u3051\u3060\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc0ac\ub78c\ub4e4\uc740 \uc369\uc5b4\uac00\ub294 \uac83\uc744 \ubabb \ubcf8 \ucc99\ud560 \ubfd0\uc785\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "Die Leute tun einfach so, als w\u00fcrden sie die F\u00e4ulnis nicht sehen."
+  },
+  {
+   "Language": 8,
+   "Text": "Les gens font juste semblant de ne pas voir la pourriture."
+  },
+  {
+   "Language": 9,
+   "Text": "Orang hanya berpura-pura tidak melihat kebusukan."
+  },
+  {
+   "Language": 10,
+   "Text": "\u0130nsanlar \u00e7\u00fcr\u00fcmeyi g\u00f6rm\u00fcyormu\u015f gibi davran\u0131yor."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e04\u0e19\u0e01\u0e47\u0e41\u0e01\u0e25\u0e49\u0e07\u0e17\u0e33\u0e40\u0e1b\u0e47\u0e19\u0e44\u0e21\u0e48\u0e40\u0e2b\u0e47\u0e19\u0e04\u0e27\u0e32\u0e21\u0e40\u0e19\u0e48\u0e32\u0e40\u0e1b\u0e37\u0e48\u0e2d\u0e22"
+  },
+  {
+   "Language": 12,
+   "Text": "M\u1ecdi ng\u01b0\u1eddi ch\u1ec9 gi\u1ea3 v\u1edd nh\u01b0 kh\u00f4ng nh\u00ecn th\u1ea5y s\u1ef1 th\u1ed1i r\u1eefa."
+  },
+  {
+   "Language": 13,
+   "Text": "\u064a\u062a\u0638\u0627\u0647\u0631 \u0627\u0644\u0646\u0627\u0633 \u0628\u0639\u062f\u0645 \u0631\u0624\u064a\u0629 \u0627\u0644\u0639\u0641\u0646."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0932\u094b\u0917 \u0938\u0921\u093c\u093e\u0902\u0927 \u0928 \u0926\u0947\u0916\u0928\u0947 \u0915\u093e \u0938\u093f\u0930\u094d\u092b \u0926\u093f\u0916\u093e\u0935\u093e \u0915\u0930\u0924\u0947 \u0939\u0948\u0902\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bae\u0b95\u0bcd\u0b95\u0bb3\u0bcd \u0bb5\u0bbe\u0b9f\u0bc8 \u0baa\u0bbe\u0bb0\u0bcd\u0b95\u0bcd\u0b95\u0bbe\u0ba4\u0ba4\u0bc1 \u0baa\u0bcb\u0bb2\u0bcd \u0ba8\u0b9f\u0bbf\u0b95\u0bcd\u0b95\u0bbf\u0bb1\u0bbe\u0bb0\u0bcd\u0b95\u0bb3\u0bcd."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05e0\u05e9\u05d9\u05dd \u05e4\u05e9\u05d5\u05d8 \u05de\u05e2\u05de\u05d9\u05d3\u05d9\u05dd \u05e4\u05e0\u05d9\u05dd \u05e9\u05d4\u05dd \u05dc\u05d0 \u05e8\u05d5\u05d0\u05d9\u05dd \u05d0\u05ea \u05d4\u05e8\u05d9\u05e7\u05d1\u05d5\u05df."
+  },
+  {
+   "Language": 17,
+   "Text": "La gente finge di non vedere il marciume."
+  },
+  {
+   "Language": 18,
+   "Text": "Ludzie po prostu udaj\u0105, \u017ce nie widz\u0105 zgnilizny."
+  },
+  {
+   "Language": 19,
+   "Text": "Orang hanya berpura-pura tidak melihat reput."
+  },
+  {
+   "Language": 20,
+   "Text": "\u09ae\u09be\u09a8\u09c1\u09b7 \u09b6\u09c1\u09a7\u09c1 \u09aa\u099a\u09be \u09a6\u09c7\u0996\u09a4\u09c7 \u09a8\u09be \u09a6\u09c7\u0996\u09be\u09b0 \u09ad\u09be\u09a8 \u0995\u09b0\u09c7\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101c\u1030\u1010\u103d\u1031\u1000 \u1021\u1015\u102f\u1015\u103a\u1010\u103d\u1031\u1000\u102d\u102f \u1019\u1019\u103c\u1004\u103a\u1001\u103b\u1004\u103a\u101a\u1031\u102c\u1004\u103a\u1006\u1031\u102c\u1004\u103a\u1014\u1031\u1000\u103c\u1010\u101a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Ljudi se samo prave da ne vide trule\u017e."
+  },
+  {
+   "Language": 23,
+   "Text": "\u039f\u03b9 \u03ac\u03bd\u03b8\u03c1\u03c9\u03c0\u03bf\u03b9 \u03b1\u03c0\u03bb\u03ce\u03c2 \u03c0\u03c1\u03bf\u03c3\u03c0\u03bf\u03b9\u03bf\u03cd\u03bd\u03c4\u03b1\u03b9 \u03cc\u03c4\u03b9 \u03b4\u03b5\u03bd \u03b2\u03bb\u03ad\u03c0\u03bf\u03c5\u03bd \u03c4\u03b7 \u03c3\u03ae\u03c8\u03b7."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d06\u0d33\u0d41\u0d15\u0d7e \u0d1a\u0d40\u0d1e\u0d4d\u0d1e\u0d33\u0d3f\u0d1e\u0d4d\u0d1e\u0d24\u0d4d \u0d15\u0d23\u0d4d\u0d1f\u0d3f\u0d32\u0d4d\u0d32\u0d46\u0d28\u0d4d\u0d28\u0d4d \u0d28\u0d1f\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d28\u0d4d\u0d28\u0d41."
+  },
+  {
+   "Language": 25,
+   "Text": "\u092e\u093e\u0928\u093f\u0938\u0939\u0930\u0942\u0932\u0947 \u0938\u0921\u093f\u090f\u0915\u094b \u0928\u0926\u0947\u0916\u0947\u0915\u094b \u092e\u093e\u0924\u094d\u0930\u0948 \u0928\u093e\u091f\u0915 \u0917\u0930\u094d\u091b\u0928\u094d\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Oamenii se prefac c\u0103 nu v\u0103d putregaiul."
+  },
+  {
+   "Language": 27,
+   "Text": "Nagpapanggap lang ang mga tao na hindi nakikita ang kabulukan."
+  },
+  {
+   "Language": 28,
+   "Text": "\u041b\u044e\u0434\u0438 \u043f\u0440\u043e\u0441\u0442\u043e \u0432\u0434\u0430\u044e\u0442\u044c, \u0449\u043e \u043d\u0435 \u0431\u0430\u0447\u0430\u0442\u044c \u0433\u043d\u0438\u043b\u0456."
+  }
+ ]
+}

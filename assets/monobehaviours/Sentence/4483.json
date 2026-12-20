@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Seq9AfterAlieninvasionStart (0)",
+ "DefaultText": "That signal again...",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u53c8\u662f\u90a3\u4e2a\u4fe1\u53f7\u2026\u2026"
+  },
+  {
+   "Language": 2,
+   "Text": "Esa se\u00f1al otra vez..."
+  },
+  {
+   "Language": 3,
+   "Text": "Aquele sinal novamente..."
+  },
+  {
+   "Language": 4,
+   "Text": "\u041e\u043f\u044f\u0442\u044c \u044d\u0442\u043e\u0442 \u0441\u0438\u0433\u043d\u0430\u043b..."
+  },
+  {
+   "Language": 5,
+   "Text": "\u3042\u306e\u4fe1\u53f7\u304c\u307e\u305f\u2026"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub610 \uadf8 \uc2e0\ud638\uac00..."
+  },
+  {
+   "Language": 7,
+   "Text": "Schon wieder dieses Signal..."
+  },
+  {
+   "Language": 8,
+   "Text": "Encore ce signal..."
+  },
+  {
+   "Language": 9,
+   "Text": "Sinyal itu lagi..."
+  },
+  {
+   "Language": 10,
+   "Text": "Yine bu sinyal..."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2a\u0e31\u0e0d\u0e0d\u0e32\u0e13\u0e19\u0e31\u0e49\u0e19\u0e2d\u0e35\u0e01\u0e41\u0e25\u0e49\u0e27..."
+  },
+  {
+   "Language": 12,
+   "Text": "T\u00edn hi\u1ec7u \u0111\u00f3 l\u1ea1i..."
+  },
+  {
+   "Language": 13,
+   "Text": "\u062a\u0644\u0643 \u0627\u0644\u0625\u0634\u0627\u0631\u0629 \u0645\u0631\u0629 \u0623\u062e\u0631\u0649..."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0935\u0939 \u0938\u0902\u0915\u0947\u0924 \u092b\u093f\u0930..."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bae\u0bc0\u0ba3\u0bcd\u0b9f\u0bc1\u0bae\u0bcd \u0b85\u0ba8\u0bcd\u0ba4 \u0b9a\u0bae\u0bbf\u0b95\u0bcd\u0b9e\u0bc8..."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05d0\u05d5\u05ea \u05d4\u05d6\u05d4 \u05e9\u05d5\u05d1..."
+  },
+  {
+   "Language": 17,
+   "Text": "Ancora quel segnale..."
+  },
+  {
+   "Language": 18,
+   "Text": "Znowu ten sygna\u0142..."
+  },
+  {
+   "Language": 19,
+   "Text": "Isyarat itu lagi..."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09ac\u09be\u09b0 \u09b8\u09c7\u0987 \u09b8\u0982\u0995\u09c7\u09a4..."
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u1032\u1012\u102e\u1021\u1001\u103b\u1000\u103a\u1015\u103c\u1015\u103c\u1014\u103a\u1015\u103c\u102e..."
+  },
+  {
+   "Language": 22,
+   "Text": "Opet taj signal..."
+  },
+  {
+   "Language": 23,
+   "Text": "\u0391\u03c5\u03c4\u03cc \u03c4\u03bf \u03c3\u03ae\u03bc\u03b1 \u03c0\u03ac\u03bb\u03b9..."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d06 \u0d38\u0d3f\u0d17\u0d4d\u0d28\u0d7d \u0d35\u0d40\u0d23\u0d4d\u0d1f\u0d41\u0d02..."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u094d\u092f\u094b \u0938\u0902\u0915\u0947\u0924 \u092b\u0947\u0930\u093f..."
+  },
+  {
+   "Language": 26,
+   "Text": "Semnalul acela din nou..."
+  },
+  {
+   "Language": 27,
+   "Text": "Muling signal na iyon..."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0417\u043d\u043e\u0432\u0443 \u0446\u0435\u0439 \u0441\u0438\u0433\u043d\u0430\u043b..."
+  }
+ ]
+}

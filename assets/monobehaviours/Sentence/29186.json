@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "WhereStarBridgeHiding_Borah (4)",
+ "DefaultText": "You've been after Starbridge for how long now?",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u60a8\u8ffd\u968f\u65af\u5854\u5e03\u91cc\u5947\u591a\u4e45\u4e86\uff1f"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00bfHace cu\u00e1nto tiempo que buscas Starbridge?"
+  },
+  {
+   "Language": 3,
+   "Text": "Voc\u00ea est\u00e1 atr\u00e1s de Starbridge h\u00e1 quanto tempo?"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041a\u0430\u043a \u0434\u043e\u043b\u0433\u043e \u0432\u044b \u0441\u043b\u0435\u0434\u0438\u0442\u0435 \u0437\u0430 \u0421\u0442\u0430\u0440\u0431\u0440\u0438\u0434\u0436?"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30b9\u30bf\u30fc\u30d6\u30ea\u30c3\u30b8 \u3092\u3069\u308c\u304f\u3089\u3044\u524d\u304b\u3089\u8ffd\u3044\u304b\u3051\u3066\u3044\u307e\u3059\u304b?"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc2a4\ud0c0\ube0c\ub9ac\uc9c0\ub97c \ucad3\uc740 \uc9c0 \uc5bc\ub9c8\ub098 \ub410\ub098\uc694?"
+  },
+  {
+   "Language": 7,
+   "Text": "Wie lange sind Sie schon hinter Starbridge her?"
+  },
+  {
+   "Language": 8,
+   "Text": "Vous recherchez le Starbridge depuis combien de temps maintenant\u00a0?"
+  },
+  {
+   "Language": 9,
+   "Text": "Anda sudah berapa lama mengincar Starbridge?"
+  },
+  {
+   "Language": 10,
+   "Text": "Ne kadar zamand\u0131r Starbridge'nin pe\u015findesiniz?"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e04\u0e38\u0e13\u0e15\u0e34\u0e14\u0e15\u0e32\u0e21 \u0e2a\u0e15\u0e32\u0e23\u0e4c\u0e1a\u0e23\u0e34\u0e14\u0e08\u0e4c \u0e21\u0e32\u0e19\u0e32\u0e19\u0e41\u0e04\u0e48\u0e44\u0e2b\u0e19\u0e41\u0e25\u0e49\u0e27?"
+  },
+  {
+   "Language": 12,
+   "Text": "B\u1ea1n \u0111\u00e3 theo d\u00f5i Starbridge \u0111\u01b0\u1ee3c bao l\u00e2u r\u1ed3i?"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0623\u0646\u062a \u062a\u0644\u0627\u062d\u0642 \u0633\u062a\u0627\u0631 \u0628\u0631\u064a\u062f\u062c \u0645\u0646\u0630 \u0645\u062a\u0649\u061f"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0906\u092a \u0915\u093f\u0924\u0928\u0947 \u0938\u092e\u092f \u0938\u0947 \u0938\u094d\u091f\u093e\u0930\u092c\u094d\u0930\u093f\u091c \u0915\u0947 \u092a\u0940\u091b\u0947 \u0939\u0948\u0902?"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bb8\u0bcd\u0b9f\u0bbe\u0bb0\u0bcd\u0baa\u0bbf\u0bb0\u0bbf\u0b9f\u0bcd\u0b9c\u0bcd \u0b95\u0bcd\u0b95\u0bc1\u0baa\u0bcd \u0baa\u0bbf\u0bb1\u0b95\u0bc1 \u0b87\u0baa\u0bcd\u0baa\u0bcb\u0ba4\u0bc1 \u0b8e\u0bb5\u0bcd\u0bb5\u0bb3\u0bb5\u0bc1 \u0b95\u0bbe\u0bb2\u0bae\u0bbe\u0b95 \u0b87\u0bb0\u0bc1\u0b95\u0bcd\u0b95\u0bbf\u0bb1\u0bc0\u0bb0\u0bcd\u0b95\u0bb3\u0bcd?"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05db\u05d1\u05e8 \u05db\u05de\u05d4 \u05d6\u05de\u05df \u05d0\u05ea\u05d4 \u05d0\u05d7\u05e8\u05d9 \u05e1\u05d8\u05d0\u05e8\u05d1\u05e8\u05d9\u05d3\u05d2\u05f3?"
+  },
+  {
+   "Language": 17,
+   "Text": "Cerchi Starbridge da quanto tempo?"
+  },
+  {
+   "Language": 18,
+   "Text": "Od jak dawna szukasz Starbridge?"
+  },
+  {
+   "Language": 19,
+   "Text": "Anda telah memburu Starbridge untuk berapa lama sekarang?"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09aa\u09a8\u09bf \u098f\u0996\u09a8 \u0995\u09a4\u09a6\u09bf\u09a8 \u09a7\u09b0\u09c7 Starbridge \u09aa\u09b0\u09c7 \u0986\u099b\u09c7\u09a8?"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1019\u1004\u103a\u1038\u1000 Starbridge \u1015\u103c\u102e\u1038\u101e\u103d\u102c\u1038\u1010\u102c \u1018\u101a\u103a\u101c\u1031\u102c\u1000\u103a\u1000\u103c\u102c\u1015\u103c\u102e\u101c\u1032\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Koliko dugo tra\u017eite Starbridge?"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a3\u03b1\u03c2 \u03b1\u03c0\u03b1\u03c3\u03c7\u03bf\u03bb\u03b5\u03af \u03c4\u03bf Starbridge \u03b3\u03b9\u03b1 \u03c0\u03cc\u03c3\u03bf \u03ba\u03b1\u03b9\u03c1\u03cc \u03c4\u03ce\u03c1\u03b1;"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d7e Starbridge-\u0d28\u0d4d \u0d36\u0d47\u0d37\u0d02 \u0d0e\u0d24\u0d4d\u0d30 \u0d15\u0d3e\u0d32\u0d2e\u0d3e\u0d2f\u0d3f?"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u092a\u093e\u0908 Starbridge \u092a\u091b\u093f \u0915\u0924\u093f \u0932\u093e\u092e\u094b \u0938\u092e\u092f \u0926\u0947\u0916\u093f \u0939\u0941\u0928\u0941\u0939\u0941\u0928\u094d\u091b?"
+  },
+  {
+   "Language": 26,
+   "Text": "De c\u00e2t timp sunte\u021bi dup\u0103 Starbridge?"
+  },
+  {
+   "Language": 27,
+   "Text": "Gaano katagal mo nang hinahabol ang Starbridge?"
+  },
+  {
+   "Language": 28,
+   "Text": "You've been after Starbridge for how long now?"
+  }
+ ]
+}

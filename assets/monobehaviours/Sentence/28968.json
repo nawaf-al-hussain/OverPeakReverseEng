@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "PurchaseConfirmation (Content)",
+ "DefaultText": "Are you sure you want to proceed with this purchase?",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u60a8\u786e\u5b9a\u8981\u7ee7\u7eed\u8d2d\u4e70\u5417\uff1f"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00bfEst\u00e1 seguro de que desea continuar con esta compra?"
+  },
+  {
+   "Language": 3,
+   "Text": "Tem certeza de que deseja prosseguir com esta compra?"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0412\u044b \u0443\u0432\u0435\u0440\u0435\u043d\u044b, \u0447\u0442\u043e \u0445\u043e\u0442\u0438\u0442\u0435 \u043f\u0440\u043e\u0434\u043e\u043b\u0436\u0438\u0442\u044c \u043f\u043e\u043a\u0443\u043f\u043a\u0443?"
+  },
+  {
+   "Language": 5,
+   "Text": "\u3053\u306e\u8cfc\u5165\u3092\u7d9a\u884c\u3057\u3066\u3082\u3088\u308d\u3057\u3044\u3067\u3059\u304b?"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc774 \uad6c\ub9e4\ub97c \uacc4\uc18d\ud558\uc2dc\uaca0\uc2b5\ub2c8\uae4c?"
+  },
+  {
+   "Language": 7,
+   "Text": "Sind Sie sicher, dass Sie mit diesem Kauf fortfahren m\u00f6chten?"
+  },
+  {
+   "Language": 8,
+   "Text": "\u00cates-vous s\u00fbr de vouloir proc\u00e9der \u00e0 cet achat\u00a0?"
+  },
+  {
+   "Language": 9,
+   "Text": "Apakah Anda yakin ingin melanjutkan pembelian ini?\nKonfirmasi Pembelian"
+  },
+  {
+   "Language": 10,
+   "Text": "Bu sat\u0131n alma i\u015flemine devam etmek istedi\u011finizden emin misiniz?"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e04\u0e38\u0e13\u0e41\u0e19\u0e48\u0e43\u0e08\u0e2b\u0e23\u0e37\u0e2d\u0e44\u0e21\u0e48\u0e27\u0e48\u0e32\u0e15\u0e49\u0e2d\u0e07\u0e01\u0e32\u0e23\u0e14\u0e33\u0e40\u0e19\u0e34\u0e19\u0e01\u0e32\u0e23\u0e0b\u0e37\u0e49\u0e2d\u0e15\u0e48\u0e2d"
+  },
+  {
+   "Language": 12,
+   "Text": "B\u1ea1n c\u00f3 ch\u1eafc ch\u1eafn mu\u1ed1n ti\u1ebfp t\u1ee5c giao d\u1ecbch mua n\u00e0y kh\u00f4ng?\nX\u00e1c nh\u1eadn mua h\u00e0ng"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0647\u0644 \u0623\u0646\u062a \u0645\u062a\u0623\u0643\u062f \u0645\u0646 \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u0645\u062a\u0627\u0628\u0639\u0629 \u0639\u0645\u0644\u064a\u0629 \u0627\u0644\u0634\u0631\u0627\u0621 \u0647\u0630\u0647\u061f"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0915\u094d\u092f\u093e \u0906\u092a \u0935\u093e\u0915\u0908 \u0907\u0938 \u0916\u0930\u0940\u0926\u093e\u0930\u0940 \u0915\u094b \u0906\u0917\u0947 \u092c\u0922\u093c\u093e\u0928\u093e \u091a\u093e\u0939\u0924\u0947 \u0939\u0948\u0902?"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b87\u0ba8\u0bcd\u0ba4 \u0bb5\u0bbe\u0b99\u0bcd\u0b95\u0bc1\u0ba4\u0bb2\u0bc8\u0ba4\u0bcd \u0ba4\u0bca\u0b9f\u0bb0 \u0bb5\u0bbf\u0bb0\u0bc1\u0bae\u0bcd\u0baa\u0bc1\u0b95\u0bbf\u0bb1\u0bc0\u0bb0\u0bcd\u0b95\u0bb3\u0bbe?"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05d0\u05dd \u05d0\u05ea\u05d4 \u05d1\u05d8\u05d5\u05d7 \u05e9\u05d1\u05e8\u05e6\u05d5\u05e0\u05da \u05dc\u05d4\u05de\u05e9\u05d9\u05da \u05d1\u05e8\u05db\u05d9\u05e9\u05d4 \u05d6\u05d5?"
+  },
+  {
+   "Language": 17,
+   "Text": "Sei sicuro di voler procedere con questo acquisto?"
+  },
+  {
+   "Language": 18,
+   "Text": "Czy na pewno chcesz kontynuowa\u0107 ten zakup?"
+  },
+  {
+   "Language": 19,
+   "Text": "Adakah anda pasti mahu meneruskan pembelian ini?"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09aa\u09a8\u09bf \u0995\u09bf \u09a8\u09bf\u09b6\u09cd\u099a\u09bf\u09a4 \u09af\u09c7 \u0986\u09aa\u09a8\u09bf \u098f\u0987 \u0995\u09cd\u09b0\u09af\u09bc\u099f\u09bf \u099a\u09be\u09b2\u09bf\u09af\u09bc\u09c7 \u09af\u09c7\u09a4\u09c7 \u099a\u09be\u09a8?"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101e\u1004\u103a\u101e\u100a\u103a \u1024\u101d\u101a\u103a\u101a\u1030\u1019\u103e\u102f\u1014\u103e\u1004\u1037\u103a\u1021\u1010\u1030 \u101b\u103e\u1031\u1037\u1006\u1000\u103a\u101c\u102d\u102f\u101e\u100a\u103a\u1019\u103e\u102c \u101e\u1031\u1001\u103b\u102c\u1015\u102b\u101e\u101c\u102c\u1038\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Are you sure you want to proceed with this purchase?"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0395\u03af\u03c3\u03c4\u03b5 \u03b2\u03ad\u03b2\u03b1\u03b9\u03bf\u03b9 \u03cc\u03c4\u03b9 \u03b8\u03ad\u03bb\u03b5\u03c4\u03b5 \u03bd\u03b1 \u03c3\u03c5\u03bd\u03b5\u03c7\u03af\u03c3\u03b5\u03c4\u03b5 \u03bc\u03b5 \u03b1\u03c5\u03c4\u03ae\u03bd \u03c4\u03b7\u03bd \u03b1\u03b3\u03bf\u03c1\u03ac;"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d08 \u0d35\u0d3e\u0d19\u0d4d\u0d19\u0d32\u0d41\u0d2e\u0d3e\u0d2f\u0d3f \u0d2e\u0d41\u0d28\u0d4d\u0d28\u0d4b\u0d1f\u0d4d\u0d1f\u0d4d \u0d2a\u0d4b\u0d15\u0d23\u0d2e\u0d46\u0d28\u0d4d\u0d28\u0d4d \u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d7e\u0d15\u0d4d\u0d15\u0d4d \u0d24\u0d40\u0d7c\u0d1a\u0d4d\u0d1a\u0d2f\u0d3e\u0d23\u0d4b?"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0915\u0947 \u0924\u092a\u093e\u0908\u0902 \u092f\u094b \u0916\u0930\u093f\u0926\u0932\u093e\u0908 \u0905\u0917\u093e\u0921\u093f \u092c\u0922\u093e\u0909\u0928\u0947 \u0915\u0941\u0930\u093e\u092e\u093e \u0928\u093f\u0936\u094d\u091a\u093f\u0924 \u0939\u0941\u0928\u0941\u0939\u0941\u0928\u094d\u091b?"
+  },
+  {
+   "Language": 26,
+   "Text": "Sigur dori\u021bi s\u0103 continua\u021bi cu aceast\u0103 achizi\u021bie?"
+  },
+  {
+   "Language": 27,
+   "Text": "Sigurado ka bang gusto mong magpatuloy sa pagbiling ito?"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u0438 \u0432\u043f\u0435\u0432\u043d\u0435\u043d\u0456, \u0449\u043e \u0431\u0430\u0436\u0430\u0454\u0442\u0435 \u043f\u0440\u043e\u0434\u043e\u0432\u0436\u0438\u0442\u0438 \u0446\u044e \u043f\u043e\u043a\u0443\u043f\u043a\u0443?"
+  }
+ ]
+}

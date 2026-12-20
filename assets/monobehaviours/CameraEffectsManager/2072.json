@@ -1,0 +1,63 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 432
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 16206790656
+ },
+ "m_Name": "",
+ "postProcessProfile": {
+  "m_FileID": 3,
+  "m_PathID": 321
+ },
+ "postProcessLayer": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "BloomThresholdRange": {
+  "x": 0.699999988079071,
+  "y": 1.0
+ },
+ "BloomFromScreenLuminance": 1,
+ "BloomLuminanceRange": {
+  "x": 0.20000000298023224,
+  "y": 0.6000000238418579
+ },
+ "BloomLuminanceInterval": 0.10000000149011612,
+ "BloomThresholdSmoothing": 0.75,
+ "MotionBlurShutterRange": {
+  "x": 45.0,
+  "y": 270.0
+ },
+ "graphicsEnhancer": {
+  "m_FileID": 0,
+  "m_PathID": 1961
+ },
+ "BrightnessMinMax": {
+  "x": -0.20000000298023224,
+  "y": 0.5
+ },
+ "ContrastMinMax": {
+  "x": -0.20000000298023224,
+  "y": 0.20000000298023224
+ },
+ "SaturationMinMax": {
+  "x": 1.0,
+  "y": -0.30000001192092896
+ },
+ "sharpness": {
+  "m_FileID": 0,
+  "m_PathID": 1905
+ },
+ "SharpnessMinMax": {
+  "x": 0.0,
+  "y": 0.5
+ },
+ "upscaler": {
+  "m_FileID": 0,
+  "m_PathID": 1899
+ }
+}

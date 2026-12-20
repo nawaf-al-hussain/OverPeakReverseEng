@@ -1,0 +1,35 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 13438550016
+ },
+ "m_Name": "HeadSmash",
+ "unique_id": "_head_smash",
+ "Title": {
+  "m_FileID": 0,
+  "m_PathID": 26800
+ },
+ "Icon": {
+  "m_FileID": 0,
+  "m_PathID": 2994
+ },
+ "PreviewVideo": {
+  "m_FileID": 0,
+  "m_PathID": 3099
+ },
+ "Levels": [
+  {
+   "Description": {
+    "m_FileID": 0,
+    "m_PathID": 28595
+   },
+   "Tail": "",
+   "Cost": 900
+  }
+ ]
+}

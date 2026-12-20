@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Thugs (Cursing) (3) (0)",
+ "DefaultText": "KILL THE BASTARD!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6740\u4e86\u8fd9\u4e2a\u6df7\u86cb\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1MATA AL BASTARDO!"
+  },
+  {
+   "Language": 3,
+   "Text": "MATE O BASTARDO!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0423\u0411\u0415\u0419 \u0423\u0411\u041b\u042e\u0414\u0410!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u91ce\u90ce\u3092\u6bba\u305b\uff01"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub188\uc744 \uc8fd\uc5ec\ub77c!"
+  },
+  {
+   "Language": 7,
+   "Text": "T\u00d6TE DEN BASTARD!"
+  },
+  {
+   "Language": 8,
+   "Text": "TUEZ LE B\u00c2TARD\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "BUNUH BAJINGAN!"
+  },
+  {
+   "Language": 10,
+   "Text": "Pi\u00e7i \u00d6LD\u00dcR\u00dcN!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e06\u0e48\u0e32\u0e44\u0e2d\u0e49\u0e2a\u0e32\u0e23\u0e40\u0e25\u0e27!"
+  },
+  {
+   "Language": 12,
+   "Text": "GI\u1ebeT TH\u00caM CON KH\u1ed4!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0642\u062a\u0644 \u0627\u0644\u0644\u0642\u064a\u0637!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0915\u092e\u0940\u0928\u0947 \u0915\u094b \u092e\u093e\u0930 \u0921\u093e\u0932\u094b!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0baa\u0bbe\u0bb8\u0bcd\u0b9f\u0bb0\u0bcd\u0b9f\u0bc8\u0b95\u0bcd \u0b95\u0bca\u0bb2\u0bcd\u0bb2\u0bc1\u0b99\u0bcd\u0b95\u0bb3\u0bcd!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05dc\u05d4\u05e8\u05d5\u05d2 \u05d0\u05ea \u05d4\u05de\u05de\u05d6\u05e8!"
+  },
+  {
+   "Language": 17,
+   "Text": "UCCIDI IL BASTARDO!"
+  },
+  {
+   "Language": 18,
+   "Text": "ZABIJ drania!"
+  },
+  {
+   "Language": 19,
+   "Text": "BUNUH BAYANG!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0995\u09bf\u09b2 \u09a6\u09cd\u09af \u09ac\u09be\u09b8\u09cd\u099f\u09be\u09b0\u09cd\u09a1!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101c\u1030\u101a\u102f\u1010\u103a\u1019\u102c\u1000\u102d\u102f\u101e\u1010\u103a\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "UBIJ GAD!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a3\u039a\u039f\u03a4\u03a9\u03a3\u0395 \u03a4\u039f \u039a\u0391\u0398\u0391\u03a1\u039c\u0391!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2c\u0d3e\u0d38\u0d4d\u0d31\u0d4d\u0d31\u0d3e\u0d7c\u0d21\u0d3f\u0d28\u0d46 \u0d15\u0d4a\u0d32\u0d4d\u0d32\u0d41\u0d15!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092c\u093e\u0938\u094d\u091f\u0930\u094d\u0921\u0932\u093e\u0908 \u092e\u093e\u0930\u094d\u0928\u0941\u0939\u094b\u0938\u094d!"
+  },
+  {
+   "Language": 26,
+   "Text": "OM\u0102\u021aI NEMERUL!"
+  },
+  {
+   "Language": 27,
+   "Text": "PATAYIN ANG BASTOS!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u0411\u0418\u0412 \u0423\u0411\u0410\u0414\u0410!"
+  }
+ ]
+}

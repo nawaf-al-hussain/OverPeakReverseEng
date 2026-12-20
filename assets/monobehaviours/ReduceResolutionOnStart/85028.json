@@ -1,0 +1,14 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 63
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 48117055488
+ },
+ "m_Name": "",
+ "Resolution": 80,
+ "frameRate": 60
+}

@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Auto",
+ "DefaultText": "Auto",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6c7d\u8f66"
+  },
+  {
+   "Language": 2,
+   "Text": "Autom\u00e1tico"
+  },
+  {
+   "Language": 3,
+   "Text": "Autom\u00f3vel"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0410\u0432\u0442\u043e"
+  },
+  {
+   "Language": 5,
+   "Text": "\u81ea\u52d5"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc790\ub3d9"
+  },
+  {
+   "Language": 7,
+   "Text": "Auto"
+  },
+  {
+   "Language": 8,
+   "Text": "Auto"
+  },
+  {
+   "Language": 9,
+   "Text": "Otomatis"
+  },
+  {
+   "Language": 10,
+   "Text": "Otomatik"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2d\u0e31\u0e15\u0e42\u0e19\u0e21\u0e31\u0e15\u0e34"
+  },
+  {
+   "Language": 12,
+   "Text": "\u00f4 t\u00f4"
+  },
+  {
+   "Language": 13,
+   "Text": "\u062a\u0644\u0642\u0627\u0626\u064a"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0911\u091f\u094b"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b86\u0b9f\u0bcd\u0b9f\u0bcb"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05d5\u05d8\u05d5\u05de\u05d8\u05d9"
+  },
+  {
+   "Language": 17,
+   "Text": "Automatico"
+  },
+  {
+   "Language": 18,
+   "Text": "Automat"
+  },
+  {
+   "Language": 19,
+   "Text": "Auto"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0985\u099f\u09cb"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u1031\u102c\u103a\u1010\u102d\u102f"
+  },
+  {
+   "Language": 22,
+   "Text": "Automatski"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0391\u03c5\u03c4\u03cc\u03bc\u03b1\u03c4"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d13\u0d1f\u0d4d\u0d1f\u0d4b"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0905\u091f\u094b"
+  },
+  {
+   "Language": 26,
+   "Text": "Auto"
+  },
+  {
+   "Language": 27,
+   "Text": "Auto"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0410\u0432\u0442\u043e"
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 14300
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 45785022464
+ },
+ "m_Name": "",
+ "TargetCombat": {
+  "m_FileID": 0,
+  "m_PathID": 86396
+ },
+ "Pivot": {
+  "m_FileID": 0,
+  "m_PathID": 37735
+ },
+ "PivotOffset": -1.25,
+ "AssendSpeed": 4.0,
+ "Marker": {
+  "category": "Marker",
+  "id": "Marker",
+  "index": 3
+ },
+ "MarkerOffset": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "layerMask": {
+  "m_Bits": 65
+ },
+ "CollisionCheckInterval": 0.05000000074505806,
+ "CollisionOffset": 2.0,
+ "CollisionCheckDistance": 2.0,
+ "SwayStrength": 0.0,
+ "SwaySpeed": 0.0,
+ "AutoRotate": 0,
+ "onDead": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "DamageDatabase": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "Fireball": {
+  "category": "Effects",
+  "id": "Projectile",
+  "index": 2
+ },
+ "AttackRange": 50.0,
+ "PivotAnimate": {
+  "m_FileID": 0,
+  "m_PathID": 23840
+ },
+ "Animator": {
+  "m_FileID": 0,
+  "m_PathID": 83615
+ },
+ "HealthBar": {
+  "Name": {
+   "m_FileID": 3,
+   "m_PathID": 28085
+  },
+  "Preset": {
+   "category": "Interface",
+   "id": "HealthBar",
+   "index": 0
+  }
+ },
+ "NearBlastDistance": 10.0,
+ "NearBlastCooldown": 4.0,
+ "BlastStartSFX": {
+  "category": "Enemy",
+  "id": "Mutant",
+  "index": 0
+ },
+ "BlastSFX": {
+  "category": "Enemy",
+  "id": "Mutant",
+  "index": 1
+ },
+ "NearBlastGatherParticle": {
+  "m_FileID": 0,
+  "m_PathID": 83786
+ },
+ "NearBlastParticle": {
+  "m_FileID": 0,
+  "m_PathID": 83779
+ },
+ "NearBlastShake": {
+  "category": "Effects",
+  "id": "Generics",
+  "index": 4
+ },
+ "FireBlastCooldown": 3.0,
+ "FireBlastShake": {
+  "category": "Effects",
+  "id": "Generics",
+  "index": 1
+ },
+ "InsideBuildingCooldown": 5.0
+}

@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Mid_Villain_Title",
+ "DefaultText": "Your grip is loosening",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4f60\u7684\u63e1\u529b\u6b63\u5728\u677e\u52a8"
+  },
+  {
+   "Language": 2,
+   "Text": "Tu agarre se est\u00e1 aflojando"
+  },
+  {
+   "Language": 3,
+   "Text": "Sua ader\u00eancia est\u00e1 afrouxando"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0412\u0430\u0448\u0430 \u0445\u0432\u0430\u0442\u043a\u0430 \u043e\u0441\u043b\u0430\u0431\u0435\u0432\u0430\u0435\u0442"
+  },
+  {
+   "Language": 5,
+   "Text": "\u63e1\u529b\u304c\u7de9\u3093\u3067\u308b"
+  },
+  {
+   "Language": 6,
+   "Text": "\uadf8\ub9bd\uc774 \ub290\uc2a8\ud574\uc9d0"
+  },
+  {
+   "Language": 7,
+   "Text": "Ihr Griff lockert sich"
+  },
+  {
+   "Language": 8,
+   "Text": "Votre emprise se desserre"
+  },
+  {
+   "Language": 9,
+   "Text": "Genggamanmu mengendur"
+  },
+  {
+   "Language": 10,
+   "Text": "Tutu\u015funuz gev\u015fiyor"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e14\u0e49\u0e32\u0e21\u0e08\u0e31\u0e1a\u0e02\u0e2d\u0e07\u0e04\u0e38\u0e13\u0e01\u0e33\u0e25\u0e31\u0e07\u0e04\u0e25\u0e32\u0e22"
+  },
+  {
+   "Language": 12,
+   "Text": "Tay c\u1ea7m c\u1ee7a b\u1ea1n \u0111ang l\u1ecfng l\u1ebbo"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0642\u0628\u0636\u062a\u0643 \u062a\u0631\u062a\u062e\u064a"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0906\u092a\u0915\u0940 \u092a\u0915\u0921\u093c \u0922\u0940\u0932\u0940 \u0939\u094b \u0930\u0939\u0940 \u0939\u0948"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0baa\u0bbf\u0b9f\u0bbf \u0ba4\u0bb3\u0bb0\u0bcd\u0b95\u0bbf\u0bb1\u0ba4\u0bc1"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05d0\u05d7\u05d9\u05d6\u05d4 \u05e9\u05dc\u05da \u05de\u05ea\u05e8\u05d5\u05e4\u05e4\u05ea"
+  },
+  {
+   "Language": 17,
+   "Text": "La tua presa si sta allentando"
+  },
+  {
+   "Language": 18,
+   "Text": "Tw\u00f3j uchwyt si\u0119 rozlu\u017ania"
+  },
+  {
+   "Language": 19,
+   "Text": "Cengkaman anda semakin longgar"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09aa\u09a8\u09be\u09b0 \u0997\u09cd\u09b0\u09bf\u09aa \u09b6\u09bf\u09a5\u09bf\u09b2 \u09b9\u099a\u09cd\u099b\u09c7"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1019\u1004\u103a\u1038\u101b\u1032\u1037\u1001\u103b\u102f\u1015\u103a\u1000\u102d\u102f\u1004\u103a\u1019\u103e\u102f\u1000 \u101c\u103b\u1031\u102c\u1037\u101b\u1032\u1014\u1031\u1010\u101a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Va\u0161 stisak popu\u0161ta"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0397 \u03bb\u03b1\u03b2\u03ae \u03c3\u03b1\u03c2 \u03c7\u03b1\u03bb\u03b1\u03c1\u03ce\u03bd\u03b5\u03b9"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d33\u0d41\u0d1f\u0d46 \u0d2a\u0d3f\u0d1f\u0d3f \u0d05\u0d2f\u0d2f\u0d41\u0d15\u0d2f\u0d3e\u0d23\u0d4d"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u092a\u093e\u0908\u0902\u0915\u094b \u092a\u0915\u0921 \u0922\u093f\u0932\u094b \u0939\u0941\u0901\u0926\u0948\u091b"
+  },
+  {
+   "Language": 26,
+   "Text": "Prinderea dvs. se sl\u0103be\u0219te"
+  },
+  {
+   "Language": 27,
+   "Text": "Ang iyong grip ay lumuluwag"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u0430\u0448\u0430 \u0445\u0432\u0430\u0442\u043a\u0430 \u043f\u043e\u0441\u043b\u0430\u0431\u043b\u044e\u0454\u0442\u044c\u0441\u044f"
+  }
+ ]
+}

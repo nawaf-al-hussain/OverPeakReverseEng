@@ -1,0 +1,28 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 43167776768
+ },
+ "m_Name": "NulliteRock",
+ "PropPrefab": {
+  "m_FileID": 0,
+  "m_PathID": 882
+ },
+ "AttachBone": 18,
+ "PositionOffset": {
+  "x": 2.430000066757202,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "RotationOffset": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "KeywordOffsets": []
+}

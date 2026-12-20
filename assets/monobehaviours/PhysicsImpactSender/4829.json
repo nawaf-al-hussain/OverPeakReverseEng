@@ -1,0 +1,15 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1076
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 5888802816
+ },
+ "m_Name": "",
+ "IgnoreTag": "Ragdoll",
+ "Mode": 1,
+ "Threshold": 7.0
+}

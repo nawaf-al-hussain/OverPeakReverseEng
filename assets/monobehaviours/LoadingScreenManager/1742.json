@@ -1,0 +1,126 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 213
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 9277800448
+ },
+ "m_Name": "",
+ "MainMenu": {
+  "m_FileID": 0,
+  "m_PathID": 1741
+ },
+ "LoadingStartSFX": {
+  "m_FileID": 0,
+  "m_PathID": 569
+ },
+ "LoadingCanvas": {
+  "m_FileID": 0,
+  "m_PathID": 1303
+ },
+ "BlackFader": {
+  "m_FileID": 0,
+  "m_PathID": 1299
+ },
+ "SceneToLoad": "SampleScene",
+ "StartCameraAnimation": "CamEnd",
+ "DelayBeforeLoadingScreen": 0.20000000298023224,
+ "RevealFadeDuration": 0.800000011920929,
+ "MinimumLoadingTime": 5.0,
+ "ProgressBar": {
+  "m_FileID": 0,
+  "m_PathID": 1818
+ },
+ "WarmupShareOfBar": 0.5,
+ "WarmupBudgetMs": 4.0,
+ "BarSmoothing": 4.0,
+ "CoverImage": {
+  "m_FileID": 0,
+  "m_PathID": 1654
+ },
+ "Covers": [
+  {
+   "m_FileID": 3,
+   "m_PathID": 159
+  },
+  {
+   "m_FileID": 3,
+   "m_PathID": 122
+  },
+  {
+   "m_FileID": 3,
+   "m_PathID": 112
+  },
+  {
+   "m_FileID": 3,
+   "m_PathID": 154
+  }
+ ],
+ "CoverSwapInterval": 5.0,
+ "CoverFadeDuration": 0.3499999940395355,
+ "TipText": {
+  "m_FileID": 0,
+  "m_PathID": 1712
+ },
+ "Tips": [
+  {
+   "m_FileID": 3,
+   "m_PathID": 338
+  },
+  {
+   "m_FileID": 3,
+   "m_PathID": 342
+  },
+  {
+   "m_FileID": 3,
+   "m_PathID": 343
+  },
+  {
+   "m_FileID": 3,
+   "m_PathID": 344
+  },
+  {
+   "m_FileID": 3,
+   "m_PathID": 345
+  },
+  {
+   "m_FileID": 3,
+   "m_PathID": 346
+  },
+  {
+   "m_FileID": 3,
+   "m_PathID": 347
+  },
+  {
+   "m_FileID": 3,
+   "m_PathID": 348
+  },
+  {
+   "m_FileID": 3,
+   "m_PathID": 349
+  },
+  {
+   "m_FileID": 3,
+   "m_PathID": 339
+  },
+  {
+   "m_FileID": 3,
+   "m_PathID": 340
+  },
+  {
+   "m_FileID": 3,
+   "m_PathID": 341
+  }
+ ],
+ "NextTipButton": {
+  "m_FileID": 0,
+  "m_PathID": 1808
+ },
+ "TipInterval": 0.0,
+ "FadeToBlackDuration": 1.5,
+ "FadeMusicWithBlack": 1,
+ "BlackHoldDuration": 0.3499999940395355
+}

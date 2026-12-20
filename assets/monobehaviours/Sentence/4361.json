@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "TUTORIALS",
+ "DefaultText": "TUTORIALS",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6559\u7a0b"
+  },
+  {
+   "Language": 2,
+   "Text": "TUTORIALES"
+  },
+  {
+   "Language": 3,
+   "Text": "TUTORIAIS"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0423\u0427\u0415\u0411\u041d\u042b\u0415 \u041f\u041e\u0421\u041e\u0411\u0418\u042f"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30c1\u30e5\u30fc\u30c8\u30ea\u30a2\u30eb"
+  },
+  {
+   "Language": 6,
+   "Text": "\ud29c\ud1a0\ub9ac\uc5bc"
+  },
+  {
+   "Language": 7,
+   "Text": "TUTORIALS"
+  },
+  {
+   "Language": 8,
+   "Text": "VUE"
+  },
+  {
+   "Language": 9,
+   "Text": "TUTORIAL"
+  },
+  {
+   "Language": 10,
+   "Text": "\u00d6\u011eRET\u0130C\u0130LER"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e21\u0e38\u0e21\u0e21\u0e2d\u0e07"
+  },
+  {
+   "Language": 12,
+   "Text": "XEM"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0639\u0631\u0636"
+  },
+  {
+   "Language": 14,
+   "Text": "\u091f\u094d\u092f\u0942\u091f\u094b\u0930\u093f\u092f\u0932"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0baa\u0baf\u0bbf\u0bb1\u0bcd\u0b9a\u0bbf\u0b95\u0bb3\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05d3\u05e8\u05db\u05d5\u05ea"
+  },
+  {
+   "Language": 17,
+   "Text": "TUTORIAL"
+  },
+  {
+   "Language": 18,
+   "Text": "TUTORIALE\nWIDOK"
+  },
+  {
+   "Language": 19,
+   "Text": "TUTORIAL"
+  },
+  {
+   "Language": 20,
+   "Text": "\u099f\u09bf\u0989\u099f\u09cb\u09b0\u09bf\u09af\u09bc\u09be\u09b2"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1000\u103b\u1030\u1010\u102d\u102f\u101b\u102e\u101b\u101a\u103a\u1019\u103b\u102c\u1038"
+  },
+  {
+   "Language": 22,
+   "Text": "TUTORIALI"
+  },
+  {
+   "Language": 23,
+   "Text": "TUTORIALS"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d1f\u0d4d\u0d2f\u0d42\u0d1f\u0d4d\u0d1f\u0d4b\u0d31\u0d3f\u0d2f\u0d32\u0d41\u0d15\u0d7e"
+  },
+  {
+   "Language": 25,
+   "Text": "\u091f\u094d\u092f\u0942\u091f\u094b\u0930\u093f\u092f\u0932"
+  },
+  {
+   "Language": 26,
+   "Text": "TUTORIALE"
+  },
+  {
+   "Language": 27,
+   "Text": "TUTORIAL"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041f\u041e\u0421\u0406\u0411\u041d\u0418\u041a\u0418"
+  }
+ ]
+}

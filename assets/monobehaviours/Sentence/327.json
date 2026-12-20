@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Control Settings",
+ "DefaultText": "Controls",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u63a7\u5236"
+  },
+  {
+   "Language": 2,
+   "Text": "Pantalla"
+  },
+  {
+   "Language": 3,
+   "Text": "Tela"
+  },
+  {
+   "Language": 4,
+   "Text": "\u042d\u043b\u0435\u043c\u0435\u043d\u0442\u044b \u0443\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u0438\u044f"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30b3\u30f3\u30c8\u30ed\u30fc\u30eb"
+  },
+  {
+   "Language": 6,
+   "Text": "\ucee8\ud2b8\ub864"
+  },
+  {
+   "Language": 7,
+   "Text": "Steuerelemente"
+  },
+  {
+   "Language": 8,
+   "Text": "Affichage"
+  },
+  {
+   "Language": 9,
+   "Text": "Tampilan"
+  },
+  {
+   "Language": 10,
+   "Text": "Kontroller"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e08\u0e2d\u0e41\u0e2a\u0e14\u0e07\u0e1c\u0e25"
+  },
+  {
+   "Language": 12,
+   "Text": "M\u00e0n h\u00ecnh"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0634\u0627\u0634\u0629"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0928\u093f\u092f\u0902\u0924\u094d\u0930\u0923"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b95\u0b9f\u0bcd\u0b9f\u0bc1\u0baa\u0bcd\u0baa\u0bbe\u0b9f\u0bc1\u0b95\u0bb3\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d1\u05e7\u05e8\u05d5\u05ea"
+  },
+  {
+   "Language": 17,
+   "Text": "Comandi"
+  },
+  {
+   "Language": 18,
+   "Text": "Sterownica"
+  },
+  {
+   "Language": 19,
+   "Text": "Paparan"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a8\u09bf\u09af\u09bc\u09a8\u09cd\u09a4\u09cd\u09b0\u09a3"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1011\u102d\u1014\u103a\u1038\u1001\u103b\u102f\u1015\u103a\u1019\u103e\u102f\u1019\u103b\u102c\u1038"
+  },
+  {
+   "Language": 22,
+   "Text": "Kontrole"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a7\u03b5\u03b9\u03c1\u03b9\u03c3\u03c4\u03ae\u03c1\u03b9\u03b1\n\u039f\u03b8\u03cc\u03bd\u03b7"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d3f\u0d2f\u0d28\u0d4d\u0d24\u0d4d\u0d30\u0d23\u0d19\u0d4d\u0d19\u0d7e"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0928\u093f\u092f\u0928\u094d\u0924\u094d\u0930\u0923\u0939\u0930\u0942"
+  },
+  {
+   "Language": 26,
+   "Text": "Comenzi"
+  },
+  {
+   "Language": 27,
+   "Text": "Mga kontrol"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0415\u043b\u0435\u043c\u0435\u043d\u0442\u0438 \u043a\u0435\u0440\u0443\u0432\u0430\u043d\u043d\u044f\n\u0414\u0438\u0441\u043f\u043b\u0435\u0439"
+  }
+ ]
+}

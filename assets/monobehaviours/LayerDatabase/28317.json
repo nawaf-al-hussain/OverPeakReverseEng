@@ -1,0 +1,80 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 31574720512
+ },
+ "m_Name": "LayerDatabase",
+ "entries": [
+  {
+   "ID": "Camera Collision",
+   "Mask": {
+    "m_Bits": 4026532591
+   }
+  },
+  {
+   "ID": "Projectile",
+   "Mask": {
+    "m_Bits": 4294967295
+   }
+  },
+  {
+   "ID": "Ground",
+   "Mask": {
+    "m_Bits": 65
+   }
+  },
+  {
+   "ID": "Laser",
+   "Mask": {
+    "m_Bits": 2751464129
+   }
+  },
+  {
+   "ID": "Vehicle",
+   "Mask": {
+    "m_Bits": 2147484296
+   }
+  },
+  {
+   "ID": "Vehicle Ground Detection",
+   "Mask": {
+    "m_Bits": 65
+   }
+  },
+  {
+   "ID": "Flight Fwd Obstucle Check",
+   "Mask": {
+    "m_Bits": 536871617
+   }
+  },
+  {
+   "ID": "Missile_Projectile",
+   "Mask": {
+    "m_Bits": 4294967295
+   }
+  },
+  {
+   "ID": "EnemyShooter",
+   "Mask": {
+    "m_Bits": 201
+   }
+  },
+  {
+   "ID": "Lift",
+   "Mask": {
+    "m_Bits": 705
+   }
+  },
+  {
+   "ID": "MinimapWaypointMarker",
+   "Mask": {
+    "m_Bits": 67108929
+   }
+  }
+ ]
+}

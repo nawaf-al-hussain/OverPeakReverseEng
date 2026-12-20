@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "ReactToNPC_Bad2 (1)",
+ "DefaultText": "show some respect.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u8868\u73b0\u51fa\u4e00\u4e9b\u5c0a\u91cd\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "muestra algo de respeto."
+  },
+  {
+   "Language": 3,
+   "Text": "mostra algum respeito."
+  },
+  {
+   "Language": 4,
+   "Text": "\u043f\u0440\u043e\u044f\u0432\u0438\u0442\u0435 \u0443\u0432\u0430\u0436\u0435\u043d\u0438\u0435."
+  },
+  {
+   "Language": 5,
+   "Text": "\u656c\u610f\u3092\u8868\u3057\u307e\u3059\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub294 \uc874\uacbd\uc2ec\uc744 \ud45c\ud569\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "zeigt etwas Respekt."
+  },
+  {
+   "Language": 8,
+   "Text": "montre un certain respect."
+  },
+  {
+   "Language": 9,
+   "Text": "menunjukkan rasa hormat."
+  },
+  {
+   "Language": 10,
+   "Text": "biraz sayg\u0131 g\u00f6sterin."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e41\u0e2a\u0e14\u0e07\u0e04\u0e27\u0e32\u0e21\u0e40\u0e04\u0e32\u0e23\u0e1e\u0e1a\u0e49\u0e32\u0e07"
+  },
+  {
+   "Language": 12,
+   "Text": "th\u1ec3 hi\u1ec7n s\u1ef1 t\u00f4n tr\u1ecdng."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0623\u0638\u0647\u0631 \u0628\u0639\u0636 \u0627\u0644\u0627\u062d\u062a\u0631\u0627\u0645."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0915\u0941\u091b \u0938\u092e\u094d\u092e\u093e\u0928 \u0926\u093f\u0916\u093e\u0913\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b95\u0bca\u0b9e\u0bcd\u0b9a\u0bae\u0bcd \u0bae\u0bb0\u0bbf\u0baf\u0bbe\u0ba4\u0bc8 \u0b95\u0bbe\u0b9f\u0bcd\u0b9f\u0bc1\u0b99\u0bcd\u0b95\u0bb3\u0bcd."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05dc\u05d4\u05e8\u05d0\u05d5\u05ea \u05e7\u05e6\u05ea \u05db\u05d1\u05d5\u05d3."
+  },
+  {
+   "Language": 17,
+   "Text": "mostra un po' di rispetto."
+  },
+  {
+   "Language": 18,
+   "Text": "oka\u017c troch\u0119 szacunku."
+  },
+  {
+   "Language": 19,
+   "Text": "menunjukkan rasa hormat."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0995\u09bf\u099b\u09c1 \u09b8\u09ae\u09cd\u09ae\u09be\u09a8 \u09a6\u09c7\u0996\u09be\u09a8\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101c\u1031\u1038\u1005\u102c\u1038\u1019\u103e\u102f\u1021\u1001\u103b\u102d\u102f\u1037\u1000\u102d\u102f\u1015\u103c\u101e\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "poka\u017eite malo po\u0161tovanja."
+  },
+  {
+   "Language": 23,
+   "Text": "\u03b4\u03b5\u03af\u03be\u03c4\u03b5 \u03ba\u03ac\u03c0\u03bf\u03b9\u03bf \u03c3\u03b5\u03b2\u03b1\u03c3\u03bc\u03cc."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d15\u0d41\u0d31\u0d1a\u0d4d\u0d1a\u0d4d \u0d2c\u0d39\u0d41\u0d2e\u0d3e\u0d28\u0d02 \u0d15\u0d3e\u0d23\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d28\u0d4d\u0d28\u0d41."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0915\u0947\u0939\u0940 \u0938\u092e\u094d\u092e\u093e\u0928 \u0926\u0947\u0916\u093e\u0909\u0928\u0941\u0939\u094b\u0938\u094d\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "arat\u0103 un oarecare respect."
+  },
+  {
+   "Language": 27,
+   "Text": "magpakita ng paggalang."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0432\u0438\u044f\u0432\u043b\u044f\u0439\u0442\u0435 \u043f\u0435\u0432\u043d\u0443 \u043f\u043e\u0432\u0430\u0433\u0443."
+  }
+ ]
+}

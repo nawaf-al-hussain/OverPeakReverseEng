@@ -1,0 +1,75 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 13438550016
+ },
+ "m_Name": "Force Blow",
+ "unique_id": "_force_blow",
+ "Title": {
+  "m_FileID": 0,
+  "m_PathID": 29825
+ },
+ "Icon": {
+  "m_FileID": 0,
+  "m_PathID": 3060
+ },
+ "PreviewVideo": {
+  "m_FileID": 0,
+  "m_PathID": 3102
+ },
+ "Levels": [
+  {
+   "Description": {
+    "m_FileID": 0,
+    "m_PathID": 28563
+   },
+   "Tail": "",
+   "Cost": 2000
+  },
+  {
+   "Description": {
+    "m_FileID": 0,
+    "m_PathID": 27350
+   },
+   "Tail": " 5%",
+   "Cost": 1300
+  },
+  {
+   "Description": {
+    "m_FileID": 0,
+    "m_PathID": 27350
+   },
+   "Tail": " 10%",
+   "Cost": 1900
+  },
+  {
+   "Description": {
+    "m_FileID": 0,
+    "m_PathID": 27350
+   },
+   "Tail": " 15%",
+   "Cost": 2800
+  },
+  {
+   "Description": {
+    "m_FileID": 0,
+    "m_PathID": 27350
+   },
+   "Tail": " 20%",
+   "Cost": 3900
+  },
+  {
+   "Description": {
+    "m_FileID": 0,
+    "m_PathID": 27350
+   },
+   "Tail": " 25%",
+   "Cost": 5300
+  }
+ ]
+}

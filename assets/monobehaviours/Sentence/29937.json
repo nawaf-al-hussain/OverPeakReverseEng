@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "MightyPeak (Name)",
+ "DefaultText": "MIGHTY PEAK",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5a01\u6b66\u5cf0"
+  },
+  {
+   "Language": 2,
+   "Text": "PICO PODEROSO"
+  },
+  {
+   "Language": 3,
+   "Text": "PICO PODEROSO"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041c\u041e\u0413\u0423\u0427\u0418\u0419 \u041f\u0418\u041a"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30de\u30a4\u30c6\u30a3\u30d4\u30fc\u30af"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub9c8\uc774\ud2f0 \ud53c\ud06c"
+  },
+  {
+   "Language": 7,
+   "Text": "M\u00c4CHTIGER GIPFEL"
+  },
+  {
+   "Language": 8,
+   "Text": "PIC PUISSANT"
+  },
+  {
+   "Language": 9,
+   "Text": "PUNCAK PERKASA"
+  },
+  {
+   "Language": 10,
+   "Text": "G\u00dc\u00c7L\u00dc Z\u0130RVE"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e22\u0e2d\u0e14\u0e40\u0e02\u0e32\u0e2d\u0e31\u0e19\u0e22\u0e34\u0e48\u0e07\u0e43\u0e2b\u0e0d\u0e48"
+  },
+  {
+   "Language": 12,
+   "Text": "\u0110\u1ec8NH M\u1ea0NH M\u1ebc"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u0630\u0631\u0648\u0629 \u0627\u0644\u0639\u0638\u064a\u0645\u0629"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0924\u093e\u0915\u0924\u0935\u0930 \u0936\u093f\u0916\u0930"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bae\u0bc8\u0b9f\u0bcd\u0b9f\u0bbf \u0baa\u0bc0\u0b95\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "MIGHTY PEAK"
+  },
+  {
+   "Language": 17,
+   "Text": "POTENTE PICCO"
+  },
+  {
+   "Language": 18,
+   "Text": "POT\u0118\u017bNY SZCZYT"
+  },
+  {
+   "Language": 19,
+   "Text": "PUNCAK MIGHTY"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b6\u0995\u09cd\u09a4\u09bf\u09b6\u09be\u09b2\u09c0 \u09b6\u09bf\u0996\u09b0"
+  },
+  {
+   "Language": 21,
+   "Text": "MIGHTY PEAK"
+  },
+  {
+   "Language": 22,
+   "Text": "MO\u0106NI VRH"
+  },
+  {
+   "Language": 23,
+   "Text": "MIGHTY PEAK"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2e\u0d48\u0d31\u0d4d\u0d31\u0d3f \u0d2a\u0d40\u0d15\u0d4d\u0d15\u0d4d"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092e\u093e\u0907\u091f\u0940 \u092a\u0940\u0915"
+  },
+  {
+   "Language": 26,
+   "Text": "MIGHTY PEAK"
+  },
+  {
+   "Language": 27,
+   "Text": "MIGHTY PEAK"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041c\u041e\u0413\u0423\u0422\u041d\u0418\u0419 \u041f\u0406\u041a"
+  }
+ ]
+}

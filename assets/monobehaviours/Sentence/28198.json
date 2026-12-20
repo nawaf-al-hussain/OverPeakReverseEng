@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Very Low",
+ "DefaultText": "Very Low",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6781\u4f4e"
+  },
+  {
+   "Language": 2,
+   "Text": "Muy bajo"
+  },
+  {
+   "Language": 3,
+   "Text": "Muito Baixo"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041e\u0447\u0435\u043d\u044c \u043d\u0438\u0437\u043a\u0438\u0439"
+  },
+  {
+   "Language": 5,
+   "Text": "\u975e\u5e38\u306b\u4f4e\u3044"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub9e4\uc6b0 \ub0ae\uc74c"
+  },
+  {
+   "Language": 7,
+   "Text": "Sehr niedrig"
+  },
+  {
+   "Language": 8,
+   "Text": "Tr\u00e8s faible"
+  },
+  {
+   "Language": 9,
+   "Text": "Sangat Rendah"
+  },
+  {
+   "Language": 10,
+   "Text": "\u00c7ok D\u00fc\u015f\u00fck"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e15\u0e48\u0e33\u0e21\u0e32\u0e01"
+  },
+  {
+   "Language": 12,
+   "Text": "R\u1ea5t Th\u1ea5p"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0645\u0646\u062e\u0641\u0636 \u062c\u062f\u064b\u0627"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092c\u0939\u0941\u0924 \u0915\u092e"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bae\u0bbf\u0b95\u0bb5\u0bc1\u0bae\u0bcd \u0b95\u0bc1\u0bb1\u0bc8\u0bb5\u0bc1"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e0\u05de\u05d5\u05da \u05de\u05d0\u05d5\u05d3"
+  },
+  {
+   "Language": 17,
+   "Text": "Molto basso"
+  },
+  {
+   "Language": 18,
+   "Text": "Bardzo niski"
+  },
+  {
+   "Language": 19,
+   "Text": "Sangat Rendah"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0996\u09c1\u09ac \u0995\u09ae"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u101c\u103d\u1014\u103a\u1014\u102d\u1019\u1037\u103a\u101e\u100a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Vrlo nisko"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a0\u03bf\u03bb\u03cd \u03c7\u03b1\u03bc\u03b7\u03bb\u03cc"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d35\u0d33\u0d30\u0d46 \u0d15\u0d41\u0d31\u0d35\u0d3e\u0d23\u0d4d"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0927\u0947\u0930\u0948 \u0915\u092e"
+  },
+  {
+   "Language": 26,
+   "Text": "Foarte sc\u0103zut"
+  },
+  {
+   "Language": 27,
+   "Text": "Napakababa"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0414\u0443\u0436\u0435 \u043d\u0438\u0437\u044c\u043a\u0438\u0439"
+  }
+ ]
+}

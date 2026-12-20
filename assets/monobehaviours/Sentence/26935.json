@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_03 (Praising) (1) (2)",
+ "DefaultText": "we'd notice if you were gone.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5982\u679c\u60a8\u79bb\u5f00\uff0c\u6211\u4eec\u4f1a\u6ce8\u610f\u5230\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "nos dar\u00edamos cuenta si no estuvieras."
+  },
+  {
+   "Language": 3,
+   "Text": "notar\u00edamos se voc\u00ea tivesse partido."
+  },
+  {
+   "Language": 4,
+   "Text": "\u043c\u044b \u0431\u044b \u0437\u0430\u043c\u0435\u0442\u0438\u043b\u0438, \u0435\u0441\u043b\u0438 \u0431\u044b \u0442\u044b \u0443\u0448\u0435\u043b."
+  },
+  {
+   "Language": 5,
+   "Text": "\u3042\u306a\u305f\u304c\u3044\u306a\u304f\u306a\u3063\u305f\u3089\u79c1\u305f\u3061\u306f\u6c17\u3065\u304f\u3067\u3057\u3087\u3046\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub2f9\uc2e0\uc774 \uc0ac\ub77c\uc9c0\uba74 \uc6b0\ub9ac\ub294 \uc54c\uc544\ucc28\ub9b4 \uac83\uc785\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "Wir w\u00fcrden es bemerken, wenn Sie weg w\u00e4ren."
+  },
+  {
+   "Language": 8,
+   "Text": "nous le remarquerions si vous \u00e9tiez parti."
+  },
+  {
+   "Language": 9,
+   "Text": "kami akan memperhatikan jika Anda pergi."
+  },
+  {
+   "Language": 10,
+   "Text": "Gitseydin fark ederdik."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e23\u0e32\u0e08\u0e30\u0e2a\u0e31\u0e07\u0e40\u0e01\u0e15\u0e40\u0e2b\u0e47\u0e19\u0e27\u0e48\u0e32\u0e04\u0e38\u0e13\u0e08\u0e32\u0e01\u0e44\u0e1b\u0e41\u0e25\u0e49\u0e27"
+  },
+  {
+   "Language": 12,
+   "Text": "ch\u00fang t\u00f4i s\u1ebd th\u00f4ng b\u00e1o n\u1ebfu b\u1ea1n v\u1eafng m\u1eb7t."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0633\u0646\u0644\u0627\u062d\u0638 \u0625\u0630\u0627 \u0631\u062d\u0644\u062a."
+  },
+  {
+   "Language": 14,
+   "Text": "\u092f\u0926\u093f \u0906\u092a \u091a\u0932\u0947 \u0917\u090f \u0924\u094b \u0939\u092e \u0927\u094d\u092f\u093e\u0928 \u0926\u0947\u0902\u0917\u0947\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b9a\u0bc6\u0ba9\u0bcd\u0bb1\u0bbf\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bbe\u0bb2\u0bcd \u0ba8\u0bbe\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b95\u0bb5\u0ba9\u0bbf\u0baa\u0bcd\u0baa\u0bcb\u0bae\u0bcd."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e0\u05d1\u05d7\u05d9\u05df \u05d0\u05dd \u05d0\u05d9\u05e0\u05da."
+  },
+  {
+   "Language": 17,
+   "Text": "ce ne accorgeremmo se te ne fossi andato."
+  },
+  {
+   "Language": 18,
+   "Text": "zauwa\u017cyliby\u015bmy, gdyby Ci\u0119 nie by\u0142o."
+  },
+  {
+   "Language": 19,
+   "Text": "kami akan perasan jika anda telah tiada."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09aa\u09a8\u09bf \u099a\u09b2\u09c7 \u0997\u09c7\u09b2\u09c7 \u0986\u09ae\u09b0\u09be \u09b2\u0995\u09cd\u09b7\u09cd\u09af \u0995\u09b0\u09ac\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101e\u1004\u103a\u101e\u103d\u102c\u1038\u1015\u103c\u102e\u1006\u102d\u102f\u101c\u103b\u103e\u1004\u103a \u1000\u103b\u103d\u1014\u103a\u102f\u1015\u103a\u1010\u102d\u102f\u1037\u101e\u1010\u102d\u1015\u103c\u102f\u1019\u102d\u1015\u102b\u101e\u100a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "primijetili bismo da te nema."
+  },
+  {
+   "Language": 23,
+   "Text": "\u03b8\u03b1 \u03c0\u03b1\u03c1\u03b1\u03c4\u03b7\u03c1\u03bf\u03cd\u03c3\u03b1\u03bc\u03b5 \u03b1\u03bd \u03b5\u03af\u03c7\u03b1\u03c4\u03b5 \u03c6\u03cd\u03b3\u03b5\u03b9."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d7e \u0d2a\u0d4b\u0d2f\u0d3f\u0d30\u0d41\u0d28\u0d4d\u0d28\u0d46\u0d19\u0d4d\u0d15\u0d3f\u0d7d \u0d1e\u0d19\u0d4d\u0d19\u0d7e \u0d36\u0d4d\u0d30\u0d26\u0d4d\u0d27\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d02."
+  },
+  {
+   "Language": 25,
+   "Text": "\u092f\u0926\u093f \u0924\u092a\u093e\u0908\u0902 \u091c\u093e\u0928\u0941\u092d\u090f\u0915\u094b \u0925\u093f\u092f\u094b \u092d\u0928\u0947 \u0939\u093e\u092e\u0940\u0932\u0947 \u092f\u093e\u0926 \u0917\u0930\u094d\u0928\u0947\u091b\u094c\u0902\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "am observa dac\u0103 a\u021bi fi plecat."
+  },
+  {
+   "Language": 27,
+   "Text": "mapapansin namin kung wala ka."
+  },
+  {
+   "Language": 28,
+   "Text": "\u043c\u0438 \u0431 \u043f\u043e\u043c\u0456\u0442\u0438\u043b\u0438, \u044f\u043a\u0431\u0438 \u0442\u0438 \u043f\u0456\u0448\u043e\u0432."
+  }
+ ]
+}

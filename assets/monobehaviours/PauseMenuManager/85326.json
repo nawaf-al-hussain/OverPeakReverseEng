@@ -1,0 +1,271 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 339
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 30266097664
+ },
+ "m_Name": "",
+ "Pause": 0,
+ "peakMenuManager": {
+  "m_FileID": 0,
+  "m_PathID": 85306
+ },
+ "traversalChallengeManager": {
+  "m_FileID": 0,
+  "m_PathID": 85168
+ },
+ "gameOptions": {
+  "m_FileID": 0,
+  "m_PathID": 89683
+ },
+ "skillMenu": {
+  "m_FileID": 0,
+  "m_PathID": 84984
+ },
+ "outfitMenu": {
+  "m_FileID": 0,
+  "m_PathID": 85526
+ },
+ "tutorialMenu": {
+  "m_FileID": 0,
+  "m_PathID": 85556
+ },
+ "suitCustomRenderer": {
+  "m_FileID": 0,
+  "m_PathID": 85286
+ },
+ "PauseMenuGroup": {
+  "m_FileID": 0,
+  "m_PathID": 84917
+ },
+ "CenterContent": {
+  "m_FileID": 0,
+  "m_PathID": 84700
+ },
+ "LowerContent": {
+  "m_FileID": 0,
+  "m_PathID": 84814
+ },
+ "PauseMenu": {
+  "m_FileID": 0,
+  "m_PathID": 469
+ },
+ "PauseScreenButton": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 85143
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 85150
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 85246
+  }
+ ],
+ "QuestInstruction": {
+  "m_FileID": 0,
+  "m_PathID": 84862
+ },
+ "OpenAudio": {
+  "category": "Interface",
+  "id": "PauseMenu",
+  "index": 0
+ },
+ "CloseAudio": {
+  "category": "Interface",
+  "id": "PauseMenu",
+  "index": 1
+ },
+ "GeneralMenu": {
+  "m_FileID": 0,
+  "m_PathID": 145
+ },
+ "GeneralMenuHeader": {
+  "m_FileID": 0,
+  "m_PathID": 85612
+ },
+ "GeneralMenuHeaderOffset": {
+  "x": 397.29998779296875,
+  "y": 268.0
+ },
+ "CurrentTab": 0,
+ "BackButton": {
+  "m_FileID": 0,
+  "m_PathID": 85119
+ },
+ "CreditsPanel": {
+  "m_FileID": 0,
+  "m_PathID": 1361
+ },
+ "Tabs": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 85510
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 85567
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 85691
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 85514
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 85035
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 85386
+  }
+ ],
+ "TabGroups": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 5
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 547
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 108
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 64
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 107
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 324
+  }
+ ],
+ "TabHeaders": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 4358
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 4359
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 4360
+  },
+  {
+   "m_FileID": 6,
+   "m_PathID": 337
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 4361
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 4357
+  }
+ ],
+ "TabCharacterSenario": [
+  -1,
+  2,
+  1,
+  -1,
+  -1,
+  -1
+ ],
+ "CharacterPanel": {
+  "m_FileID": 0,
+  "m_PathID": 48
+ },
+ "CutsceneTabMessage": {
+  "category": "General",
+  "id": "General Messages",
+  "index": 2
+ },
+ "ReputationFill": {
+  "m_FileID": 0,
+  "m_PathID": 85019
+ },
+ "ReputationText": {
+  "m_FileID": 0,
+  "m_PathID": 85183
+ },
+ "ReputationPeople": {
+  "m_FileID": 0,
+  "m_PathID": 85133
+ },
+ "PeopleCheer": {
+  "m_FileID": 2,
+  "m_PathID": 693
+ },
+ "PeopleAngry": {
+  "m_FileID": 2,
+  "m_PathID": 721
+ },
+ "TimeOfDaySection": {
+  "m_FileID": 0,
+  "m_PathID": 513
+ },
+ "TimeOfDayPanel": {
+  "m_FileID": 0,
+  "m_PathID": 5137
+ },
+ "TimeOfDayPanelX": {
+  "x": 303.0,
+  "y": 0.0
+ },
+ "TimeOfDayPanelSpeed": 12.0,
+ "TimeOfDayToggleButton": {
+  "m_FileID": 0,
+  "m_PathID": 85201
+ },
+ "TimeOfDayArrow": {
+  "m_FileID": 0,
+  "m_PathID": 84849
+ },
+ "TimeOfDayArrowSpeed": 12.0,
+ "TimeOfDaySlider": {
+  "m_FileID": 0,
+  "m_PathID": 89419
+ },
+ "TimeOfDayHourText": {
+  "m_FileID": 0,
+  "m_PathID": 85032
+ },
+ "TimeOfDayModeButton": {
+  "m_FileID": 0,
+  "m_PathID": 86343
+ },
+ "TimeOfDayRainButton": {
+  "m_FileID": 0,
+  "m_PathID": 85413
+ },
+ "TimeOfDayModeLabel": {
+  "m_FileID": 0,
+  "m_PathID": 88572
+ },
+ "TimeOfDayAutoLabel": {
+  "m_FileID": 2,
+  "m_PathID": 4364
+ },
+ "TimeOfDayManualLabel": {
+  "m_FileID": 2,
+  "m_PathID": 4365
+ }
+}

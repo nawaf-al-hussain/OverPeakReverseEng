@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_02 (Struggle) (0) (1)",
+ "DefaultText": "C-Can't...",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "C-\u4e0d\u80fd..."
+  },
+  {
+   "Language": 2,
+   "Text": "C-No puedo..."
+  },
+  {
+   "Language": 3,
+   "Text": "C-N\u00e3o consigo..."
+  },
+  {
+   "Language": 4,
+   "Text": "C-\u041d\u0435 \u043c\u043e\u0433\u0443..."
+  },
+  {
+   "Language": 5,
+   "Text": "C\u3001\u3067\u304d\u306a\u3044..."
+  },
+  {
+   "Language": 6,
+   "Text": "C-\uc548\ub3fc..."
+  },
+  {
+   "Language": 7,
+   "Text": "C-Kann nicht..."
+  },
+  {
+   "Language": 8,
+   "Text": "C-Je ne peux pas..."
+  },
+  {
+   "Language": 9,
+   "Text": "C-Tidak bisa..."
+  },
+  {
+   "Language": 10,
+   "Text": "C-Yapam\u0131yorum..."
+  },
+  {
+   "Language": 11,
+   "Text": "C-\u0e17\u0e33\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49..."
+  },
+  {
+   "Language": 12,
+   "Text": "C-Kh\u00f4ng th\u1ec3..."
+  },
+  {
+   "Language": 13,
+   "Text": "\u062c-\u0644\u0627 \u064a\u0645\u0643\u0646..."
+  },
+  {
+   "Language": 14,
+   "Text": "C-\u0928\u0939\u0940\u0902 \u0915\u0930 \u0938\u0915\u0924\u093e..."
+  },
+  {
+   "Language": 15,
+   "Text": "C-\u0b87\u0bb2\u0bcd\u0bb2\u0bc8..."
+  },
+  {
+   "Language": 16,
+   "Text": "C-\u05dc\u05d0 \u05d9\u05db\u05d5\u05dc..."
+  },
+  {
+   "Language": 17,
+   "Text": "C-Non posso..."
+  },
+  {
+   "Language": 18,
+   "Text": "C-Nie mo\u017cna..."
+  },
+  {
+   "Language": 19,
+   "Text": "C-Tidak boleh..."
+  },
+  {
+   "Language": 20,
+   "Text": "C-\u09aa\u09be\u09b0\u09ac\u09c7 \u09a8\u09be..."
+  },
+  {
+   "Language": 21,
+   "Text": "C-\u1019\u101b\u1018\u1030\u1038..."
+  },
+  {
+   "Language": 22,
+   "Text": "C-Ne mogu..."
+  },
+  {
+   "Language": 23,
+   "Text": "C-\u0394\u03b5\u03bd \u03bc\u03c0\u03bf\u03c1\u03ce..."
+  },
+  {
+   "Language": 24,
+   "Text": "C-\u0d28\u0d4d \u0d15\u0d34\u0d3f\u0d2f\u0d3f\u0d32\u0d4d\u0d32..."
+  },
+  {
+   "Language": 25,
+   "Text": "C-\u0938\u0915\u093f\u0901\u0926\u0948\u0928..."
+  },
+  {
+   "Language": 26,
+   "Text": "C-Nu se poate..."
+  },
+  {
+   "Language": 27,
+   "Text": "C-Hindi..."
+  },
+  {
+   "Language": 28,
+   "Text": "C-\u041d\u0435 \u043c\u043e\u0436\u0443..."
+  }
+ ]
+}

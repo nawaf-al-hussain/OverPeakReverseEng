@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Driver",
+ "DefaultText": "Driver",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u9a71\u52a8\u7a0b\u5e8f"
+  },
+  {
+   "Language": 2,
+   "Text": "Conductor"
+  },
+  {
+   "Language": 3,
+   "Text": "Motorista"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0412\u043e\u0434\u0438\u0442\u0435\u043b\u044c"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30c9\u30e9\u30a4\u30d0\u30fc"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub4dc\ub77c\uc774\ubc84"
+  },
+  {
+   "Language": 7,
+   "Text": "-Treiber"
+  },
+  {
+   "Language": 8,
+   "Text": "Conducteur"
+  },
+  {
+   "Language": 9,
+   "Text": "Sopir"
+  },
+  {
+   "Language": 10,
+   "Text": "S\u00fcr\u00fcc\u00fc"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e04\u0e19\u0e02\u0e31\u0e1a\u0e23\u0e16"
+  },
+  {
+   "Language": 12,
+   "Text": "Ng\u01b0\u1eddi \u0111\u00e0n \u00f4ng"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0633\u0627\u0626\u0642"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0921\u094d\u0930\u093e\u0907\u0935\u0930"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b9f\u0bbf\u0bb0\u0bc8\u0bb5\u0bb0\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e0\u05b6\u05d4\u05b8\u05d2"
+  },
+  {
+   "Language": 17,
+   "Text": "Driver"
+  },
+  {
+   "Language": 18,
+   "Text": "Kierowca"
+  },
+  {
+   "Language": 19,
+   "Text": "Pemandu"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a1\u09cd\u09b0\u09be\u0987\u09ad\u09be\u09b0"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1012\u101b\u102d\u102f\u1000\u103a\u1018\u102c"
+  },
+  {
+   "Language": 22,
+   "Text": "upravlja\u010dki program"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039f\u03b4\u03b7\u03b3\u03cc\u03c2"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d21\u0d4d\u0d30\u0d48\u0d35\u0d7c"
+  },
+  {
+   "Language": 25,
+   "Text": "\u091a\u093e\u0932\u0915"
+  },
+  {
+   "Language": 26,
+   "Text": "Driver"
+  },
+  {
+   "Language": 27,
+   "Text": "Driver"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u043e\u0434\u0456\u0439"
+  }
+ ]
+}

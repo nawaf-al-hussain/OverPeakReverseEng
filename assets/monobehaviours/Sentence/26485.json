@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Doctor3_TalkEnd (3)",
+ "DefaultText": "It won't change a thing.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5b83\u4e0d\u4f1a\u6539\u53d8\u4efb\u4f55\u4e8b\u60c5\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "No cambiar\u00e1 nada."
+  },
+  {
+   "Language": 3,
+   "Text": "N\u00e3o vai mudar nada."
+  },
+  {
+   "Language": 4,
+   "Text": "\u042d\u0442\u043e \u043d\u0438\u0447\u0435\u0433\u043e \u043d\u0435 \u0438\u0437\u043c\u0435\u043d\u0438\u0442."
+  },
+  {
+   "Language": 5,
+   "Text": "\u4f55\u3082\u5909\u308f\u308a\u307e\u305b\u3093\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc544\ubb34\uac83\ub3c4 \ubc14\ub00c\uc9c0 \uc54a\uc744 \uac83\uc785\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "Es wird nichts \u00e4ndern."
+  },
+  {
+   "Language": 8,
+   "Text": "Cela ne changera rien."
+  },
+  {
+   "Language": 9,
+   "Text": "Itu tidak akan mengubah apa pun."
+  },
+  {
+   "Language": 10,
+   "Text": "Bu hi\u00e7bir \u015feyi de\u011fi\u015ftirmez."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e21\u0e31\u0e19\u0e08\u0e30\u0e44\u0e21\u0e48\u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19\u0e41\u0e1b\u0e25\u0e07\u0e2d\u0e30\u0e44\u0e23"
+  },
+  {
+   "Language": 12,
+   "Text": "N\u00f3 s\u1ebd kh\u00f4ng thay \u0111\u1ed5i g\u00ec c\u1ea3."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0644\u0646 \u064a\u063a\u064a\u0631 \u0634\u064a\u0626\u064b\u0627."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0907\u0938\u0938\u0947 \u0915\u094b\u0908 \u092c\u0926\u0932\u093e\u0935 \u0928\u0939\u0940\u0902 \u0906\u090f\u0917\u093e\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b87\u0ba4\u0bc1 \u0b8e\u0ba4\u0bc8\u0baf\u0bc1\u0bae\u0bcd \u0bae\u0bbe\u0bb1\u0bcd\u0bb1\u0bbe\u0ba4\u0bc1."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d6\u05d4 \u05dc\u05d0 \u05d9\u05e9\u05e0\u05d4 \u05d3\u05d1\u05e8."
+  },
+  {
+   "Language": 17,
+   "Text": "Non cambier\u00e0 nulla."
+  },
+  {
+   "Language": 18,
+   "Text": "To niczego nie zmieni."
+  },
+  {
+   "Language": 19,
+   "Text": "Ia tidak akan mengubah apa-apa."
+  },
+  {
+   "Language": 20,
+   "Text": "\u098f\u099f\u09bf \u098f\u0995\u099f\u09bf \u099c\u09bf\u09a8\u09bf\u09b8 \u09aa\u09b0\u09bf\u09ac\u09b0\u09cd\u09a4\u09a8 \u0995\u09b0\u09ac\u09c7 \u09a8\u09be."
+  },
+  {
+   "Language": 21,
+   "Text": "\u104e\u1004\u103a\u1038\u101e\u100a\u103a \u1021\u101b\u102c\u1010\u1005\u103a\u1001\u102f\u1000\u102d\u102f \u1015\u103c\u1031\u102c\u1004\u103a\u1038\u101c\u1032\u1019\u100a\u103a\u1019\u101f\u102f\u1010\u103a\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Ne\u0107e ni\u0161ta promijeniti."
+  },
+  {
+   "Language": 23,
+   "Text": "\u0394\u03b5\u03bd \u03b8\u03b1 \u03b1\u03bb\u03bb\u03ac\u03be\u03b5\u03b9 \u03c4\u03af\u03c0\u03bf\u03c4\u03b1."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d07\u0d24\u0d4d \u0d12\u0d30\u0d41 \u0d2e\u0d3e\u0d31\u0d4d\u0d31\u0d35\u0d41\u0d02 \u0d35\u0d30\u0d41\u0d24\u0d4d\u0d24\u0d3f\u0d32\u0d4d\u0d32."
+  },
+  {
+   "Language": 25,
+   "Text": "\u092f\u0938\u0932\u0947 \u0915\u0947\u0939\u093f \u092a\u0930\u093f\u0935\u0930\u094d\u0924\u0928 \u0917\u0930\u094d\u0926\u0948\u0928\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Nu va schimba nimic."
+  },
+  {
+   "Language": 27,
+   "Text": "Wala itong mababago."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0426\u0435 \u043d\u0456\u0447\u043e\u0433\u043e \u043d\u0435 \u0437\u043c\u0456\u043d\u0438\u0442\u044c."
+  }
+ ]
+}

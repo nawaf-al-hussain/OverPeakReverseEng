@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_03 (Panicing) (2) (0)",
+ "DefaultText": "SOMEBODY HELP!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6709\u4eba\u5e2e\u5fd9\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1ALGUIEN AYUDA!"
+  },
+  {
+   "Language": 3,
+   "Text": "ALGU\u00c9M AJUDA!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041f\u041e\u041c\u041e\u0413\u0418\u0422\u0415 \u041a\u0422\u041e-\u043d\u0438\u0431\u0443\u0434\u044c!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u8ab0\u304b\u52a9\u3051\u3066\uff01"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub204\uad70\uac00 \ub3c4\uc640\uc8fc\uc138\uc694!"
+  },
+  {
+   "Language": 7,
+   "Text": "JEMAND HELFEN!"
+  },
+  {
+   "Language": 8,
+   "Text": "QUELQU\u2019UN AIDE\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "SESEORANG BANTUAN!"
+  },
+  {
+   "Language": 10,
+   "Text": "B\u0130R\u0130 YARDIM ED\u0130N!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e43\u0e04\u0e23\u0e01\u0e47\u0e44\u0e14\u0e49\u0e0a\u0e48\u0e27\u0e22\u0e14\u0e49\u0e27\u0e22!"
+  },
+  {
+   "Language": 12,
+   "Text": "AI \u0110\u00d3 GI\u00daP \u0110\u1ee0!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0634\u062e\u0635 \u0645\u0627 \u064a\u0633\u0627\u0639\u062f!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0915\u094b\u0908 \u092e\u0926\u0926 \u0915\u0930\u0947\u0902!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0baf\u0bbe\u0bb0\u0bbe\u0bb5\u0ba4\u0bc1 \u0b89\u0ba4\u0bb5\u0bc1\u0b99\u0bcd\u0b95\u0bb3\u0bcd!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e9\u05de\u05d9\u05e9\u05d4\u05d5 \u05d9\u05e2\u05d6\u05d5\u05e8!"
+  },
+  {
+   "Language": 17,
+   "Text": "QUALCUNO AIUTA!"
+  },
+  {
+   "Language": 18,
+   "Text": "NIECH POMO\u017bE!"
+  },
+  {
+   "Language": 19,
+   "Text": "SESEORANG BANTU!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0995\u09c7\u0989 \u09b8\u09be\u09b9\u09be\u09af\u09cd\u09af \u0995\u09b0\u09c1\u09a8!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1010\u1005\u103a\u1005\u102f\u1036\u1010\u1005\u103a\u101a\u1031\u102c\u1000\u103a\u104f \u1021\u1000\u1030\u1021\u100a\u102e\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "NEKA NETKO POMOGNE!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039a\u0391\u03a0\u039f\u0399\u039f\u03a3 \u0392\u039f\u0397\u0398\u0395\u0399\u0391!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d06\u0d30\u0d46\u0d19\u0d4d\u0d15\u0d3f\u0d32\u0d41\u0d02 \u0d38\u0d39\u0d3e\u0d2f\u0d3f\u0d15\u0d4d\u0d15\u0d42!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0915\u094b\u0939\u0940 \u092e\u0926\u094d\u0926\u0924 \u0917\u0930\u094d\u0928\u0941\u0939\u094b\u0938\u094d!"
+  },
+  {
+   "Language": 26,
+   "Text": "AJUTA CINEVA!"
+  },
+  {
+   "Language": 27,
+   "Text": "MAY TULONG!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0425\u0422\u041e\u0421\u042c \u0414\u041e\u041f\u041e\u041c\u041e\u0416\u0406\u0422\u042c!"
+  }
+ ]
+}

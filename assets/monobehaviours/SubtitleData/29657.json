@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "Male_03 (Panicing) (2)",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 2792
+ },
+ "subtitles": [
+  {
+   "_time": 0.0870044082403183,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29260
+   }
+  },
+  {
+   "_time": 0.5,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29859
+   }
+  }
+ ]
+}

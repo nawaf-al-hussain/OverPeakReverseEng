@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "YOU LOST YOUR MIND",
+ "DefaultText": "YOU LOST YOUR MIND",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4f60\u75af\u4e86"
+  },
+  {
+   "Language": 2,
+   "Text": "PERDISTE LA MENTE"
+  },
+  {
+   "Language": 3,
+   "Text": "VOC\u00ca PERDEU A MENTE"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0422\u042b \u0421 \u0443\u043c\u0430 \u0441\u043e\u0448\u0451\u043b"
+  },
+  {
+   "Language": 5,
+   "Text": "\u6b63\u6c17\u3092\u5931\u3063\u305f"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub2f9\uc2e0\uc740 \uc815\uc2e0\uc744 \uc783\uc5c8\uc2b5\ub2c8\ub2e4"
+  },
+  {
+   "Language": 7,
+   "Text": "Du hast den Verstand verloren"
+  },
+  {
+   "Language": 8,
+   "Text": "VOUS AVEZ PERDU LA FOLIE"
+  },
+  {
+   "Language": 9,
+   "Text": "KAMU KEHILANGAN PIKIRAN"
+  },
+  {
+   "Language": 10,
+   "Text": "AKLINIZI KAYBETT\u0130N\u0130Z"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e04\u0e38\u0e13\u0e40\u0e2a\u0e35\u0e22\u0e2a\u0e15\u0e34\u0e44\u0e1b\u0e41\u0e25\u0e49\u0e27"
+  },
+  {
+   "Language": 12,
+   "Text": "B\u1ea0N M\u1ea4T T\u00c2M TR\u00cd"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0644\u0642\u062f \u0641\u0642\u062f\u062a \u0639\u0642\u0644\u0643"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0906\u092a\u0915\u093e \u0926\u093f\u092e\u093e\u0917 \u0916\u0930\u093e\u092c \u0939\u094b \u0917\u092f\u093e \u0939\u0948"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0bae\u0ba9\u0ba4\u0bc8 \u0b87\u0bb4\u0ba8\u0bcd\u0ba4\u0bc1\u0bb5\u0bbf\u0b9f\u0bcd\u0b9f\u0bc0\u0bb0\u0bcd\u0b95\u0bb3\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05d9\u05d1\u05d3\u05ea \u05d0\u05ea \u05d3\u05e2\u05ea\u05da"
+  },
+  {
+   "Language": 17,
+   "Text": "HAI PERSO LA TESTA"
+  },
+  {
+   "Language": 18,
+   "Text": "Straci\u0142e\u015b rozum"
+  },
+  {
+   "Language": 19,
+   "Text": "ANDA HILANG AKAL"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09aa\u09a8\u09bf \u0986\u09aa\u09a8\u09be\u09b0 \u09ae\u09a8 \u09b9\u09be\u09b0\u09bf\u09af\u09bc\u09c7\u099b\u09c7\u09a8"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1019\u1004\u103a\u1038\u1005\u102d\u1010\u103a\u1015\u103b\u1000\u103a\u101e\u103d\u102c\u1038\u1010\u101a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "IZGUBIO SI RAZUM"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0395\u03a7\u0391\u03a3\u0395\u03a3 \u03a4\u039f \u039c\u03a5\u0391\u039b\u039f \u03a3\u039f\u03a5"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d7e\u0d15\u0d4d\u0d15\u0d4d \u0d2e\u0d28\u0d38\u0d4d\u0d38\u0d4d \u0d28\u0d37\u0d4d\u0d1f\u0d2a\u0d4d\u0d2a\u0d46\u0d1f\u0d4d\u0d1f\u0d41"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u092a\u093e\u0908\u0902\u0932\u0947 \u0906\u092b\u094d\u0928\u094b \u0926\u093f\u092e\u093e\u0917 \u0917\u0941\u092e\u093e\u0909\u0928\u0941\u092d\u092f\u094b"
+  },
+  {
+   "Language": 26,
+   "Text": "\u021aI-A P\u0102RUT MIN\u021aILE"
+  },
+  {
+   "Language": 27,
+   "Text": "NAWALA KA"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u0418 \u0412\u0422\u0420\u0410\u0422\u0418\u041b\u0418 \u0413\u041e\u0417\u0423\u041c"
+  }
+ ]
+}

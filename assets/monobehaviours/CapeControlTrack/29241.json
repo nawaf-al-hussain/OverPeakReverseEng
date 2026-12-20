@@ -1,0 +1,393 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 14814281728
+ },
+ "m_Name": "Cape Control Track",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": 28382
+ },
+ "m_Children": [],
+ "m_Clips": [
+  {
+   "m_Version": 1,
+   "m_Start": 14.79156239703298,
+   "m_ClipIn": 0.0,
+   "m_Asset": {
+    "m_FileID": 0,
+    "m_PathID": 29041
+   },
+   "m_Duration": 4.358437602967017,
+   "m_TimeScale": 1.0,
+   "m_ParentTrack": {
+    "m_FileID": 0,
+    "m_PathID": 29241
+   },
+   "m_EaseInDuration": 0.0,
+   "m_EaseOutDuration": 0.0,
+   "m_BlendInDuration": -1.0,
+   "m_BlendOutDuration": -1.0,
+   "m_MixInCurve": {
+    "m_Curve": [],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_MixOutCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_BlendInCurveMode": 0,
+   "m_BlendOutCurveMode": 0,
+   "m_ExposedParameterNames": [],
+   "m_AnimationCurves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "m_Recordable": 0,
+   "m_PostExtrapolationMode": 0,
+   "m_PreExtrapolationMode": 0,
+   "m_PostExtrapolationTime": 0.0,
+   "m_PreExtrapolationTime": 0.0,
+   "m_DisplayName": "CapeControlClip"
+  },
+  {
+   "m_Version": 1,
+   "m_Start": 0.0,
+   "m_ClipIn": 0.0,
+   "m_Asset": {
+    "m_FileID": 0,
+    "m_PathID": 27031
+   },
+   "m_Duration": 4.080659931649768,
+   "m_TimeScale": 1.0,
+   "m_ParentTrack": {
+    "m_FileID": 0,
+    "m_PathID": 29241
+   },
+   "m_EaseInDuration": 0.0,
+   "m_EaseOutDuration": 0.0,
+   "m_BlendInDuration": -1.0,
+   "m_BlendOutDuration": -1.0,
+   "m_MixInCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_MixOutCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_BlendInCurveMode": 0,
+   "m_BlendOutCurveMode": 0,
+   "m_ExposedParameterNames": [],
+   "m_AnimationCurves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "m_Recordable": 0,
+   "m_PostExtrapolationMode": 0,
+   "m_PreExtrapolationMode": 0,
+   "m_PostExtrapolationTime": 0.0,
+   "m_PreExtrapolationTime": 0.0,
+   "m_DisplayName": "CapeControlClip"
+  },
+  {
+   "m_Version": 1,
+   "m_Start": 4.080659931649769,
+   "m_ClipIn": 0.0,
+   "m_Asset": {
+    "m_FileID": 0,
+    "m_PathID": 28852
+   },
+   "m_Duration": 5.002673401683565,
+   "m_TimeScale": 1.0,
+   "m_ParentTrack": {
+    "m_FileID": 0,
+    "m_PathID": 29241
+   },
+   "m_EaseInDuration": 0.0,
+   "m_EaseOutDuration": 0.0,
+   "m_BlendInDuration": -1.0,
+   "m_BlendOutDuration": 1.2333333333333343,
+   "m_MixInCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_MixOutCurve": {
+    "m_Curve": [],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_BlendInCurveMode": 0,
+   "m_BlendOutCurveMode": 0,
+   "m_ExposedParameterNames": [],
+   "m_AnimationCurves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "m_Recordable": 0,
+   "m_PostExtrapolationMode": 0,
+   "m_PreExtrapolationMode": 0,
+   "m_PostExtrapolationTime": 0.0,
+   "m_PreExtrapolationTime": 0.0,
+   "m_DisplayName": "CapeControlClip"
+  },
+  {
+   "m_Version": 1,
+   "m_Start": 7.85,
+   "m_ClipIn": 0.0,
+   "m_Asset": {
+    "m_FileID": 0,
+    "m_PathID": 29802
+   },
+   "m_Duration": 3.0857606887817415,
+   "m_TimeScale": 1.0,
+   "m_ParentTrack": {
+    "m_FileID": 0,
+    "m_PathID": 29241
+   },
+   "m_EaseInDuration": 0.0,
+   "m_EaseOutDuration": 0.0,
+   "m_BlendInDuration": 1.2333333333333343,
+   "m_BlendOutDuration": 1.1190940221150747,
+   "m_MixInCurve": {
+    "m_Curve": [],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_MixOutCurve": {
+    "m_Curve": [],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_BlendInCurveMode": 0,
+   "m_BlendOutCurveMode": 0,
+   "m_ExposedParameterNames": [],
+   "m_AnimationCurves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "m_Recordable": 0,
+   "m_PostExtrapolationMode": 0,
+   "m_PreExtrapolationMode": 0,
+   "m_PostExtrapolationTime": 0.0,
+   "m_PreExtrapolationTime": 0.0,
+   "m_DisplayName": "CapeControlClip"
+  },
+  {
+   "m_Version": 1,
+   "m_Start": 11.933333333333334,
+   "m_ClipIn": 0.0,
+   "m_Asset": {
+    "m_FileID": 0,
+    "m_PathID": 26782
+   },
+   "m_Duration": 2.858229063699646,
+   "m_TimeScale": 1.0,
+   "m_ParentTrack": {
+    "m_FileID": 0,
+    "m_PathID": 29241
+   },
+   "m_EaseInDuration": 0.0,
+   "m_EaseOutDuration": 0.0,
+   "m_BlendInDuration": 0.2833333333333332,
+   "m_BlendOutDuration": -1.0,
+   "m_MixInCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_MixOutCurve": {
+    "m_Curve": [],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_BlendInCurveMode": 0,
+   "m_BlendOutCurveMode": 0,
+   "m_ExposedParameterNames": [],
+   "m_AnimationCurves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "m_Recordable": 0,
+   "m_PostExtrapolationMode": 0,
+   "m_PreExtrapolationMode": 0,
+   "m_PostExtrapolationTime": 0.0,
+   "m_PreExtrapolationTime": 0.0,
+   "m_DisplayName": "CapeControlClip"
+  },
+  {
+   "m_Version": 1,
+   "m_Start": 9.816666666666666,
+   "m_ClipIn": 0.0,
+   "m_Asset": {
+    "m_FileID": 0,
+    "m_PathID": 26197
+   },
+   "m_Duration": 2.4000000000000004,
+   "m_TimeScale": 1.0,
+   "m_ParentTrack": {
+    "m_FileID": 0,
+    "m_PathID": 29241
+   },
+   "m_EaseInDuration": 0.0,
+   "m_EaseOutDuration": 0.0,
+   "m_BlendInDuration": 1.1190940221150747,
+   "m_BlendOutDuration": 0.2833333333333332,
+   "m_MixInCurve": {
+    "m_Curve": [],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_MixOutCurve": {
+    "m_Curve": [],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_BlendInCurveMode": 0,
+   "m_BlendOutCurveMode": 0,
+   "m_ExposedParameterNames": [],
+   "m_AnimationCurves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "m_Recordable": 0,
+   "m_PostExtrapolationMode": 0,
+   "m_PreExtrapolationMode": 0,
+   "m_PostExtrapolationTime": 0.0,
+   "m_PreExtrapolationTime": 0.0,
+   "m_DisplayName": "CapeControlClip"
+  }
+ ],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

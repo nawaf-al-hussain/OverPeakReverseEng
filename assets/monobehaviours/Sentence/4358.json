@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "MAPS",
+ "DefaultText": "MAPS",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5730\u56fe"
+  },
+  {
+   "Language": 2,
+   "Text": "OPCIONES"
+  },
+  {
+   "Language": 3,
+   "Text": "MAPAS\nOP\u00c7\u00d5ES"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041a\u0410\u0420\u0422\u042b"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30de\u30c3\u30d7"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc9c0\ub3c4"
+  },
+  {
+   "Language": 7,
+   "Text": "KARTEN"
+  },
+  {
+   "Language": 8,
+   "Text": "OPTIONS"
+  },
+  {
+   "Language": 9,
+   "Text": "OPSI"
+  },
+  {
+   "Language": 10,
+   "Text": "HAR\u0130TALAR"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e15\u0e31\u0e27\u0e40\u0e25\u0e37\u0e2d\u0e01"
+  },
+  {
+   "Language": 12,
+   "Text": "T\u00d9Y CH\u1eccN"
+  },
+  {
+   "Language": 13,
+   "Text": "\u062e\u064a\u0627\u0631\u0627\u062a"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092e\u093e\u0928\u091a\u093f\u0924\u094d\u0930"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bb5\u0bb0\u0bc8\u0baa\u0b9f\u0bae\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05de\u05e4\u05d5\u05ea"
+  },
+  {
+   "Language": 17,
+   "Text": "MAPPE\nOPZIONI"
+  },
+  {
+   "Language": 18,
+   "Text": "MAPY\nOPCJE"
+  },
+  {
+   "Language": 19,
+   "Text": "PILIHAN"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09ae\u09be\u09a8\u099a\u09bf\u09a4\u09cd\u09b0"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1019\u103c\u1031\u1015\u102f\u1036\u1019\u103b\u102c\u1038"
+  },
+  {
+   "Language": 22,
+   "Text": "KARTE"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a7\u0391\u03a1\u03a4\u0395\u03a3"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2e\u0d3e\u0d2a\u0d4d\u200c\u0d38\u0d4d"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0928\u0915\u094d\u0938\u093e"
+  },
+  {
+   "Language": 26,
+   "Text": "H\u0102R\u021aI"
+  },
+  {
+   "Language": 27,
+   "Text": "MAPS"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041a\u0410\u0420\u0422\u0418"
+  }
+ ]
+}

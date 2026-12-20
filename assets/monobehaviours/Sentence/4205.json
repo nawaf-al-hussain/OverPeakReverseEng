@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Seq10_AfterAlienBoss (0)",
+ "DefaultText": "Well..",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u55ef.."
+  },
+  {
+   "Language": 2,
+   "Text": "Bueno.."
+  },
+  {
+   "Language": 3,
+   "Text": "Bem.."
+  },
+  {
+   "Language": 4,
+   "Text": "\u041d\u0443.."
+  },
+  {
+   "Language": 5,
+   "Text": "\u305d\u3046\u3067\u3059\u306d\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc74c.."
+  },
+  {
+   "Language": 7,
+   "Text": "Na ja.."
+  },
+  {
+   "Language": 8,
+   "Text": "Eh bien.."
+  },
+  {
+   "Language": 9,
+   "Text": "Baiklah.."
+  },
+  {
+   "Language": 10,
+   "Text": "Peki.."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e2d\u0e48\u0e2d.."
+  },
+  {
+   "Language": 12,
+   "Text": "V\u00e2ng.."
+  },
+  {
+   "Language": 13,
+   "Text": "\u062d\u0633\u0646\u064b\u0627.."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0916\u0948\u0930.."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b9a\u0bb0\u0bbf.."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d5\u05d1\u05db\u05df.."
+  },
+  {
+   "Language": 17,
+   "Text": "Beh..."
+  },
+  {
+   "Language": 18,
+   "Text": "C\u00f3\u017c.."
+  },
+  {
+   "Language": 19,
+   "Text": "Nah.."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u099a\u09cd\u099b\u09be.."
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u1004\u103a\u1038..\n\u1021\u1032\u1012\u102b\u1000\u102d\u102f\u1002\u101b\u102f\u1005\u102d\u102f\u1000\u103a\u1010\u1032\u1037"
+  },
+  {
+   "Language": 22,
+   "Text": "Pa.."
+  },
+  {
+   "Language": 23,
+   "Text": "\u039b\u03bf\u03b9\u03c0\u03cc\u03bd.."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d28\u0d4d\u0d28\u0d3e\u0d2f\u0d3f.."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0930\u093e\u092e\u094d\u0930\u094b .."
+  },
+  {
+   "Language": 26,
+   "Text": "Ei bine..."
+  },
+  {
+   "Language": 27,
+   "Text": "Well.."
+  },
+  {
+   "Language": 28,
+   "Text": "\u041d\u0443.."
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_01 (Struggle) (1) (0)",
+ "DefaultText": "Help!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6551\u547d\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1Ayuda!"
+  },
+  {
+   "Language": 3,
+   "Text": "Ajuda!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041f\u043e\u043c\u043e\u0433\u0438\u0442\u0435!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u52a9\u3051\u3066\uff01"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub3c4\uc640\uc8fc\uc138\uc694!"
+  },
+  {
+   "Language": 7,
+   "Text": "Hilfe!"
+  },
+  {
+   "Language": 8,
+   "Text": "Au secours\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "Bantuan!"
+  },
+  {
+   "Language": 10,
+   "Text": "Yard\u0131m!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e0a\u0e48\u0e27\u0e22\u0e14\u0e49\u0e27\u0e22!"
+  },
+  {
+   "Language": 12,
+   "Text": "Tr\u1ee3 gi\u00fap!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0645\u0633\u0627\u0639\u062f\u0629!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0938\u0939\u093e\u092f\u0924\u093e!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b89\u0ba4\u0bb5\u0bbf!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e2\u05d6\u05e8\u05d4!"
+  },
+  {
+   "Language": 17,
+   "Text": "Aiuto!"
+  },
+  {
+   "Language": 18,
+   "Text": "Pomocy!"
+  },
+  {
+   "Language": 19,
+   "Text": "!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b8\u09be\u09b9\u09be\u09af\u09cd\u09af!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u1000\u1030\u1021\u100a\u102e\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Pomo\u0107!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0392\u03bf\u03ae\u03b8\u03b5\u03b9\u03b1!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d38\u0d39\u0d3e\u0d2f\u0d02!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092e\u0926\u094d\u0926\u0924!"
+  },
+  {
+   "Language": 26,
+   "Text": "Ajutor!"
+  },
+  {
+   "Language": 27,
+   "Text": "Tulong!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0414\u043e\u043f\u043e\u043c\u043e\u0436\u0456\u0442\u044c!"
+  }
+ ]
+}

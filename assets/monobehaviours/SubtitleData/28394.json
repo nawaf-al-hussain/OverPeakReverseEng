@@ -1,0 +1,81 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "Doctor_NullemStart",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 2539
+ },
+ "subtitles": [
+  {
+   "_time": 0.016009852290153503,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29162
+   }
+  },
+  {
+   "_time": 0.09975369274616241,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29118
+   }
+  },
+  {
+   "_time": 0.23749245703220367,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29515
+   }
+  },
+  {
+   "_time": 0.37931033968925476,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26511
+   }
+  },
+  {
+   "_time": 0.5800492763519287,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27488
+   }
+  },
+  {
+   "_time": 0.7179803252220154,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27212
+   }
+  },
+  {
+   "_time": 0.7975757718086243,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29146
+   }
+  },
+  {
+   "_time": 0.8690909147262573,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29270
+   }
+  },
+  {
+   "_time": 0.9051724076271057,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27519
+   }
+  }
+ ]
+}

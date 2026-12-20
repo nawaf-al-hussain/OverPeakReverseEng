@@ -1,0 +1,113 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 40
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1291845632
+ },
+ "m_Name": "",
+ "Presets": [
+  {
+   "m_FileID": 3,
+   "m_PathID": 262
+  }
+ ],
+ "GenericPreset": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "GenericCoins": [
+  100,
+  150,
+  200,
+  250,
+  300,
+  500,
+  1000
+ ],
+ "GenericCycleBonus": 0.10000000149011612,
+ "GenericBonusCycleCap": 10,
+ "ItemTemplate": {
+  "m_FileID": 3,
+  "m_PathID": 193
+ },
+ "ItemParent": {
+  "m_FileID": 0,
+  "m_PathID": 1187
+ },
+ "ItemStates": [
+  {
+   "m_FileID": 3,
+   "m_PathID": 183
+  },
+  {
+   "m_FileID": 3,
+   "m_PathID": 190
+  },
+  {
+   "m_FileID": 3,
+   "m_PathID": 188
+  },
+  {
+   "m_FileID": 3,
+   "m_PathID": 181
+  }
+ ],
+ "SmallCoin": {
+  "m_FileID": 3,
+  "m_PathID": 165
+ },
+ "BigCoin": {
+  "m_FileID": 3,
+  "m_PathID": 167
+ },
+ "BigCoinThreshold": 500,
+ "SpecialIconScale": 1.600000023841858,
+ "ContinuousDayNumbers": 1,
+ "CollectButton": {
+  "m_FileID": 0,
+  "m_PathID": 1848
+ },
+ "CollectSound": {
+  "m_FileID": 0,
+  "m_PathID": 571
+ },
+ "RewardPopup": {
+  "m_FileID": 3,
+  "m_PathID": 201
+ },
+ "SuitWonSentence": {
+  "m_FileID": 3,
+  "m_PathID": 354
+ },
+ "Particles": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 1425
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1380
+  }
+ ],
+ "OnCollected": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "AutoOpen": 1,
+ "AutoOpenPriority": 100,
+ "_absoluteDay": -1,
+ "_pageIndex": -1,
+ "_localDay": -1,
+ "_states": [],
+ "_collectible": [
+  -1,
+  -1
+ ],
+ "_firstDay": "",
+ "_collectedDay": ""
+}

@@ -1,0 +1,112 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 17431527424
+ },
+ "m_Name": "AudioHolder[Foley]",
+ "containers": [
+  {
+   "ID": "Cape",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 2330
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 25965
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 25964
+    }
+   ]
+  },
+  {
+   "ID": "Woosh",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 25993
+    }
+   ]
+  },
+  {
+   "ID": "Miscs",
+   "Assets": []
+  },
+  {
+   "ID": "Footsteps",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 25994
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 25997
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 25995
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 25999
+    }
+   ]
+  },
+  {
+   "ID": "Slide",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 25998
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 25996
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 26000
+    }
+   ]
+  },
+  {
+   "ID": "ChargePunch",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 2451
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2483
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2713
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2345
+    }
+   ]
+  },
+  {
+   "ID": "Punch",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 26001
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_01 (Struggle) (1) (2)",
+ "DefaultText": "anything!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4efb\u4f55\u4e1c\u897f\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1cualquier cosa!"
+  },
+  {
+   "Language": 3,
+   "Text": "qualquer coisa!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0447\u0442\u043e \u0443\u0433\u043e\u0434\u043d\u043e!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u4f55\u3067\u3082\uff01"
+  },
+  {
+   "Language": 6,
+   "Text": "\ubb34\uc5c7\uc774\ub4e0!"
+  },
+  {
+   "Language": 7,
+   "Text": "alles!"
+  },
+  {
+   "Language": 8,
+   "Text": "n'importe quoi\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "apa saja!"
+  },
+  {
+   "Language": 10,
+   "Text": "herhangi bir \u015fey!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2d\u0e30\u0e44\u0e23\u0e01\u0e47\u0e44\u0e14\u0e49!"
+  },
+  {
+   "Language": 12,
+   "Text": "b\u1ea5t c\u1ee9 th\u1ee9 g\u00ec!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0623\u064a \u0634\u064a\u0621!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0915\u0941\u091b \u092d\u0940!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b8e\u0ba4\u0bc8\u0baf\u0bc1\u0bae\u0bcd!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05db\u05dc \u05d3\u05d1\u05e8!"
+  },
+  {
+   "Language": 17,
+   "Text": "niente!"
+  },
+  {
+   "Language": 18,
+   "Text": "cokolwiek!"
+  },
+  {
+   "Language": 19,
+   "Text": "apa-apa sahaja!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0995\u09bf\u099b\u09c1!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1018\u102c\u1019\u1006\u102d\u102f\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "bilo \u0161to!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03bf\u03c4\u03b9\u03b4\u03ae\u03c0\u03bf\u03c4\u03b5!"
+  },
+  {
+   "Language": 24,
+   "Text": "anything!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0915\u0947\u0939\u093f \u092a\u0928\u093f!"
+  },
+  {
+   "Language": 26,
+   "Text": "orice!"
+  },
+  {
+   "Language": 27,
+   "Text": "kahit ano!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0431\u0443\u0434\u044c-\u0449\u043e!"
+  }
+ ]
+}

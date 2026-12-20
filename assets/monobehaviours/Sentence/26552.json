@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Researcher_1 (3)",
+ "DefaultText": "But his energy signature just..",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4f46\u4ed6\u7684\u80fd\u91cf\u7b7e\u540d\u53ea\u662f.."
+  },
+  {
+   "Language": 2,
+   "Text": "Pero su firma energ\u00e9tica simplemente..."
+  },
+  {
+   "Language": 3,
+   "Text": "Mas sua assinatura energ\u00e9tica apenas.."
+  },
+  {
+   "Language": 4,
+   "Text": "\u041d\u043e \u0435\u0433\u043e \u044d\u043d\u0435\u0440\u0433\u0435\u0442\u0438\u0447\u0435\u0441\u043a\u0430\u044f \u043f\u043e\u0434\u043f\u0438\u0441\u044c \u043f\u0440\u043e\u0441\u0442\u043e..."
+  },
+  {
+   "Language": 5,
+   "Text": "\u3057\u304b\u3057\u3001\u5f7c\u306e\u30a8\u30cd\u30eb\u30ae\u30fc\u306e\u30b5\u30a4\u30f3\u306f\u305f\u3060..."
+  },
+  {
+   "Language": 6,
+   "Text": "\ud558\uc9c0\ub9cc \uadf8\uc758 \uc5d0\ub108\uc9c0 \uc2dc\uadf8\ub2c8\ucc98\ub294.."
+  },
+  {
+   "Language": 7,
+   "Text": "Aber seine Energiesignatur ist einfach..."
+  },
+  {
+   "Language": 8,
+   "Text": "Mais sa signature \u00e9nerg\u00e9tique vient juste de\u2026"
+  },
+  {
+   "Language": 9,
+   "Text": "Tapi tanda energinya hanya.."
+  },
+  {
+   "Language": 10,
+   "Text": "Ama onun enerji imzas\u0131 sadece.."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e41\u0e15\u0e48\u0e25\u0e32\u0e22\u0e40\u0e0b\u0e47\u0e19\u0e1e\u0e25\u0e31\u0e07\u0e07\u0e32\u0e19\u0e02\u0e2d\u0e07\u0e40\u0e02\u0e32\u0e41\u0e04\u0e48.."
+  },
+  {
+   "Language": 12,
+   "Text": "Nh\u01b0ng ch\u1eef k\u00fd n\u0103ng l\u01b0\u1ee3ng c\u1ee7a anh \u1ea5y ch\u1ec9 .."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0644\u0643\u0646 \u062a\u0648\u0642\u064a\u0639\u0647 \u0627\u0644\u0637\u0627\u0642\u064a \u0641\u0642\u0637..\n\u0639\u0627\u062f"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0932\u0947\u0915\u093f\u0928 \u0909\u0938\u0915\u093e \u090a\u0930\u094d\u091c\u093e \u0939\u0938\u094d\u0924\u093e\u0915\u094d\u0937\u0930 \u092c\u0938.."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b86\u0ba9\u0bbe\u0bb2\u0bcd \u0b85\u0bb5\u0bb0\u0ba4\u0bc1 \u0b86\u0bb1\u0bcd\u0bb1\u0bb2\u0bcd \u0b95\u0bc8\u0baf\u0bca\u0baa\u0bcd\u0baa\u0bae\u0bcd.."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05d1\u05dc \u05d7\u05ea\u05d9\u05de\u05ea \u05d4\u05d0\u05e0\u05e8\u05d2\u05d9\u05d4 \u05e9\u05dc\u05d5 \u05e4\u05e9\u05d5\u05d8.."
+  },
+  {
+   "Language": 17,
+   "Text": "Ma la sua firma energetica \u00e8 proprio..."
+  },
+  {
+   "Language": 18,
+   "Text": "Ale jego sygnatura energetyczna po prostu\u2026"
+  },
+  {
+   "Language": 19,
+   "Text": "Tetapi tandatangan tenaganya hanya.."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0995\u09bf\u09a8\u09cd\u09a4\u09c1 \u09a4\u09be\u09b0 \u09b6\u0995\u09cd\u09a4\u09bf \u09b8\u09cd\u09ac\u09be\u0995\u09cd\u09b7\u09b0 \u09b6\u09c1\u09a7\u09c1.."
+  },
+  {
+   "Language": 21,
+   "Text": "\u1012\u102b\u1015\u1031\u1019\u101a\u1037\u103a \u101e\u1030\u1037\u101b\u1032\u1037 \u1005\u103d\u1019\u103a\u1038\u1021\u1004\u103a \u101c\u1000\u103a\u1019\u103e\u1010\u103a \u1000\u1010\u1031\u102c\u1037.."
+  },
+  {
+   "Language": 22,
+   "Text": "Ali njegov energetski potpis samo..."
+  },
+  {
+   "Language": 23,
+   "Text": "\u0391\u03bb\u03bb\u03ac \u03b7 \u03b5\u03bd\u03b5\u03c1\u03b3\u03b5\u03b9\u03b1\u03ba\u03ae \u03c4\u03bf\u03c5 \u03c5\u03c0\u03bf\u03b3\u03c1\u03b1\u03c6\u03ae \u03b1\u03c0\u03bb\u03ce\u03c2..\n\u03a4\u03bf"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d0e\u0d28\u0d4d\u0d28\u0d3e\u0d7d \u0d05\u0d35\u0d7b\u0d4d\u0d31\u0d46 \u0d0e\u0d28\u0d7c\u0d1c\u0d3f \u0d38\u0d3f\u0d17\u0d4d\u0d28\u0d47\u0d1a\u0d4d\u0d1a\u0d7c \u0d2e\u0d3e\u0d24\u0d4d\u0d30\u0d02.."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u0930 \u0909\u0928\u0915\u094b \u090a\u0930\u094d\u091c\u093e \u0939\u0938\u094d\u0924\u093e\u0915\u094d\u0937\u0930 \u092e\u093e\u0924\u094d\u0930 .."
+  },
+  {
+   "Language": 26,
+   "Text": "Dar semn\u0103tura lui energetic\u0103 doar..."
+  },
+  {
+   "Language": 27,
+   "Text": "Pero ang energy signature niya lang..\nAng"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0410\u043b\u0435 \u0439\u043e\u0433\u043e \u0435\u043d\u0435\u0440\u0433\u0435\u0442\u0438\u0447\u043d\u0438\u0439 \u043f\u0456\u0434\u043f\u0438\u0441 \u043f\u0440\u043e\u0441\u0442\u043e..."
+  }
+ ]
+}

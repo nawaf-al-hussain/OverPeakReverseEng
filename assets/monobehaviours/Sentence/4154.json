@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_02 (BumpReaction) (Bold) (1) (0)",
+ "DefaultText": "And people trust YOU to save the city..",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4eba\u4eec\u76f8\u4fe1\u4f60\u80fd\u62ef\u6551\u8fd9\u5ea7\u57ce\u5e02.."
+  },
+  {
+   "Language": 2,
+   "Text": "Y la gente conf\u00eda en TI para salvar la ciudad."
+  },
+  {
+   "Language": 3,
+   "Text": "E as pessoas confiam em VOC\u00ca para salvar a cidade."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0418 \u043b\u044e\u0434\u0438 \u0434\u043e\u0432\u0435\u0440\u044f\u044e\u0442 \u0412\u0410\u041c \u0441\u043f\u0430\u0441\u0442\u0438 \u0433\u043e\u0440\u043e\u0434.."
+  },
+  {
+   "Language": 5,
+   "Text": "\u305d\u3057\u3066\u4eba\u3005\u306f\u3042\u306a\u305f\u304c\u8857\u3092\u6551\u3063\u3066\u304f\u308c\u308b\u3068\u4fe1\u3058\u3066\u3044\u307e\u3059..."
+  },
+  {
+   "Language": 6,
+   "Text": "\uadf8\ub9ac\uace0 \uc0ac\ub78c\ub4e4\uc740 \ub2f9\uc2e0\uc774 \ub3c4\uc2dc\ub97c \uad6c\ud560 \uac83\uc774\ub77c\uace0 \ubbff\uc2b5\ub2c8\ub2e4.."
+  },
+  {
+   "Language": 7,
+   "Text": "Und die Leute vertrauen darauf, dass SIE die Stadt retten."
+  },
+  {
+   "Language": 8,
+   "Text": "Et les gens VOUS font confiance pour sauver la ville."
+  },
+  {
+   "Language": 9,
+   "Text": "Dan orang-orang mempercayai ANDA untuk menyelamatkan kota.."
+  },
+  {
+   "Language": 10,
+   "Text": "Ve insanlar \u015fehri kurtarmak i\u00e7in S\u0130ZE g\u00fcveniyorlar.."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e41\u0e25\u0e30\u0e1c\u0e39\u0e49\u0e04\u0e19\u0e44\u0e27\u0e49\u0e27\u0e32\u0e07\u0e43\u0e08\u0e43\u0e2b\u0e49\u0e04\u0e38\u0e13\u0e01\u0e2d\u0e1a\u0e01\u0e39\u0e49\u0e40\u0e21\u0e37\u0e2d\u0e07.."
+  },
+  {
+   "Language": 12,
+   "Text": "V\u00e0 m\u1ecdi ng\u01b0\u1eddi tin t\u01b0\u1edfng B\u1ea0N s\u1ebd c\u1ee9u th\u00e0nh ph\u1ed1.."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0648\u0627\u0644\u0646\u0627\u0633 \u064a\u062b\u0642\u0648\u0646 \u0628\u0643 \u0644\u0625\u0646\u0642\u0627\u0630 \u0627\u0644\u0645\u062f\u064a\u0646\u0629.."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0914\u0930 \u0932\u094b\u0917 \u0936\u0939\u0930 \u0915\u094b \u092c\u091a\u093e\u0928\u0947 \u0915\u0947 \u0932\u093f\u090f \u0906\u092a \u092a\u0930 \u092d\u0930\u094b\u0938\u093e \u0915\u0930\u0924\u0947 \u0939\u0948\u0902.."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0b95\u0bb0\u0ba4\u0bcd\u0ba4\u0bc8 \u0b95\u0bbe\u0baa\u0bcd\u0baa\u0bbe\u0bb1\u0bcd\u0bb1 \u0bae\u0b95\u0bcd\u0b95\u0bb3\u0bcd \u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bc8 \u0ba8\u0bae\u0bcd\u0baa\u0bc1\u0b95\u0bbf\u0bb1\u0bbe\u0bb0\u0bcd\u0b95\u0bb3\u0bcd.."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d5\u05d0\u05e0\u05e9\u05d9\u05dd \u05e1\u05d5\u05de\u05db\u05d9\u05dd \u05e2\u05dc\u05d9\u05da \u05e9\u05ea\u05e6\u05d9\u05dc \u05d0\u05ea \u05d4\u05e2\u05d9\u05e8.."
+  },
+  {
+   "Language": 17,
+   "Text": "E la gente si fida di TE per salvare la citt\u00e0.."
+  },
+  {
+   "Language": 18,
+   "Text": "I ludzie ufaj\u0105 TOBIE, \u017ce uratujesz miasto.."
+  },
+  {
+   "Language": 19,
+   "Text": "Dan orang ramai mempercayai ANDA untuk menyelamatkan bandar.."
+  },
+  {
+   "Language": 20,
+   "Text": "\u098f\u09ac\u0982 \u09b6\u09b9\u09b0 \u09b0\u0995\u09cd\u09b7\u09be \u0995\u09b0\u09be\u09b0 \u099c\u09a8\u09cd\u09af \u09b2\u09cb\u0995\u09c7\u09b0\u09be \u0986\u09aa\u09a8\u09be\u0995\u09c7 \u09ac\u09bf\u09b6\u09cd\u09ac\u09be\u09b8 \u0995\u09b0\u09c7.."
+  },
+  {
+   "Language": 21,
+   "Text": "\u1015\u103c\u102e\u1038\u1010\u1031\u102c\u1037 \u101c\u1030\u1010\u103d\u1031\u1000 \u1019\u1004\u103a\u1038\u1000\u102d\u102f \u1019\u103c\u102d\u102f\u1037\u1000\u102d\u102f \u1000\u101a\u103a\u1010\u1004\u103a\u1016\u102d\u102f\u1037 \u101a\u102f\u1036\u1000\u103c\u100a\u103a\u1010\u101a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "I ljudi vjeruju TEBI da \u0107e\u0161 spasiti grad.."
+  },
+  {
+   "Language": 23,
+   "Text": "\u039a\u03b1\u03b9 \u03bf\u03b9 \u03ac\u03bd\u03b8\u03c1\u03c9\u03c0\u03bf\u03b9 \u03a3\u0395 \u03b5\u03bc\u03c0\u03b9\u03c3\u03c4\u03b5\u03cd\u03bf\u03bd\u03c4\u03b1\u03b9 \u03b3\u03b9\u03b1 \u03bd\u03b1 \u03c3\u03ce\u03c3\u03b5\u03b9\u03c2 \u03c4\u03b7\u03bd \u03c0\u03cc\u03bb\u03b7.."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d17\u0d30\u0d24\u0d4d\u0d24\u0d46 \u0d30\u0d15\u0d4d\u0d37\u0d3f\u0d15\u0d4d\u0d15\u0d3e\u0d7b \u0d06\u0d33\u0d41\u0d15\u0d7e \u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d33\u0d46 \u0d35\u0d3f\u0d36\u0d4d\u0d35\u0d38\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d28\u0d4d\u0d28\u0d41.."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0930 \u092e\u093e\u0928\u093f\u0938\u0939\u0930\u0942\u0932\u0947 \u0936\u0939\u0930 \u092c\u091a\u093e\u0909\u0928\u0915\u094b \u0932\u093e\u0917\u093f \u0924\u092a\u093e\u0908\u0932\u093e\u0908 \u0935\u093f\u0936\u094d\u0935\u093e\u0938 \u0917\u0930\u094d\u091b\u0928\u094d\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "\u0218i oamenii au \u00eencredere \u00een TU pentru a salva ora\u0219ul..."
+  },
+  {
+   "Language": 27,
+   "Text": "At pinagkakatiwalaan IYO ng mga tao na iligtas ang lungsod.."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0406 \u043b\u044e\u0434\u0438 \u0434\u043e\u0432\u0456\u0440\u044f\u044e\u0442\u044c \u0412\u0410\u041c \u0437\u0431\u0435\u0440\u0435\u0433\u0442\u0438 \u043c\u0456\u0441\u0442\u043e.."
+  }
+ ]
+}

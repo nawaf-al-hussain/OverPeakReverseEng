@@ -1,0 +1,134 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 434
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 36154900480
+ },
+ "m_Name": "",
+ "PresetAsset": {
+  "m_FileID": 3,
+  "m_PathID": 286
+ },
+ "Preset": {
+  "m_FileID": 3,
+  "m_PathID": 300
+ },
+ "ExportButton": {
+  "m_FileID": 0,
+  "m_PathID": 1719
+ },
+ "ImportButton": {
+  "m_FileID": 0,
+  "m_PathID": 1667
+ },
+ "Message_Exported": {
+  "category": "General",
+  "id": "Graphics Preset",
+  "index": 0
+ },
+ "Message_Imported": {
+  "category": "General",
+  "id": "Graphics Preset",
+  "index": 1
+ },
+ "Message_InvalidFile": {
+  "category": "General",
+  "id": "Graphics Preset",
+  "index": 2
+ },
+ "Message_NewerFile": {
+  "category": "General",
+  "id": "Graphics Preset",
+  "index": 3
+ },
+ "Message_MissingSettings": {
+  "category": "General",
+  "id": "Graphics Preset",
+  "index": 4
+ },
+ "Message_Failed": {
+  "category": "General",
+  "id": "Graphics Preset",
+  "index": 5
+ },
+ "TextureQuality": {
+  "m_FileID": 3,
+  "m_PathID": 304
+ },
+ "InteriorMapping": {
+  "m_FileID": 3,
+  "m_PathID": 294
+ },
+ "Shadows": {
+  "m_FileID": 3,
+  "m_PathID": 303
+ },
+ "ShadowResolution": {
+  "m_FileID": 3,
+  "m_PathID": 302
+ },
+ "ShadowDistance": {
+  "m_FileID": 3,
+  "m_PathID": 301
+ },
+ "LevelOfDetail": {
+  "m_FileID": 3,
+  "m_PathID": 297
+ },
+ "LODUpdateRate": {
+  "m_FileID": 3,
+  "m_PathID": 296
+ },
+ "DrawDistance": {
+  "m_FileID": 3,
+  "m_PathID": 292
+ },
+ "AntiAliasing": {
+  "m_FileID": 3,
+  "m_PathID": 288
+ },
+ "MotionBlur": {
+  "m_FileID": 3,
+  "m_PathID": 298
+ },
+ "AmbientOcclusion": {
+  "m_FileID": 3,
+  "m_PathID": 287
+ },
+ "DepthOfField": {
+  "m_FileID": 3,
+  "m_PathID": 290
+ },
+ "Bloom": {
+  "m_FileID": 3,
+  "m_PathID": 289
+ },
+ "PopulationDensity": {
+  "m_FileID": 3,
+  "m_PathID": 299
+ },
+ "VehicleDensity": {
+  "m_FileID": 3,
+  "m_PathID": 305
+ },
+ "InteriorPopulation": {
+  "m_FileID": 3,
+  "m_PathID": 295
+ },
+ "DynamicCloud": {
+  "m_FileID": 3,
+  "m_PathID": 293
+ },
+ "WaterQuality": {
+  "m_FileID": 3,
+  "m_PathID": 306
+ },
+ "DestructionQuality": {
+  "m_FileID": 3,
+  "m_PathID": 291
+ }
+}

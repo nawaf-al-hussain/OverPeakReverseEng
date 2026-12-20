@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Melee Combat (Title)",
+ "DefaultText": "Melee Combat",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u8fd1\u6218\u6218\u6597"
+  },
+  {
+   "Language": 2,
+   "Text": "Combate cuerpo a cuerpo"
+  },
+  {
+   "Language": 3,
+   "Text": "Combate Corpo a Corpo"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0411\u043b\u0438\u0436\u043d\u0438\u0439 \u0431\u043e\u0439"
+  },
+  {
+   "Language": 5,
+   "Text": "\u8fd1\u63a5\u6226\u95d8"
+  },
+  {
+   "Language": 6,
+   "Text": "\uadfc\uc811 \uc804\ud22c"
+  },
+  {
+   "Language": 7,
+   "Text": "Nahkampf"
+  },
+  {
+   "Language": 8,
+   "Text": "Combat au corps \u00e0 corps"
+  },
+  {
+   "Language": 9,
+   "Text": "Pertarungan Jarak Dekat"
+  },
+  {
+   "Language": 10,
+   "Text": "Yak\u0131n D\u00f6v\u00fc\u015f Sava\u015f\u0131"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e01\u0e32\u0e23\u0e15\u0e48\u0e2d\u0e2a\u0e39\u0e49\u0e23\u0e30\u0e22\u0e30\u0e1b\u0e23\u0e30\u0e0a\u0e34\u0e14"
+  },
+  {
+   "Language": 12,
+   "Text": "c\u1eadn chi\u1ebfn"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0642\u062a\u0627\u0644 \u0627\u0644\u0645\u0634\u0627\u062c\u0631\u0629"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0939\u093e\u0925\u093e\u092a\u093e\u0908 \u0915\u093e \u092e\u0941\u0915\u093e\u092c\u0932\u093e"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b95\u0bc8\u0b95\u0bb2\u0baa\u0bcd\u0baa\u0bc1 \u0baa\u0bcb\u0bb0\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e7\u05e8\u05d1 \u05ea\u05d2\u05e8\u05d4"
+  },
+  {
+   "Language": 17,
+   "Text": "Combattimento corpo a corpo"
+  },
+  {
+   "Language": 18,
+   "Text": "Walka wr\u0119cz"
+  },
+  {
+   "Language": 19,
+   "Text": "Pertempuran Jarak Jauh"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b9\u09be\u09a4\u09be\u09b9\u09be\u09a4\u09bf \u09b2\u09a1\u09bc\u09be\u0987"
+  },
+  {
+   "Language": 21,
+   "Text": "Melee Combat"
+  },
+  {
+   "Language": 22,
+   "Text": "Rupa borba"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039c\u03ac\u03c7\u03b7 Melee"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2e\u0d46\u0d32\u0d3f \u0d15\u0d4b\u0d02\u0d2c\u0d3e\u0d31\u0d4d\u0d31\u0d4d"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092e\u0947\u0932\u0940 \u0915\u092e\u094d\u092c\u094d\u092f\u093e\u091f"
+  },
+  {
+   "Language": 26,
+   "Text": "Lupt\u0103 corp la corp"
+  },
+  {
+   "Language": 27,
+   "Text": "Labanan ng Melee"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0420\u0443\u043a\u043e\u043f\u0430\u0448\u043d\u0438\u0439 \u0431\u0456\u0439"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "Seq9AfterAlieninvasionStart",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 578
+ },
+ "subtitles": [
+  {
+   "_time": 0.057437408715486526,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4483
+   }
+  },
+  {
+   "_time": 0.3343151807785034,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4206
+   }
+  },
+  {
+   "_time": 0.586836576461792,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.6715758442878723,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4180
+   }
+  },
+  {
+   "_time": 0.7835051417350769,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4494
+   }
+  }
+ ]
+}

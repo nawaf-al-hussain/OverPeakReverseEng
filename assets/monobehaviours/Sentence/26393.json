@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_02 (Struggle) (1) (2)",
+ "DefaultText": "What is your problem?!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4f60\u6709\u4ec0\u4e48\u95ee\u9898\uff1f\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00bfCu\u00e1l es tu problema?"
+  },
+  {
+   "Language": 3,
+   "Text": "Qual \u00e9 o seu problema?!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0412 \u0447\u0435\u043c \u0442\u0432\u043e\u044f \u043f\u0440\u043e\u0431\u043b\u0435\u043c\u0430?!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u4f55\u304c\u554f\u984c\u3067\u3059\u304b?!"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub2f9\uc2e0\uc758 \ubb38\uc81c\ub294 \ubb34\uc5c7\uc785\ub2c8\uae4c?!"
+  },
+  {
+   "Language": 7,
+   "Text": "Was ist Ihr Problem?!"
+  },
+  {
+   "Language": 8,
+   "Text": "Quel est votre probl\u00e8me ?!"
+  },
+  {
+   "Language": 9,
+   "Text": "Apa masalahmu?!"
+  },
+  {
+   "Language": 10,
+   "Text": "Sorununuz ne?!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e04\u0e38\u0e13\u0e21\u0e35\u0e1b\u0e31\u0e0d\u0e2b\u0e32\u0e2d\u0e30\u0e44\u0e23!"
+  },
+  {
+   "Language": 12,
+   "Text": "V\u1ea5n \u0111\u1ec1 c\u1ee7a b\u1ea1n l\u00e0 g\u00ec?!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0645\u0627 \u0647\u064a \u0645\u0634\u0643\u0644\u062a\u0643\u061f!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0906\u092a\u0915\u0940 \u0938\u092e\u0938\u094d\u092f\u093e \u0915\u094d\u092f\u093e \u0939\u0948?!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0baa\u0bbf\u0bb0\u0b9a\u0bcd\u0b9a\u0ba9\u0bc8 \u0b8e\u0ba9\u0bcd\u0ba9?!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05de\u05d4 \u05d4\u05d1\u05e2\u05d9\u05d4 \u05e9\u05dc\u05da?!"
+  },
+  {
+   "Language": 17,
+   "Text": "Qual \u00e8 il tuo problema?!"
+  },
+  {
+   "Language": 18,
+   "Text": "Jaki jest tw\u00f3j problem?!"
+  },
+  {
+   "Language": 19,
+   "Text": "Apa masalah anda?!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09aa\u09a8\u09be\u09b0 \u09b8\u09ae\u09b8\u09cd\u09af\u09be \u0995\u09bf?!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1019\u1004\u103a\u1038\u1015\u103c\u103f\u1014\u102c\u1000\u1018\u102c\u101c\u1032\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Koji je tvoj problem?!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a0\u03bf\u03b9\u03bf \u03b5\u03af\u03bd\u03b1\u03b9 \u03c4\u03bf \u03c0\u03c1\u03cc\u03b2\u03bb\u03b7\u03bc\u03ac \u03c3\u03b1\u03c2;!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d0e\u0d28\u0d4d\u0d24\u0d3e\u0d23\u0d4d \u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d33\u0d41\u0d1f\u0d46 \u0d2a\u0d4d\u0d30\u0d36\u0d4d\u0d28\u0d02?!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u092a\u093e\u0908\u0915\u094b \u0938\u092e\u0938\u094d\u092f\u093e \u0915\u0947 \u0939\u094b?!"
+  },
+  {
+   "Language": 26,
+   "Text": "Care este problema ta?!"
+  },
+  {
+   "Language": 27,
+   "Text": "Ano bang problema mo?!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0423 \u0447\u043e\u043c\u0443 \u0432\u0430\u0448\u0430 \u043f\u0440\u043e\u0431\u043b\u0435\u043c\u0430?!"
+  }
+ ]
+}

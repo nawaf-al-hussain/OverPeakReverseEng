@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Doctor_NullemStart (0)",
+ "DefaultText": "At last...",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6700\u540e..."
+  },
+  {
+   "Language": 2,
+   "Text": "Por fin..."
+  },
+  {
+   "Language": 3,
+   "Text": "Finalmente..."
+  },
+  {
+   "Language": 4,
+   "Text": "\u041d\u0430\u043a\u043e\u043d\u0435\u0446-\u0442\u043e..."
+  },
+  {
+   "Language": 5,
+   "Text": "\u3064\u3044\u306b\u2026"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub4dc\ub514\uc5b4..."
+  },
+  {
+   "Language": 7,
+   "Text": "Endlich..."
+  },
+  {
+   "Language": 8,
+   "Text": "Enfin..."
+  },
+  {
+   "Language": 9,
+   "Text": "Akhirnya..."
+  },
+  {
+   "Language": 10,
+   "Text": "Sonunda..."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e43\u0e19\u0e17\u0e35\u0e48\u0e2a\u0e38\u0e14..."
+  },
+  {
+   "Language": 12,
+   "Text": "Cu\u1ed1i c\u00f9ng..."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0623\u062e\u064a\u0631\u064b\u0627..."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0906\u0916\u093c\u093f\u0930\u0915\u093e\u0930..."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b87\u0bb1\u0bc1\u0ba4\u0bbf\u0baf\u0bbe\u0b95..."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e1\u05d5\u05e3 \u05e1\u05d5\u05e3..."
+  },
+  {
+   "Language": 17,
+   "Text": "Finalmente..."
+  },
+  {
+   "Language": 18,
+   "Text": "Nareszcie..."
+  },
+  {
+   "Language": 19,
+   "Text": "Akhirnya..."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0985\u09ac\u09b6\u09c7\u09b7\u09c7..."
+  },
+  {
+   "Language": 21,
+   "Text": "\u1014\u1031\u102c\u1000\u103a\u1006\u102f\u1036\u1038\u1010\u1031\u102c\u1037..."
+  },
+  {
+   "Language": 22,
+   "Text": "Napokon..."
+  },
+  {
+   "Language": 23,
+   "Text": "\u0395\u03c0\u03b9\u03c4\u03ad\u03bb\u03bf\u03c5\u03c2..."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d05\u0d35\u0d38\u0d3e\u0d28\u0d02..."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0905\u0928\u094d\u0924\u092e\u093e..."
+  },
+  {
+   "Language": 26,
+   "Text": "\u00cen sf\u00e2r\u0219it..."
+  },
+  {
+   "Language": 27,
+   "Text": "Sa wakas..."
+  },
+  {
+   "Language": 28,
+   "Text": "\u041d\u0430\u0440\u0435\u0448\u0442\u0456..."
+  }
+ ]
+}

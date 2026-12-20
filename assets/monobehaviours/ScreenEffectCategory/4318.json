@@ -1,0 +1,74 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 43369103360
+ },
+ "m_Name": "ScreenCrack",
+ "categoryID": "Crack",
+ "configs": [
+  {
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 1394
+   },
+   "Frames": 0,
+   "StartEndFrames": {
+    "x": 0,
+    "y": 0
+   },
+   "Animate": 0,
+   "Dissolve": 1
+  },
+  {
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 1397
+   },
+   "Frames": 0,
+   "StartEndFrames": {
+    "x": 0,
+    "y": 0
+   },
+   "Animate": 0,
+   "Dissolve": 1
+  },
+  {
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 1393
+   },
+   "Frames": 0,
+   "StartEndFrames": {
+    "x": 0,
+    "y": 0
+   },
+   "Animate": 0,
+   "Dissolve": 1
+  },
+  {
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 1396
+   },
+   "Frames": 0,
+   "StartEndFrames": {
+    "x": 0,
+    "y": 0
+   },
+   "Animate": 0,
+   "Dissolve": 1
+  }
+ ],
+ "sfx": {
+  "category": "Effects",
+  "id": "ScreenEffects",
+  "index": 1
+ },
+ "effectLifetime": 5.0,
+ "dissolveDuration": 1.0
+}

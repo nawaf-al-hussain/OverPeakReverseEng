@@ -1,0 +1,25 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "SWAT (Struggle) (1)",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 2896
+ },
+ "subtitles": [
+  {
+   "_time": 0.29974159598350525,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26836
+   }
+  }
+ ]
+}

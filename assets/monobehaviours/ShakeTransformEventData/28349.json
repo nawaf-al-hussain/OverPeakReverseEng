@@ -1,0 +1,50 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 44845498368
+ },
+ "m_Name": "PositionVigorousShak",
+ "target": 1,
+ "amplitude": 5.0,
+ "frequency": 25.0,
+ "duration": 2.0,
+ "blendOverLifetime": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 2.0,
+    "outSlope": 2.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 0.532867431640625,
+    "value": 1.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.44166672229766846
+   },
+   {
+    "time": 0.612762451171875,
+    "value": 0.003814697265625,
+    "inSlope": -5.661195755004883,
+    "outSlope": -5.661195755004883,
+    "weightedMode": 0,
+    "inWeight": 0.07142434269189835,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ }
+}

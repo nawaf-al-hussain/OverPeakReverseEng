@@ -1,0 +1,19 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 236
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 9764339712
+ },
+ "m_Name": "",
+ "Sentence": {
+  "m_FileID": 3,
+  "m_PathID": 336
+ },
+ "modifier": 0,
+ "pre": "",
+ "tail": " +"
+}

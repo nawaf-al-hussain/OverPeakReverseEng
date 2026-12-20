@@ -1,0 +1,294 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 427
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 28202500096
+ },
+ "m_Name": "",
+ "GameplayCanvas": {
+  "m_FileID": 0,
+  "m_PathID": 84509
+ },
+ "GameplayGroup": {
+  "m_FileID": 0,
+  "m_PathID": 84921
+ },
+ "IndicatorPanel": {
+  "m_FileID": 0,
+  "m_PathID": 84548
+ },
+ "QuestTopBar": {
+  "m_FileID": 0,
+  "m_PathID": 84560
+ },
+ "SmallAeroIndicator": {
+  "m_FileID": 2,
+  "m_PathID": 4102
+ },
+ "MinimapHud": {
+  "m_FileID": 0,
+  "m_PathID": 84927
+ },
+ "MinimapHud_NoSignal": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 362
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 501
+  }
+ ],
+ "GameplayMinimap": {
+  "m_FileID": 0,
+  "m_PathID": 85522
+ },
+ "MapMenu": {
+  "m_FileID": 0,
+  "m_PathID": 84968
+ },
+ "MinimapNoiseMaterial": {
+  "m_FileID": 3,
+  "m_PathID": 468
+ },
+ "Joystick": {
+  "m_FileID": 0,
+  "m_PathID": 85268
+ },
+ "LaserButton": {
+  "m_FileID": 0,
+  "m_PathID": 84913
+ },
+ "TelekinisisButton": {
+  "m_FileID": 0,
+  "m_PathID": 84908
+ },
+ "PeakButton": {
+  "m_FileID": 0,
+  "m_PathID": 84934
+ },
+ "SizeControlButtons": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 84738
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 84779
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 84546
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 84613
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 84827
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 84657
+  }
+ ],
+ "BottomControls": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 84919
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 84925
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 84911
+  }
+ ],
+ "BottomControlsFadeTime": 0.25,
+ "DeadScreen": {
+  "m_FileID": 0,
+  "m_PathID": 277
+ },
+ "ToMainMenuButtons": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 85243
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 85380
+  }
+ ],
+ "ReviveButton": {
+  "m_FileID": 0,
+  "m_PathID": 85261
+ },
+ "MissionFailedScreen": {
+  "m_FileID": 0,
+  "m_PathID": 468
+ },
+ "HealthBarCanvas": {
+  "m_FileID": 0,
+  "m_PathID": 84905
+ },
+ "HealthFakeFill": {
+  "m_FileID": 0,
+  "m_PathID": 85570
+ },
+ "HealthFill": {
+  "m_FileID": 0,
+  "m_PathID": 85202
+ },
+ "BarContainer": {
+  "m_FileID": 0,
+  "m_PathID": 85034
+ },
+ "EnergyBar": {
+  "m_FileID": 0,
+  "m_PathID": 85159
+ },
+ "ProgressionRect": {
+  "m_FileID": 0,
+  "m_PathID": 84549
+ },
+ "ProgressionSlider": {
+  "m_FileID": 0,
+  "m_PathID": 85174
+ },
+ "ProgressionIcon": {
+  "m_FileID": 0,
+  "m_PathID": 85550
+ },
+ "ProgressionIncreasingEffect": {
+  "m_FileID": 0,
+  "m_PathID": 85257
+ },
+ "ProgressionFullEffect": {
+  "m_FileID": 0,
+  "m_PathID": 85295
+ },
+ "ProgressionPercentText": {
+  "m_FileID": 0,
+  "m_PathID": 85685
+ },
+ "ProgressionIconUnrevealed": {
+  "m_FileID": 2,
+  "m_PathID": 672
+ },
+ "ProgressionIconRevealed": {
+  "m_FileID": 2,
+  "m_PathID": 702
+ },
+ "Progression_Y_Position": {
+  "x": 300.0,
+  "y": 0.0
+ },
+ "QuestInstructionUI": {
+  "m_FileID": 0,
+  "m_PathID": 84854
+ },
+ "QuestInstruction_X_Position": {
+  "x": -500.0,
+  "y": 8.0
+ },
+ "Letterbox": 0,
+ "Letterboxes": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 84536
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 84777
+  }
+ ],
+ "HeatGlowMat": {
+  "m_FileID": 3,
+  "m_PathID": 453
+ },
+ "HeatStars": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 85236
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 85017
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 84970
+  }
+ ],
+ "NulliteEffect": {
+  "m_FileID": 0,
+  "m_PathID": 84902
+ },
+ "NulliteEffectCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 0.05099697411060333,
+    "value": 0.3925630450248718,
+    "inSlope": 0.10980643332004547,
+    "outSlope": 0.10980643332004547,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.99090576171875,
+    "value": 0.7149658203125,
+    "inSlope": 0.4052673280239105,
+    "outSlope": 0.4052673280239105,
+    "weightedMode": 0,
+    "inWeight": 0.06236157566308975,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "NulliteQTE_Parent": {
+  "m_FileID": 0,
+  "m_PathID": 84554
+ },
+ "NulliteQTE": {
+  "category": "Interface",
+  "id": "QTE",
+  "index": 1
+ },
+ "CurrentNulliteQTE": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "AttackButton": {
+  "m_FileID": 0,
+  "m_PathID": 639
+ },
+ "TurboButton": {
+  "m_FileID": 0,
+  "m_PathID": 355
+ },
+ "ProjectileButton": {
+  "m_FileID": 0,
+  "m_PathID": 237
+ },
+ "CurrentATButtonState": 0
+}

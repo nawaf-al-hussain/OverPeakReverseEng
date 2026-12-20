@@ -1,0 +1,105 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 31826378752
+ },
+ "m_Name": "PrefabHolder[Quest]",
+ "containers": [
+  {
+   "ID": "Traversal",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 7163
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 6825
+    }
+   ]
+  },
+  {
+   "ID": "Crime",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 8674
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 8914
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 5711
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 8220
+    }
+   ]
+  },
+  {
+   "ID": "Meteor",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 7799
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 9034
+    }
+   ]
+  },
+  {
+   "ID": "Stuck",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 11681
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 8967
+    }
+   ]
+  },
+  {
+   "ID": "SwimRescue",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 7874
+    }
+   ]
+  },
+  {
+   "ID": "BuildingFire",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 10179
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 5340
+    }
+   ]
+  },
+  {
+   "ID": "PlaneFall",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 8412
+    }
+   ]
+  }
+ ]
+}

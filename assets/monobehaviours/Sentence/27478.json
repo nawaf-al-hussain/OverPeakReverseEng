@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "DapHug (Title)",
+ "DefaultText": "Dap & Hug",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u62cd\u6253\u548c\u62e5\u62b1"
+  },
+  {
+   "Language": 2,
+   "Text": "Dap y abrazo"
+  },
+  {
+   "Language": 3,
+   "Text": "Dap & Abra\u00e7o"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0414\u0430\u043f \u0438 \u043e\u0431\u044a\u044f\u0442\u0438\u044f"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30c0\u30c3\u30d7\uff06\u30cf\u30b0"
+  },
+  {
+   "Language": 6,
+   "Text": "\uac00\ubccd\uac8c \ub450\ub4dc\ub9ac\uba70 \ud3ec\uc639\ud558\uae30"
+  },
+  {
+   "Language": 7,
+   "Text": "Dap & Hug"
+  },
+  {
+   "Language": 8,
+   "Text": "Dap & C\u00e2lin"
+  },
+  {
+   "Language": 9,
+   "Text": "Dap & Pelukan"
+  },
+  {
+   "Language": 10,
+   "Text": "Sar\u0131lma ve Sar\u0131lma"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e41\u0e14\u0e1b\u0e41\u0e2d\u0e19\u0e14\u0e4c\u0e2e\u0e31\u0e01"
+  },
+  {
+   "Language": 12,
+   "Text": "\u0110\u1eadp & \u00d4m"
+  },
+  {
+   "Language": 13,
+   "Text": "\u062f\u0627\u0628 \u0648\u0639\u0646\u0627\u0642"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0921\u0948\u092a \u0914\u0930 \u0906\u0932\u093f\u0902\u0917\u0928"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba4\u0b9f\u0bcd\u0b9f\u0bbf & \u0b95\u0b9f\u0bcd\u0b9f\u0bbf\u0baa\u0bcd\u0baa\u0bbf\u0b9f\u0bbf"
+  },
+  {
+   "Language": 16,
+   "Text": "Dap & Hug"
+  },
+  {
+   "Language": 17,
+   "Text": "Datti un abbraccio"
+  },
+  {
+   "Language": 18,
+   "Text": "Dawaj i przytulaj"
+  },
+  {
+   "Language": 19,
+   "Text": "Dap & Peluk"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a1\u09cd\u09af\u09be\u09aa \u098f\u09ac\u0982 \u0986\u09b2\u09bf\u0999\u09cd\u0997\u09a8"
+  },
+  {
+   "Language": 21,
+   "Text": "Dap & Hug"
+  },
+  {
+   "Language": 22,
+   "Text": "Dap & Hug"
+  },
+  {
+   "Language": 23,
+   "Text": "Dap & Hug"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d21\u0d3e\u0d2a\u0d4d\u0d2a\u0d4d & \u0d06\u0d32\u0d3f\u0d02\u0d17\u0d28\u0d02"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0921\u094d\u092f\u093e\u092a \u090f\u0923\u094d\u0921 \u0939\u0917"
+  },
+  {
+   "Language": 26,
+   "Text": "Dap & Hug"
+  },
+  {
+   "Language": 27,
+   "Text": "Dap at Yakap"
+  },
+  {
+   "Language": 28,
+   "Text": "Dap & Hug"
+  }
+ ]
+}

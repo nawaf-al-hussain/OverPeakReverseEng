@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_01 (Struggle) (0) (1)",
+ "DefaultText": "let me go...",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u653e\u5f00\u6211\u2026\u2026"
+  },
+  {
+   "Language": 2,
+   "Text": "d\u00e9jame ir..."
+  },
+  {
+   "Language": 3,
+   "Text": "deixe-me ir..."
+  },
+  {
+   "Language": 4,
+   "Text": "\u043e\u0442\u043f\u0443\u0441\u0442\u0438 \u043c\u0435\u043d\u044f..."
+  },
+  {
+   "Language": 5,
+   "Text": "\u884c\u304b\u305b\u3066\u304f\u3060\u3055\u3044..."
+  },
+  {
+   "Language": 6,
+   "Text": "\ub194\uc8fc\uc138\uc694..."
+  },
+  {
+   "Language": 7,
+   "Text": "lass mich gehen..."
+  },
+  {
+   "Language": 8,
+   "Text": "laisse-moi partir..."
+  },
+  {
+   "Language": 9,
+   "Text": "biarkan aku pergi..."
+  },
+  {
+   "Language": 10,
+   "Text": "b\u0131rak beni..."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e1b\u0e25\u0e48\u0e2d\u0e22\u0e1c\u0e21\u0e44\u0e1b..."
+  },
+  {
+   "Language": 12,
+   "Text": "\u0111\u1ec3 t\u00f4i \u0111i..."
+  },
+  {
+   "Language": 13,
+   "Text": "\u062f\u0639\u0646\u064a \u0623\u0630\u0647\u0628..."
+  },
+  {
+   "Language": 14,
+   "Text": "\u092e\u0941\u091d\u0947 \u091c\u093e\u0928\u0947 \u0926\u094b..."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b8e\u0ba9\u0bcd\u0ba9\u0bc8 \u0bb5\u0bbf\u0b9f\u0bc1\u0b99\u0bcd\u0b95\u0bb3\u0bcd..."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05ea\u05df \u05dc\u05d9 \u05dc\u05dc\u05db\u05ea..."
+  },
+  {
+   "Language": 17,
+   "Text": "lasciami andare..."
+  },
+  {
+   "Language": 18,
+   "Text": "pu\u015b\u0107 mnie..."
+  },
+  {
+   "Language": 19,
+   "Text": "lepaskan saya..."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09ae\u09be\u0995\u09c7 \u09af\u09c7\u09a4\u09c7 \u09a6\u09be\u0993..."
+  },
+  {
+   "Language": 21,
+   "Text": "\u1004\u102b\u1037\u1000\u102d\u102f\u101e\u103d\u102c\u1038\u1001\u103d\u1004\u1037\u103a\u1015\u103c\u102f\u1015\u102b..."
+  },
+  {
+   "Language": 22,
+   "Text": "pusti me..."
+  },
+  {
+   "Language": 23,
+   "Text": "\u03ac\u03c3\u03b5 \u03bc\u03b5 \u03bd\u03b1 \u03c6\u03cd\u03b3\u03c9..."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d0e\u0d28\u0d4d\u0d28\u0d46 \u0d2a\u0d4b\u0d15\u0d1f\u0d4d\u0d1f\u0d46..."
+  },
+  {
+   "Language": 25,
+   "Text": "\u092e\u0932\u093e\u0908 \u091c\u093e\u0928 \u0926\u093f\u0928\u0941\u0939\u094b\u0938\u094d..."
+  },
+  {
+   "Language": 26,
+   "Text": "las\u0103-m\u0103 s\u0103 plec..."
+  },
+  {
+   "Language": 27,
+   "Text": "bitawan mo ako..."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0432\u0456\u0434\u043f\u0443\u0441\u0442\u0438 \u043c\u0435\u043d\u0435..."
+  }
+ ]
+}

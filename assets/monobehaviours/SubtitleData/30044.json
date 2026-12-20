@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "Female_01 (Cursing) (1)",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 2747
+ },
+ "subtitles": [
+  {
+   "_time": 0.1564537137746811,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26371
+   }
+  },
+  {
+   "_time": 0.508474588394165,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27572
+   }
+  }
+ ]
+}

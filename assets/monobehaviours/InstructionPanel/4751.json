@@ -1,0 +1,36 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1720
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 4143972352
+ },
+ "m_Name": "",
+ "Panel": {
+  "m_FileID": 0,
+  "m_PathID": 4122
+ },
+ "Title": {
+  "m_FileID": 0,
+  "m_PathID": 4588
+ },
+ "Description": {
+  "m_FileID": 0,
+  "m_PathID": 4814
+ },
+ "Icon": {
+  "m_FileID": 0,
+  "m_PathID": 4714
+ },
+ "PreviewVideoImage": {
+  "m_FileID": 0,
+  "m_PathID": 4750
+ },
+ "OkayButton": {
+  "m_FileID": 0,
+  "m_PathID": 4630
+ }
+}

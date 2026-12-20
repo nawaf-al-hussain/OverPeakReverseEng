@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20434649088
+ },
+ "m_Name": "FerrisWheel_Animation_VATAsset",
+ "mesh": {
+  "m_FileID": 0,
+  "m_PathID": 445
+ },
+ "material": {
+  "m_FileID": 4,
+  "m_PathID": 171
+ },
+ "animationTexture": {
+  "m_FileID": 4,
+  "m_PathID": 735
+ },
+ "legacyAnimationClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "cellCount": 11,
+ "frameCount": 31,
+ "fps": 30.0,
+ "duration": 1.0
+}

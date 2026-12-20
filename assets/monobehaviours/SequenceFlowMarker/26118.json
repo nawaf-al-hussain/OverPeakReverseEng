@@ -1,0 +1,48 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 39728447488
+ },
+ "m_Name": "Sequence Flow Marker",
+ "m_Time": 9.883333333333333,
+ "label": "A",
+ "action": 0,
+ "loopStart": "",
+ "holdKey": "",
+ "releaseImmediately": 0,
+ "maxLoops": 0,
+ "jumpTarget": "",
+ "exitAction": 0,
+ "exitTarget": "",
+ "objectStates": [
+  {
+   "target": {
+    "exposedName": {
+     "id": "277404576"
+    },
+    "defaultValue": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    }
+   },
+   "activeState": 1
+  },
+  {
+   "target": {
+    "exposedName": {
+     "id": "1205025471"
+    },
+    "defaultValue": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    }
+   },
+   "activeState": 1
+  }
+ ]
+}

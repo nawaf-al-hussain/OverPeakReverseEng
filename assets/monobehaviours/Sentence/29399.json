@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "WhatWasTheSignal_Borah (2)",
+ "DefaultText": "...It's a resonance signal.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "...\u8fd9\u662f\u4e00\u4e2a\u5171\u632f\u4fe1\u53f7\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "...Es una se\u00f1al de resonancia."
+  },
+  {
+   "Language": 3,
+   "Text": "...\u00c9 um sinal de resson\u00e2ncia."
+  },
+  {
+   "Language": 4,
+   "Text": "...\u042d\u0442\u043e \u0440\u0435\u0437\u043e\u043d\u0430\u043d\u0441\u043d\u044b\u0439 \u0441\u0438\u0433\u043d\u0430\u043b."
+  },
+  {
+   "Language": 5,
+   "Text": "...\u5171\u632f\u4fe1\u53f7\u3067\u3059\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "...\uacf5\uba85 \uc2e0\ud638\uc785\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "...Es ist ein Resonanzsignal."
+  },
+  {
+   "Language": 8,
+   "Text": "...C'est un signal de r\u00e9sonance."
+  },
+  {
+   "Language": 9,
+   "Text": "...Itu adalah sinyal resonansi."
+  },
+  {
+   "Language": 10,
+   "Text": "...Bu bir rezonans sinyali."
+  },
+  {
+   "Language": 11,
+   "Text": "...\u0e40\u0e1b\u0e47\u0e19\u0e2a\u0e31\u0e0d\u0e0d\u0e32\u0e13\u0e40\u0e23\u0e42\u0e0b\u0e41\u0e19\u0e19\u0e0b\u0e4c"
+  },
+  {
+   "Language": 12,
+   "Text": "...\u0110\u00f3 l\u00e0 t\u00edn hi\u1ec7u c\u1ed9ng h\u01b0\u1edfng."
+  },
+  {
+   "Language": 13,
+   "Text": "...\u0625\u0646\u0647\u0627 \u0625\u0634\u0627\u0631\u0629 \u0631\u0646\u064a\u0646."
+  },
+  {
+   "Language": 14,
+   "Text": "...\u092f\u0939 \u090f\u0915 \u0905\u0928\u0941\u0928\u093e\u0926 \u0938\u0902\u0915\u0947\u0924 \u0939\u0948\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "...\u0b87\u0ba4\u0bc1 \u0b92\u0bb0\u0bc1 \u0b85\u0ba4\u0bbf\u0bb0\u0bcd\u0bb5\u0bc1 \u0b9a\u0bae\u0bbf\u0b95\u0bcd\u0b9e\u0bc8."
+  },
+  {
+   "Language": 16,
+   "Text": "...\u05d6\u05d4\u05d5 \u05d0\u05d5\u05ea \u05ea\u05d4\u05d5\u05d3\u05d4."
+  },
+  {
+   "Language": 17,
+   "Text": "...\u00c8 un segnale di risonanza."
+  },
+  {
+   "Language": 18,
+   "Text": "...To sygna\u0142 rezonansowy."
+  },
+  {
+   "Language": 19,
+   "Text": "...Ia adalah isyarat resonans."
+  },
+  {
+   "Language": 20,
+   "Text": "...\u098f\u099f\u09bf \u098f\u0995\u099f\u09bf \u0985\u09a8\u09c1\u09b0\u09a3\u09a8 \u09b8\u0982\u0995\u09c7\u09a4\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "...\u1012\u102b\u101f\u102c \u1015\u1032\u1037\u1010\u1004\u103a\u1011\u1015\u103a\u1010\u1032\u1037 \u1021\u1001\u103b\u1000\u103a\u1015\u103c\u1019\u103e\u102f\u1010\u1005\u103a\u1001\u102f\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "...To je signal rezonancije."
+  },
+  {
+   "Language": 23,
+   "Text": "...\u0395\u03af\u03bd\u03b1\u03b9 \u03ad\u03bd\u03b1 \u03c3\u03ae\u03bc\u03b1 \u03c3\u03c5\u03bd\u03c4\u03bf\u03bd\u03b9\u03c3\u03bc\u03bf\u03cd."
+  },
+  {
+   "Language": 24,
+   "Text": "...\u0d07\u0d24\u0d4a\u0d30\u0d41 \u0d05\u0d28\u0d41\u0d30\u0d23\u0d28 \u0d38\u0d3f\u0d17\u0d4d\u0d28\u0d32\u0d3e\u0d23\u0d4d."
+  },
+  {
+   "Language": 25,
+   "Text": "... \u092f\u094b \u090f\u0915 \u0905\u0928\u0941\u0928\u093e\u0926 \u0938\u0902\u0915\u0947\u0924 \u0939\u094b\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "...Este un semnal de rezonan\u021b\u0103."
+  },
+  {
+   "Language": 27,
+   "Text": "...Ito ay isang resonance signal."
+  },
+  {
+   "Language": 28,
+   "Text": "...\u0426\u0435 \u0440\u0435\u0437\u043e\u043d\u0430\u043d\u0441\u043d\u0438\u0439 \u0441\u0438\u0433\u043d\u0430\u043b."
+  }
+ ]
+}

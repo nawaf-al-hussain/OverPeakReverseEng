@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "WhereStarBridgeHiding_Borah (1)",
+ "DefaultText": "I'm not scared of you.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6211\u4e0d\u6015\u4f60\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "No te tengo miedo."
+  },
+  {
+   "Language": 3,
+   "Text": "N\u00e3o tenho medo de voc\u00ea."
+  },
+  {
+   "Language": 4,
+   "Text": "\u042f \u0442\u0435\u0431\u044f \u043d\u0435 \u0431\u043e\u044e\u0441\u044c."
+  },
+  {
+   "Language": 5,
+   "Text": "\u79c1\u306f\u3042\u306a\u305f\u3092\u6016\u304c\u3063\u3066\u3044\u307e\u305b\u3093\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub098\ub294 \ub2f9\uc2e0\uc744 \ub450\ub824\uc6cc\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "Ich habe keine Angst vor dir."
+  },
+  {
+   "Language": 8,
+   "Text": "Je n'ai pas peur de toi."
+  },
+  {
+   "Language": 9,
+   "Text": "Aku tidak takut padamu."
+  },
+  {
+   "Language": 10,
+   "Text": "Senden korkmuyorum."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e09\u0e31\u0e19\u0e44\u0e21\u0e48\u0e01\u0e25\u0e31\u0e27\u0e40\u0e18\u0e2d\u0e2b\u0e23\u0e2d\u0e01"
+  },
+  {
+   "Language": 12,
+   "Text": "T\u00f4i kh\u00f4ng s\u1ee3 b\u1ea1n."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0623\u0646\u0627 \u0644\u0633\u062a \u062e\u0627\u0626\u0641\u0627 \u0645\u0646\u0643."
+  },
+  {
+   "Language": 14,
+   "Text": "\u092e\u0948\u0902 \u0924\u0941\u092e\u0938\u0947 \u0928\u0939\u0940\u0902 \u0921\u0930\u0924\u093e\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bbe\u0ba9\u0bcd \u0b89\u0ba9\u0bcd\u0ba9\u0bc8\u0b95\u0bcd \u0b95\u0ba3\u0bcd\u0b9f\u0bc1 \u0baa\u0baf\u0baa\u0bcd\u0baa\u0b9f\u0bb5\u0bbf\u0bb2\u0bcd\u0bb2\u0bc8."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05e0\u05d9 \u05dc\u05d0 \u05de\u05e4\u05d7\u05d3 \u05de\u05de\u05da."
+  },
+  {
+   "Language": 17,
+   "Text": "Non ho paura di te."
+  },
+  {
+   "Language": 18,
+   "Text": "Nie boj\u0119 si\u0119 ciebie."
+  },
+  {
+   "Language": 19,
+   "Text": "Saya tidak takut dengan awak."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09ae\u09bf \u09a4\u09cb\u09ae\u09be\u0995\u09c7 \u09ad\u09af\u09bc \u09aa\u09be\u0987 \u09a8\u09be\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1004\u102b \u1019\u1004\u103a\u1038\u1000\u102d\u102f \u1019\u1000\u103c\u1031\u102c\u1000\u103a\u1018\u1030\u1038\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Ne bojim te se."
+  },
+  {
+   "Language": 23,
+   "Text": "\u0394\u03b5\u03bd \u03c3\u03b5 \u03c6\u03bf\u03b2\u03ac\u03bc\u03b1\u03b9."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d0e\u0d28\u0d3f\u0d15\u0d4d\u0d15\u0d4d \u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d33\u0d46 \u0d2a\u0d47\u0d1f\u0d3f\u0d2f\u0d3f\u0d32\u0d4d\u0d32."
+  },
+  {
+   "Language": 25,
+   "Text": "\u092e \u0924\u093f\u092e\u0940\u0938\u0901\u0917 \u0921\u0930\u093e\u090f\u0915\u094b \u091b\u0948\u0928\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Nu mi-e fric\u0103 de tine."
+  },
+  {
+   "Language": 27,
+   "Text": "Hindi ako natatakot sa iyo."
+  },
+  {
+   "Language": 28,
+   "Text": "\u042f \u0442\u0435\u0431\u0435 \u043d\u0435 \u0431\u043e\u044e\u0441\u044f."
+  }
+ ]
+}

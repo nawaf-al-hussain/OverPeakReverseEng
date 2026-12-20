@@ -1,0 +1,39 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "Seq5_AfterHelichaseMid",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 551
+ },
+ "subtitles": [
+  {
+   "_time": 0.17384843528270721,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4540
+   }
+  },
+  {
+   "_time": 0.48999059200286865,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.6463595628738403,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4223
+   }
+  }
+ ]
+}

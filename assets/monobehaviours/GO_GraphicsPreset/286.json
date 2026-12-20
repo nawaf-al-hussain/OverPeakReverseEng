@@ -1,0 +1,419 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 25702694912
+ },
+ "m_Name": "Graphics Preset",
+ "Presets": [
+  {
+   "Label": 5,
+   "Values": [
+    {
+     "Key": "TEXTURE_QUALITY",
+     "Value": 0.0
+    },
+    {
+     "Key": "INTERIOR_MAPPING",
+     "Value": 0.0
+    },
+    {
+     "Key": "SHADOWS",
+     "Value": 0.0
+    },
+    {
+     "Key": "SHADOW_RESOLUTION",
+     "Value": 0.0
+    },
+    {
+     "Key": "SHADOW_DISTANCE",
+     "Value": 0.0
+    },
+    {
+     "Key": "LOD",
+     "Value": 0.0
+    },
+    {
+     "Key": "LOD_UPDATE_RATE",
+     "Value": 0.0
+    },
+    {
+     "Key": "DRAW_DISTANCE",
+     "Value": 0.0
+    },
+    {
+     "Key": "ANTI_ALIASING",
+     "Value": 0.0
+    },
+    {
+     "Key": "MOTION_BLUR",
+     "Value": 0.0
+    },
+    {
+     "Key": "AMBIENT_OCCLUSION",
+     "Value": 0.0
+    },
+    {
+     "Key": "DEPTH_OF_FIELD",
+     "Value": 0.0
+    },
+    {
+     "Key": "BLOOM",
+     "Value": 0.0
+    },
+    {
+     "Key": "POPULATION_DENSITY",
+     "Value": 0.0
+    },
+    {
+     "Key": "VEHICLE_DENSITY",
+     "Value": 0.0
+    },
+    {
+     "Key": "INTERIOR_POPULATION",
+     "Value": 0.0
+    },
+    {
+     "Key": "DYNAMIC_CLOUD",
+     "Value": 0.0
+    },
+    {
+     "Key": "WATER_QUALITY",
+     "Value": 0.0
+    },
+    {
+     "Key": "DESTRUCTION_QUALITY",
+     "Value": 0.0
+    }
+   ]
+  },
+  {
+   "Label": 6,
+   "Values": [
+    {
+     "Key": "TEXTURE_QUALITY",
+     "Value": 1.0
+    },
+    {
+     "Key": "INTERIOR_MAPPING",
+     "Value": 0.0
+    },
+    {
+     "Key": "SHADOWS",
+     "Value": 1.0
+    },
+    {
+     "Key": "SHADOW_RESOLUTION",
+     "Value": 1.0
+    },
+    {
+     "Key": "SHADOW_DISTANCE",
+     "Value": 2.0
+    },
+    {
+     "Key": "LOD",
+     "Value": 2.0
+    },
+    {
+     "Key": "LOD_UPDATE_RATE",
+     "Value": 1.0
+    },
+    {
+     "Key": "DRAW_DISTANCE",
+     "Value": 2.0
+    },
+    {
+     "Key": "ANTI_ALIASING",
+     "Value": 0.0
+    },
+    {
+     "Key": "MOTION_BLUR",
+     "Value": 0.0
+    },
+    {
+     "Key": "AMBIENT_OCCLUSION",
+     "Value": 0.0
+    },
+    {
+     "Key": "DEPTH_OF_FIELD",
+     "Value": 1.0
+    },
+    {
+     "Key": "BLOOM",
+     "Value": 0.0
+    },
+    {
+     "Key": "POPULATION_DENSITY",
+     "Value": 1.0
+    },
+    {
+     "Key": "VEHICLE_DENSITY",
+     "Value": 1.0
+    },
+    {
+     "Key": "INTERIOR_POPULATION",
+     "Value": 0.0
+    },
+    {
+     "Key": "DYNAMIC_CLOUD",
+     "Value": 1.0
+    },
+    {
+     "Key": "WATER_QUALITY",
+     "Value": 1.0
+    },
+    {
+     "Key": "DESTRUCTION_QUALITY",
+     "Value": 0.0
+    }
+   ]
+  },
+  {
+   "Label": 7,
+   "Values": [
+    {
+     "Key": "TEXTURE_QUALITY",
+     "Value": 2.0
+    },
+    {
+     "Key": "INTERIOR_MAPPING",
+     "Value": 1.0
+    },
+    {
+     "Key": "SHADOWS",
+     "Value": 2.0
+    },
+    {
+     "Key": "SHADOW_RESOLUTION",
+     "Value": 2.0
+    },
+    {
+     "Key": "SHADOW_DISTANCE",
+     "Value": 3.0
+    },
+    {
+     "Key": "LOD",
+     "Value": 3.0
+    },
+    {
+     "Key": "LOD_UPDATE_RATE",
+     "Value": 2.0
+    },
+    {
+     "Key": "DRAW_DISTANCE",
+     "Value": 2.0
+    },
+    {
+     "Key": "ANTI_ALIASING",
+     "Value": 1.0
+    },
+    {
+     "Key": "MOTION_BLUR",
+     "Value": 0.0
+    },
+    {
+     "Key": "AMBIENT_OCCLUSION",
+     "Value": 0.0
+    },
+    {
+     "Key": "DEPTH_OF_FIELD",
+     "Value": 1.0
+    },
+    {
+     "Key": "BLOOM",
+     "Value": 0.0
+    },
+    {
+     "Key": "POPULATION_DENSITY",
+     "Value": 2.0
+    },
+    {
+     "Key": "VEHICLE_DENSITY",
+     "Value": 2.0
+    },
+    {
+     "Key": "INTERIOR_POPULATION",
+     "Value": 1.0
+    },
+    {
+     "Key": "DYNAMIC_CLOUD",
+     "Value": 2.0
+    },
+    {
+     "Key": "WATER_QUALITY",
+     "Value": 1.0
+    },
+    {
+     "Key": "DESTRUCTION_QUALITY",
+     "Value": 1.0
+    }
+   ]
+  },
+  {
+   "Label": 8,
+   "Values": [
+    {
+     "Key": "TEXTURE_QUALITY",
+     "Value": 3.0
+    },
+    {
+     "Key": "INTERIOR_MAPPING",
+     "Value": 1.0
+    },
+    {
+     "Key": "SHADOWS",
+     "Value": 2.0
+    },
+    {
+     "Key": "SHADOW_RESOLUTION",
+     "Value": 3.0
+    },
+    {
+     "Key": "SHADOW_DISTANCE",
+     "Value": 3.0
+    },
+    {
+     "Key": "LOD",
+     "Value": 3.0
+    },
+    {
+     "Key": "LOD_UPDATE_RATE",
+     "Value": 2.0
+    },
+    {
+     "Key": "DRAW_DISTANCE",
+     "Value": 3.0
+    },
+    {
+     "Key": "ANTI_ALIASING",
+     "Value": 1.0
+    },
+    {
+     "Key": "MOTION_BLUR",
+     "Value": 0.5
+    },
+    {
+     "Key": "AMBIENT_OCCLUSION",
+     "Value": 1.0
+    },
+    {
+     "Key": "DEPTH_OF_FIELD",
+     "Value": 1.0
+    },
+    {
+     "Key": "BLOOM",
+     "Value": 1.0
+    },
+    {
+     "Key": "POPULATION_DENSITY",
+     "Value": 3.0
+    },
+    {
+     "Key": "VEHICLE_DENSITY",
+     "Value": 3.0
+    },
+    {
+     "Key": "INTERIOR_POPULATION",
+     "Value": 1.0
+    },
+    {
+     "Key": "DYNAMIC_CLOUD",
+     "Value": 2.0
+    },
+    {
+     "Key": "WATER_QUALITY",
+     "Value": 1.0
+    },
+    {
+     "Key": "DESTRUCTION_QUALITY",
+     "Value": 1.0
+    }
+   ]
+  },
+  {
+   "Label": 9,
+   "Values": [
+    {
+     "Key": "TEXTURE_QUALITY",
+     "Value": 3.0
+    },
+    {
+     "Key": "INTERIOR_MAPPING",
+     "Value": 1.0
+    },
+    {
+     "Key": "SHADOWS",
+     "Value": 2.0
+    },
+    {
+     "Key": "SHADOW_RESOLUTION",
+     "Value": 3.0
+    },
+    {
+     "Key": "SHADOW_DISTANCE",
+     "Value": 4.0
+    },
+    {
+     "Key": "LOD",
+     "Value": 4.0
+    },
+    {
+     "Key": "LOD_UPDATE_RATE",
+     "Value": 2.0
+    },
+    {
+     "Key": "DRAW_DISTANCE",
+     "Value": 3.0
+    },
+    {
+     "Key": "ANTI_ALIASING",
+     "Value": 3.0
+    },
+    {
+     "Key": "MOTION_BLUR",
+     "Value": 0.5
+    },
+    {
+     "Key": "AMBIENT_OCCLUSION",
+     "Value": 1.0
+    },
+    {
+     "Key": "DEPTH_OF_FIELD",
+     "Value": 1.0
+    },
+    {
+     "Key": "BLOOM",
+     "Value": 1.0
+    },
+    {
+     "Key": "POPULATION_DENSITY",
+     "Value": 3.0
+    },
+    {
+     "Key": "VEHICLE_DENSITY",
+     "Value": 3.0
+    },
+    {
+     "Key": "INTERIOR_POPULATION",
+     "Value": 1.0
+    },
+    {
+     "Key": "DYNAMIC_CLOUD",
+     "Value": 2.0
+    },
+    {
+     "Key": "WATER_QUALITY",
+     "Value": 1.0
+    },
+    {
+     "Key": "DESTRUCTION_QUALITY",
+     "Value": 1.0
+    }
+   ]
+  }
+ ]
+}

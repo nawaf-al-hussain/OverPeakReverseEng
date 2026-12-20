@@ -1,0 +1,49 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 12074
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 33101447168
+ },
+ "m_Name": "",
+ "scrollRect": {
+  "m_FileID": 0,
+  "m_PathID": 31009
+ },
+ "autoScroll": 1,
+ "autoScrollSpeed": 60.0,
+ "touchStopsAutoScroll": 1,
+ "draggable": 0,
+ "loop": 0,
+ "loopDelay": 2.0,
+ "OnCreditsComplete": {
+  "m_PersistentCalls": {
+   "m_Calls": [
+    {
+     "m_Target": {
+      "m_FileID": 0,
+      "m_PathID": 10425
+     },
+     "m_TargetAssemblyTypeName": "UnityEngine.GameObject, UnityEngine",
+     "m_MethodName": "SetActive",
+     "m_Mode": 6,
+     "m_Arguments": {
+      "m_ObjectArgument": {
+       "m_FileID": 0,
+       "m_PathID": 0
+      },
+      "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+      "m_IntArgument": 0,
+      "m_FloatArgument": 0.0,
+      "m_StringArgument": "",
+      "m_BoolArgument": 1
+     },
+     "m_CallState": 2
+    }
+   ]
+  }
+ }
+}

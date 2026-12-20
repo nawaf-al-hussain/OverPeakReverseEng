@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_01 (WhileDriving) (2) (0)",
+ "DefaultText": "The fuck are you staring at? MOVE!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4f60\u4ed6\u5988\u5728\u770b\u4ec0\u4e48\uff1f\u79fb\u52a8\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00bfQu\u00e9 carajo est\u00e1s mirando? \u00a1MOVER!"
+  },
+  {
+   "Language": 3,
+   "Text": "Que porra voc\u00ea est\u00e1 olhando? MOVER!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041d\u0430 \u0445\u0435\u0440 \u0442\u044b \u0441\u043c\u043e\u0442\u0440\u0438\u0448\u044c? \u0414\u0412\u0418\u0413\u0410\u0422\u042c\u0421\u042f!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u4e00\u4f53\u898b\u3064\u3081\u3066\u308b\u306e\uff1f\u52d5\u304f\uff01"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc820\uc7a5 \uccd0\ub2e4\ubcf4\uace0 \uc788\ub294 \uac70\uc57c? \uc774\ub3d9\ud558\ub2e4!"
+  },
+  {
+   "Language": 7,
+   "Text": "Was zum Teufel starrst du da an? BEWEGEN!"
+  },
+  {
+   "Language": 8,
+   "Text": "Putain, tu regardes ? SE D\u00c9PLACER!"
+  },
+  {
+   "Language": 9,
+   "Text": "Apa yang kamu lihat? BERGERAK!"
+  },
+  {
+   "Language": 10,
+   "Text": "Neye bak\u0131yorsun? TA\u015eINMAK!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e04\u0e38\u0e13\u0e01\u0e33\u0e25\u0e31\u0e07\u0e08\u0e49\u0e2d\u0e07\u0e21\u0e2d\u0e07\u0e2d\u0e22\u0e39\u0e48\u0e40\u0e2b\u0e23\u0e2d? \u0e40\u0e04\u0e25\u0e37\u0e48\u0e2d\u0e19\u0e44\u0e2b\u0e27!"
+  },
+  {
+   "Language": 12,
+   "Text": "B\u1ea1n \u0111ang nh\u00ecn ch\u1eb1m ch\u1eb1m v\u00e0o c\u00e1i qu\u00e1i g\u00ec v\u1eady? DI CHUY\u1ec2N!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0645\u0627 \u0647\u064a \u0627\u0644\u0644\u0639\u0646\u0629 \u0627\u0644\u062a\u064a \u062a\u062d\u062f\u0642 \u0628\u0647\u0627\u061f \u064a\u062a\u062d\u0631\u0643!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0915\u094d\u092f\u093e \u0924\u0941\u092e \u0918\u0942\u0930 \u0930\u0939\u0947 \u0939\u094b? \u0915\u0926\u092e!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0bae\u0bc1\u0bb1\u0bc8\u0ba4\u0bcd\u0ba4\u0bc1\u0baa\u0bcd \u0baa\u0bbe\u0bb0\u0bcd\u0b95\u0bcd\u0b95\u0bbf\u0bb1\u0bc0\u0bb0\u0bcd\u0b95\u0bb3\u0bbe? \u0ba8\u0b95\u0bb0\u0bcd\u0ba4\u0bcd\u0ba4\u0bc1!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05dc\u05e2\u05d6\u05d0\u05d6\u05dc \u05d0\u05ea\u05d4 \u05d1\u05d5\u05d4\u05d4? \u05de\u05b7\u05d4\u05b2\u05dc\u05b8\u05da!"
+  },
+  {
+   "Language": 17,
+   "Text": "Che cazzo stai fissando? MOSSA!"
+  },
+  {
+   "Language": 18,
+   "Text": "Na co si\u0119 kurwa gapisz? PRZENOSI\u0106!"
+  },
+  {
+   "Language": 19,
+   "Text": "Apa yang anda lihat? BERGERAK!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09aa\u09a8\u09bf \u0995\u09bf \u09a4\u09be\u0995\u09be\u099a\u09cd\u099b\u09c7\u09a8? \u09b8\u09b0\u09be\u09a8!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1019\u1004\u103a\u1038 \u1004\u1031\u1038\u1000\u103c\u100a\u1037\u103a\u1014\u1031\u1010\u102c\u101c\u102c\u1038\u104b \u101b\u103d\u103e\u1031\u1037\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "U koji kurac bulji\u0161? POTEZ!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a3\u03c4\u03bf \u03b4\u03b9\u03ac\u03bf\u03bb\u03bf \u03ba\u03bf\u03b9\u03c4\u03ac\u03c2 \u03b5\u03c0\u03af\u03bc\u03bf\u03bd\u03b1; \u039a\u0399\u039d\u0397\u03a3\u0397!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d7e \u0d24\u0d41\u0d31\u0d3f\u0d1a\u0d4d\u0d1a\u0d41\u0d28\u0d4b\u0d15\u0d4d\u0d15\u0d41\u0d15\u0d2f\u0d3e\u0d23\u0d4b? \u0d28\u0d40\u0d15\u0d4d\u0d15\u0d41\u0d15!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0915\u0947 \u0924\u092a\u093e\u0908 \u0939\u0947\u0930\u094d\u0926\u0948 \u0939\u0941\u0928\u0941\u0939\u0941\u0928\u094d\u091b? \u0938\u093e\u0930\u094d\u0928\u0941\u0939\u094b\u0938\u094d!"
+  },
+  {
+   "Language": 26,
+   "Text": "La naiba te ui\u021bi? MI\u015eCARE!"
+  },
+  {
+   "Language": 27,
+   "Text": "The fuck tinititigan mo? GALAW!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041d\u0430 \u0445\u0440\u0435\u043d\u0430 \u0442\u0438 \u0434\u0438\u0432\u0438\u0448\u0441\u044f? \u0420\u0423\u0425\u0410\u0419\u0421\u042f!"
+  }
+ ]
+}

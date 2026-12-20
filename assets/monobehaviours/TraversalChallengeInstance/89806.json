@@ -1,0 +1,40 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 13832
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 16055795712
+ },
+ "m_Name": "",
+ "Checkpoints": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 24998
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 38072
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27907
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 43200
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27392
+  }
+ ],
+ "InitialPosition": {
+  "m_FileID": 0,
+  "m_PathID": 23439
+ },
+ "Time": 45,
+ "isLocked": 0
+}

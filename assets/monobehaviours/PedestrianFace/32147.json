@@ -1,0 +1,34 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3544
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 37916508160
+ },
+ "m_Name": "",
+ "source": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "voiceData": {
+  "m_FileID": 0,
+  "m_PathID": 28013
+ },
+ "sensitivity": 5.0,
+ "smoothing": 15.0,
+ "mouthIndex": 1,
+ "UseExpression": 1,
+ "CurrentExpression": 0,
+ "fearIndex": 2,
+ "smileIndex": 10,
+ "angryIndex": 4,
+ "UseBlink": 1,
+ "blinkIndex": 5,
+ "updatesPerSecond": 30.0,
+ "skipWhenNotVisible": 1,
+ "blendShapeUpdateThreshold": 0.25,
+ "reapplyWhenAnimated": 1
+}

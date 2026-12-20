@@ -1,0 +1,29 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 432
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 31893487616
+ },
+ "m_Name": "",
+ "spread": 0.30000001192092896,
+ "iteration": 2.0,
+ "blurShader": {
+  "m_FileID": 3,
+  "m_PathID": 86
+ },
+ "FadeBlur": 1,
+ "FadeSpeed": 6.0,
+ "Modifier": {
+  "pulseEvents": [],
+  "lerpSpeed": 6.0,
+  "onValueChanged": {
+   "m_PersistentCalls": {
+    "m_Calls": []
+   }
+  }
+ }
+}

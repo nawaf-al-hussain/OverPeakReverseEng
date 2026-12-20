@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Follow",
+ "DefaultText": "Follow",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5173\u6ce8"
+  },
+  {
+   "Language": 2,
+   "Text": "Seguir"
+  },
+  {
+   "Language": 3,
+   "Text": "Seguir"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041f\u043e\u0434\u043f\u0438\u0441\u0430\u0442\u044c\u0441\u044f"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30d5\u30a9\u30ed\u30fc\u3059\u308b"
+  },
+  {
+   "Language": 6,
+   "Text": "\ud314\ub85c\uc6b0"
+  },
+  {
+   "Language": 7,
+   "Text": "Folgen"
+  },
+  {
+   "Language": 8,
+   "Text": "Suivre"
+  },
+  {
+   "Language": 9,
+   "Text": "Ikuti"
+  },
+  {
+   "Language": 10,
+   "Text": "Takip Et"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e15\u0e34\u0e14\u0e15\u0e32\u0e21"
+  },
+  {
+   "Language": 12,
+   "Text": "Theo d\u00f5i\nCH\u1ebe \u0110\u1ed8 MI\u1ec4N PH\u00cd"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u0648\u0636\u0639 \u0627\u0644\u062d\u0631"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092b\u0949\u0932\u094b \u0915\u0930\u0947\u0902"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0baa\u0bbf\u0ba9\u0bcd\u0ba4\u0bca\u0b9f\u0bb0\u0bb5\u0bc1\u0bae\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e2\u05e7\u05d5\u05d1"
+  },
+  {
+   "Language": 17,
+   "Text": "Segui"
+  },
+  {
+   "Language": 18,
+   "Text": "Obserwuj"
+  },
+  {
+   "Language": 19,
+   "Text": "Ikuti"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0985\u09a8\u09c1\u09b8\u09b0\u09a3 \u0995\u09b0\u09c1\u09a8"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101c\u102d\u102f\u1000\u103a\u1014\u102c\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Slijedite"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0391\u03ba\u03bf\u03bb\u03bf\u03c5\u03b8\u03ae\u03c3\u03c4\u03b5"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2a\u0d3f\u0d28\u0d4d\u0d24\u0d41\u0d1f\u0d30\u0d41\u0d15"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092b\u0932\u094b \u0917\u0930\u094d\u0928\u0941\u0939\u094b\u0938\u094d"
+  },
+  {
+   "Language": 26,
+   "Text": "Urm\u0103re\u0219te"
+  },
+  {
+   "Language": 27,
+   "Text": "Subaybayan"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0421\u043b\u0456\u0434\u043a\u0443\u0439\u0442\u0435"
+  }
+ ]
+}

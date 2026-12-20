@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "WhatWasTheSignal_Borah (5)",
+ "DefaultText": "Anything capable of responding to it.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4efb\u4f55\u80fd\u591f\u54cd\u5e94\u5b83\u7684\u4e1c\u897f\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Cualquier cosa capaz de responder a \u00e9l."
+  },
+  {
+   "Language": 3,
+   "Text": "Qualquer coisa capaz de responder a isso."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0412\u0441\u0435, \u0447\u0442\u043e \u043c\u043e\u0436\u0435\u0442 \u043d\u0430 \u043d\u0435\u0433\u043e \u043e\u0442\u0432\u0435\u0442\u0438\u0442\u044c."
+  },
+  {
+   "Language": 5,
+   "Text": "\u305d\u308c\u306b\u5bfe\u5fdc\u3067\u304d\u308b\u3082\u306e\u306a\u3089\u4f55\u3067\u3082\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc774\uc5d0 \ub300\uc751\ud560 \uc218 \uc788\ub294 \ubaa8\ub4e0 \uac83."
+  },
+  {
+   "Language": 7,
+   "Text": "Alles, was in der Lage ist, darauf zu reagieren."
+  },
+  {
+   "Language": 8,
+   "Text": "Tout ce qui est capable d'y r\u00e9pondre."
+  },
+  {
+   "Language": 9,
+   "Text": "Apa pun yang mampu meresponsnya."
+  },
+  {
+   "Language": 10,
+   "Text": "Buna yan\u0131t verebilecek herhangi bir \u015fey."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2d\u0e30\u0e44\u0e23\u0e01\u0e47\u0e15\u0e32\u0e21\u0e17\u0e35\u0e48\u0e2a\u0e32\u0e21\u0e32\u0e23\u0e16\u0e15\u0e2d\u0e1a\u0e2a\u0e19\u0e2d\u0e07\u0e44\u0e14\u0e49"
+  },
+  {
+   "Language": 12,
+   "Text": "B\u1ea5t c\u1ee9 th\u1ee9 g\u00ec c\u00f3 kh\u1ea3 n\u0103ng \u0111\u00e1p \u1ee9ng n\u00f3."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0623\u064a \u0634\u064a\u0621 \u0642\u0627\u062f\u0631 \u0639\u0644\u0649 \u0627\u0644\u0627\u0633\u062a\u062c\u0627\u0628\u0629 \u0644\u0647."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0915\u094b\u0908 \u092d\u0940 \u091a\u0940\u091c\u093c \u0907\u0938\u0915\u093e \u091c\u0935\u093e\u092c \u0926\u0947\u0928\u0947 \u092e\u0947\u0902 \u0938\u0915\u094d\u0937\u092e \u0939\u0948\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b8e\u0ba4\u0bc8\u0baf\u0bc1\u0bae\u0bcd \u0baa\u0ba4\u0bbf\u0bb2\u0bb3\u0bbf\u0b95\u0bcd\u0b95\u0bc1\u0bae\u0bcd \u0ba4\u0bbf\u0bb1\u0ba9\u0bcd \u0b95\u0bca\u0ba3\u0bcd\u0b9f\u0ba4\u0bc1."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05db\u05dc \u05d3\u05d1\u05e8 \u05e9\u05de\u05e1\u05d5\u05d2\u05dc \u05dc\u05d4\u05d2\u05d9\u05d1 \u05d0\u05dc\u05d9\u05d5."
+  },
+  {
+   "Language": 17,
+   "Text": "Qualsiasi cosa in grado di rispondervi."
+  },
+  {
+   "Language": 18,
+   "Text": "Wszystko, co mo\u017ce na to zareagowa\u0107."
+  },
+  {
+   "Language": 19,
+   "Text": "Apa-apa sahaja yang mampu bertindak balas terhadapnya."
+  },
+  {
+   "Language": 20,
+   "Text": "\u098f\u099f\u09bf\u09a4\u09c7 \u09b8\u09be\u09a1\u09bc\u09be \u09a6\u09bf\u09a4\u09c7 \u09b8\u0995\u09cd\u09b7\u09ae \u09af\u09c7\u0995\u09cb\u09a8\u09cb \u0995\u09bf\u099b\u09c1\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1019\u100a\u103a\u101e\u100a\u1037\u103a\u1021\u101b\u102c\u1019\u1006\u102d\u102f \u1010\u102f\u1036\u1037\u1015\u103c\u1014\u103a\u1014\u102d\u102f\u1004\u103a\u1005\u103d\u1019\u103a\u1038\u101b\u103e\u102d\u101e\u100a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Bilo \u0161to \u0161to mo\u017ee odgovoriti na to."
+  },
+  {
+   "Language": 23,
+   "Text": "\u039f\u03c4\u03b9\u03b4\u03ae\u03c0\u03bf\u03c4\u03b5 \u03bc\u03c0\u03bf\u03c1\u03b5\u03af \u03bd\u03b1 \u03b1\u03bd\u03c4\u03b1\u03c0\u03bf\u03ba\u03c1\u03b9\u03b8\u03b5\u03af \u03c3\u03b5 \u03b1\u03c5\u03c4\u03cc."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d05\u0d24\u0d3f\u0d28\u0d4b\u0d1f\u0d4d \u0d2a\u0d4d\u0d30\u0d24\u0d3f\u0d15\u0d30\u0d3f\u0d15\u0d4d\u0d15\u0d3e\u0d7b \u0d15\u0d34\u0d3f\u0d35\u0d41\u0d33\u0d4d\u0d33 \u0d0e\u0d28\u0d4d\u0d24\u0d41\u0d02."
+  },
+  {
+   "Language": 25,
+   "Text": "\u092f\u0938\u0932\u093e\u0908 \u092a\u094d\u0930\u0924\u093f\u0915\u094d\u0930\u093f\u092f\u093e \u0926\u093f\u0928 \u0938\u0915\u094d\u0937\u092e \u0915\u0941\u0928\u0948 \u092a\u0928\u093f \u0915\u0941\u0930\u093e\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Orice lucru capabil s\u0103 r\u0103spund\u0103 la acesta."
+  },
+  {
+   "Language": 27,
+   "Text": "Anumang bagay na may kakayahang tumugon dito."
+  },
+  {
+   "Language": 28,
+   "Text": "Anything capable of responding to it."
+  }
+ ]
+}

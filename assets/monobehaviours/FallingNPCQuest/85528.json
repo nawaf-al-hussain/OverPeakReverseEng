@@ -1,0 +1,31 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 522
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10653532160
+ },
+ "m_Name": "",
+ "AutoStart": 1,
+ "victimSpawner": {
+  "m_FileID": 0,
+  "m_PathID": 85529
+ },
+ "dropHeight": 45.0,
+ "fallScreenMarker": {
+  "m_FileID": 0,
+  "m_PathID": 85626
+ },
+ "markerOffset": {
+  "x": 0.0,
+  "y": 3.5,
+  "z": 0.0
+ },
+ "questBarPrefab": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Controls Opacity (Label)",
+ "DefaultText": "HUD Opacity",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "HUD \u4e0d\u900f\u660e\u5ea6"
+  },
+  {
+   "Language": 2,
+   "Text": "Opacidad del HUD"
+  },
+  {
+   "Language": 3,
+   "Text": "Opacidade do HUD"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041d\u0435\u043f\u0440\u043e\u0437\u0440\u0430\u0447\u043d\u043e\u0441\u0442\u044c HUD"
+  },
+  {
+   "Language": 5,
+   "Text": "HUD \u306e\u4e0d\u900f\u660e\u5ea6"
+  },
+  {
+   "Language": 6,
+   "Text": "HUD \ubd88\ud22c\uba85\ub3c4"
+  },
+  {
+   "Language": 7,
+   "Text": "HUD-Deckkraft"
+  },
+  {
+   "Language": 8,
+   "Text": "Opacit\u00e9 du HUD"
+  },
+  {
+   "Language": 9,
+   "Text": "HUD Opasitas\nKemampuan Inti"
+  },
+  {
+   "Language": 10,
+   "Text": "HUD Opakl\u0131\u011f\u0131"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e04\u0e27\u0e32\u0e21\u0e17\u0e36\u0e1a\u0e02\u0e2d\u0e07 HUD\n\u0e04\u0e27\u0e32\u0e21\u0e2a\u0e32\u0e21\u0e32\u0e23\u0e16\u0e2b\u0e25\u0e31\u0e01"
+  },
+  {
+   "Language": 12,
+   "Text": "Kh\u1ea3 n\u0103ng c\u1ed1t l\u00f5i c\u1ee7a"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0639\u062a\u0627\u0645\u0629 HUD"
+  },
+  {
+   "Language": 14,
+   "Text": "HUD \u0905\u092a\u093e\u0930\u0926\u0930\u094d\u0936\u093f\u0924\u093e"
+  },
+  {
+   "Language": 15,
+   "Text": "HUD \u0b92\u0bb3\u0bbf\u0baa\u0bc1\u0b95\u0bbe\u0ba8\u0bbf\u0bb2\u0bc8"
+  },
+  {
+   "Language": 16,
+   "Text": "HUD \u05d0\u05d8\u05d9\u05de\u05d5\u05ea"
+  },
+  {
+   "Language": 17,
+   "Text": "Opacit\u00e0 dell'HUD"
+  },
+  {
+   "Language": 18,
+   "Text": "Nieprzezroczysto\u015b\u0107 HUD-u"
+  },
+  {
+   "Language": 19,
+   "Text": "HUD Kelegapan\nKeupayaan Teras"
+  },
+  {
+   "Language": 20,
+   "Text": "HUD \u0985\u09b8\u09cd\u09ac\u099a\u09cd\u099b\u09a4\u09be"
+  },
+  {
+   "Language": 21,
+   "Text": "HUD Opacity"
+  },
+  {
+   "Language": 22,
+   "Text": "HUD neprozirnost"
+  },
+  {
+   "Language": 23,
+   "Text": "HUD \u0391\u03b4\u03b9\u03b1\u03c6\u03ac\u03bd\u03b5\u03b9\u03b1"
+  },
+  {
+   "Language": 24,
+   "Text": "HUD \u0d05\u0d24\u0d3e\u0d30\u0d4d\u0d2f\u0d24"
+  },
+  {
+   "Language": 25,
+   "Text": "HUD \u0905\u0938\u094d\u092a\u0937\u094d\u091f\u0924\u093e"
+  },
+  {
+   "Language": 26,
+   "Text": "Opacitatea HUD"
+  },
+  {
+   "Language": 27,
+   "Text": "HUD Opacity"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041f\u0440\u043e\u0437\u043e\u0440\u0456\u0441\u0442\u044c HUD"
+  }
+ ]
+}

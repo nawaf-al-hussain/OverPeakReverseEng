@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "TRAVERSAL CHALLENGE UNLOCK",
+ "DefaultText": "<b>CHALLENGES UNLOCKED</b>",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "<b>\u6311\u6218\u5df2\u89e3\u9501</b>"
+  },
+  {
+   "Language": 2,
+   "Text": "<b>DESAF\u00cdOS DESBLOQUEADOS</b>"
+  },
+  {
+   "Language": 3,
+   "Text": "<b>DESAFIOS DESBLOQUEADOS</b>"
+  },
+  {
+   "Language": 4,
+   "Text": "<b> \u0412\u042b\u0417\u041e\u0412\u042b \u041e\u0422\u041a\u0420\u042b\u0422\u042b</b>"
+  },
+  {
+   "Language": 5,
+   "Text": "<b>\u30c1\u30e3\u30ec\u30f3\u30b8\u304c\u30ed\u30c3\u30af\u89e3\u9664\u3055\u308c\u307e\u3057\u305f</b>"
+  },
+  {
+   "Language": 6,
+   "Text": "<b>\ucc4c\ub9b0\uc9c0 \uc7a0\uae08 \ud574\uc81c\ub428</b>"
+  },
+  {
+   "Language": 7,
+   "Text": "<b>Herausforderungen freigeschaltet</b>"
+  },
+  {
+   "Language": 8,
+   "Text": "<b>D\u00e9fis d\u00e9bloqu\u00e9s</b>"
+  },
+  {
+   "Language": 9,
+   "Text": "<b>TANTANGAN DIBUKA</b>"
+  },
+  {
+   "Language": 10,
+   "Text": "<b>ZORLUKLAR A\u00c7ILDI</b>"
+  },
+  {
+   "Language": 11,
+   "Text": "<b>\u0e04\u0e27\u0e32\u0e21\u0e17\u0e49\u0e32\u0e17\u0e32\u0e22\u0e17\u0e35\u0e48\u0e1b\u0e25\u0e14\u0e25\u0e47\u0e2d\u0e04</b>"
+  },
+  {
+   "Language": 12,
+   "Text": "<b>TH\u00c1CH TH\u1ee8C M\u1ede KH\u00d3A</b>"
+  },
+  {
+   "Language": 13,
+   "Text": "<b>\u0627\u0644\u062a\u062d\u062f\u064a\u0627\u062a \u0645\u0641\u062a\u0648\u062d\u0629</b>"
+  },
+  {
+   "Language": 14,
+   "Text": "<b>\u091a\u0941\u0928\u094c\u0924\u093f\u092f\u093e\u0901 \u0905\u0928\u0932\u0949\u0915</b>"
+  },
+  {
+   "Language": 15,
+   "Text": "<b>\u0b9a\u0bb5\u0bbe\u0bb2\u0bcd\u0b95\u0bb3\u0bcd \u0ba4\u0bbf\u0bb1\u0b95\u0bcd\u0b95\u0baa\u0bcd\u0baa\u0b9f\u0bcd\u0b9f\u0ba4\u0bc1</b>"
+  },
+  {
+   "Language": 16,
+   "Text": "<b>CALLENGES UNLOCKED</b>"
+  },
+  {
+   "Language": 17,
+   "Text": "<b>SFIDE SBLOCCATE</b>"
+  },
+  {
+   "Language": 18,
+   "Text": "<b>WYZWANIA ODBLOKOWANE</b>"
+  },
+  {
+   "Language": 19,
+   "Text": "<b>CABARAN DIBUKA </b>"
+  },
+  {
+   "Language": 20,
+   "Text": "<b> \u099a\u09cd\u09af\u09be\u09b2\u09c7\u099e\u09cd\u099c\u0997\u09c1\u09b2\u09bf \u0986\u09a8\u09b2\u0995 \u0995\u09b0\u09be </b>"
+  },
+  {
+   "Language": 21,
+   "Text": "<b>CHALLENGES UnlockED</b>"
+  },
+  {
+   "Language": 22,
+   "Text": "<b>IZAZOVI OTKLJU\u010cANI</b>"
+  },
+  {
+   "Language": 23,
+   "Text": "<b>CHALLENGES UNLOCKED</b>"
+  },
+  {
+   "Language": 24,
+   "Text": "<b> \u0d35\u0d46\u0d32\u0d4d\u0d32\u0d41\u0d35\u0d3f\u0d33\u0d3f\u0d15\u0d7e \u0d05\u0d7a\u0d32\u0d4b\u0d15\u0d4d\u0d15\u0d4d \u0d1a\u0d46\u0d2f\u0d4d\u0d24\u0d41</b>"
+  },
+  {
+   "Language": 25,
+   "Text": "<b>CHALLENGES UNLOCKED</b>"
+  },
+  {
+   "Language": 26,
+   "Text": "<b>CHALLENGES DEBLOCAT</b>"
+  },
+  {
+   "Language": 27,
+   "Text": "<b>MGA HAMON NA UNLOCKED</b>"
+  },
+  {
+   "Language": 28,
+   "Text": "<b> \u0412\u0418\u041a\u041b\u0418\u041a\u0418 \u0420\u041e\u0417\u0411\u041b\u041e\u041a\u0423\u0412\u0410\u041d\u041e</b>"
+  }
+ ]
+}

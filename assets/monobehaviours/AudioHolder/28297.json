@@ -1,0 +1,88 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 17431527424
+ },
+ "m_Name": "AudioHolder[Hit Impact]",
+ "containers": [
+  {
+   "ID": "Metal",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 26015
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 26017
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 26019
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 26014
+    }
+   ]
+  },
+  {
+   "ID": "BigFlesh",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 26011
+    }
+   ]
+  },
+  {
+   "ID": "Wood",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 26020
+    }
+   ]
+  },
+  {
+   "ID": "Miscs",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 26013
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 26024
+    }
+   ]
+  },
+  {
+   "ID": "Stone",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 26016
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 26018
+    }
+   ]
+  },
+  {
+   "ID": "Glass",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 26012
+    }
+   ]
+  }
+ ]
+}

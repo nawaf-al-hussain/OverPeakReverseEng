@@ -1,0 +1,39 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "ReactToNPC_Bad4",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 625
+ },
+ "subtitles": [
+  {
+   "_time": 0.32299742102622986,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4178
+   }
+  },
+  {
+   "_time": 0.5699999928474426,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.7260981798171997,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4545
+   }
+  }
+ ]
+}

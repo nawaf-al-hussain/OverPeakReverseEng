@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "STAY WITHIN PRISM CITY",
+ "DefaultText": "<b><color=red>STAY WITHIN</color> <color=white>PRISM CITY</color></b>",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "<b><color=red>\u7559\u5728</color> <color=white>\u68f1\u955c\u57ce</color></b>"
+  },
+  {
+   "Language": 2,
+   "Text": "<b><color=red>QU\u00c9DATE DENTRO</color> <color=white>PRISM CITY</color></b>"
+  },
+  {
+   "Language": 3,
+   "Text": "<b><color=red>FIQUE DENTRO</color> <color=white>CIDADE DO PRISMA</color></b>"
+  },
+  {
+   "Language": 4,
+   "Text": "<b><color=red>\u041e\u0421\u0422\u0410\u0422\u042c\u0421\u042f \u0412\u041d\u0423\u0422\u0420\u0418</color> <color=white>PRISM CITY</color></b>"
+  },
+  {
+   "Language": 5,
+   "Text": "<b><color=red>\u5185\u5074\u306b\u7559\u307e\u308b</color> <color=white>\u30d7\u30ea\u30ba\u30e0\u30b7\u30c6\u30a3</color></b>"
+  },
+  {
+   "Language": 6,
+   "Text": "<b><color=red>IN</color> <color=white>PRISM CITY</color></b>\uc640 \ud568\uaed8 \uc9c0\ub0b4\uc138\uc694"
+  },
+  {
+   "Language": 7,
+   "Text": "<b><color=red>BLEIBEN SIE INNERHALB</color> <color=white>PRISM STADT</color></b>"
+  },
+  {
+   "Language": 8,
+   "Text": "<b><color=red>RESTER DANS</color> <color=white>PRISM CITY</color></b>"
+  },
+  {
+   "Language": 9,
+   "Text": "<b><color=red>TETAP DALAMIN</color> <color=white>PRISM KOTA</color></b>"
+  },
+  {
+   "Language": 10,
+   "Text": "<b><color=red>\u0130\u00e7inde Kal\u0131n</color> <color=white>PRISM \u015eEHR\u0130</color></b>"
+  },
+  {
+   "Language": 11,
+   "Text": "<b><color=red>\u0e2d\u0e22\u0e39\u0e48\u0e20\u0e32\u0e22\u0e43\u0e19IN</color> <color=white>PRISM CITY</color></b>"
+  },
+  {
+   "Language": 12,
+   "Text": "<b><color=red>\u1ede TRONG</color> <color=white>TH\u00c0NH PH\u1ed0 PRISM</color></b>"
+  },
+  {
+   "Language": 13,
+   "Text": "<b><color=red>\u0627\u0628\u0642 \u062f\u0627\u062e\u0644 </color> <color=white>PRISM CITY</color></b>"
+  },
+  {
+   "Language": 14,
+   "Text": "<b><color=red>IN</color> <color=white>PRISM CITY</color></b>"
+  },
+  {
+   "Language": 15,
+   "Text": "<b><color=red>\u0b89\u0bb3\u0bcd\u0bb3\u0bc7 \u0b87\u0bb0\u0bc1</color> <color=white>\u0baa\u0bbf\u0bb0\u0bbf\u0b9a\u0bae\u0bcd \u0ba8\u0b95\u0bb0\u0bae\u0bcd</color></b>"
+  },
+  {
+   "Language": 16,
+   "Text": "<b><color=red>\u05d4\u05d9\u05e9\u05d0\u05e8\u05d5 \u05d1\u05e4\u05e0\u05d9\u05dd</color> <color=white>PRISM CITY</color></b>"
+  },
+  {
+   "Language": 17,
+   "Text": "<b><color=red>RESTA ENTRO</color> <color=white>PRISM CITY</color></b>"
+  },
+  {
+   "Language": 18,
+   "Text": "<b><color=red>ZOSTA\u0143 WIN</color> <color=white>PRISM CITY</color></b>"
+  },
+  {
+   "Language": 19,
+   "Text": "<b><color=red>KEKAL DALAM</color> <color=white>BANDAR PRISM</color></b>"
+  },
+  {
+   "Language": 20,
+   "Text": "<b><color=red>\u098f\u09b0 \u09ae\u09a7\u09cd\u09af\u09c7\u0987 \u09a5\u09be\u0995\u09c1\u09a8</color> <color=white>\u09aa\u09cd\u09b0\u09bf\u099c\u09ae \u09b8\u09bf\u099f\u09bf</color></b>"
+  },
+  {
+   "Language": 21,
+   "Text": "<b><color=red>\u1021\u1011\u1032\u1019\u103e\u102c\u1014\u1031\u1015\u102b\u104b</color> <color=white>PRISM CITY</color></b>"
+  },
+  {
+   "Language": 22,
+   "Text": "<b><color=red>OSTANI SA </color> <color=white>PRISM CITY</color></b>"
+  },
+  {
+   "Language": 23,
+   "Text": "<b><color=red>\u039c\u0395\u0399\u039d\u0395 \u039c\u0395\u03a3\u0391</color> <color=white>\u03a0\u03a1\u0399\u03a3\u039c\u0391 \u03a0\u039f\u039b\u0397</color></b>"
+  },
+  {
+   "Language": 24,
+   "Text": "<b><color=red>\u0d09\u0d33\u0d4d\u0d33\u0d3f\u0d7d \u0d28\u0d3f\u0d7d\u0d15\u0d4d\u0d15\u0d41\u0d15</color> <color=white></color></b>"
+  },
+  {
+   "Language": 25,
+   "Text": "<b><color=red>\u092d\u093f\u0924\u094d\u0930 \u0930\u0939\u0928\u0941\u0939\u094b\u0938\u094d</color> <color=white>\u092a\u094d\u0930\u093f\u091c\u094d\u092e \u0938\u093f\u091f\u0940</color></b>"
+  },
+  {
+   "Language": 26,
+   "Text": "<b><color=red>R\u0102M\u00c2N\u021aI \u00een interior</color> <color=white>PRISM CITY</color></b>"
+  },
+  {
+   "Language": 27,
+   "Text": "<b><color=red>MANATILI SA LOOB</color> <color=white>PRISM CITY</color></b>"
+  },
+  {
+   "Language": 28,
+   "Text": "<b><color=red>\u0417\u0410\u041b\u0418\u0428\u0410\u0419\u0422\u0415\u0421\u042f \u0412 \u041c\u0415\u0416\u0406</color> <color=white>\u041f\u0420\u0418\u0417\u041c\u0410 \u041c\u0406\u0421\u0422\u041e</color></b>"
+  }
+ ]
+}

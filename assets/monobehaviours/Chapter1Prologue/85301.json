@@ -1,0 +1,95 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 316
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20904411136
+ },
+ "m_Name": "",
+ "ChapterName": "Chapter 1 - Prologue",
+ "ChapterIndex": 1,
+ "AutoStart": 1,
+ "UseSave": 1,
+ "UseProgression": 0,
+ "Progression": [],
+ "ProgressionOnChapterStart": 0,
+ "AutoRequestQuests": 0,
+ "ProgressionDifficulty": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "RequestDelay": 12.0,
+ "ShowProgressionOnHUD": 1,
+ "ProgressionIconUnrevealed": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "ProgressionIconRevealed": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "ActiveStep": 0,
+ "GraveKey": "Seq0",
+ "LabKey": "Seq1",
+ "PeakyDeathKey": "Seq2",
+ "IntroductionKey": "Seq3A",
+ "PeakBlasted": "Seq3B",
+ "ParkKey": "Seq3C",
+ "SuperPunchKey": "Seq3D",
+ "LabLighting": {
+  "m_FileID": 3,
+  "m_PathID": 28427
+ },
+ "LabPlayerPosition": {
+  "m_FileID": 0,
+  "m_PathID": 22431
+ },
+ "LabFightParent": {
+  "m_FileID": 0,
+  "m_PathID": 401
+ },
+ "LastRoom": {
+  "m_FileID": 0,
+  "m_PathID": 89268
+ },
+ "LabEndRegion": {
+  "m_FileID": 0,
+  "m_PathID": 88890
+ },
+ "FlightToPart": {
+  "m_FileID": 0,
+  "m_PathID": 85731
+ },
+ "SkinlessMutant": {
+  "m_FileID": 0,
+  "m_PathID": 88800
+ },
+ "SkinlessArenaRadius": 250.0,
+ "backFromDead": {
+  "m_FileID": 2,
+  "m_PathID": 4297
+ },
+ "returnToFight": {
+  "m_FileID": 2,
+  "m_PathID": 4313
+ },
+ "defeatMutant": {
+  "m_FileID": 2,
+  "m_PathID": 4303
+ },
+ "LabEnterVoice": {
+  "m_FileID": 2,
+  "m_PathID": 4386
+ },
+ "PissedNow": {
+  "m_FileID": 2,
+  "m_PathID": 4387
+ },
+ "WhatAMess": {
+  "m_FileID": 2,
+  "m_PathID": 4389
+ }
+}

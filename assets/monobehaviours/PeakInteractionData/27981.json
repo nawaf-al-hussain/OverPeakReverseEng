@@ -1,0 +1,50 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 4177526784
+ },
+ "m_Name": "Smash",
+ "AnimationName": "NPC_Smash",
+ "AnimationHash": -1781198154,
+ "CameraAnimation": {
+  "m_FileID": 0,
+  "m_PathID": 27903
+ },
+ "BoneAnchorPreset": {
+  "m_FileID": 0,
+  "m_PathID": 27897
+ },
+ "GroundCrack": 1,
+ "UseGore": 1,
+ "GoreType": 1,
+ "GoreTime": 1.7999999523162842,
+ "GoreShake": {
+  "m_FileID": 0,
+  "m_PathID": 27920
+ },
+ "UseLaser": 0,
+ "LaserTime": 0.5,
+ "Name": {
+  "m_FileID": 0,
+  "m_PathID": 26801
+ },
+ "Description": {
+  "m_FileID": 0,
+  "m_PathID": 28571
+ },
+ "Preview": {
+  "m_FileID": 0,
+  "m_PathID": 3087
+ },
+ "Icon": {
+  "m_FileID": 0,
+  "m_PathID": 3056
+ },
+ "SkillID": "_smash",
+ "UnlockByDefault": 0
+}

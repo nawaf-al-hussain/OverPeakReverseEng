@@ -1,0 +1,36 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1627389952
+ },
+ "m_Name": "JFieldway",
+ "Name": {
+  "m_FileID": 0,
+  "m_PathID": 26947
+ },
+ "Description": {
+  "m_FileID": 0,
+  "m_PathID": 26982
+ },
+ "Icon": {
+  "m_FileID": 0,
+  "m_PathID": 3037
+ },
+ "Template": {
+  "m_FileID": 0,
+  "m_PathID": 30981
+ },
+ "UnlockByDefault": 0,
+ "CustomUnlock": 0,
+ "UnlockMessage": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "Credits": 6500,
+ "TryUsingAds": 1
+}

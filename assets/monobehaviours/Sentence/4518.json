@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Disturbance at the Statue (Title)",
+ "DefaultText": "Disturbance at the Statue",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u96d5\u50cf\u53d7\u5230\u5e72\u6270"
+  },
+  {
+   "Language": 2,
+   "Text": "Disturbios en la estatua"
+  },
+  {
+   "Language": 3,
+   "Text": "Perturba\u00e7\u00e3o na Est\u00e1tua"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0411\u0435\u0441\u043f\u043e\u0440\u044f\u0434\u043a\u0438 \u0443 \u0441\u0442\u0430\u0442\u0443\u0438"
+  },
+  {
+   "Language": 5,
+   "Text": "\u9285\u50cf\u9a12\u52d5"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub3d9\uc0c1 \uc18c\ub780"
+  },
+  {
+   "Language": 7,
+   "Text": "St\u00f6rung an der Statue"
+  },
+  {
+   "Language": 8,
+   "Text": "Perturbation \u00e0 la statue"
+  },
+  {
+   "Language": 9,
+   "Text": "Gangguan di Patung"
+  },
+  {
+   "Language": 10,
+   "Text": "Heykelde Rahats\u0131zl\u0131k"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e01\u0e32\u0e23\u0e23\u0e1a\u0e01\u0e27\u0e19\u0e17\u0e35\u0e48\u0e23\u0e39\u0e1b\u0e1b\u0e31\u0e49\u0e19"
+  },
+  {
+   "Language": 12,
+   "Text": "S\u1ef1 x\u00e1o tr\u1ed9n t\u1ea1i b\u1ee9c t\u01b0\u1ee3ng"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0636\u0637\u0631\u0627\u0628 \u0641\u064a \u0627\u0644\u062a\u0645\u062b\u0627\u0644"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092a\u094d\u0930\u0924\u093f\u092e\u093e \u092a\u0930 \u0905\u0936\u093e\u0902\u0924\u093f"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b9a\u0bbf\u0bb2\u0bc8\u0baf\u0bbf\u0bb2\u0bcd \u0b87\u0b9f\u0bc8\u0baf\u0bc2\u0bb1\u0bc1"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05e4\u05e8\u05e2\u05d4 \u05d1\u05e4\u05e1\u05dc"
+  },
+  {
+   "Language": 17,
+   "Text": "Disturbi alla Statua"
+  },
+  {
+   "Language": 18,
+   "Text": "Zak\u0142\u00f3cenia przy pos\u0105gu"
+  },
+  {
+   "Language": 19,
+   "Text": "Gangguan di Patung"
+  },
+  {
+   "Language": 20,
+   "Text": "\u099d\u09be\u09ae\u09c7\u09b2\u09be"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1014\u103e\u1031\u102c\u1004\u1037\u103a\u101a\u103e\u1000\u103a\u1019\u103e\u102f"
+  },
+  {
+   "Language": 22,
+   "Text": "Smetnje kod kipa"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0391\u03bd\u03b1\u03c3\u03c4\u03ac\u03c4\u03c9\u03c3\u03b7 \u03c3\u03c4\u03bf \u0386\u03b3\u03b1\u03bb\u03bc\u03b1"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2a\u0d4d\u0d30\u0d24\u0d3f\u0d2e\u0d2f\u0d3f\u0d32\u0d46 \u0d05\u0d38\u0d4d\u0d35\u0d38\u0d4d\u0d25\u0d24"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092e\u0942\u0930\u094d\u0924\u093f\u092e\u093e \u0905\u0936\u093e\u0928\u094d\u0924\u093f"
+  },
+  {
+   "Language": 26,
+   "Text": "Tulburare la Statuie"
+  },
+  {
+   "Language": 27,
+   "Text": "Kaguluhan sa Rebulto"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0417\u0430\u0432\u043e\u0440\u0443\u0448\u0435\u043d\u043d\u044f \u0431\u0456\u043b\u044f \u0441\u0442\u0430\u0442\u0443\u0457"
+  }
+ ]
+}

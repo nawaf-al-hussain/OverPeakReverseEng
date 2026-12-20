@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Doctor2_TalkEnd (5)",
+ "DefaultText": "all answering to me.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u90fd\u5728\u56de\u7b54\u6211\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "todos respondi\u00e9ndome."
+  },
+  {
+   "Language": 3,
+   "Text": "todos respondendo a mim."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0432\u0441\u0435 \u043c\u043d\u0435 \u043e\u0442\u0432\u0435\u0447\u0430\u044e\u0442."
+  },
+  {
+   "Language": 5,
+   "Text": "\u5168\u54e1\u304c\u79c1\u306b\u7b54\u3048\u3066\u3044\u307e\u3059\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uac00 \ubaa8\ub450 \ub098\uc5d0\uac8c \uc751\ub2f5\ud558\uace0 \uc788\uc2b5\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "alle antworten mir."
+  },
+  {
+   "Language": 8,
+   "Text": "me r\u00e9pondent tous."
+  },
+  {
+   "Language": 9,
+   "Text": "semuanya menjawab saya."
+  },
+  {
+   "Language": 10,
+   "Text": "hepsi bana yan\u0131t veriyor."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e15\u0e2d\u0e1a\u0e1c\u0e21\u0e2b\u0e21\u0e14\u0e41\u0e25\u0e49\u0e27"
+  },
+  {
+   "Language": 12,
+   "Text": "\u0111\u1ec1u tr\u1ea3 l\u1eddi t\u00f4i."
+  },
+  {
+   "Language": 13,
+   "Text": "\u062c\u0645\u064a\u0639\u0647\u0645 \u064a\u062c\u064a\u0628\u0648\u0646\u0646\u064a."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0938\u092d\u0940 \u092e\u0941\u091d\u0947 \u0909\u0924\u094d\u0924\u0930 \u0926\u0947 \u0930\u0939\u0947 \u0939\u0948\u0902\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b85\u0ba9\u0bc8\u0ba4\u0bcd\u0ba4\u0bc1\u0bae\u0bcd \u0b8e\u0ba9\u0b95\u0bcd\u0b95\u0bc1 \u0baa\u0ba4\u0bbf\u0bb2\u0bb3\u0bbf\u0b95\u0bcd\u0b95\u0bbf\u0ba9\u0bcd\u0bb1\u0ba9."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05db\u05d5\u05dc\u05dd \u05e2\u05d5\u05e0\u05d9\u05dd \u05dc\u05d9."
+  },
+  {
+   "Language": 17,
+   "Text": "mi rispondono tutti."
+  },
+  {
+   "Language": 18,
+   "Text": "wszyscy mi odpowiadaj\u0105."
+  },
+  {
+   "Language": 19,
+   "Text": "semua menjawab kepada saya."
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b8\u09ac \u0986\u09ae\u09be\u0995\u09c7 \u0989\u09a4\u09cd\u09a4\u09b0 \u09a6\u09bf\u099a\u09cd\u099b\u09c7\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u102c\u1038\u101c\u102f\u1036\u1038\u1000\u102d\u102f \u1000\u103b\u103d\u1014\u103a\u102f\u1015\u103a\u1021\u102c\u1038 \u1016\u103c\u1031\u1000\u103c\u102c\u1038\u1015\u102b\u101e\u100a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "svi mi odgovaraju."
+  },
+  {
+   "Language": 23,
+   "Text": "\u03cc\u03bb\u03b1 \u03bc\u03bf\u03c5 \u03b1\u03c0\u03b1\u03bd\u03c4\u03bf\u03cd\u03bd."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d0e\u0d32\u0d4d\u0d32\u0d3e\u0d02 \u0d0e\u0d28\u0d3f\u0d15\u0d4d\u0d15\u0d4d \u0d09\u0d24\u0d4d\u0d24\u0d30\u0d02 \u0d28\u0d7d\u0d15\u0d41\u0d28\u0d4d\u0d28\u0d41."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0938\u092c\u0948 \u092e\u0932\u093e\u0908 \u091c\u0935\u093e\u092b \u0926\u093f\u0901\u0926\u0948\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "to\u021bi \u00eemi r\u0103spund."
+  },
+  {
+   "Language": 27,
+   "Text": "lahat ng sumasagot sa akin."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0432\u0441\u0456 \u0432\u0456\u0434\u043f\u043e\u0432\u0456\u0434\u0430\u044e\u0442\u044c \u043c\u0435\u043d\u0456."
+  }
+ ]
+}

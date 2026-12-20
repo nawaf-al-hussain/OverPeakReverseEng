@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Clear the Facility (Title)",
+ "DefaultText": "Clear the Facility",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6e05\u9664\u8bbe\u65bd"
+  },
+  {
+   "Language": 2,
+   "Text": "Limpiar la instalaci\u00f3n"
+  },
+  {
+   "Language": 3,
+   "Text": "Liberar a instala\u00e7\u00e3o"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041e\u0447\u0438\u0441\u0442\u0438\u0442\u044c \u043e\u0431\u044a\u0435\u043a\u0442"
+  },
+  {
+   "Language": 5,
+   "Text": "\u65bd\u8a2d\u3092\u30af\u30ea\u30a2\u3059\u308b"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc2dc\uc124 \uc18c\uac70"
+  },
+  {
+   "Language": 7,
+   "Text": "R\u00e4umen Sie die Einrichtung frei"
+  },
+  {
+   "Language": 8,
+   "Text": "Effacer l'installation"
+  },
+  {
+   "Language": 9,
+   "Text": "Kosongkan Fasilitas"
+  },
+  {
+   "Language": 10,
+   "Text": "Tesisi Temizle"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e25\u0e49\u0e32\u0e07\u0e2a\u0e34\u0e48\u0e07\u0e2d\u0e33\u0e19\u0e27\u0e22\u0e04\u0e27\u0e32\u0e21\u0e2a\u0e30\u0e14\u0e27\u0e01"
+  },
+  {
+   "Language": 12,
+   "Text": "X\u00f3a c\u01a1 s\u1edf"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0642\u0645 \u0628\u0645\u0633\u062d \u0627\u0644\u0645\u0646\u0634\u0623\u0629"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0938\u0941\u0935\u093f\u0927\u093e \u0938\u093e\u092b\u093c \u0915\u0930\u0947\u0902"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bb5\u0b9a\u0ba4\u0bbf\u0baf\u0bc8 \u0b85\u0bb4\u0bbf\u0b95\u0bcd\u0b95\u0bb5\u0bc1\u0bae\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e0\u05e7\u05d4 \u05d0\u05ea \u05d4\u05de\u05ea\u05e7\u05df"
+  },
+  {
+   "Language": 17,
+   "Text": "Cancella la struttura"
+  },
+  {
+   "Language": 18,
+   "Text": "Oczy\u015b\u0107 obiekt"
+  },
+  {
+   "Language": 19,
+   "Text": "Kosongkan Kemudahan"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b8\u09c1\u09ac\u09bf\u09a7\u09be\u099f\u09bf \u09b8\u09be\u09ab \u0995\u09b0\u09c1\u09a8"
+  },
+  {
+   "Language": 21,
+   "Text": "Facility \u1000\u102d\u102f\u101b\u103e\u1004\u103a\u1038\u101c\u1004\u103a\u1038\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "O\u010distite objekt"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0395\u03ba\u03ba\u03b1\u03b8\u03ac\u03c1\u03b9\u03c3\u03b7 \u03c4\u03b7\u03c2 \u03b5\u03b3\u03ba\u03b1\u03c4\u03ac\u03c3\u03c4\u03b1\u03c3\u03b7\u03c2"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d38\u0d57\u0d15\u0d30\u0d4d\u0d2f\u0d02 \u0d2e\u0d3e\u0d2f\u0d4d\u200c\u0d15\u0d4d\u0d15\u0d41\u0d15"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0938\u0941\u0935\u093f\u0927\u093e \u0916\u093e\u0932\u0940 \u0917\u0930\u094d\u0928\u0941\u0939\u094b\u0938\u094d"
+  },
+  {
+   "Language": 26,
+   "Text": "\u0218terge\u021bi instala\u021bia"
+  },
+  {
+   "Language": 27,
+   "Text": "I-clear ang Pasilidad"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041e\u0447\u0438\u0441\u0442\u0456\u0442\u044c \u0437\u0430\u043a\u043b\u0430\u0434"
+  }
+ ]
+}

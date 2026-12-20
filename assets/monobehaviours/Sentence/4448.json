@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Seq5_AfterBeach (2)",
+ "DefaultText": "I\u2019m not letting that bastard get away.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6211\u4e0d\u4f1a\u8ba9\u90a3\u4e2a\u6df7\u86cb\u9003\u8131\u7684\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "No dejar\u00e9 que ese bastardo se escape."
+  },
+  {
+   "Language": 3,
+   "Text": "N\u00e3o vou deixar aquele bastardo escapar."
+  },
+  {
+   "Language": 4,
+   "Text": "\u042f \u043d\u0435 \u043f\u043e\u0437\u0432\u043e\u043b\u044e \u044d\u0442\u043e\u043c\u0443 \u0443\u0431\u043b\u044e\u0434\u043a\u0443 \u0443\u0439\u0442\u0438."
+  },
+  {
+   "Language": 5,
+   "Text": "\u3042\u306e\u91ce\u90ce\u3092\u9003\u304c\u3059\u308f\u3051\u306b\u306f\u3044\u304b\u306a\u3044\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uadf8 \uc0c8\ub07c\ub294 \uac00\ub9cc\ub450\uc9c0 \uc54a\uc744 \uac70\uc57c."
+  },
+  {
+   "Language": 7,
+   "Text": "Ich lasse diesen Bastard nicht entkommen."
+  },
+  {
+   "Language": 8,
+   "Text": "Je ne laisserai pas ce salaud s'enfuir."
+  },
+  {
+   "Language": 9,
+   "Text": "Aku tidak akan membiarkan bajingan itu lolos."
+  },
+  {
+   "Language": 10,
+   "Text": "O pi\u00e7in ka\u00e7mas\u0131na izin vermeyece\u011fim."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e09\u0e31\u0e19\u0e08\u0e30\u0e44\u0e21\u0e48\u0e1b\u0e25\u0e48\u0e2d\u0e22\u0e43\u0e2b\u0e49\u0e44\u0e2d\u0e49\u0e2a\u0e32\u0e23\u0e40\u0e25\u0e27\u0e19\u0e31\u0e48\u0e19\u0e2b\u0e19\u0e35\u0e44\u0e1b\u0e44\u0e14\u0e49"
+  },
+  {
+   "Language": 12,
+   "Text": "T\u00f4i s\u1ebd kh\u00f4ng \u0111\u1ec3 t\u00ean kh\u1ed1n \u0111\u00f3 tr\u1ed1n tho\u00e1t."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0644\u0646 \u0623\u0633\u0645\u062d \u0644\u0647\u0630\u0627 \u0627\u0644\u0644\u0642\u064a\u0637 \u0628\u0627\u0644\u0641\u0631\u0627\u0631."
+  },
+  {
+   "Language": 14,
+   "Text": "\u092e\u0948\u0902 \u0909\u0938 \u0915\u092e\u0940\u0928\u0947 \u0915\u094b \u0926\u0942\u0930 \u0928\u0939\u0940\u0902 \u091c\u093e\u0928\u0947 \u0926\u0942\u0902\u0917\u093e\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b85\u0ba8\u0bcd\u0ba4 \u0baa\u0bbe\u0bb8\u0bcd\u0b9f\u0bb0\u0bcd\u0b9f\u0bc8 \u0ba8\u0bbe\u0ba9\u0bcd \u0bb5\u0bbf\u0b9f\u0bae\u0bbe\u0b9f\u0bcd\u0b9f\u0bc7\u0ba9\u0bcd."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05e0\u05d9 \u05dc\u05d0 \u05e0\u05d5\u05ea\u05df \u05dc\u05de\u05de\u05d6\u05e8 \u05d4\u05d6\u05d4 \u05dc\u05d1\u05e8\u05d5\u05d7."
+  },
+  {
+   "Language": 17,
+   "Text": "Non lascer\u00f2 che quel bastardo scappi."
+  },
+  {
+   "Language": 18,
+   "Text": "Nie pozwol\u0119 temu dra\u0144owi uciec."
+  },
+  {
+   "Language": 19,
+   "Text": "Saya tidak akan membiarkan si bajingan itu pergi."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09ae\u09bf \u09b8\u09c7\u0987 \u099c\u09be\u09b0\u099c\u0995\u09c7 \u09a6\u09c2\u09b0\u09c7 \u09af\u09c7\u09a4\u09c7 \u09a6\u09bf\u099a\u09cd\u099b\u09bf \u09a8\u09be\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1004\u102b \u1012\u102e\u101c\u1030\u101a\u102f\u1010\u103a\u1019\u102c\u1000\u102d\u102f \u101b\u103e\u1031\u102c\u1004\u103a\u1019\u101e\u103d\u102c\u1038\u1018\u1030\u1038\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Ne\u0107u dopustiti tom gadu da pobjegne."
+  },
+  {
+   "Language": 23,
+   "Text": "\u0394\u03b5\u03bd \u03b1\u03c6\u03ae\u03bd\u03c9 \u03b1\u03c5\u03c4\u03cc \u03c4\u03bf \u03ba\u03ac\u03b8\u03b1\u03c1\u03bc\u03b1 \u03bd\u03b1 \u03be\u03b5\u03c6\u03cd\u03b3\u03b5\u03b9."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d06 \u0d24\u0d46\u0d23\u0d4d\u0d1f\u0d3f\u0d2f\u0d46 \u0d30\u0d15\u0d4d\u0d37\u0d2a\u0d4d\u0d2a\u0d46\u0d1f\u0d3e\u0d7b \u0d1e\u0d3e\u0d7b \u0d05\u0d28\u0d41\u0d35\u0d26\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d28\u0d4d\u0d28\u0d3f\u0d32\u0d4d\u0d32."
+  },
+  {
+   "Language": 25,
+   "Text": "\u092e \u0924\u094d\u092f\u094b \u0939\u0930\u093e\u092e\u0940\u0932\u093e\u0908 \u091f\u093e\u0922\u093e \u091c\u093e\u0928 \u0926\u093f\u0928\u094d\u0928\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Nu-l las pe nenorocitul \u0103la s\u0103 scape."
+  },
+  {
+   "Language": 27,
+   "Text": "Hindi ko hahayaang makaalis ang bastard na iyon."
+  },
+  {
+   "Language": 28,
+   "Text": "\u042f \u043d\u0435 \u0434\u043e\u0437\u0432\u043e\u043b\u044e \u0446\u044c\u043e\u043c\u0443 \u0432\u0438\u0440\u043e\u0434\u043a\u0443 \u0432\u0442\u0435\u043a\u0442\u0438."
+  }
+ ]
+}

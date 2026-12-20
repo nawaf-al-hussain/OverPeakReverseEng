@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_03 (Cursing) (0) (0)",
+ "DefaultText": "Man, you're like a fucking curse.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4f19\u8ba1\uff0c\u4f60\u5c31\u50cf\u4e2a\u8bc5\u5492\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Hombre, eres como una maldici\u00f3n."
+  },
+  {
+   "Language": 3,
+   "Text": "Cara, voc\u00ea \u00e9 como uma maldita maldi\u00e7\u00e3o."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0427\u0443\u0432\u0430\u043a, \u0442\u044b \u0441\u043b\u043e\u0432\u043d\u043e \u0447\u0435\u0440\u0442\u043e\u0432\u043e \u043f\u0440\u043e\u043a\u043b\u044f\u0442\u0438\u0435."
+  },
+  {
+   "Language": 5,
+   "Text": "\u3042\u3042\u3001\u541b\u306f\u307e\u308b\u3067\u546a\u3044\u306e\u3088\u3046\u306a\u3082\u306e\u3060\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc774\ubd10, \ub2f9\uc2e0\uc740 \ube4c\uc5b4\uba39\uc744 \uc800\uc8fc \uac19\uad70\uc694."
+  },
+  {
+   "Language": 7,
+   "Text": "Mann, du bist wie ein verdammter Fluch."
+  },
+  {
+   "Language": 8,
+   "Text": "Mec, tu es comme une putain de mal\u00e9diction."
+  },
+  {
+   "Language": 9,
+   "Text": "Astaga, kau seperti kutukan."
+  },
+  {
+   "Language": 10,
+   "Text": "Dostum, lanet gibisin."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e19 \u0e04\u0e38\u0e13\u0e19\u0e35\u0e48\u0e21\u0e31\u0e19\u0e40\u0e2b\u0e21\u0e37\u0e2d\u0e19\u0e04\u0e33\u0e2a\u0e32\u0e1b\u0e42\u0e04\u0e15\u0e23\u0e46"
+  },
+  {
+   "Language": 12,
+   "Text": "Anh b\u1ea1n, anh gi\u1ed1ng nh\u01b0 m\u1ed9t l\u1eddi nguy\u1ec1n v\u1eady."
+  },
+  {
+   "Language": 13,
+   "Text": "\u064a\u0627 \u0631\u062c\u0644\u060c \u0623\u0646\u062a \u0645\u062b\u0644 \u0644\u0639\u0646\u0629 \u0633\u062e\u064a\u0641\u0629."
+  },
+  {
+   "Language": 14,
+   "Text": "\u092f\u093e\u0930, \u0924\u0941\u092e \u090f\u0915 \u0905\u092d\u093f\u0936\u093e\u092a \u0915\u0940 \u0924\u0930\u0939 \u0939\u094b\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bae\u0ba9\u0bbf\u0ba4\u0ba9\u0bc7, \u0ba8\u0bc0 \u0b92\u0bb0\u0bc1 \u0b9a\u0bbe\u0baa\u0bae\u0bcd \u0baa\u0bcb\u0ba9\u0bcd\u0bb1\u0bb5\u0ba9\u0bcd."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d2\u05d1\u05e8, \u05d0\u05ea\u05d4 \u05db\u05de\u05d5 \u05e7\u05dc\u05dc\u05d4 \u05de\u05d6\u05d5\u05d9\u05e0\u05ea."
+  },
+  {
+   "Language": 17,
+   "Text": "Cavolo, sei come una maledetta maledizione."
+  },
+  {
+   "Language": 18,
+   "Text": "Cz\u0142owieku, jeste\u015b jak pieprzona kl\u0105twa."
+  },
+  {
+   "Language": 19,
+   "Text": "Lelaki, awak seperti kutukan sialan."
+  },
+  {
+   "Language": 20,
+   "Text": "\u09ae\u09cd\u09af\u09be\u09a8, \u09a4\u09c1\u09ae\u09bf \u098f\u0995\u099f\u09be \u0985\u09ad\u09bf\u09b6\u09be\u09aa\u09c7\u09b0 \u09ae\u09a4\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101c\u1030\u104a \u1019\u1004\u103a\u1038\u1000 \u1019\u102d\u102f\u1000\u103a\u1019\u1032\u1010\u1032\u1037 \u1000\u103b\u102d\u1014\u103a\u1005\u102c\u101c\u102d\u102f\u1015\u102b\u1015\u1032\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "\u010covje\u010de, ti si kao jebeno prokletstvo."
+  },
+  {
+   "Language": 23,
+   "Text": "\u03c6\u03af\u03bb\u03b5, \u03b5\u03af\u03c3\u03b1\u03b9 \u03c3\u03b1\u03bd \u03bc\u03b9\u03b1 \u03b3\u03b1\u03bc\u03b7\u03bc\u03ad\u03bd\u03b7 \u03ba\u03b1\u03c4\u03ac\u03c1\u03b1."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2e\u0d28\u0d41\u0d37\u0d4d\u0d2f\u0d3e, \u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d7e \u0d12\u0d30\u0d41 \u0d36\u0d3e\u0d2a\u0d02 \u0d2a\u0d4b\u0d32\u0d46\u0d2f\u0d3e\u0d23\u0d4d."
+  },
+  {
+   "Language": 25,
+   "Text": "\u092f\u093e\u0930, \u0924\u092a\u093e\u0908\u0902 \u090f\u0915 \u0915\u092e\u092c\u0916\u094d\u0924 \u0936\u094d\u0930\u093e\u092a \u091c\u0938\u094d\u0924\u0948 \u0939\u0941\u0928\u0941\u0939\u0941\u0928\u094d\u091b\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Omule, e\u0219ti ca un blestem al naibii."
+  },
+  {
+   "Language": 27,
+   "Text": "Lalaki, para kang sumpa."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0427\u043e\u043b\u043e\u0432\u0456\u0447\u0435, \u0442\u0438 \u044f\u043a \u0447\u043e\u0440\u0442\u043e\u0432\u0435 \u043f\u0440\u043e\u043a\u043b\u044f\u0442\u0442\u044f."
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Incidents_ON",
+ "DefaultText": "INCIDENTS: ON",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4e8b\u4ef6\uff1a\u5f00\u542f"
+  },
+  {
+   "Language": 2,
+   "Text": "INCIDENTES: ENCENDIDO"
+  },
+  {
+   "Language": 3,
+   "Text": ": ATIVADO"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0418\u041d\u0426\u0418\u0414\u0415\u041d\u0422\u042b: \u0412\u041a\u041b."
+  },
+  {
+   "Language": 5,
+   "Text": "\u30a4\u30f3\u30b7\u30c7\u30f3\u30c8: \u30aa\u30f3"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc0ac\uac74: \ucf1c\uc9d0"
+  },
+  {
+   "Language": 7,
+   "Text": "VORF\u00c4LLE: AN"
+  },
+  {
+   "Language": 8,
+   "Text": ":\u00a0ON\nCONFIGURATION INITIALE"
+  },
+  {
+   "Language": 9,
+   "Text": ": AKTIF"
+  },
+  {
+   "Language": 10,
+   "Text": "OLAYLAR: A\u00c7IK"
+  },
+  {
+   "Language": 11,
+   "Text": ": \u0e40\u0e1b\u0e34\u0e14"
+  },
+  {
+   "Language": 12,
+   "Text": ": B\u1eacT\nTHI\u1ebeT L\u1eacP BAN \u0110\u1ea6U"
+  },
+  {
+   "Language": 13,
+   "Text": ": \u0642\u064a\u062f \u0627\u0644\u062a\u0634\u063a\u064a\u0644"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0918\u091f\u0928\u093e\u090f\u0902: \u091a\u093e\u0932\u0942"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b9a\u0bae\u0bcd\u0baa\u0bb5\u0b99\u0bcd\u0b95\u0bb3\u0bcd: \u0b86\u0ba9\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05ea\u05e7\u05e8\u05d9\u05d5\u05ea: \u05de\u05d5\u05e4\u05e2\u05dc"
+  },
+  {
+   "Language": 17,
+   "Text": "INCIDENTI: ON"
+  },
+  {
+   "Language": 18,
+   "Text": "INCYDENTY: W\u0141"
+  },
+  {
+   "Language": 19,
+   "Text": "INSIDEN: HIDUP"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0998\u099f\u09a8\u09be: \u099a\u09be\u09b2\u09c1"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u1016\u103c\u1005\u103a\u1021\u1015\u103b\u1000\u103a\u1019\u103b\u102c\u1038- \u1016\u103d\u1004\u1037\u103a\u1011\u102c\u1038\u101e\u100a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "INCIDENTI: UKLJU\u010cENO"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a0\u0395\u03a1\u0399\u03a3\u03a4\u0391\u03a4\u0399\u039a\u0391: \u0395\u039d\u0395\u03a1\u0393\u039f\u03a0\u039f\u0399\u0397\u03a3\u0397"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d38\u0d02\u0d2d\u0d35\u0d19\u0d4d\u0d19\u0d7e: \u0d13\u0d7a"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0918\u091f\u0928\u093e\u0939\u0930\u0942: ON"
+  },
+  {
+   "Language": 26,
+   "Text": "INCIDENTE: PORNIT"
+  },
+  {
+   "Language": 27,
+   "Text": "MGA INSIDENTE: NAKA-ON"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0406\u041d\u0426\u0418\u0414\u0415\u041d\u0418: \u0423\u0412\u0406\u041c\u041a\u041d\u0415\u041d\u041e"
+  }
+ ]
+}

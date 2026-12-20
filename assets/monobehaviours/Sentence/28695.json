@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Whyalive_MC (3)",
+ "DefaultText": "Don't play dumb with me.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u522b\u8ddf\u6211\u88c5\u50bb\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "No te hagas el tonto conmigo."
+  },
+  {
+   "Language": 3,
+   "Text": "N\u00e3o se fa\u00e7a de bobo comigo."
+  },
+  {
+   "Language": 4,
+   "Text": "\u041d\u0435 \u043f\u0440\u0438\u0442\u0432\u043e\u0440\u044f\u0439\u0441\u044f \u0441\u043e \u043c\u043d\u043e\u0439 \u0434\u0443\u0440\u0430\u043a\u043e\u043c."
+  },
+  {
+   "Language": 5,
+   "Text": "\u3075\u3056\u3051\u306a\u3044\u3067\u304f\u3060\u3055\u3044\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub098\ud55c\ud14c \ubc14\ubcf4\uac19\uc740 \uc9d3\uc740 \ud558\uc9c0 \ub9c8."
+  },
+  {
+   "Language": 7,
+   "Text": "Stell dich nicht dumm zu mir."
+  },
+  {
+   "Language": 8,
+   "Text": "Ne fais pas l'idiot avec moi."
+  },
+  {
+   "Language": 9,
+   "Text": "Jangan bodoh denganku."
+  },
+  {
+   "Language": 10,
+   "Text": "Bana aptal numaras\u0131 yapma."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2d\u0e22\u0e48\u0e32\u0e21\u0e32\u0e40\u0e25\u0e48\u0e19\u0e42\u0e07\u0e48\u0e01\u0e31\u0e1a\u0e09\u0e31\u0e19\u0e19\u0e30"
+  },
+  {
+   "Language": 12,
+   "Text": "\u0110\u1eebng \u0111\u00f9a v\u1edbi t\u00f4i."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0644\u0627 \u062a\u0644\u0639\u0628 \u0645\u0639\u064a \u062f\u0648\u0631 \u0627\u0644\u063a\u0628\u064a."
+  },
+  {
+   "Language": 14,
+   "Text": "\u092e\u0947\u0930\u0947 \u0938\u093e\u0925 \u092e\u0942\u0930\u094d\u0916 \u092e\u0924 \u092c\u0928\u094b\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b8e\u0ba9\u0bcd\u0ba9\u0bc1\u0b9f\u0ba9\u0bcd \u0b8a\u0bae\u0bc8\u0baf\u0bbe\u0b95 \u0bb5\u0bbf\u0bb3\u0bc8\u0baf\u0bbe\u0b9f\u0bbe\u0ba4\u0bc7."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05dc \u05ea\u05e9\u05d7\u05e7 \u05d0\u05d9\u05ea\u05d9 \u05d8\u05d9\u05e4\u05e9."
+  },
+  {
+   "Language": 17,
+   "Text": "Non fare lo stupido con me."
+  },
+  {
+   "Language": 18,
+   "Text": "Nie udawaj g\u0142upiego."
+  },
+  {
+   "Language": 19,
+   "Text": "Jangan main bodoh dengan saya."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09ae\u09be\u09b0 \u09b8\u09be\u09a5\u09c7 \u09ac\u09cb\u09ac\u09be \u0996\u09c7\u09b2\u09ac\u09c7\u09a8 \u09a8\u09be\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1004\u102b\u1014\u1032\u1037 \u1005\u1000\u102c\u1038\u1019\u1015\u103c\u1031\u102c\u1014\u1032\u1037\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Ne pravi se glup sa mnom."
+  },
+  {
+   "Language": 23,
+   "Text": "\u039c\u03b7\u03bd \u03c0\u03b1\u03af\u03b6\u03b5\u03b9\u03c2 \u03c7\u03b1\u03b6\u03cc \u03bc\u03b1\u03b6\u03af \u03bc\u03bf\u03c5."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d0e\u0d28\u0d4d\u0d28\u0d4b\u0d1f\u0d4a\u0d2a\u0d4d\u0d2a\u0d02 \u0d0a\u0d2e\u0d2f\u0d3e\u0d2f\u0d3f \u0d15\u0d33\u0d3f\u0d15\u0d4d\u0d15\u0d30\u0d41\u0d24\u0d4d."
+  },
+  {
+   "Language": 25,
+   "Text": "\u092e\u0938\u0901\u0917 \u0917\u0942\u0902\u0917\u093e \u0928\u092c\u0928\u093e\u0909\u0928\u0941\u0939\u094b\u0938\u094d\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Nu face prostul cu mine."
+  },
+  {
+   "Language": 27,
+   "Text": "Huwag mo akong gawing pipi."
+  },
+  {
+   "Language": 28,
+   "Text": "\u041d\u0435 \u0434\u0443\u0440\u043d\u0456\u0442\u044c \u0437\u0456 \u043c\u043d\u043e\u044e."
+  }
+ ]
+}

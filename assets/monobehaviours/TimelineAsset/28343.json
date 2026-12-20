@@ -1,0 +1,97 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 37832622080
+ },
+ "m_Name": "HelicopterChase_End",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 26494
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27450
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26432
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27207
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27274
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27656
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26980
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26956
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29175
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29276
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27254
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28681
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27057
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26707
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28661
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27345
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29466
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26114
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

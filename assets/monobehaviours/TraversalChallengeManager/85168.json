@@ -1,0 +1,92 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 196
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 43201331200
+ },
+ "m_Name": "",
+ "isInChallenge": 0,
+ "Challenges": [],
+ "Checkpoint": {
+  "category": "Quest",
+  "id": "Traversal",
+  "index": 0
+ },
+ "CheckpointReached": {
+  "category": "Quest",
+  "id": "Traversal",
+  "index": 1
+ },
+ "TraveralBar": {
+  "category": "Interface",
+  "id": "Traversal",
+  "index": 0
+ },
+ "TraversalMenu": {
+  "m_FileID": 0,
+  "m_PathID": 42
+ },
+ "Countdown": {
+  "category": "Interface",
+  "id": "Counter",
+  "index": 0
+ },
+ "CountdownEnd": {
+  "category": "Interface",
+  "id": "Counter",
+  "index": 1
+ },
+ "FadeSpeed": 2.0,
+ "CountdownSteps": 3,
+ "FirstClearCredits": [
+  300,
+  325,
+  350,
+  375,
+  400,
+  425,
+  450,
+  475,
+  500,
+  525,
+  550,
+  575,
+  600,
+  625,
+  650,
+  675,
+  700,
+  725,
+  750,
+  1000
+ ],
+ "RepeatClearShare": 0.25,
+ "ClearReputation": 30,
+ "ScrollContainer": {
+  "m_FileID": 0,
+  "m_PathID": 84650
+ },
+ "LevelTemplate": {
+  "category": "Interface",
+  "id": "Traversal",
+  "index": 1
+ },
+ "InstancedLevelInterface": [],
+ "CurrentlySelectedLevelInstance": 0,
+ "StartButton": {
+  "m_FileID": 0,
+  "m_PathID": 85411
+ },
+ "BackButton": {
+  "m_FileID": 0,
+  "m_PathID": 85418
+ },
+ "SelectedLevelTime": {
+  "m_FileID": 0,
+  "m_PathID": 85317
+ }
+}

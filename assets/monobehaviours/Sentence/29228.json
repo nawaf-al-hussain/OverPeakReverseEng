@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "MC_Intro (21)",
+ "DefaultText": "That's why I hold back.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u8fd9\u5c31\u662f\u6211\u72b9\u8c6b\u7684\u539f\u56e0\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Por eso me contengo."
+  },
+  {
+   "Language": 3,
+   "Text": "\u00c9 por isso que me contenho."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0412\u043e\u0442 \u043f\u043e\u0447\u0435\u043c\u0443 \u044f \u0441\u0434\u0435\u0440\u0436\u0438\u0432\u0430\u044e\u0441\u044c."
+  },
+  {
+   "Language": 5,
+   "Text": "\u3060\u304b\u3089\u9060\u616e\u3059\u308b\u3093\u3067\u3059\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uadf8\ub798\uc11c \ub098\ub294 \ucc38\ub294\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "Deshalb halte ich mich zur\u00fcck."
+  },
+  {
+   "Language": 8,
+   "Text": "C'est pourquoi je me retiens."
+  },
+  {
+   "Language": 9,
+   "Text": "Itu sebabnya saya menahan diri."
+  },
+  {
+   "Language": 10,
+   "Text": "Bu y\u00fczden kendimi tutuyorum."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e25\u0e22\u0e2d\u0e14\u0e43\u0e08\u0e44\u0e21\u0e48\u0e44\u0e2b\u0e27"
+  },
+  {
+   "Language": 12,
+   "Text": "\u0110\u00f3 l\u00e0 l\u00fd do t\u1ea1i sao t\u00f4i ph\u1ea3i k\u00ecm l\u1ea1i."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0644\u0647\u0630\u0627 \u0627\u0644\u0633\u0628\u0628 \u0623\u062a\u0631\u0627\u062c\u0639."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0907\u0938\u0932\u093f\u090f \u092e\u0948\u0902 \u092a\u0940\u091b\u0947 \u0939\u091f \u0917\u092f\u093e\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b85\u0ba4\u0ba9\u0bbe\u0bb2\u0bcd\u0ba4\u0bbe\u0ba9\u0bcd \u0ba8\u0bbe\u0ba9\u0bcd \u0baa\u0bbf\u0ba9\u0bcd\u0bb5\u0bbe\u0b99\u0bcd\u0b95\u0bc1\u0b95\u0bbf\u0bb1\u0bc7\u0ba9\u0bcd."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d6\u05d5 \u05d4\u05e1\u05d9\u05d1\u05d4 \u05e9\u05d0\u05e0\u05d9 \u05de\u05ea\u05d0\u05e4\u05e7."
+  },
+  {
+   "Language": 17,
+   "Text": "Ecco perch\u00e9 mi trattengo."
+  },
+  {
+   "Language": 18,
+   "Text": "Dlatego si\u0119 wstrzymuj\u0119."
+  },
+  {
+   "Language": 19,
+   "Text": "Itulah sebabnya saya menahan diri."
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a4\u09be\u0987 \u0986\u09ae\u09bf \u09aa\u09bf\u099b\u09bf\u09af\u09bc\u09c7 \u0986\u099b\u09bf\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u1032\u1012\u102b\u1000\u103c\u1031\u102c\u1004\u1037\u103a \u1000\u103b\u103d\u1014\u103a\u1010\u1031\u102c\u103a \u1011\u102d\u1014\u103a\u1038\u1011\u102c\u1038\u101b\u1010\u101a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Zato se suzdr\u017eavam."
+  },
+  {
+   "Language": 23,
+   "Text": "\u0393\u03b9' \u03b1\u03c5\u03c4\u03cc \u03ba\u03c1\u03b1\u03c4\u03b9\u03ad\u03bc\u03b1\u03b9 \u03c0\u03af\u03c3\u03c9."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d05\u0d24\u0d41\u0d15\u0d4a\u0d23\u0d4d\u0d1f\u0d3e\u0d23\u0d4d \u0d1e\u0d3e\u0d7b \u0d24\u0d1f\u0d1e\u0d4d\u0d1e\u0d24\u0d4d."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u094d\u092f\u0938\u0948\u0932\u0947 \u092e \u092a\u091b\u093f \u0939\u091f\u094d\u091b\u0941\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "De aceea m\u0103 re\u021bin."
+  },
+  {
+   "Language": 27,
+   "Text": "Kaya naman nagpipigil ako."
+  },
+  {
+   "Language": 28,
+   "Text": "\u041e\u0441\u044c \u0447\u043e\u043c\u0443 \u044f \u0441\u0442\u0440\u0438\u043c\u0430\u044e\u0441\u044f."
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_01 (BumpReaction) (Fanatic) (2) (0)",
+ "DefaultText": "ARE YOU FUCKING BLIND?!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4f60\u4ed6\u5988\u662f\u778e\u5b50\u5417\uff1f\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00bfEST\u00c1S JODIDAMENTE CIEGO?"
+  },
+  {
+   "Language": 3,
+   "Text": "VOC\u00ca EST\u00c1 CEGO, PORRA?!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0422\u042b \u0421\u041b\u0415\u041f\u042b\u0419?!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u304a\u524d\u306f\u76f2\u76ee\u306a\u306e?!"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub108 \uc874\ub098 \uc7a5\ub2d8\uc774\uc57c?!"
+  },
+  {
+   "Language": 7,
+   "Text": "BIST DU VERDAMMT BLIND?!"
+  },
+  {
+   "Language": 8,
+   "Text": "\u00caTES-VOUS AVEUGLE PUTAIN ?!"
+  },
+  {
+   "Language": 9,
+   "Text": "APAKAH KAMU BUTA?!"
+  },
+  {
+   "Language": 10,
+   "Text": "K\u00d6R M\u00dcS\u00dcN?!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e04\u0e38\u0e13\u0e15\u0e32\u0e1a\u0e2d\u0e14\u0e2b\u0e23\u0e37\u0e2d\u0e40\u0e1b\u0e25\u0e48\u0e32!"
+  },
+  {
+   "Language": 12,
+   "Text": "B\u1ea0N \u0110ANG M\u00d9 ?!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0647\u0644 \u0623\u0646\u062a \u0623\u0639\u0645\u0649\u061f!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0915\u094d\u092f\u093e \u0924\u0941\u092e \u0905\u0902\u0927\u0947 \u0939\u094b?!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0baa\u0bbe\u0bb0\u0bcd\u0bb5\u0bc8\u0baf\u0bb1\u0bcd\u0bb1\u0bb5\u0bb0\u0bbe?!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05d0\u05dd \u05d0\u05ea\u05d4 \u05e4\u05d0\u05e7\u05d9\u05e0\u05d2 \u05e2\u05d9\u05d5\u05d5\u05e8?!"
+  },
+  {
+   "Language": 17,
+   "Text": "SEI FOTTUTAMENTE CIECO?!"
+  },
+  {
+   "Language": 18,
+   "Text": "CZY TY KURWA JESTE\u015a \u015alepy?!"
+  },
+  {
+   "Language": 19,
+   "Text": "ADAKAH ANDA BUTA?!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a4\u09c1\u09ae\u09bf \u0995\u09bf \u0985\u09a8\u09cd\u09a7?!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1019\u1004\u103a\u1038\u1000 \u1019\u103b\u1000\u103a\u1019\u1019\u103c\u1004\u103a\u1016\u103c\u1005\u103a\u1014\u1031\u101e\u101c\u102c\u1038\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "JESI LI JEBENO SLIJEP?!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0395\u0399\u03a3\u0391\u0399 \u03a4\u03a5\u03a6\u039b\u0391;"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d7e \u0d05\u0d28\u0d4d\u0d27\u0d28\u0d3e\u0d23\u0d4b?!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0915\u0947 \u0924\u092a\u093e\u0908 \u0905\u0928\u094d\u0927\u093e \u0939\u0941\u0928\u0941\u0939\u0941\u0928\u094d\u091b?!"
+  },
+  {
+   "Language": 26,
+   "Text": "e\u0219ti al naibii de orb?!"
+  },
+  {
+   "Language": 27,
+   "Text": "BULAG KA BA?!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0422\u0418 \u0411\u041b\u042f\u0421\u041d\u041e \u0421\u041b\u0406\u041f\u0418?!"
+  }
+ ]
+}

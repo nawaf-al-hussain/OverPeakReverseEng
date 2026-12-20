@@ -1,0 +1,28 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 43167776768
+ },
+ "m_Name": "CoffeeCup",
+ "PropPrefab": {
+  "m_FileID": 0,
+  "m_PathID": 7575
+ },
+ "AttachBone": 18,
+ "PositionOffset": {
+  "x": -0.06700000166893005,
+  "y": 0.14399999380111694,
+  "z": 0.0820000022649765
+ },
+ "RotationOffset": {
+  "x": 0.0,
+  "y": 270.0,
+  "z": 0.0
+ },
+ "KeywordOffsets": []
+}

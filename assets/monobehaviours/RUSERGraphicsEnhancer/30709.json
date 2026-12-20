@@ -1,0 +1,26 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6470
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 38772146176
+ },
+ "m_Name": "",
+ "profile": {
+  "m_FileID": 0,
+  "m_PathID": 28019
+ },
+ "shader": {
+  "m_FileID": 0,
+  "m_PathID": 1284
+ },
+ "internalContrast": 0.0,
+ "internalSaturation": 0.0,
+ "internalBrightness": 0.0,
+ "internalBlackAndWhite": 0,
+ "internalAdaptiveExposureWeight": 0.0,
+ "validRenderTextureFormat": 0
+}

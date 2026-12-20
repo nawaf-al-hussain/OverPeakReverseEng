@@ -1,0 +1,58 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6718
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 13757317120
+ },
+ "m_Name": "",
+ "rigidbodies": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 21662
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 21695
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 21736
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 21660
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 21732
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 21704
+  }
+ ],
+ "explosionOffset": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "force": 15.0,
+ "radius": 5.0,
+ "upwardsModifier": 0.5,
+ "forceMode": 2,
+ "randomizeForceDirection": 1,
+ "randomDirectionStrength": 0.5,
+ "addRandomTorque": 1,
+ "randomTorqueRange": {
+  "x": 10.0,
+  "y": 30.0
+ },
+ "explodeOnStart": 1,
+ "wakeSleepingBodies": 1,
+ "ignoreInactive": 1,
+ "ignoreKinematic": 0
+}

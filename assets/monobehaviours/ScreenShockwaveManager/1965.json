@@ -1,0 +1,23 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 432
+ },
+ "m_Enabled": 0,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 37966839808
+ },
+ "m_Name": "",
+ "shockwaveMaterial": {
+  "m_FileID": 2,
+  "m_PathID": 448
+ },
+ "maxRadius": 1.5,
+ "distortionStrength": 0.029999999329447746,
+ "ringThickness": 0.30000001192092896,
+ "AdditiveBrightness": 0.5,
+ "AdditiveBlur": 0.0,
+ "maxEffectDistance": 200.0,
+ "nearFadeDistance": 2.0
+}

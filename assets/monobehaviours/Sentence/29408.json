@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "SWAT (Cursing) (6) (0)",
+ "DefaultText": "WE'RE LOSING MEN!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6211\u4eec\u6b63\u5728\u5931\u53bb\u4eba\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1ESTAMOS PERDIENDO HOMBRES!"
+  },
+  {
+   "Language": 3,
+   "Text": "ESTAMOS PERDENDO HOMENS!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041c\u042b \u0422\u0415\u0420\u042f\u0415\u041c \u041c\u0423\u0416\u0427\u0418\u041d!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u7537\u6027\u304c\u6e1b\u3063\u3066\u3044\u307e\u3059!"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc6b0\ub9ac\ub294 \uc0ac\ub78c\ub4e4\uc744 \uc783\uace0 \uc788\uc5b4\uc694!"
+  },
+  {
+   "Language": 7,
+   "Text": "WIR VERLIEREN M\u00c4NNER!"
+  },
+  {
+   "Language": 8,
+   "Text": "NOUS PERDONS DES HOMMES !"
+  },
+  {
+   "Language": 9,
+   "Text": "KITA KEHILANGAN PRIA!"
+  },
+  {
+   "Language": 10,
+   "Text": "ERKEKLER\u0130 KAYBED\u0130YORUZ!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e23\u0e32\u0e01\u0e33\u0e25\u0e31\u0e07\u0e2a\u0e39\u0e0d\u0e40\u0e2a\u0e35\u0e22\u0e1c\u0e39\u0e49\u0e0a\u0e32\u0e22!"
+  },
+  {
+   "Language": 12,
+   "Text": "CH\u00daNG T\u00d4I \u0110ANG M\u1ea4T NG\u01af\u1edcI!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0646\u062d\u0646 \u0646\u0641\u0642\u062f \u0627\u0644\u0631\u062c\u0627\u0644!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0939\u092e \u092a\u0941\u0930\u0941\u0937\u094b\u0902 \u0915\u094b \u0916\u094b \u0930\u0939\u0947 \u0939\u0948\u0902!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bbe\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b86\u0ba3\u0bcd\u0b95\u0bb3\u0bc8 \u0b87\u0bb4\u0b95\u0bcd\u0b95\u0bbf\u0bb1\u0bcb\u0bae\u0bcd!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05e0\u05d7\u05e0\u05d5 \u05de\u05d0\u05d1\u05d3\u05d9\u05dd \u05d2\u05d1\u05e8\u05d9\u05dd!"
+  },
+  {
+   "Language": 17,
+   "Text": "STIAMO PERDENDO UOMINI!"
+  },
+  {
+   "Language": 18,
+   "Text": "TRACIMY M\u0118\u017bCZYZN!"
+  },
+  {
+   "Language": 19,
+   "Text": "KAMI KEHILANGAN LELAKI!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09ae\u09b0\u09be \u09aa\u09c1\u09b0\u09c1\u09b7\u09a6\u09c7\u09b0 \u09b9\u09be\u09b0\u09be\u099a\u09cd\u099b\u09bf!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1000\u103b\u103d\u1014\u103a\u102f\u1015\u103a\u1010\u102d\u102f\u1037\u101e\u100a\u103a \u101a\u1031\u102c\u1000\u103a\u103b\u102c\u1038\u1019\u103b\u102c\u1038\u1000\u102d\u102f \u1006\u102f\u1036\u1038\u101b\u103e\u102f\u1036\u1038\u1014\u1031\u1015\u102b\u101e\u100a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "GUBIMO MU\u0160KARCE!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a7\u0391\u039d\u039f\u03a5\u039c\u0395 \u0391\u039d\u03a4\u03a1\u0395\u03a3!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d1e\u0d19\u0d4d\u0d19\u0d7e\u0d15\u0d4d\u0d15\u0d4d \u0d2a\u0d41\u0d30\u0d41\u0d37\u0d28\u0d4d\u0d2e\u0d3e\u0d30\u0d46 \u0d28\u0d37\u0d4d\u0d1f\u0d2a\u0d4d\u0d2a\u0d46\u0d1f\u0d41\u0d28\u0d4d\u0d28\u0d41!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0939\u093e\u092e\u0940 \u092a\u0941\u0930\u0941\u0937\u0939\u0930\u0942 \u0917\u0941\u092e\u093e\u0909\u0901\u0926\u0948\u091b\u094c\u0902!"
+  },
+  {
+   "Language": 26,
+   "Text": "PIERDEM B\u0102RBA\u021aI!"
+  },
+  {
+   "Language": 27,
+   "Text": "NAWALA TAYO NG MGA LALAKI!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041c\u0418 \u0412\u0422\u0420\u0410\u0427\u0410\u0404\u041c\u041e \u0427\u041e\u041b\u041e\u0412\u0406\u041a\u0406\u0412!"
+  }
+ ]
+}

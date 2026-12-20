@@ -1,0 +1,47 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4862
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1962934272
+ },
+ "m_Name": "",
+ "timelineMode": 1,
+ "source": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "mouthBlendshapeMesh": {
+  "m_FileID": 0,
+  "m_PathID": 22775
+ },
+ "blendshapeIndex": 1,
+ "weightMultiplier": 0.8709999918937683,
+ "advancedMode": 1,
+ "visemeIndices": [
+  10,
+  11,
+  12,
+  13,
+  14
+ ],
+ "visemeContrast": 6.0,
+ "visemeGain": 1.2000000476837158,
+ "silenceThreshold": 0.10000000149011612,
+ "visemeSmoothing": 12.0,
+ "analysisRate": 18.0,
+ "cullWhenInvisible": 1,
+ "cullDistance": 100.0,
+ "prewarmOnEnable": 1,
+ "head": {
+  "m_FileID": 0,
+  "m_PathID": 20535
+ },
+ "headWobbleAmplitude": 1.0,
+ "sensitivity": 10.0,
+ "smoothing": 10.0,
+ "headWobbleSmooth": 10.0
+}

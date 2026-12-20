@@ -1,0 +1,53 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 26256343040
+ },
+ "m_Name": "SkellyEnd",
+ "Hour": 3.759999990463257,
+ "CloudCoverageMultiplier": 1.0,
+ "OverrideCloudColor": 0,
+ "CloudLightColor": {
+  "r": 1.0,
+  "g": 0.0,
+  "b": 0.0,
+  "a": 0.0
+ },
+ "CloudDarkColor": {
+  "r": 1.0,
+  "g": 1.0,
+  "b": 1.0,
+  "a": 0.0
+ },
+ "OverrideLighting": 0,
+ "AmbientColor": {
+  "r": 0.6000000238418579,
+  "g": 0.6000000238418579,
+  "b": 0.6000000238418579,
+  "a": 0.0
+ },
+ "SunColor": {
+  "r": 0.20000000298023224,
+  "g": 0.20000000298023224,
+  "b": 0.20000000298023224,
+  "a": 0.0
+ },
+ "SunIntensity": 0.10000000149011612,
+ "Rain": 0,
+ "ManualLightining": 1,
+ "RainVelocity": {
+  "x": 3.0,
+  "y": -15.0,
+  "z": 0.0
+ },
+ "OverrideFog": 0,
+ "FogPreset": {
+  "m_FileID": 0,
+  "m_PathID": 28359
+ }
+}

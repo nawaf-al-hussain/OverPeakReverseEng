@@ -1,0 +1,34 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1733
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 27967619072
+ },
+ "m_Name": "",
+ "DoubleSized": 0,
+ "DamgedRoom": {
+  "m_FileID": 0,
+  "m_PathID": 189
+ },
+ "NavMesh": {
+  "m_FileID": 0,
+  "m_PathID": 4628
+ },
+ "RoomMesh": {
+  "m_FileID": 0,
+  "m_PathID": 3528
+ },
+ "RoomRenderer": {
+  "m_FileID": 0,
+  "m_PathID": 3276
+ },
+ "Material": {
+  "category": "PrismCity",
+  "id": "RoomVarient",
+  "index": -1
+ }
+}

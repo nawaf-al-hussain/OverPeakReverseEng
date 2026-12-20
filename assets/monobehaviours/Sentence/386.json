@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "ENTER YOUR CODE",
+ "DefaultText": "ENTER YOUR CODE",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u8f93\u5165\u60a8\u7684\u4ee3\u7801"
+  },
+  {
+   "Language": 2,
+   "Text": "INGRESE SU C\u00d3DIGO"
+  },
+  {
+   "Language": 3,
+   "Text": "DIGITE SEU C\u00d3DIGO"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0412\u0412\u0415\u0414\u0418\u0422\u0415 \u0421\u0412\u041e\u0419 \u041a\u041e\u0414"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30b3\u30fc\u30c9\u3092\u5165\u529b\u3057\u3066\u304f\u3060\u3055\u3044"
+  },
+  {
+   "Language": 6,
+   "Text": "\ucf54\ub4dc\ub97c \uc785\ub825\ud558\uc138\uc694"
+  },
+  {
+   "Language": 7,
+   "Text": "Geben Sie Ihren Code ein"
+  },
+  {
+   "Language": 8,
+   "Text": "ENTREZ VOTRE CODE"
+  },
+  {
+   "Language": 9,
+   "Text": "MASUKKAN KODE ANDA"
+  },
+  {
+   "Language": 10,
+   "Text": "KODUNUZU G\u0130R\u0130N"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e1b\u0e49\u0e2d\u0e19\u0e23\u0e2b\u0e31\u0e2a\u0e02\u0e2d\u0e07\u0e04\u0e38\u0e13"
+  },
+  {
+   "Language": 12,
+   "Text": "NH\u1eacP M\u00c3 C\u1ee6A B\u1ea0N\nM\u00c3 \u0110\u1ed4I"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0623\u062f\u062e\u0644 \u0627\u0644\u0631\u0645\u0632 \u0627\u0644\u062e\u0627\u0635 \u0628\u0643"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0905\u092a\u0928\u093e \u0915\u094b\u0921 \u0926\u0930\u094d\u091c \u0915\u0930\u0947\u0902"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b95\u0bc1\u0bb1\u0bbf\u0baf\u0bc0\u0b9f\u0bcd\u0b9f\u0bc8 \u0b89\u0bb3\u0bcd\u0bb3\u0bbf\u0b9f\u0bb5\u0bc1\u0bae\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05d6\u05df \u05d0\u05ea \u05d4\u05e7\u05d5\u05d3 \u05e9\u05dc\u05da"
+  },
+  {
+   "Language": 17,
+   "Text": "INSERISCI IL TUO CODICE"
+  },
+  {
+   "Language": 18,
+   "Text": "WPISZ SWOJ KOD"
+  },
+  {
+   "Language": 19,
+   "Text": "MASUKKAN KOD ANDA"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09aa\u09a8\u09be\u09b0 \u0995\u09cb\u09a1 \u09b2\u09bf\u0996\u09c1\u09a8"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101e\u1004\u1037\u103a\u1000\u102f\u1012\u103a\u1000\u102d\u102f\u1011\u100a\u1037\u103a\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "UNESITE SVOJ KOD"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0395\u0399\u03a3\u0391\u0393\u03a9\u0393\u0395 \u03a4\u039f\u039d \u039a\u03a9\u0394\u0399\u039a\u039f \u03a3\u0391\u03a3"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d33\u0d41\u0d1f\u0d46 \u0d15\u0d4b\u0d21\u0d4d \u0d28\u0d7d\u0d15\u0d41\u0d15"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0906\u092b\u094d\u0928\u094b \u0915\u094b\u0921 \u092a\u094d\u0930\u0935\u093f\u0937\u094d\u091f \u0917\u0930\u094d\u0928\u0941\u0939\u094b\u0938\u094d"
+  },
+  {
+   "Language": 26,
+   "Text": "INTRODUCE\u021aI CODUL DVS"
+  },
+  {
+   "Language": 27,
+   "Text": "Ipasok ang IYONG CODE"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u0412\u0415\u0414\u0406\u0422\u042c \u0421\u0412\u0406\u0419 \u041a\u041e\u0414"
+  }
+ ]
+}

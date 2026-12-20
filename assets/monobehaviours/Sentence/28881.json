@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Doctor3_TalkEnd (4)",
+ "DefaultText": "Look at them.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u770b\u770b\u4ed6\u4eec\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "M\u00edralos."
+  },
+  {
+   "Language": 3,
+   "Text": "Olhe para eles."
+  },
+  {
+   "Language": 4,
+   "Text": "\u041f\u043e\u0441\u043c\u043e\u0442\u0440\u0438\u0442\u0435 \u043d\u0430 \u043d\u0438\u0445."
+  },
+  {
+   "Language": 5,
+   "Text": "\u898b\u3066\u304f\u3060\u3055\u3044\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc800\ub4e4\uc744 \ubcf4\uc138\uc694."
+  },
+  {
+   "Language": 7,
+   "Text": "Schau sie dir an."
+  },
+  {
+   "Language": 8,
+   "Text": "Regardez-les."
+  },
+  {
+   "Language": 9,
+   "Text": "Lihatlah mereka."
+  },
+  {
+   "Language": 10,
+   "Text": "\u015eunlara bak\u0131n."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e14\u0e39\u0e1e\u0e27\u0e01\u0e21\u0e31\u0e19\u0e2a\u0e34"
+  },
+  {
+   "Language": 12,
+   "Text": "H\u00e3y nh\u00ecn h\u1ecd."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0623\u0646\u0638\u0631 \u0625\u0644\u064a\u0647\u0645."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0909\u0928\u094d\u0939\u0947\u0902 \u0926\u0947\u0916\u094b\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b85\u0bb5\u0bb0\u0bcd\u0b95\u0bb3\u0bc8\u0baa\u0bcd \u0baa\u0bbe\u0bb0\u0bc1\u0b99\u0bcd\u0b95\u0bb3\u0bcd."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05ea\u05e1\u05ea\u05db\u05dc \u05e2\u05dc\u05d9\u05d4\u05dd."
+  },
+  {
+   "Language": 17,
+   "Text": "Guardali."
+  },
+  {
+   "Language": 18,
+   "Text": "Sp\u00f3jrz na nich."
+  },
+  {
+   "Language": 19,
+   "Text": "Lihatlah mereka."
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a4\u09be\u09a6\u09c7\u09b0 \u09a6\u09bf\u0995\u09c7 \u09a4\u09be\u0995\u09be\u09a8\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101e\u1030\u1010\u102d\u102f\u1037\u1000\u102d\u102f \u1000\u103c\u100a\u1037\u103a\u101c\u102d\u102f\u1000\u103a\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Pogledajte ih."
+  },
+  {
+   "Language": 23,
+   "Text": "\u0394\u03b5\u03af\u03c4\u03b5 \u03c4\u03bf\u03c5\u03c2."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d05\u0d35\u0d30\u0d46 \u0d28\u0d4b\u0d15\u0d4d\u0d15\u0d42."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u093f\u0928\u0940\u0939\u0930\u0942\u0932\u093e\u0908 \u0939\u0947\u0930\u094d\u0928\u0941\u0939\u094b\u0938\u094d\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Uit\u0103-te la ele."
+  },
+  {
+   "Language": 27,
+   "Text": "Tingnan mo sila."
+  },
+  {
+   "Language": 28,
+   "Text": "\u041f\u043e\u0434\u0438\u0432\u0456\u0442\u044c\u0441\u044f \u043d\u0430 \u043d\u0438\u0445."
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1343
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 11727273984
+ },
+ "m_Name": "",
+ "TargetCombat": {
+  "m_FileID": 0,
+  "m_PathID": 4642
+ },
+ "Animator": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "MouthSync": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "ShapeKeyMediator": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "isShooter": 0,
+ "HasShield": 0,
+ "AlwaysHighestLOD": 0,
+ "ActiveProp": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "TempProp": 0,
+ "FollowWaypoint": 1,
+ "waypoint": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "reversed": 0,
+ "currentPath": 0,
+ "gender": 0,
+ "attitude": 0,
+ "state": 0,
+ "Fearless": 0,
+ "Attacker": 0,
+ "isReacting": 0,
+ "dontMoveRot": 0,
+ "WalkSpeed": 3.0,
+ "RunSpeed": 5.0,
+ "isAlerted": 0,
+ "DetectionRadius": {
+  "x": 15.0,
+  "y": 225.0
+ },
+ "DetectionAlertRadius": {
+  "x": 35.0,
+  "y": 1225.0
+ },
+ "ViewAngle": 90.0
+}

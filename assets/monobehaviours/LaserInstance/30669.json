@@ -1,0 +1,84 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6290
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 30819745792
+ },
+ "m_Name": "",
+ "LaserType": 0,
+ "Distance": 300.0,
+ "EyeVeinEffect": 1,
+ "BlurEffect": 1,
+ "BlurIntensity": 0.20000000298023224,
+ "BlurDuration": 0.4000000059604645,
+ "BrightEffect": 1,
+ "BrightIntensity": 0.30000001192092896,
+ "BrightDuration": 0.30000001192092896,
+ "Width": 0.4000000059604645,
+ "LerpSpeed": 15.0,
+ "LaserScorch": {
+  "m_FileID": 0,
+  "m_PathID": 31433
+ },
+ "LoopSFX": {
+  "m_FileID": 0,
+  "m_PathID": 21921
+ },
+ "StartSFX": {
+  "m_FileID": 0,
+  "m_PathID": 21989
+ },
+ "DefaultLaserHit": {
+  "prefab": {
+   "m_FileID": 0,
+   "m_PathID": 11284
+  },
+  "tag": "Default",
+  "scorch": 1
+ },
+ "LaserHits": [
+  {
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 5262
+   },
+   "tag": "Building",
+   "scorch": 1
+  },
+  {
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 11660
+   },
+   "tag": "Water",
+   "scorch": 0
+  }
+ ],
+ "Left": {
+  "m_FileID": 0,
+  "m_PathID": 22580
+ },
+ "LeftParticle": {
+  "m_FileID": 0,
+  "m_PathID": 23092
+ },
+ "Right": {
+  "m_FileID": 0,
+  "m_PathID": 22582
+ },
+ "RightParticle": {
+  "m_FileID": 0,
+  "m_PathID": 23513
+ },
+ "AdditionalParticles": [],
+ "Laser": 0,
+ "LaserTarget": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ }
+}

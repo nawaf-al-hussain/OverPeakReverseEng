@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Doctor2_TalkEnd (12)",
+ "DefaultText": "who knows what they're creating right now?",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u8c01\u77e5\u9053\u4ed6\u4eec\u73b0\u5728\u5728\u521b\u9020\u4ec0\u4e48\uff1f"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00bfqui\u00e9n sabe lo que est\u00e1n creando ahora mismo?"
+  },
+  {
+   "Language": 3,
+   "Text": "quem sabe o que est\u00e3o criando agora?"
+  },
+  {
+   "Language": 4,
+   "Text": "\u043a\u0442\u043e \u0437\u043d\u0430\u0435\u0442, \u0447\u0442\u043e \u043e\u043d\u0438 \u0441\u0435\u0439\u0447\u0430\u0441 \u0441\u043e\u0437\u0434\u0430\u044e\u0442?"
+  },
+  {
+   "Language": 5,
+   "Text": "\u5f7c\u3089\u304c\u4eca\u4f55\u3092\u4f5c\u3063\u3066\u3044\u308b\u306e\u304b\u8ab0\u306b\u3082\u5206\u304b\u308a\u307e\u305b\u3093\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc9c0\uae08 \ubb34\uc5c7\uc744 \ub9cc\ub4e4\uace0 \uc788\ub294\uc9c0 \uc544\ub294 \uc0ac\ub78c\uc774 \uc788\ub098\uc694?"
+  },
+  {
+   "Language": 7,
+   "Text": "wer wei\u00df, was sie gerade erstellen?"
+  },
+  {
+   "Language": 8,
+   "Text": "qui sait ce qu'ils cr\u00e9ent en ce moment\u00a0?"
+  },
+  {
+   "Language": 9,
+   "Text": "siapa yang tahu apa yang sedang mereka buat saat ini?"
+  },
+  {
+   "Language": 10,
+   "Text": "\u015fu anda ne yaratt\u0131klar\u0131n\u0131 kim bilebilir?"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e43\u0e04\u0e23\u0e08\u0e30\u0e23\u0e39\u0e49\u0e27\u0e48\u0e32\u0e1e\u0e27\u0e01\u0e40\u0e02\u0e32\u0e01\u0e33\u0e25\u0e31\u0e07\u0e2a\u0e23\u0e49\u0e32\u0e07\u0e2d\u0e30\u0e44\u0e23\u0e2d\u0e22\u0e39\u0e48\u0e15\u0e2d\u0e19\u0e19\u0e35\u0e49?"
+  },
+  {
+   "Language": 12,
+   "Text": "ai bi\u1ebft hi\u1ec7n t\u1ea1i h\u1ecd \u0111ang t\u1ea1o ra th\u1ee9 g\u00ec?"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0645\u0646 \u064a\u0639\u0631\u0641 \u0645\u0627 \u0627\u0644\u0630\u064a \u064a\u0642\u0648\u0645\u0648\u0646 \u0628\u0625\u0646\u0634\u0627\u0626\u0647 \u0627\u0644\u0622\u0646\u061f"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0915\u094c\u0928 \u091c\u093e\u0928\u0924\u093e \u0939\u0948 \u0915\u093f \u0935\u0947 \u0905\u092d\u0940 \u0915\u094d\u092f\u093e \u092c\u0928\u093e \u0930\u0939\u0947 \u0939\u0948\u0902?"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b85\u0bb5\u0bb0\u0bcd\u0b95\u0bb3\u0bcd \u0b87\u0baa\u0bcd\u0baa\u0bcb\u0ba4\u0bc1 \u0b8e\u0ba9\u0bcd\u0ba9 \u0b89\u0bb0\u0bc1\u0bb5\u0bbe\u0b95\u0bcd\u0b95\u0bc1\u0b95\u0bbf\u0bb1\u0bbe\u0bb0\u0bcd\u0b95\u0bb3\u0bcd \u0b8e\u0ba9\u0bcd\u0bb1\u0bc1 \u0baf\u0bbe\u0bb0\u0bc1\u0b95\u0bcd\u0b95\u0bc1\u0ba4\u0bcd \u0ba4\u0bc6\u0bb0\u0bbf\u0baf\u0bc1\u0bae\u0bcd?"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05de\u05d9 \u05d9\u05d5\u05d3\u05e2 \u05de\u05d4 \u05d4\u05dd \u05d9\u05d5\u05e6\u05e8\u05d9\u05dd \u05e2\u05db\u05e9\u05d9\u05d5?"
+  },
+  {
+   "Language": 17,
+   "Text": "chiss\u00e0 cosa stanno creando in questo momento?"
+  },
+  {
+   "Language": 18,
+   "Text": "kto wie, co teraz tworz\u0105?"
+  },
+  {
+   "Language": 19,
+   "Text": "siapa tahu apa yang mereka cipta sekarang?"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0995\u09c7 \u099c\u09be\u09a8\u09c7 \u09a4\u09be\u09b0\u09be \u098f\u0996\u09a8 \u0995\u09c0 \u09a4\u09c8\u09b0\u09bf \u0995\u09b0\u099b\u09c7?"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u1001\u102f \u101e\u1030\u1010\u102d\u102f\u1037\u1016\u1014\u103a\u1010\u102e\u1038\u1014\u1031\u1010\u102c \u1018\u101a\u103a\u101e\u1030\u101e\u102d\u101c\u1032\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "tko zna \u0161to trenutno stvaraju?"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03c0\u03bf\u03b9\u03bf\u03c2 \u03be\u03ad\u03c1\u03b5\u03b9 \u03c4\u03b9 \u03b4\u03b7\u03bc\u03b9\u03bf\u03c5\u03c1\u03b3\u03bf\u03cd\u03bd \u03b1\u03c5\u03c4\u03ae \u03c4\u03b7 \u03c3\u03c4\u03b9\u03b3\u03bc\u03ae;"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d05\u0d35\u0d7c \u0d07\u0d2a\u0d4d\u0d2a\u0d4b\u0d7e \u0d0e\u0d28\u0d4d\u0d24\u0d3e\u0d23\u0d4d \u0d38\u0d43\u0d37\u0d4d\u0d1f\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d28\u0d4d\u0d28\u0d24\u0d46\u0d28\u0d4d\u0d28\u0d4d \u0d06\u0d7c\u0d15\u0d4d\u0d15\u0d31\u0d3f\u0d2f\u0d3e\u0d02?"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0915\u0938\u0932\u093e\u0908 \u0925\u093e\u0939\u093e \u091b \u0909\u0928\u0940\u0939\u0930\u0942\u0932\u0947 \u0905\u0939\u093f\u0932\u0947 \u0915\u0947 \u0938\u093f\u0930\u094d\u091c\u0928\u093e \u0917\u0930\u094d\u0926\u0948\u091b\u0928\u094d?"
+  },
+  {
+   "Language": 26,
+   "Text": "cine \u0219tie ce creeaz\u0103 acum?"
+  },
+  {
+   "Language": 27,
+   "Text": "sino ang nakakaalam kung ano ang ginagawa nila ngayon?"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0425\u0442\u043e \u0437\u043d\u0430\u0454, \u0449\u043e \u0432\u043e\u043d\u0438 \u0437\u0430\u0440\u0430\u0437 \u0441\u0442\u0432\u043e\u0440\u044e\u044e\u0442\u044c?"
+  }
+ ]
+}

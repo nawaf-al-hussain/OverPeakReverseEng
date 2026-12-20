@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_03 (Panicing) (2) (1)",
+ "DefaultText": "HE'S KILLING PEOPLE!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4ed6\u5728\u6740\u4eba\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1EST\u00c1 MATANDO GENTE!"
+  },
+  {
+   "Language": 3,
+   "Text": "ELE EST\u00c1 MATANDO PESSOAS!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041e\u041d \u0423\u0411\u0418\u0412\u0410\u0415\u0422 \u041b\u042e\u0414\u0415\u0419!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u5f7c\u306f\u4eba\u3092\u6bba\u3057\u3066\u3044\u307e\u3059!"
+  },
+  {
+   "Language": 6,
+   "Text": "\uadf8\uac00 \uc0ac\ub78c\uc744 \uc8fd\uc774\uace0 \uc788\uc5b4\uc694!"
+  },
+  {
+   "Language": 7,
+   "Text": "ER T\u00d6TET MENSCHEN!"
+  },
+  {
+   "Language": 8,
+   "Text": "IL TUE DES GENS\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "DIA MEMBUNUH ORANG!"
+  },
+  {
+   "Language": 10,
+   "Text": "\u0130NSANLARI \u00d6LD\u00dcR\u00dcYOR!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e02\u0e32\u0e01\u0e33\u0e25\u0e31\u0e07\u0e06\u0e48\u0e32\u0e04\u0e19!"
+  },
+  {
+   "Language": 12,
+   "Text": "ANH \u0110ANG GI\u1ebeT NG\u01af\u1edcI!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0625\u0646\u0647 \u064a\u0642\u062a\u0644 \u0627\u0644\u0646\u0627\u0633!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0935\u0939 \u0932\u094b\u0917\u094b\u0902 \u0915\u094b \u092e\u093e\u0930 \u0930\u0939\u093e \u0939\u0948!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b85\u0bb5\u0bb0\u0bcd \u0bae\u0b95\u0bcd\u0b95\u0bb3\u0bc8\u0b95\u0bcd \u0b95\u0bca\u0bb2\u0bcd\u0b95\u0bbf\u0bb1\u0bbe\u0bb0\u0bcd!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05d5\u05d0 \u05d4\u05d5\u05e8\u05d2 \u05d0\u05e0\u05e9\u05d9\u05dd!"
+  },
+  {
+   "Language": 17,
+   "Text": "STA UCCIDENDO LA GENTE!"
+  },
+  {
+   "Language": 18,
+   "Text": "ON ZABIJA LUDZI!"
+  },
+  {
+   "Language": 19,
+   "Text": "DIA MEMBUNUH ORANG!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b8\u09c7 \u09ae\u09be\u09a8\u09c1\u09b7\u0995\u09c7 \u09b9\u09a4\u09cd\u09af\u09be \u0995\u09b0\u099b\u09c7!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101e\u1030\u1000 \u101c\u1030\u1010\u103d\u1031\u1000\u102d\u102f \u101e\u1010\u103a\u1014\u1031\u1010\u102c\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "ON UBIJA LJUDE!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a3\u039a\u039f\u03a4\u03a9\u039d\u0395\u0399 \u0391\u039d\u0398\u03a1\u03a9\u03a0\u039f\u03a5\u03a3!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d05\u0d35\u0d7b \u0d06\u0d33\u0d41\u0d15\u0d33\u0d46 \u0d15\u0d4a\u0d32\u0d4d\u0d32\u0d41\u0d15\u0d2f\u0d3e\u0d23\u0d4d!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0909\u0938\u0932\u0947 \u092e\u093e\u0928\u093f\u0938\u0939\u0930\u0942\u0932\u093e\u0908 \u092e\u093e\u0930\u093f\u0930\u0939\u0947\u0915\u094b \u091b!"
+  },
+  {
+   "Language": 26,
+   "Text": "Ucide oameni!"
+  },
+  {
+   "Language": 27,
+   "Text": "PUMAPATAY SIYA NG MGA TAO!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u0406\u041d \u0412\u0411\u0418\u0412\u0410\u0404 \u041b\u042e\u0414\u0415\u0419!"
+  }
+ ]
+}

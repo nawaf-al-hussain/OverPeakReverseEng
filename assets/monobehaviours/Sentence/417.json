@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "HUD Size (Label)",
+ "DefaultText": "HUD Size",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "HUD\u5c3a\u5bf8"
+  },
+  {
+   "Language": 2,
+   "Text": "Tama\u00f1o del HUD"
+  },
+  {
+   "Language": 3,
+   "Text": "Tamanho do HUD"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0420\u0430\u0437\u043c\u0435\u0440 HUD"
+  },
+  {
+   "Language": 5,
+   "Text": "HUD \u30b5\u30a4\u30ba"
+  },
+  {
+   "Language": 6,
+   "Text": "HUD \ud06c\uae30"
+  },
+  {
+   "Language": 7,
+   "Text": "HUD-Gr\u00f6\u00dfe"
+  },
+  {
+   "Language": 8,
+   "Text": "Taille du HUD"
+  },
+  {
+   "Language": 9,
+   "Text": "Ukuran HUD"
+  },
+  {
+   "Language": 10,
+   "Text": "HUD Boyutu"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e02\u0e19\u0e32\u0e14\u0e2e\u0e31\u0e14"
+  },
+  {
+   "Language": 12,
+   "Text": "K\u00edch th\u01b0\u1edbc HUD"
+  },
+  {
+   "Language": 13,
+   "Text": "\u062d\u062c\u0645 \u0647\u0648\u062f"
+  },
+  {
+   "Language": 14,
+   "Text": "HUD \u0906\u0915\u093e\u0930"
+  },
+  {
+   "Language": 15,
+   "Text": "HUD \u0b85\u0bb3\u0bb5\u0bc1"
+  },
+  {
+   "Language": 16,
+   "Text": "HUD \u05d2\u05d5\u05d3\u05dc"
+  },
+  {
+   "Language": 17,
+   "Text": "Dimensioni HUD"
+  },
+  {
+   "Language": 18,
+   "Text": "Rozmiar HUD-u"
+  },
+  {
+   "Language": 19,
+   "Text": "Saiz HUD"
+  },
+  {
+   "Language": 20,
+   "Text": "HUD \u09b8\u09be\u0987\u099c"
+  },
+  {
+   "Language": 21,
+   "Text": "HUD \u1021\u101b\u103d\u101a\u103a\u1021\u1005\u102c\u1038"
+  },
+  {
+   "Language": 22,
+   "Text": "HUD veli\u010dina"
+  },
+  {
+   "Language": 23,
+   "Text": "HUD \u039c\u03ad\u03b3\u03b5\u03b8\u03bf\u03c2"
+  },
+  {
+   "Language": 24,
+   "Text": "HUD \u0d35\u0d32\u0d41\u0d2a\u0d4d\u0d2a\u0d02"
+  },
+  {
+   "Language": 25,
+   "Text": "HUD \u0938\u093e\u0907\u091c"
+  },
+  {
+   "Language": 26,
+   "Text": "Dimensiune HUD"
+  },
+  {
+   "Language": 27,
+   "Text": "HUD Sukat"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0420\u043e\u0437\u043c\u0456\u0440 HUD"
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 10465
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 42094034944
+ },
+ "m_Name": "",
+ "animator": {
+  "m_FileID": 0,
+  "m_PathID": 83616
+ },
+ "EffectRadius": 400.0,
+ "Marker": {
+  "m_FileID": 0,
+  "m_PathID": 16751
+ },
+ "LeftHand": {
+  "m_FileID": 0,
+  "m_PathID": 40129
+ },
+ "RightHand": {
+  "m_FileID": 0,
+  "m_PathID": 27668
+ },
+ "SlamSmoke": {
+  "m_FileID": 0,
+  "m_PathID": 83780
+ },
+ "SlamWater": {
+  "m_FileID": 0,
+  "m_PathID": 83807
+ },
+ "WaterLoop": {
+  "m_FileID": 0,
+  "m_PathID": 83781
+ },
+ "DetatchSmoke": {
+  "m_FileID": 0,
+  "m_PathID": 83787
+ },
+ "DetatchSFX": {
+  "category": "Effects",
+  "id": "Miscs",
+  "index": 0
+ },
+ "DamageRadius": 35.0,
+ "HealthBar": {
+  "Name": {
+   "m_FileID": 3,
+   "m_PathID": 28079
+  },
+  "Preset": {
+   "category": "Interface",
+   "id": "HealthBar",
+   "index": 0
+  }
+ },
+ "Parts": [
+  {
+   "combatTarget": {
+    "m_FileID": 0,
+    "m_PathID": 89164
+   },
+   "renderer": {
+    "m_FileID": 0,
+    "m_PathID": 83762
+   }
+  },
+  {
+   "combatTarget": {
+    "m_FileID": 0,
+    "m_PathID": 89819
+   },
+   "renderer": {
+    "m_FileID": 0,
+    "m_PathID": 83751
+   }
+  },
+  {
+   "combatTarget": {
+    "m_FileID": 0,
+    "m_PathID": 86010
+   },
+   "renderer": {
+    "m_FileID": 0,
+    "m_PathID": 83756
+   }
+  },
+  {
+   "combatTarget": {
+    "m_FileID": 0,
+    "m_PathID": 88875
+   },
+   "renderer": {
+    "m_FileID": 0,
+    "m_PathID": 83748
+   }
+  }
+ ],
+ "OverallHealth": 0.0,
+ "CurrentActivePart": 0,
+ "ActivePartPingPongSpeed": 0.5,
+ "DamageFlashDuration": 0.15000000596046448,
+ "OnPartSwitched": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "OnDead": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "HandShake": {
+  "category": "Effects",
+  "id": "Generics",
+  "index": 4
+ },
+ "insideWater": 0
+}

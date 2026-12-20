@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Doctor3_TalkEnd (7)",
+ "DefaultText": "Again.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "De nuevo."
+  },
+  {
+   "Language": 3,
+   "Text": "Novamente."
+  },
+  {
+   "Language": 4,
+   "Text": "\u041e\u043f\u044f\u0442\u044c."
+  },
+  {
+   "Language": 5,
+   "Text": "\u307e\u305f\u307e\u305f\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub2e4\uc2dc."
+  },
+  {
+   "Language": 7,
+   "Text": "Schon wieder."
+  },
+  {
+   "Language": 8,
+   "Text": "Encore une fois."
+  },
+  {
+   "Language": 9,
+   "Text": "Lagi."
+  },
+  {
+   "Language": 10,
+   "Text": "Tekrar."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2d\u0e35\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07"
+  },
+  {
+   "Language": 12,
+   "Text": "M\u1ed9t l\u1ea7n n\u1eefa."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0645\u0631\u0629 \u0623\u062e\u0631\u0649."
+  },
+  {
+   "Language": 14,
+   "Text": "\u092b\u093f\u0930 \u0938\u0947\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e9\u05d5\u05d1."
+  },
+  {
+   "Language": 17,
+   "Text": "Ancora una volta."
+  },
+  {
+   "Language": 18,
+   "Text": "Znowu."
+  },
+  {
+   "Language": 19,
+   "Text": "Sekali lagi."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09ac\u09be\u09b0\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1010\u1016\u1014\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Opet."
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a0\u03ac\u03bb\u03b9."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d35\u0d40\u0d23\u0d4d\u0d1f\u0d41\u0d02."
+  },
+  {
+   "Language": 25,
+   "Text": "\u092b\u0947\u0930\u093f\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Din nou."
+  },
+  {
+   "Language": 27,
+   "Text": "Muli."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0417\u043d\u043e\u0432\u0443."
+  }
+ ]
+}

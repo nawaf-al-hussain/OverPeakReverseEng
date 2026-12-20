@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Mira_Start (3)",
+ "DefaultText": "Try to catch me!!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6765\u6293\u6211\u5427\uff01\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1\u00a1Intenta atraparme!!"
+  },
+  {
+   "Language": 3,
+   "Text": "Tente me pegar!!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041f\u043e\u043f\u0440\u043e\u0431\u0443\u0439 \u043c\u0435\u043d\u044f \u043f\u043e\u0439\u043c\u0430\u0442\u044c!!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u79c1\u3092\u6355\u307e\u3048\u3066\u307f\u3066\u304f\u3060\u3055\u3044!!"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub098\ub97c \uc7a1\uc544\ubcf4\uc138\uc694!!"
+  },
+  {
+   "Language": 7,
+   "Text": "Versuch mich zu fangen!!"
+  },
+  {
+   "Language": 8,
+   "Text": "Essayez de m'attraper !!"
+  },
+  {
+   "Language": 9,
+   "Text": "Coba tangkap aku!!"
+  },
+  {
+   "Language": 10,
+   "Text": "Beni yakalamaya \u00e7al\u0131\u015f\u0131n!!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e25\u0e2d\u0e07\u0e08\u0e31\u0e1a\u0e14\u0e39\u0e2a\u0e34!!"
+  },
+  {
+   "Language": 12,
+   "Text": "H\u00e3y c\u1ed1 b\u1eaft t\u00f4i \u0111i!!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u062d\u0627\u0648\u0644 \u0627\u0644\u0625\u0645\u0633\u0627\u0643 \u0628\u064a !!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092e\u0941\u091d\u0947 \u092a\u0915\u0921\u093c\u0928\u0947 \u0915\u0940 \u0915\u094b\u0936\u093f\u0936 \u0915\u0930\u094b!!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b8e\u0ba9\u0bcd\u0ba9\u0bc8\u0baa\u0bcd \u0baa\u0bbf\u0b9f\u0bbf\u0b95\u0bcd\u0b95 \u0bae\u0bc1\u0baf\u0bb2\u0bc1\u0b99\u0bcd\u0b95\u0bb3\u0bcd!!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e0\u05e1\u05d4 \u05dc\u05ea\u05e4\u05d5\u05e1 \u05d0\u05d5\u05ea\u05d9!!"
+  },
+  {
+   "Language": 17,
+   "Text": "Prova a prendermi!!"
+  },
+  {
+   "Language": 18,
+   "Text": "Spr\u00f3buj mnie z\u0142apa\u0107!!"
+  },
+  {
+   "Language": 19,
+   "Text": "Cuba tangkap saya!!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09ae\u09be\u0995\u09c7 \u09a7\u09b0\u09be\u09b0 \u099a\u09c7\u09b7\u09cd\u099f\u09be \u0995\u09b0\u09c1\u09a8!!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1004\u102b\u1037\u1000\u102d\u102f\u1016\u1019\u103a\u1038\u1005\u1019\u103a\u1038!!"
+  },
+  {
+   "Language": 22,
+   "Text": "Poku\u0161aj me uhvatiti!!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a0\u03c1\u03bf\u03c3\u03c0\u03ac\u03b8\u03b7\u03c3\u03b5 \u03bd\u03b1 \u03bc\u03b5 \u03c0\u03b9\u03ac\u03c3\u03b5\u03b9\u03c2!!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d0e\u0d28\u0d4d\u0d28\u0d46 \u0d2a\u0d3f\u0d1f\u0d3f\u0d15\u0d4d\u0d15\u0d3e\u0d7b \u0d36\u0d4d\u0d30\u0d2e\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d15!!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092e\u0932\u093e\u0908 \u0938\u092e\u093e\u0924\u094d\u0928\u0947 \u092a\u094d\u0930\u092f\u093e\u0938 \u0917\u0930\u094d\u0928\u0941\u0939\u094b\u0938\u094d !!"
+  },
+  {
+   "Language": 26,
+   "Text": "\u00cencearc\u0103 s\u0103 m\u0103 prinzi!!"
+  },
+  {
+   "Language": 27,
+   "Text": "Subukan mong saluhin ako!!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0421\u043f\u0440\u043e\u0431\u0443\u0439 \u0437\u043b\u043e\u0432\u0438\u0442\u0438 \u043c\u0435\u043d\u0435!!"
+  }
+ ]
+}

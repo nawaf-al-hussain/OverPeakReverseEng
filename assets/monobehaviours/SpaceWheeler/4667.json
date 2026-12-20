@@ -1,0 +1,29 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1346
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 17079205888
+ },
+ "m_Name": "",
+ "waypoint": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "FloatingSpeed": 20.0,
+ "ArrivalDistance": 5.0,
+ "TurnSpeed": 3.0,
+ "FloatAmplitude": 0.5,
+ "FloatFrequency": 0.75,
+ "RollAmplitude": 3.0,
+ "AvoidanceDetectionRadius": 60.0,
+ "MinimumSeparation": 30.0,
+ "AvoidanceLookAhead": 2.5,
+ "AvoidanceStrength": 1.5,
+ "FollowingSpeedMultiplier": 0.25,
+ "FadeDistance": 300.0,
+ "FadeDuration": 2.0
+}

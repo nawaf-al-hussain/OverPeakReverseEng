@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "TorsoSlice (Title)",
+ "DefaultText": "Torso Slice",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u8eaf\u5e72\u5207\u7247"
+  },
+  {
+   "Language": 2,
+   "Text": "Rebanada de torso"
+  },
+  {
+   "Language": 3,
+   "Text": "Fatia de tronco"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0421\u0440\u0435\u0437 \u0442\u0443\u043b\u043e\u0432\u0438\u0449\u0430"
+  },
+  {
+   "Language": 5,
+   "Text": "\u80f4\u4f53\u30b9\u30e9\u30a4\u30b9"
+  },
+  {
+   "Language": 6,
+   "Text": "\ud1a0\ub974\uc18c \uc2ac\ub77c\uc774\uc2a4"
+  },
+  {
+   "Language": 7,
+   "Text": "Torso-Scheibe"
+  },
+  {
+   "Language": 8,
+   "Text": "Tranche de torse"
+  },
+  {
+   "Language": 9,
+   "Text": "Irisan Tubuh"
+  },
+  {
+   "Language": 10,
+   "Text": "G\u00f6vde Dilim"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e0a\u0e34\u0e49\u0e19\u0e40\u0e19\u0e37\u0e49\u0e2d\u0e15\u0e31\u0e27"
+  },
+  {
+   "Language": 12,
+   "Text": "l\u00e1t th\u00e2n"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0634\u0631\u064a\u062d\u0629 \u0627\u0644\u062c\u0630\u0639"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0927\u0921\u093c \u091f\u0941\u0915\u0921\u093c\u093e"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b9f\u0bbe\u0bb0\u0bcd\u0b9a\u0bcb \u0bb8\u0bcd\u0bb2\u0bc8\u0bb8\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e4\u05dc\u05d2 \u05d2\u05d5\u05e3 \u05e2\u05dc\u05d9\u05d5\u05df"
+  },
+  {
+   "Language": 17,
+   "Text": "Fetta di torso"
+  },
+  {
+   "Language": 18,
+   "Text": "Plaster tu\u0142owia"
+  },
+  {
+   "Language": 19,
+   "Text": "Bahagian Batang Badan"
+  },
+  {
+   "Language": 20,
+   "Text": "\u099f\u09b0\u09cd\u09b8\u09cb \u09b8\u09cd\u09b2\u09be\u0987\u09b8"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1001\u1014\u1039\u1013\u102c\u1000\u102d\u102f\u101a\u103a\u1021\u1001\u103b\u1015\u103a"
+  },
+  {
+   "Language": 22,
+   "Text": "Isje\u010dak torza"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a6\u03ad\u03c4\u03b1 \u03ba\u03bf\u03c1\u03bc\u03bf\u03cd"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d1f\u0d4b\u0d7c\u0d38\u0d4b \u0d38\u0d4d\u0d32\u0d48\u0d38\u0d4d"
+  },
+  {
+   "Language": 25,
+   "Text": "\u091f\u094b\u0930\u094d\u0938\u094b \u0938\u094d\u0932\u093e\u0907\u0938"
+  },
+  {
+   "Language": 26,
+   "Text": "Torso Slice"
+  },
+  {
+   "Language": 27,
+   "Text": "Torso Slice"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0417\u0440\u0456\u0437 \u0442\u0443\u043b\u0443\u0431\u0430"
+  }
+ ]
+}

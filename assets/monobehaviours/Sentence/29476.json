@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_03 (BumpReaction) (Bold) (1) (1)",
+ "DefaultText": "Watch it!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u89c2\u770b\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1M\u00edralo!"
+  },
+  {
+   "Language": 3,
+   "Text": "Cuidado!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0421\u043c\u043e\u0442\u0440\u0438!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u898b\u3066\u304f\u3060\u3055\u3044!"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc870\uc2ec\ud558\uc138\uc694!"
+  },
+  {
+   "Language": 7,
+   "Text": "Schau es dir an!"
+  },
+  {
+   "Language": 8,
+   "Text": "Regardez-le\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "Tonton!"
+  },
+  {
+   "Language": 10,
+   "Text": "Dikkat edin!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e14\u0e39\u0e21\u0e31\u0e19!"
+  },
+  {
+   "Language": 12,
+   "Text": "H\u00e3y xem n\u00f3!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0634\u0627\u0647\u062f\u0647!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0907\u0938\u0947 \u0926\u0947\u0916\u0947\u0902!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b87\u0ba4\u0bc8\u0baa\u0bcd \u0baa\u0bbe\u0bb0\u0bc1\u0b99\u0bcd\u0b95\u0bb3\u0bcd!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e6\u05e4\u05d5 \u05d1\u05d5!"
+  },
+  {
+   "Language": 17,
+   "Text": "Guardalo!"
+  },
+  {
+   "Language": 18,
+   "Text": "Ogl\u0105daj!"
+  },
+  {
+   "Language": 19,
+   "Text": "Tonton!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u098f\u099f\u09be \u09a6\u09c7\u0996\u09c1\u09a8!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1000\u103c\u100a\u1037\u103a\u101c\u102d\u102f\u1000\u103a\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Gledajte!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0394\u03b5\u03af\u03c4\u03b5 \u03c4\u03bf!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d07\u0d24\u0d4d \u0d15\u0d3e\u0d23\u0d41\u0d15!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092f\u0938\u0932\u093e\u0908 \u0939\u0947\u0930\u094d\u0928\u0941\u0939\u094b\u0938\u094d!"
+  },
+  {
+   "Language": 26,
+   "Text": "Urm\u0103re\u0219te-l!"
+  },
+  {
+   "Language": 27,
+   "Text": "Panoorin ito!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0414\u0438\u0432\u0456\u0442\u044c\u0441\u044f!"
+  }
+ ]
+}

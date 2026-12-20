@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_02 (BumpReaction) (Timid) (1) (0)",
+ "DefaultText": "A-Ah!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u554a\u554a\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1A-Ah!"
+  },
+  {
+   "Language": 3,
+   "Text": "A-Ah!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0410-\u0410\u0445!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u3042\u3001\u3042\uff01"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc544\uc544!"
+  },
+  {
+   "Language": 7,
+   "Text": "A-Ah!"
+  },
+  {
+   "Language": 8,
+   "Text": "A-Ah\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "A-Ah!"
+  },
+  {
+   "Language": 10,
+   "Text": "A-Ah!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2d-\u0e2d\u0e48\u0e32!"
+  },
+  {
+   "Language": 12,
+   "Text": "A-\u00c0!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0623-\u0622\u0647!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u090f-\u0906\u0939!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b8f-\u0b86!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0-\u05d0\u05d4!"
+  },
+  {
+   "Language": 17,
+   "Text": "A-Ah!"
+  },
+  {
+   "Language": 18,
+   "Text": "Ach!"
+  },
+  {
+   "Language": 19,
+   "Text": "A-Ah!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986-\u0986\u09b9!"
+  },
+  {
+   "Language": 21,
+   "Text": "A-Ah"
+  },
+  {
+   "Language": 22,
+   "Text": "A-Ah!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0391-\u0391\u03c7!"
+  },
+  {
+   "Language": 24,
+   "Text": "A-Ah!"
+  },
+  {
+   "Language": 25,
+   "Text": "A-Ah!"
+  },
+  {
+   "Language": 26,
+   "Text": "A-Ah!"
+  },
+  {
+   "Language": 27,
+   "Text": "A-Ah!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0410-\u0430!"
+  }
+ ]
+}

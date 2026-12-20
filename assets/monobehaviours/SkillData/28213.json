@@ -1,0 +1,67 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 13438550016
+ },
+ "m_Name": "Speed Flight",
+ "unique_id": "_flight",
+ "Title": {
+  "m_FileID": 0,
+  "m_PathID": 27757
+ },
+ "Icon": {
+  "m_FileID": 0,
+  "m_PathID": 3062
+ },
+ "PreviewVideo": {
+  "m_FileID": 0,
+  "m_PathID": 3101
+ },
+ "Levels": [
+  {
+   "Description": {
+    "m_FileID": 0,
+    "m_PathID": 29649
+   },
+   "Tail": " 5%",
+   "Cost": 1400
+  },
+  {
+   "Description": {
+    "m_FileID": 0,
+    "m_PathID": 29649
+   },
+   "Tail": " 10%",
+   "Cost": 2600
+  },
+  {
+   "Description": {
+    "m_FileID": 0,
+    "m_PathID": 29649
+   },
+   "Tail": " 15%",
+   "Cost": 4200
+  },
+  {
+   "Description": {
+    "m_FileID": 0,
+    "m_PathID": 29649
+   },
+   "Tail": " 20%",
+   "Cost": 6200
+  },
+  {
+   "Description": {
+    "m_FileID": 0,
+    "m_PathID": 29649
+   },
+   "Tail": " 25%",
+   "Cost": 8600
+  }
+ ]
+}

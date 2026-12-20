@@ -1,0 +1,50 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 44845498368
+ },
+ "m_Name": "Vehicle_S_Destruction",
+ "target": 1,
+ "amplitude": 10.0,
+ "frequency": 3.0,
+ "duration": 1.0,
+ "blendOverLifetime": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 7.285714149475098,
+    "outSlope": 7.285714149475098,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.07142873108386993
+   },
+   {
+    "time": 0.2333328276872635,
+    "value": 1.0,
+    "inSlope": 0.2428579479455948,
+    "outSlope": 0.2428579479455948,
+    "weightedMode": 0,
+    "inWeight": 0.9756097197532654,
+    "outWeight": 0.0
+   },
+   {
+    "time": 1.0,
+    "value": 0.0,
+    "inSlope": -2.1785717010498047,
+    "outSlope": -2.1785717010498047,
+    "weightedMode": 0,
+    "inWeight": 0.1666666567325592,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ }
+}

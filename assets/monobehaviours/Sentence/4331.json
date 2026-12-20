@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "FAILED",
+ "DefaultText": "<b>FAILED</b>",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "<b>\u5931\u8d25</b>"
+  },
+  {
+   "Language": 2,
+   "Text": "<b>FAILED</b>"
+  },
+  {
+   "Language": 3,
+   "Text": "<b>FAILED</b>"
+  },
+  {
+   "Language": 4,
+   "Text": "<b>FAILED</b>"
+  },
+  {
+   "Language": 5,
+   "Text": "<b>FAILED</b>"
+  },
+  {
+   "Language": 6,
+   "Text": "<b>FAILED</b>"
+  },
+  {
+   "Language": 7,
+   "Text": "<b>FAILED</b>"
+  },
+  {
+   "Language": 8,
+   "Text": "<b>FAILED</b>"
+  },
+  {
+   "Language": 9,
+   "Text": "<b>GAGALLED</b>"
+  },
+  {
+   "Language": 10,
+   "Text": "<b>FAILED</b>"
+  },
+  {
+   "Language": 11,
+   "Text": "<b>FAILED</b>"
+  },
+  {
+   "Language": 12,
+   "Text": "<b>FAILED</b>"
+  },
+  {
+   "Language": 13,
+   "Text": "<b>FAILED</b>"
+  },
+  {
+   "Language": 14,
+   "Text": "<b>FAILED</b>"
+  },
+  {
+   "Language": 15,
+   "Text": "<b>FAILED</b>"
+  },
+  {
+   "Language": 16,
+   "Text": "<b>FAILED</b>"
+  },
+  {
+   "Language": 17,
+   "Text": "<b>FAILED</b>"
+  },
+  {
+   "Language": 18,
+   "Text": "<b>FAILED</b>"
+  },
+  {
+   "Language": 19,
+   "Text": "<b>FAILED</b>"
+  },
+  {
+   "Language": 20,
+   "Text": "<b>FAILED</b>"
+  },
+  {
+   "Language": 21,
+   "Text": "<b>FAILED</b>"
+  },
+  {
+   "Language": 22,
+   "Text": "<b>FAILED</b>"
+  },
+  {
+   "Language": 23,
+   "Text": "<b>FAILED</b>"
+  },
+  {
+   "Language": 24,
+   "Text": "<b>FAILED</b>"
+  },
+  {
+   "Language": 25,
+   "Text": "<b>FAILED</b>"
+  },
+  {
+   "Language": 26,
+   "Text": "<b>FAILED</b>"
+  },
+  {
+   "Language": 27,
+   "Text": "<b>FAILED</b>"
+  },
+  {
+   "Language": 28,
+   "Text": "<b>FAILED</b>"
+  }
+ ]
+}

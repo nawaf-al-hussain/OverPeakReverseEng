@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Crime4 (6)",
+ "DefaultText": "One down!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4e00\u4e0b\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1Uno menos!"
+  },
+  {
+   "Language": 3,
+   "Text": "Um a menos!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041e\u0434\u0438\u043d \u043f\u0440\u043e\u0438\u0433\u0440\u0430\u043b!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30ef\u30f3\u30c0\u30a6\u30f3!"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc6d0\ub2e4\uc6b4!"
+  },
+  {
+   "Language": 7,
+   "Text": "Eins weniger!"
+  },
+  {
+   "Language": 8,
+   "Text": "Un en bas\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "Satu tumbang!"
+  },
+  {
+   "Language": 10,
+   "Text": "Bir ma\u011flup!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e25\u0e07\u0e40\u0e14\u0e35\u0e22\u0e27!"
+  },
+  {
+   "Language": 12,
+   "Text": "H\u1ea1 g\u1ee5c m\u1ed9t l\u1ea7n!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0633\u0642\u0637 \u0648\u0627\u062d\u062f!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u090f\u0915 \u0928\u0940\u091a\u0947!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b92\u0ba9\u0bcd \u0b9f\u0bb5\u0bc1\u0ba9\u0bcd!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d9\u05e8\u05d9\u05d3\u05d4 \u05d0\u05d7\u05ea!"
+  },
+  {
+   "Language": 17,
+   "Text": "Uno in meno!"
+  },
+  {
+   "Language": 18,
+   "Text": "Jeden w d\u00f3\u0142!"
+  },
+  {
+   "Language": 19,
+   "Text": "Satu ke bawah!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0993\u09af\u09bc\u09be\u09a8 \u09a1\u09be\u0989\u09a8!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1010\u1005\u103a\u1006\u1004\u103a\u1038\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Jedan manje!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0388\u03bd\u03b1 \u03ba\u03ac\u03c4\u03c9!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d35\u0d7a \u0d21\u0d57\u0d7a!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u090f\u0915 \u0924\u0932!"
+  },
+  {
+   "Language": 26,
+   "Text": "Unul jos!"
+  },
+  {
+   "Language": 27,
+   "Text": "Isa pababa!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041e\u0434\u0438\u043d \u043c\u0435\u043d\u0448\u0435!"
+  }
+ ]
+}

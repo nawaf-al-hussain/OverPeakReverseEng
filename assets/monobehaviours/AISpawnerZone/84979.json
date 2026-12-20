@@ -1,0 +1,29 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 17
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 42379247616
+ },
+ "m_Name": "",
+ "Presets": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 1289
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1288
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1290
+  }
+ ],
+ "PresetIndices": [
+  0
+ ]
+}

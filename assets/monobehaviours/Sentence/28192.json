@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Stereo",
+ "DefaultText": "Stereo",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u7acb\u4f53\u58f0"
+  },
+  {
+   "Language": 2,
+   "Text": "Est\u00e9reo"
+  },
+  {
+   "Language": 3,
+   "Text": "Est\u00e9reo"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0421\u0442\u0435\u0440\u0435\u043e"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30b9\u30c6\u30ec\u30aa"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc2a4\ud14c\ub808\uc624"
+  },
+  {
+   "Language": 7,
+   "Text": "Stereo"
+  },
+  {
+   "Language": 8,
+   "Text": "St\u00e9r\u00e9o"
+  },
+  {
+   "Language": 9,
+   "Text": "Stereo"
+  },
+  {
+   "Language": 10,
+   "Text": "Stereo"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2a\u0e40\u0e15\u0e2d\u0e23\u0e34\u0e42\u0e2d"
+  },
+  {
+   "Language": 12,
+   "Text": "\u00c2m thanh n\u1ed5i"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0633\u062a\u064a\u0631\u064a\u0648"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0938\u094d\u091f\u0940\u0930\u093f\u092f\u094b"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bb8\u0bcd\u0b9f\u0bc0\u0bb0\u0bbf\u0baf\u0bcb"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e1\u05d8\u05e8\u05d9\u05d0\u05d5"
+  },
+  {
+   "Language": 17,
+   "Text": "Stereo"
+  },
+  {
+   "Language": 18,
+   "Text": "Stereo"
+  },
+  {
+   "Language": 19,
+   "Text": "Stereo"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b8\u09cd\u099f\u09c7\u09b0\u09bf\u0993"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1005\u1010\u102e\u101b\u102e\u101a\u102d\u102f"
+  },
+  {
+   "Language": 22,
+   "Text": "Stereo"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a3\u03c4\u03b5\u03c1\u03b5\u03bf\u03c6\u03c9\u03bd\u03b9\u03ba\u03cc"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d38\u0d4d\u0d31\u0d4d\u0d31\u0d40\u0d30\u0d3f\u0d2f\u0d4b"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0938\u094d\u091f\u0947\u0930\u093f\u092f\u094b"
+  },
+  {
+   "Language": 26,
+   "Text": "Stereo"
+  },
+  {
+   "Language": 27,
+   "Text": "Stereo"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0421\u0442\u0435\u0440\u0435\u043e"
+  }
+ ]
+}

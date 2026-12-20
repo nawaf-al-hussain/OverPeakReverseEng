@@ -1,0 +1,25 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 448
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 41741713408
+ },
+ "m_Name": "",
+ "m_Radius": 8.0,
+ "m_PerCorner": 0,
+ "m_Corners": {
+  "x": 16.0,
+  "y": 16.0,
+  "z": 16.0,
+  "w": 16.0
+ },
+ "m_Softness": 0.10000000149011612,
+ "m_Shader": {
+  "m_FileID": 2,
+  "m_PathID": 1148
+ }
+}

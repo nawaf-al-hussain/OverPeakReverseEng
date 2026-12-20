@@ -1,0 +1,39 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "Seq8_MiraStart",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 547
+ },
+ "subtitles": [
+  {
+   "_time": 0.053019147366285324,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4524
+   }
+  },
+  {
+   "_time": 0.5888888835906982,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.7142857313156128,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4462
+   }
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "OPTIONS",
+ "DefaultText": "OPTIONS",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u9009\u9879"
+  },
+  {
+   "Language": 2,
+   "Text": "OPCIONES"
+  },
+  {
+   "Language": 3,
+   "Text": "OP\u00c7\u00d5ES"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041e\u041f\u0426\u0418\u0418"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30aa\u30d7\u30b7\u30e7\u30f3"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc635\uc158"
+  },
+  {
+   "Language": 7,
+   "Text": "OPTIONEN"
+  },
+  {
+   "Language": 8,
+   "Text": "OPTIONS"
+  },
+  {
+   "Language": 9,
+   "Text": "PAKAIAN"
+  },
+  {
+   "Language": 10,
+   "Text": "SE\u00c7ENEKLER\u0130"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e0a\u0e38\u0e14"
+  },
+  {
+   "Language": 12,
+   "Text": "TRANG PH\u1ee4C"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0645\u0644\u0627\u0628\u0633"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0935\u093f\u0915\u0932\u094d\u092a"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bb5\u0bbf\u0bb0\u0bc1\u0baa\u0bcd\u0baa\u0b99\u0bcd\u0b95\u0bb3\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05e4\u05e9\u05e8\u05d5\u05d9\u05d5\u05ea\n\u05ea\u05dc\u05d1\u05d5\u05e9\u05d5\u05ea"
+  },
+  {
+   "Language": 17,
+   "Text": "COMPLETI"
+  },
+  {
+   "Language": 18,
+   "Text": "OPCJE"
+  },
+  {
+   "Language": 19,
+   "Text": "PILIHAN"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09ac\u09bf\u0995\u09b2\u09cd\u09aa"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101b\u103d\u1031\u1038\u1005\u101b\u102c\u1019\u103b\u102c\u1038"
+  },
+  {
+   "Language": 22,
+   "Text": "OPCIJE"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0395\u03a0\u0399\u039b\u039f\u0393\u0395\u03a3\n\u03a3\u03a4\u039f\u039b\u0395\u03a3"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d13\u0d2a\u0d4d\u0d37\u0d28\u0d41\u0d15\u0d7e"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0935\u093f\u0915\u0932\u094d\u092a\u0939\u0930\u0942"
+  },
+  {
+   "Language": 26,
+   "Text": "OP\u021aIUNI"
+  },
+  {
+   "Language": 27,
+   "Text": "MGA OPSYON"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u0410\u0420\u0406\u0410\u041d\u0422\u0418\n\u041e\u0434\u044f\u0433"
+  }
+ ]
+}

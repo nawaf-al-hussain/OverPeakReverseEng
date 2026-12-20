@@ -1,0 +1,81 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "SkellyStart",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 2912
+ },
+ "subtitles": [
+  {
+   "_time": 0.01657034456729889,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 28616
+   }
+  },
+  {
+   "_time": 0.19811320304870605,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29394
+   }
+  },
+  {
+   "_time": 0.33123689889907837,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.5494155287742615,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29282
+   }
+  },
+  {
+   "_time": 0.6238044500350952,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29214
+   }
+  },
+  {
+   "_time": 0.7088204026222229,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27607
+   }
+  },
+  {
+   "_time": 0.8403186202049255,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29552
+   }
+  },
+  {
+   "_time": 0.8905419707298279,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27043
+   }
+  },
+  {
+   "_time": 0.9309245347976685,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26107
+   }
+  }
+ ]
+}

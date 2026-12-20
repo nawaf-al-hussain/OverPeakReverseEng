@@ -1,0 +1,50 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3383
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 38419824640
+ },
+ "m_Name": "",
+ "Base": {
+  "m_FileID": 0,
+  "m_PathID": 31726
+ },
+ "Ring": {
+  "m_FileID": 0,
+  "m_PathID": 32160
+ },
+ "DurationRing": {
+  "m_FileID": 0,
+  "m_PathID": 30513
+ },
+ "Cross": {
+  "m_FileID": 0,
+  "m_PathID": 7374
+ },
+ "Key": {
+  "m_FileID": 0,
+  "m_PathID": 11192
+ },
+ "Duration": 10.0,
+ "AlertDuration": 3.0,
+ "TimeScale": 1.0,
+ "RequiredTaps": 10,
+ "NoDurationMode": 1,
+ "TapRecoveryCooldown": 0.30000001192092896,
+ "RingPulseAmount": 0.07999999821186066,
+ "RingPulseSpeed": 2.0,
+ "onSuccess": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "onFail": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ }
+}

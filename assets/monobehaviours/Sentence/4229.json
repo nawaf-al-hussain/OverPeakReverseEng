@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_02 (Panicing) (2) (1)",
+ "DefaultText": "EVERYONE!!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5927\u5bb6\uff01\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1\u00a1TODOS!!"
+  },
+  {
+   "Language": 3,
+   "Text": "TODOS!!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0412\u0421\u0415\u041c!!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u7686\u3055\u3093!!"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc5ec\ub7ec\ubd84!!"
+  },
+  {
+   "Language": 7,
+   "Text": "ALLE!!"
+  },
+  {
+   "Language": 8,
+   "Text": "TOUS !!"
+  },
+  {
+   "Language": 9,
+   "Text": "SEMUANYA!!"
+  },
+  {
+   "Language": 10,
+   "Text": "HERKES!!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e17\u0e38\u0e01\u0e04\u0e19!!"
+  },
+  {
+   "Language": 12,
+   "Text": "M\u1eccI NG\u01af\u1edcI!!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u062c\u0645\u064a\u0639!!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0938\u092d\u0940 \u0932\u094b\u0917!!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b85\u0ba9\u0bc8\u0bb5\u0bb0\u0bc1\u0bae\u0bcd!!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05db\u05d5\u05dc\u05dd!!"
+  },
+  {
+   "Language": 17,
+   "Text": "TUTTI!!"
+  },
+  {
+   "Language": 18,
+   "Text": "WSZYSCY!!"
+  },
+  {
+   "Language": 19,
+   "Text": "SEMUA!!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b8\u09ac\u09be\u0987!!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101c\u1030\u1010\u102d\u102f\u1004\u103a\u1038!!"
+  },
+  {
+   "Language": 22,
+   "Text": "SVI!!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039f\u039b\u039f\u0399!!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d0e\u0d32\u0d4d\u0d32\u0d3e\u0d35\u0d30\u0d41\u0d02!!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0938\u092c\u0948\u091c\u0928\u093e!!"
+  },
+  {
+   "Language": 26,
+   "Text": "TOTI!!"
+  },
+  {
+   "Language": 27,
+   "Text": "LAHAT!!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0423\u0421\u0406\u041c!!"
+  }
+ ]
+}

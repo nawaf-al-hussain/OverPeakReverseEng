@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Victim1_1 (0)",
+ "DefaultText": "Alright..",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u597d\u7684.."
+  },
+  {
+   "Language": 2,
+   "Text": "Muy bien.."
+  },
+  {
+   "Language": 3,
+   "Text": "Tudo bem.."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0425\u043e\u0440\u043e\u0448\u043e.."
+  },
+  {
+   "Language": 5,
+   "Text": "\u308f\u304b\u308a\u307e\u3057\u305f\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uadf8\ub807\uad70\uc694.."
+  },
+  {
+   "Language": 7,
+   "Text": "Alles klar.."
+  },
+  {
+   "Language": 8,
+   "Text": "Tr\u00e8s bien.."
+  },
+  {
+   "Language": 9,
+   "Text": "Baiklah.."
+  },
+  {
+   "Language": 10,
+   "Text": "Tamam.."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e2d\u0e32\u0e25\u0e48\u0e30.."
+  },
+  {
+   "Language": 12,
+   "Text": "\u0110\u01b0\u1ee3c r\u1ed3i.."
+  },
+  {
+   "Language": 13,
+   "Text": "\u062d\u0633\u0646\u064b\u0627.."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0920\u0940\u0915 \u0939\u0948.."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b9a\u0bb0\u0bbf.."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d1\u05e1\u05d3\u05e8.."
+  },
+  {
+   "Language": 17,
+   "Text": "Va bene.."
+  },
+  {
+   "Language": 18,
+   "Text": "W porz\u0105dku.."
+  },
+  {
+   "Language": 19,
+   "Text": "Baiklah.."
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a0\u09bf\u0995 \u0986\u099b\u09c7.."
+  },
+  {
+   "Language": 21,
+   "Text": "\u1000\u1031\u102c\u1004\u103a\u1038\u1015\u103c\u102e.."
+  },
+  {
+   "Language": 22,
+   "Text": "U redu.."
+  },
+  {
+   "Language": 23,
+   "Text": "\u0395\u03bd\u03c4\u03ac\u03be\u03b5\u03b9.."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d36\u0d30\u0d3f.."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0920\u0940\u0915 \u091b .."
+  },
+  {
+   "Language": 26,
+   "Text": "Bine.."
+  },
+  {
+   "Language": 27,
+   "Text": "Okay.."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0414\u043e\u0431\u0440\u0435.."
+  }
+ ]
+}

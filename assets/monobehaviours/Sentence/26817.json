@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "SWAT (Struggle) (0) (0)",
+ "DefaultText": "Let me go, you psycho!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u653e\u5f00\u6211\uff0c\u4f60\u8fd9\u4e2a\u795e\u7ecf\u75c5\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1D\u00e9jame ir, psic\u00f3pata!"
+  },
+  {
+   "Language": 3,
+   "Text": "Me solta, seu psicopata!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041e\u0442\u043f\u0443\u0441\u0442\u0438 \u043c\u0435\u043d\u044f, \u043f\u0441\u0438\u0445!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u884c\u304b\u305b\u3066\u304f\u3060\u3055\u3044\u3001\u3053\u306e\u30b5\u30a4\u30b3\uff01"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub194\uc918, \uc774 \uc2f8\uc774\ucf54\uc57c!"
+  },
+  {
+   "Language": 7,
+   "Text": "Lass mich gehen, du Psycho!"
+  },
+  {
+   "Language": 8,
+   "Text": "L\u00e2che-moi, esp\u00e8ce de psychopathe\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "Lepaskan aku, dasar psikopat!"
+  },
+  {
+   "Language": 10,
+   "Text": "B\u0131rak beni, seni psikopat!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e1b\u0e25\u0e48\u0e2d\u0e22\u0e09\u0e31\u0e19\u0e19\u0e30 \u0e44\u0e2d\u0e49\u0e42\u0e23\u0e04\u0e08\u0e34\u0e15!"
+  },
+  {
+   "Language": 12,
+   "Text": "H\u00e3y \u0111\u1ec3 t\u00f4i \u0111i, \u0111\u1ed3 \u0111i\u00ean!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u062f\u0639\u0646\u064a \u0623\u0630\u0647\u0628 \u0623\u064a\u0647\u0627 \u0627\u0644\u0645\u062e\u062a\u0644!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092e\u0941\u091d\u0947 \u091c\u093e\u0928\u0947 \u0926\u094b, \u092a\u093e\u0917\u0932!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b8e\u0ba9\u0bcd\u0ba9\u0bc8 \u0bb5\u0bbf\u0b9f\u0bc1\u0b99\u0bcd\u0b95\u0bb3\u0bcd, \u0b9a\u0bc8\u0b95\u0bcd\u0b95\u0bcb!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05ea\u05df \u05dc\u05d9 \u05dc\u05dc\u05db\u05ea, \u05e4\u05e1\u05d9\u05db\u05d5!"
+  },
+  {
+   "Language": 17,
+   "Text": "Lasciami andare, psicopatico!"
+  },
+  {
+   "Language": 18,
+   "Text": "Pu\u015b\u0107 mnie, psycholu!"
+  },
+  {
+   "Language": 19,
+   "Text": "Lepaskan saya, awak psiko!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09ae\u09be\u0995\u09c7 \u09af\u09c7\u09a4\u09c7 \u09a6\u09be\u0993, \u09a4\u09c1\u09ae\u09bf \u09b8\u09be\u0987\u0995\u09cb!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1004\u102b\u1037\u1000\u102d\u102f\u101e\u103d\u102c\u1038\u1001\u103d\u1004\u1037\u103a\u1015\u103c\u102f\u1015\u102b \u1019\u1004\u103a\u1038\u1005\u102d\u1010\u103a\u100a\u1005\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Pusti me, psiho!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0386\u03c3\u03b5 \u03bc\u03b5, \u03c1\u03b5 \u03c8\u03c5\u03c7\u03bf!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d1e\u0d3e\u0d7b \u0d2a\u0d4b\u0d15\u0d1f\u0d4d\u0d1f\u0d46, \u0d38\u0d48\u0d15\u0d4d\u0d15\u0d4b!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092e\u0932\u093e\u0908 \u091c\u093e\u0928 \u0926\u093f\u0928\u0941\u0939\u094b\u0938\u094d, \u0924\u093f\u092e\u0940 \u0938\u093e\u0907\u0915\u094b!"
+  },
+  {
+   "Language": 26,
+   "Text": "D\u0103-mi drumul, psihopatule!"
+  },
+  {
+   "Language": 27,
+   "Text": "Bitawan mo ako, psycho ka!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u0456\u0434\u043f\u0443\u0441\u0442\u0438 \u043c\u0435\u043d\u0435, \u043f\u0441\u0438\u0445!"
+  }
+ ]
+}

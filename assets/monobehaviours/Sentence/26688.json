@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "OverpeakAlive (0)",
+ "DefaultText": "\"Overpeak is alive\"",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u201c\u6b27\u5f17\u76ae\u514b\u8fd8\u6d3b\u7740\u201d"
+  },
+  {
+   "Language": 2,
+   "Text": "\"Overpeak est\u00e1 vivo\""
+  },
+  {
+   "Language": 3,
+   "Text": "\"Overpeak est\u00e1 vivo\""
+  },
+  {
+   "Language": 4,
+   "Text": "\"\u041e\u0432\u0435\u0440\u043f\u0438\u043a \u0436\u0438\u0432\""
+  },
+  {
+   "Language": 5,
+   "Text": "\"\u30aa\u30fc\u30d0\u30fc\u30d4\u30fc\u30af \u306f\u751f\u304d\u3066\u3044\u307e\u3059\""
+  },
+  {
+   "Language": 6,
+   "Text": "\"\uc624\ubc84\ud53c\ud06c\ub294 \uc0b4\uc544\uc788\uc2b5\ub2c8\ub2e4\""
+  },
+  {
+   "Language": 7,
+   "Text": "\u201eOverpeak lebt\u201c"
+  },
+  {
+   "Language": 8,
+   "Text": "\"Overpeak est vivant\""
+  },
+  {
+   "Language": 9,
+   "Text": "\"Overpeak masih hidup\""
+  },
+  {
+   "Language": 10,
+   "Text": "\"Overpeak ya\u015f\u0131yor\""
+  },
+  {
+   "Language": 11,
+   "Text": "\"\u0e42\u0e2d\u0e40\u0e27\u0e2d\u0e23\u0e4c\u0e1e\u0e35\u0e01 \u0e22\u0e31\u0e07\u0e21\u0e35\u0e0a\u0e35\u0e27\u0e34\u0e15\u0e2d\u0e22\u0e39\u0e48\""
+  },
+  {
+   "Language": 12,
+   "Text": "\"Overpeak c\u00f2n s\u1ed1ng\""
+  },
+  {
+   "Language": 13,
+   "Text": "\"\u0623\u0648\u0641\u0631 \u0628\u064a\u0643 \u0639\u0644\u0649 \u0642\u064a\u062f \u0627\u0644\u062d\u064a\u0627\u0629\""
+  },
+  {
+   "Language": 14,
+   "Text": "\"\u0913\u0935\u0930\u092a\u0940\u0915 \u091c\u0940\u0935\u093f\u0924 \u0939\u0948\""
+  },
+  {
+   "Language": 15,
+   "Text": "\"\u0b93\u0bb5\u0bb0\u0bcd\u0baa\u0bc0\u0b95\u0bcd \u0b89\u0baf\u0bbf\u0bb0\u0bc1\u0b9f\u0ba9\u0bcd \u0b89\u0bb3\u0bcd\u0bb3\u0ba4\u0bc1\""
+  },
+  {
+   "Language": 16,
+   "Text": "\"\u05d0\u05d5\u05d1\u05e8\u05e4\u05d9\u05e7 \u05d7\u05d9\""
+  },
+  {
+   "Language": 17,
+   "Text": "\"Overpeak \u00e8 vivo\""
+  },
+  {
+   "Language": 18,
+   "Text": "\"Overpeak \u017cyje\""
+  },
+  {
+   "Language": 19,
+   "Text": "\"Overpeak masih hidup\""
+  },
+  {
+   "Language": 20,
+   "Text": "\"Overpeak \u09ac\u09c7\u0981\u099a\u09c7 \u0986\u099b\u09c7\""
+  },
+  {
+   "Language": 21,
+   "Text": "\"Overpeak \u1021\u101e\u1000\u103a\u101b\u103e\u1004\u103a\u101c\u103b\u1000\u103a\""
+  },
+  {
+   "Language": 22,
+   "Text": "\"Overpeak je \u017eiv\""
+  },
+  {
+   "Language": 23,
+   "Text": "\"Overpeak \u03b5\u03af\u03bd\u03b1\u03b9 \u03b6\u03c9\u03bd\u03c4\u03b1\u03bd\u03cc\u03c2\""
+  },
+  {
+   "Language": 24,
+   "Text": "\"Overpeak \u0d1c\u0d40\u0d35\u0d3f\u0d1a\u0d4d\u0d1a\u0d3f\u0d30\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d28\u0d4d\u0d28\u0d41\""
+  },
+  {
+   "Language": 25,
+   "Text": "\"Overpeak \u091c\u0940\u0935\u093f\u0924 \u091b\""
+  },
+  {
+   "Language": 26,
+   "Text": "\u201eOverpeak este \u00een via\u021b\u0103\u201d"
+  },
+  {
+   "Language": 27,
+   "Text": "\"Overpeak ay buhay\""
+  },
+  {
+   "Language": 28,
+   "Text": "\"Overpeak \u0436\u0438\u0432\u0438\u0439\""
+  }
+ ]
+}

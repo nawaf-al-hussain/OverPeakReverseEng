@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "On Both",
+ "DefaultText": "On (Both)",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5f00\uff08\u4e24\u8005\uff09"
+  },
+  {
+   "Language": 2,
+   "Text": "encendido (ambos)"
+  },
+  {
+   "Language": 3,
+   "Text": "ativado (ambos)"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0412\u043a\u043b. (\u043e\u0431\u0430)"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30aa\u30f3 (\u4e21\u65b9)"
+  },
+  {
+   "Language": 6,
+   "Text": "\ucf1c\uc9d0(\ub458 \ub2e4)"
+  },
+  {
+   "Language": 7,
+   "Text": "Ein (beide)"
+  },
+  {
+   "Language": 8,
+   "Text": "activ\u00e9 (les deux)"
+  },
+  {
+   "Language": 9,
+   "Text": "Aktif (Keduanya)"
+  },
+  {
+   "Language": 10,
+   "Text": "A\u00e7\u0131k (Her \u0130kisi)"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e1b\u0e34\u0e14 (\u0e17\u0e31\u0e49\u0e07\u0e04\u0e39\u0e48)"
+  },
+  {
+   "Language": 12,
+   "Text": "B\u1eadt (C\u1ea3 hai)"
+  },
+  {
+   "Language": 13,
+   "Text": "(\u0643\u0644\u0627\u0647\u0645\u0627)"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0911\u0928 (\u0926\u094b\u0928\u094b\u0902)"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b86\u0ba9\u0bcd (\u0b87\u0bb0\u0ba3\u0bcd\u0b9f\u0bc1\u0bae\u0bcd)"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e4\u05d5\u05e2\u05dc (\u05e9\u05e0\u05d9\u05d4\u05dd)"
+  },
+  {
+   "Language": 17,
+   "Text": "Acceso (entrambi)"
+  },
+  {
+   "Language": 18,
+   "Text": "W\u0142. (oba)"
+  },
+  {
+   "Language": 19,
+   "Text": "Hidup (Kedua-duanya)"
+  },
+  {
+   "Language": 20,
+   "Text": "\u099a\u09be\u09b2\u09c1 (\u0989\u09ad\u09af\u09bc)"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1016\u103d\u1004\u1037\u103a (\u1014\u103e\u1005\u103a\u1001\u102f\u101c\u102f\u1036\u1038)"
+  },
+  {
+   "Language": 22,
+   "Text": "Uklju\u010deno (oba)"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0395\u03bd\u03b5\u03c1\u03b3\u03cc (\u03ba\u03b1\u03b9 \u03c4\u03b1 \u03b4\u03cd\u03bf)"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d13\u0d7a (\u0d30\u0d23\u0d4d\u0d1f\u0d41\u0d02)"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0905\u0928 (\u0926\u0941\u0935\u0948)"
+  },
+  {
+   "Language": 26,
+   "Text": "Activat (ambele)"
+  },
+  {
+   "Language": 27,
+   "Text": "Naka-on (Pareho)"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0423\u0432\u0456\u043c\u043a\u043d\u0435\u043d\u043e (\u043e\u0431\u0438\u0434\u0432\u0430)"
+  }
+ ]
+}

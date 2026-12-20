@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Auth_SaveCooldown (Title)",
+ "DefaultText": "Cloud Save Cooldown",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4e91\u5b58\u6863\u51b7\u5374\u4e2d"
+  },
+  {
+   "Language": 2,
+   "Text": "Espera de guardado en la nube"
+  },
+  {
+   "Language": 3,
+   "Text": "Intervalo do save na nuvem"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041f\u0435\u0440\u0435\u0440\u044b\u0432 \u043c\u0435\u0436\u0434\u0443 \u0441\u043e\u0445\u0440\u0430\u043d\u0435\u043d\u0438\u044f\u043c\u0438"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30af\u30e9\u30a6\u30c9\u30bb\u30fc\u30d6\u5f85\u6a5f\u6642\u9593"
+  },
+  {
+   "Language": 6,
+   "Text": "\ud074\ub77c\uc6b0\ub4dc \uc800\uc7a5 \ub300\uae30 \uc2dc\uac04"
+  },
+  {
+   "Language": 7,
+   "Text": "Cloud-Speicherpause"
+  },
+  {
+   "Language": 8,
+   "Text": "D\u00e9lai de sauvegarde cloud"
+  },
+  {
+   "Language": 9,
+   "Text": "Jeda Simpan Cloud"
+  },
+  {
+   "Language": 10,
+   "Text": "Bulut Kayd\u0131 Bekleme S\u00fcresi"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e27\u0e25\u0e32\u0e23\u0e2d\u0e1a\u0e31\u0e19\u0e17\u0e36\u0e01\u0e1a\u0e19\u0e04\u0e25\u0e32\u0e27\u0e14\u0e4c"
+  },
+  {
+   "Language": 12,
+   "Text": "Th\u1eddi gian ch\u1edd l\u01b0u \u0111\u00e1m m\u00e2y"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0645\u0647\u0644\u0629 \u0627\u0644\u062d\u0641\u0638 \u0627\u0644\u0633\u062d\u0627\u0628\u064a"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0915\u094d\u0932\u093e\u0909\u0921 \u0938\u0947\u0935 \u0915\u093e \u0907\u0902\u0924\u091c\u093c\u093e\u0930"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b95\u0bbf\u0bb3\u0bb5\u0bc1\u0b9f\u0bcd \u0b9a\u0bc7\u0bae\u0bbf\u0baa\u0bcd\u0baa\u0bc1 \u0b87\u0b9f\u0bc8\u0bb5\u0bc6\u0bb3\u0bbf"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05de\u05ea\u05e0\u05d4 \u05dc\u05e9\u05de\u05d9\u05e8\u05d4 \u05d1\u05e2\u05e0\u05df"
+  },
+  {
+   "Language": 17,
+   "Text": "Attesa salvataggio cloud"
+  },
+  {
+   "Language": 18,
+   "Text": "Przerwa mi\u0119dzy zapisami w chmurze"
+  },
+  {
+   "Language": 19,
+   "Text": "Tempoh Menunggu Simpanan Awan"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0995\u09cd\u09b2\u09be\u0989\u09a1 \u09b8\u09c7\u09ad\u09c7\u09b0 \u0985\u09aa\u09c7\u0995\u09cd\u09b7\u09be"
+  },
+  {
+   "Language": 21,
+   "Text": "Cloud \u101e\u102d\u1019\u103a\u1038\u1006\u100a\u103a\u1038\u1019\u103e\u102f \u1005\u1031\u102c\u1004\u1037\u103a\u1006\u102d\u102f\u1004\u103a\u1038\u1001\u103b\u102d\u1014\u103a"
+  },
+  {
+   "Language": 22,
+   "Text": "Pauza spremanja u oblaku"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0391\u03bd\u03b1\u03bc\u03bf\u03bd\u03ae \u03b1\u03c0\u03bf\u03b8\u03ae\u03ba\u03b5\u03c5\u03c3\u03b7\u03c2 \u03c3\u03c4\u03bf cloud"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d15\u0d4d\u0d32\u0d57\u0d21\u0d4d \u0d38\u0d47\u0d35\u0d4d \u0d15\u0d3e\u0d24\u0d4d\u0d24\u0d3f\u0d30\u0d3f\u0d2a\u0d4d\u0d2a\u0d4d"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0915\u094d\u0932\u093e\u0909\u0921 \u0938\u0947\u092d \u092a\u094d\u0930\u0924\u0940\u0915\u094d\u0937\u093e"
+  },
+  {
+   "Language": 26,
+   "Text": "Interval de salvare \u00een cloud"
+  },
+  {
+   "Language": 27,
+   "Text": "Paghihintay sa Cloud Save"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041f\u0430\u0443\u0437\u0430 \u043c\u0456\u0436 \u0445\u043c\u0430\u0440\u043d\u0438\u043c\u0438 \u0437\u0431\u0435\u0440\u0435\u0436\u0435\u043d\u043d\u044f\u043c\u0438"
+  }
+ ]
+}

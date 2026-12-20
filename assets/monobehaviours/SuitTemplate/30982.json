@@ -1,0 +1,45 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6542
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 49140465664
+ },
+ "m_Name": "",
+ "Face": {
+  "m_FileID": 0,
+  "m_PathID": 22715
+ },
+ "Parts": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 22929
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 22913
+  }
+ ],
+ "Mediator": {
+  "m_FileID": 0,
+  "m_PathID": 32161
+ },
+ "TeethGrinKey": 26,
+ "CheekBlowKey": -1,
+ "EyeBlinkKey": 2,
+ "AngerFaceKey": -1,
+ "VisemeA": 18,
+ "VisemeE": 14,
+ "VisemeI": 12,
+ "VisemeO": 9,
+ "VisemeU": 4,
+ "Cape": {
+  "m_FileID": 0,
+  "m_PathID": 30728
+ },
+ "AttachCapeToBone": 0,
+ "CapeBone": 8
+}

@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Programming",
+ "DefaultText": "Programming",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u7f16\u7a0b"
+  },
+  {
+   "Language": 2,
+   "Text": "Programaci\u00f3n"
+  },
+  {
+   "Language": 3,
+   "Text": "Programa\u00e7\u00e3o"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041f\u0440\u043e\u0433\u0440\u0430\u043c\u043c\u0438\u0440\u043e\u0432\u0430\u043d\u0438\u0435"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30d7\u30ed\u30b0\u30e9\u30df\u30f3\u30b0"
+  },
+  {
+   "Language": 6,
+   "Text": "\ud504\ub85c\uadf8\ub798\ubc0d"
+  },
+  {
+   "Language": 7,
+   "Text": "Programmierung"
+  },
+  {
+   "Language": 8,
+   "Text": "Programmation"
+  },
+  {
+   "Language": 9,
+   "Text": "Pemrograman"
+  },
+  {
+   "Language": 10,
+   "Text": "Programlama"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e01\u0e32\u0e23\u0e40\u0e02\u0e35\u0e22\u0e19\u0e42\u0e1b\u0e23\u0e41\u0e01\u0e23\u0e21"
+  },
+  {
+   "Language": 12,
+   "Text": "L\u1eadp tr\u00ecnh"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0628\u0631\u0645\u062c\u0629"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092a\u094d\u0930\u094b\u0917\u094d\u0930\u093e\u092e\u093f\u0902\u0917"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bbf\u0bb0\u0bb2\u0bbe\u0b95\u0bcd\u0b95\u0bae\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05ea\u05db\u05e0\u05d5\u05ea"
+  },
+  {
+   "Language": 17,
+   "Text": "Programmazione"
+  },
+  {
+   "Language": 18,
+   "Text": "Programowanie"
+  },
+  {
+   "Language": 19,
+   "Text": "Pengaturcaraan"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09aa\u09cd\u09b0\u09cb\u0997\u09cd\u09b0\u09be\u09ae\u09bf\u0982"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1015\u101b\u102d\u102f\u1002\u101b\u1019\u103a\u101b\u1031\u1038\u1006\u103d\u1032\u1001\u103c\u1004\u103a\u1038\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Programiranje"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a0\u03c1\u03bf\u03b3\u03c1\u03b1\u03bc\u03bc\u03b1\u03c4\u03b9\u03c3\u03bc\u03cc\u03c2"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2a\u0d4d\u0d30\u0d4b\u0d17\u0d4d\u0d30\u0d3e\u0d2e\u0d3f\u0d02\u0d17\u0d4d"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092a\u094d\u0930\u094b\u0917\u094d\u0930\u093e\u092e\u093f\u0919"
+  },
+  {
+   "Language": 26,
+   "Text": "Programare"
+  },
+  {
+   "Language": 27,
+   "Text": "Programming"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041f\u0440\u043e\u0433\u0440\u0430\u043c\u0443\u0432\u0430\u043d\u043d\u044f"
+  }
+ ]
+}

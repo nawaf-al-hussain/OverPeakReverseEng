@@ -1,0 +1,43 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 7211
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 17968398336
+ },
+ "m_Name": "",
+ "Base": {
+  "m_FileID": 0,
+  "m_PathID": 31430
+ },
+ "Ring": {
+  "m_FileID": 0,
+  "m_PathID": 30712
+ },
+ "Cross": {
+  "m_FileID": 0,
+  "m_PathID": 7997
+ },
+ "Key": {
+  "m_FileID": 0,
+  "m_PathID": 9626
+ },
+ "Duration": 5.0,
+ "TimeScale": 0.10000000149011612,
+ "PlayAudio": 1,
+ "MatchAudioToDuration": 0,
+ "ShowMissionFailedScreen": 1,
+ "onSuccess": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "onFail": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ }
+}

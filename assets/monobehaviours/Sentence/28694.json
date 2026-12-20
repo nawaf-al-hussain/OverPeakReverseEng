@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "PeakUnit01 (Name)",
+ "DefaultText": "PEAK UNIT_01",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5cf0\u503c\u5355\u5143_01"
+  },
+  {
+   "Language": 2,
+   "Text": "UNIDAD PICO_01"
+  },
+  {
+   "Language": 3,
+   "Text": "UNIDADE DE PICO_01"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041f\u0418\u041a\u041e\u0412\u042b\u0419 \u0411\u041b\u041e\u041a_01"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30d4\u30fc\u30af\u30e6\u30cb\u30c3\u30c8_01"
+  },
+  {
+   "Language": 6,
+   "Text": "\ud53c\ud06c UNIT_01"
+  },
+  {
+   "Language": 7,
+   "Text": "PEAK UNIT_01"
+  },
+  {
+   "Language": 8,
+   "Text": "UNIT\u00c9 DE PIC_01"
+  },
+  {
+   "Language": 9,
+   "Text": "_01"
+  },
+  {
+   "Language": 10,
+   "Text": "Z\u0130RVE B\u0130R\u0130M\u0130_01"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e1e\u0e35\u0e04\u0e22\u0e39\u0e19\u0e34\u0e15_01"
+  },
+  {
+   "Language": 12,
+   "Text": "_01"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0648\u062d\u062f\u0629 \u0627\u0644\u0630\u0631\u0648\u0629_01"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092a\u0940\u0915 \u092f\u0942\u0928\u093f\u091f_01"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0baa\u0bc0\u0b95\u0bcd \u0baf\u0bc2\u0ba9\u0bbf\u0b9f\u0bcd_01"
+  },
+  {
+   "Language": 16,
+   "Text": "PEAK UNIT_01"
+  },
+  {
+   "Language": 17,
+   "Text": "UNITA' PICCO_01"
+  },
+  {
+   "Language": 18,
+   "Text": "JEDNOSTKA SZCZYTOWA_01"
+  },
+  {
+   "Language": 19,
+   "Text": "UNIT PUNCAK_01"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09aa\u09bf\u0995 UNIT_01"
+  },
+  {
+   "Language": 21,
+   "Text": "PEAK UNIT_01"
+  },
+  {
+   "Language": 22,
+   "Text": "PEAK UNIT_01"
+  },
+  {
+   "Language": 23,
+   "Text": "PEAK UNIT_01"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2a\u0d40\u0d15\u0d4d\u0d15\u0d4d \u0d2f\u0d42\u0d23\u0d3f\u0d31\u0d4d\u0d31\u0d4d_01"
+  },
+  {
+   "Language": 25,
+   "Text": "PEAK UNIT_01"
+  },
+  {
+   "Language": 26,
+   "Text": "PEAK UNIT_01"
+  },
+  {
+   "Language": 27,
+   "Text": "PEAK UNIT_01"
+  },
+  {
+   "Language": 28,
+   "Text": "PEAK UNIT_01"
+  }
+ ]
+}

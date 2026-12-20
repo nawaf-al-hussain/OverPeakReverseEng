@@ -1,0 +1,64 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 129
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 30383538176
+ },
+ "m_Name": "",
+ "CelebrationBoxPreset": {
+  "m_FileID": 2,
+  "m_PathID": 4123
+ },
+ "ParentPanel": {
+  "m_FileID": 0,
+  "m_PathID": 84686
+ },
+ "fadeInDuration": 0.30000001192092896,
+ "displayDuration": 2.0,
+ "fadeOutDuration": 0.30000001192092896,
+ "timeInBetween": 0.10000000149011612,
+ "s_Completed": {
+  "m_FileID": 2,
+  "m_PathID": 4328
+ },
+ "s_Failed": {
+  "m_FileID": 2,
+  "m_PathID": 4331
+ },
+ "s_Credits": {
+  "m_FileID": 2,
+  "m_PathID": 4329
+ },
+ "s_Reputation": {
+  "m_FileID": 2,
+  "m_PathID": 4335
+ },
+ "s_PursuitEnded": {
+  "m_FileID": 2,
+  "m_PathID": 4334
+ },
+ "s_EscapePursuitToProceed": {
+  "m_FileID": 2,
+  "m_PathID": 4330
+ },
+ "S_MapUnlocked": {
+  "m_FileID": 2,
+  "m_PathID": 4332
+ },
+ "S_UseForceBlow": {
+  "m_FileID": 2,
+  "m_PathID": 4338
+ },
+ "S_TraversalUnlock": {
+  "m_FileID": 2,
+  "m_PathID": 4337
+ },
+ "S_ChapterCompleted": {
+  "m_FileID": 2,
+  "m_PathID": 4327
+ }
+}

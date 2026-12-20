@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "NO INTERNET",
+ "DefaultText": "NO INTERNET",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u65e0\u4e92\u8054\u7f51"
+  },
+  {
+   "Language": 2,
+   "Text": "SIN INTERNET"
+  },
+  {
+   "Language": 3,
+   "Text": "SEM INTERNET"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041d\u0415\u0422 \u0418\u041d\u0422\u0415\u0420\u041d\u0415\u0422\u0410"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30a4\u30f3\u30bf\u30fc\u30cd\u30c3\u30c8\u306a\u3057"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc778\ud130\ub137 \uc5c6\uc74c"
+  },
+  {
+   "Language": 7,
+   "Text": "KEIN INTERNET"
+  },
+  {
+   "Language": 8,
+   "Text": "PAS D'INTERNET"
+  },
+  {
+   "Language": 9,
+   "Text": "TIDAK ADA INTERNET"
+  },
+  {
+   "Language": 10,
+   "Text": "\u0130NTERNET YOK"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e44\u0e21\u0e48\u0e21\u0e35\u0e2d\u0e34\u0e19\u0e40\u0e17\u0e2d\u0e23\u0e4c\u0e40\u0e19\u0e47\u0e15"
+  },
+  {
+   "Language": 12,
+   "Text": "KH\u00d4NG C\u00d3 INTERNET"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0644\u0627 \u064a\u0648\u062c\u062f \u0625\u0646\u062a\u0631\u0646\u062a"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0915\u094b\u0908 \u0907\u0902\u091f\u0930\u0928\u0947\u091f \u0928\u0939\u0940\u0902"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b87\u0ba3\u0bc8\u0baf\u0bae\u0bcd \u0b87\u0bb2\u0bcd\u0bb2\u0bc8"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05dc\u05dc\u05d0 \u05d0\u05d9\u05e0\u05d8\u05e8\u05e0\u05d8"
+  },
+  {
+   "Language": 17,
+   "Text": "NON C'\u00c8 INTERNET"
+  },
+  {
+   "Language": 18,
+   "Text": "BRAK INTERNETU"
+  },
+  {
+   "Language": 19,
+   "Text": "TIADA INTERNET"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0995\u09cb\u09a8 \u0987\u09a8\u09cd\u099f\u09be\u09b0\u09a8\u09c7\u099f \u09a8\u09c7\u0987"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u1004\u103a\u1010\u102c\u1014\u1000\u103a \u1019\u101b\u103e\u102d\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "NEMA INTERNETA"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039f\u03a7\u0399 \u0394\u0399\u0391\u0394\u0399\u039a\u03a4\u03a5\u039f"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d07\u0d7b\u0d4d\u0d31\u0d7c\u0d28\u0d46\u0d31\u0d4d\u0d31\u0d4d \u0d07\u0d32\u0d4d\u0d32"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0915\u0941\u0928\u0948 \u0907\u0928\u094d\u091f\u0930\u0928\u0947\u091f \u091b\u0948\u0928"
+  },
+  {
+   "Language": 26,
+   "Text": "F\u0102R\u0102 INTERNET"
+  },
+  {
+   "Language": 27,
+   "Text": "WALANG INTERNET"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041d\u0415\u041c\u0410\u0404 \u0406\u041d\u0422\u0415\u0420\u041d\u0415\u0422\u0423"
+  }
+ ]
+}

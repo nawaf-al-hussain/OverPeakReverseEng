@@ -1,0 +1,26 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1150
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 39694893056
+ },
+ "m_Name": "",
+ "joint": {
+  "m_FileID": 0,
+  "m_PathID": 3574
+ },
+ "WheelPoint": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": -4.389999866485596
+ },
+ "fourWheeler": {
+  "m_FileID": 0,
+  "m_PathID": 4827
+ },
+ "wheelOffset": -0.4000000059604645
+}

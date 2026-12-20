@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_03 (Praising) (2) (0)",
+ "DefaultText": "No way..",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6ca1\u529e\u6cd5.."
+  },
+  {
+   "Language": 2,
+   "Text": "De ninguna manera.."
+  },
+  {
+   "Language": 3,
+   "Text": "De jeito nenhum.."
+  },
+  {
+   "Language": 4,
+   "Text": "\u041d\u0438 \u0432 \u043a\u043e\u0435\u043c \u0441\u043b\u0443\u0447\u0430\u0435.."
+  },
+  {
+   "Language": 5,
+   "Text": "\u307e\u3055\u304b\u2026\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc548\ub3fc\uc694.."
+  },
+  {
+   "Language": 7,
+   "Text": "Auf keinen Fall.."
+  },
+  {
+   "Language": 8,
+   "Text": "Pas question.."
+  },
+  {
+   "Language": 9,
+   "Text": "Tidak mungkin.."
+  },
+  {
+   "Language": 10,
+   "Text": "M\u00fcmk\u00fcn de\u011fil.."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e44\u0e21\u0e48\u0e21\u0e35\u0e17\u0e32\u0e07.."
+  },
+  {
+   "Language": 12,
+   "Text": "Kh\u00f4ng th\u1ec3 n\u00e0o.."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0645\u0633\u062a\u062d\u064a\u0644.."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0915\u094b\u0908 \u0930\u093e\u0938\u094d\u0924\u093e \u0928\u0939\u0940\u0902.."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bb5\u0bb4\u0bbf \u0b87\u0bb2\u0bcd\u0bb2\u0bc8.."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05d9\u05df \u05de\u05e6\u05d1.."
+  },
+  {
+   "Language": 17,
+   "Text": "Impossibile.."
+  },
+  {
+   "Language": 18,
+   "Text": "Nie ma mowy.."
+  },
+  {
+   "Language": 19,
+   "Text": "Tidak boleh.."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0995\u09cb\u09a8 \u0989\u09aa\u09be\u09af\u09bc \u09a8\u09c7\u0987.."
+  },
+  {
+   "Language": 21,
+   "Text": "\u1018\u101a\u103a\u101c\u102d\u102f\u1019\u103e\u1019\u1016\u103c\u1005\u103a\u1018\u1030\u1038.."
+  },
+  {
+   "Language": 22,
+   "Text": "Nema \u0161anse.."
+  },
+  {
+   "Language": 23,
+   "Text": "\u0394\u03b5\u03bd \u03c5\u03c0\u03ac\u03c1\u03c7\u03b5\u03b9 \u03c0\u03b5\u03c1\u03af\u03c0\u03c4\u03c9\u03c3\u03b7.."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d35\u0d34\u0d3f\u0d2f\u0d3f\u0d32\u0d4d\u0d32.."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0915\u0941\u0928\u0948 \u0924\u0930\u093f\u0915\u093e \u091b\u0948\u0928 .."
+  },
+  {
+   "Language": 26,
+   "Text": "\u00cen niciun caz.."
+  },
+  {
+   "Language": 27,
+   "Text": "Hindi pwede.."
+  },
+  {
+   "Language": 28,
+   "Text": "\u041d\u0456\u044f\u043a.."
+  }
+ ]
+}

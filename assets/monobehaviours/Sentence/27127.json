@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "PeakBurn (Name)",
+ "DefaultText": "PEAK BURN",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5cf0\u503c\u71c3\u70e7"
+  },
+  {
+   "Language": 2,
+   "Text": "PICO QUEMADO"
+  },
+  {
+   "Language": 3,
+   "Text": "PICO DE QUEIMADURA"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041f\u0418\u041a \u041e\u0416\u041e\u0413"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30d4\u30fc\u30af\u30d0\u30fc\u30f3"
+  },
+  {
+   "Language": 6,
+   "Text": "\ud53c\ud06c \ubc88"
+  },
+  {
+   "Language": 7,
+   "Text": "H\u00d6CHSTVERBRENNUNG"
+  },
+  {
+   "Language": 8,
+   "Text": "BR\u00dbLURE DE PIC"
+  },
+  {
+   "Language": 9,
+   "Text": "PEMBAKARAN PUNCAK"
+  },
+  {
+   "Language": 10,
+   "Text": "Z\u0130RVE YANIK"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e01\u0e32\u0e23\u0e40\u0e1c\u0e32\u0e44\u0e2b\u0e21\u0e49\u0e2a\u0e39\u0e07\u0e2a\u0e38\u0e14"
+  },
+  {
+   "Language": 12,
+   "Text": "\u0110\u1ed0T \u0110\u1ec8NH"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0630\u0631\u0648\u0629 \u0627\u0644\u062d\u0631\u0642"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092a\u0940\u0915 \u092c\u0930\u094d\u0928"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0baa\u0bc0\u0b95\u0bcd \u0baa\u0bb0\u0bcd\u0ba9\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e9\u05d9\u05d0 \u05e6\u05e8\u05d9\u05d1\u05d4"
+  },
+  {
+   "Language": 17,
+   "Text": "PICCO BRUCIATURA"
+  },
+  {
+   "Language": 18,
+   "Text": "SZCZYTOWE SPALENIE"
+  },
+  {
+   "Language": 19,
+   "Text": "PUNCAK BAKAR"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09aa\u09bf\u0995 \u09ac\u09be\u09b0\u09cd\u09a8"
+  },
+  {
+   "Language": 21,
+   "Text": "PEAK BURN"
+  },
+  {
+   "Language": 22,
+   "Text": "PEAK BURN"
+  },
+  {
+   "Language": 23,
+   "Text": "PEAK BURN"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2a\u0d40\u0d15\u0d4d\u0d15\u0d4d \u0d2c\u0d47\u0d7a"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092a\u0940\u0915 \u092c\u0930\u094d\u0928"
+  },
+  {
+   "Language": 26,
+   "Text": "ARSIERE DE V\u00e2rf"
+  },
+  {
+   "Language": 27,
+   "Text": "PEAK BURN"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041f\u0406\u041a \u041e\u041f\u0406\u041a\u0423"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 34
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 47815065600
+ },
+ "m_Name": "",
+ "Sides": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 1609
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1396
+  }
+ ],
+ "GrayscaleMaterial": {
+  "m_FileID": 2,
+  "m_PathID": 470
+ },
+ "UnselectedWidth": 1.0,
+ "SelectedWidth": 2.5,
+ "SelectedBarX": 0.0,
+ "UnselectedBarX": -500.0,
+ "CenterLine": {
+  "m_FileID": 0,
+  "m_PathID": 959
+ },
+ "ChooseMode": {
+  "m_FileID": 0,
+  "m_PathID": 1086
+ },
+ "ChooseModeUnselectedY": 35.0,
+ "ChooseModeSelectedY": -75.0,
+ "SelectedGrayscale": 0.0,
+ "UnselectedGrayscale": 1.0,
+ "SelectedColor": {
+  "r": 1.0,
+  "g": 1.0,
+  "b": 1.0,
+  "a": 1.0
+ },
+ "UnselectedColor": {
+  "r": 0.4000000059604645,
+  "g": 0.4000000059604645,
+  "b": 0.4000000059604645,
+  "a": 1.0
+ },
+ "Speed": 8.0,
+ "DefaultSelected": -1
+}

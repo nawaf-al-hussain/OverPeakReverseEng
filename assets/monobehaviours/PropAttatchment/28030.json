@@ -1,0 +1,28 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 43167776768
+ },
+ "m_Name": "Phone",
+ "PropPrefab": {
+  "m_FileID": 0,
+  "m_PathID": 5740
+ },
+ "AttachBone": 18,
+ "PositionOffset": {
+  "x": -0.003000000026077032,
+  "y": 0.17900000512599945,
+  "z": 0.07000000029802322
+ },
+ "RotationOffset": {
+  "x": 17.279020309448242,
+  "y": 8.102352142333984,
+  "z": 12.595002174377441
+ },
+ "KeywordOffsets": []
+}

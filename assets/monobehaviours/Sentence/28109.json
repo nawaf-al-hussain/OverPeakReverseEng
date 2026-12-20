@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Early_Neutral_Title",
+ "DefaultText": "Prism City",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u68f1\u955c\u57ce"
+  },
+  {
+   "Language": 2,
+   "Text": "Prisma Ciudad"
+  },
+  {
+   "Language": 3,
+   "Text": "Cidade Prisma"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041f\u0440\u0438\u0437\u043c\u0430 \u0421\u0438\u0442\u0438"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30d7\u30ea\u30ba\u30e0\u30b7\u30c6\u30a3"
+  },
+  {
+   "Language": 6,
+   "Text": "\ud504\ub9ac\uc998 \uc2dc\ud2f0"
+  },
+  {
+   "Language": 7,
+   "Text": "Prismastadt"
+  },
+  {
+   "Language": 8,
+   "Text": "Prisme Ville"
+  },
+  {
+   "Language": 9,
+   "Text": "Kota Prisma"
+  },
+  {
+   "Language": 10,
+   "Text": "Prizma \u015eehri"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e1b\u0e23\u0e34\u0e0b\u0e36\u0e21\u0e0b\u0e34\u0e15\u0e35\u0e49"
+  },
+  {
+   "Language": 12,
+   "Text": "Th\u00e0nh ph\u1ed1 l\u0103ng k\u00ednh"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0628\u0631\u064a\u0632\u0645 \u0633\u064a\u062a\u064a"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092a\u094d\u0930\u093f\u091c\u094d\u092e \u0938\u093f\u091f\u0940"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0baa\u0bbf\u0bb0\u0bbf\u0b9a\u0bae\u0bcd \u0ba8\u0b95\u0bb0\u0bae\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "Prism City"
+  },
+  {
+   "Language": 17,
+   "Text": "Citt\u00e0 prisma"
+  },
+  {
+   "Language": 18,
+   "Text": "Miasto Pryzmat\u00f3w"
+  },
+  {
+   "Language": 19,
+   "Text": "Bandar Prisma"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09aa\u09cd\u09b0\u09bf\u099c\u09ae \u09b8\u09bf\u099f\u09bf"
+  },
+  {
+   "Language": 21,
+   "Text": "Prism City"
+  },
+  {
+   "Language": 22,
+   "Text": "Prism City"
+  },
+  {
+   "Language": 23,
+   "Text": "Prism City"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2a\u0d4d\u0d30\u0d3f\u0d38\u0d02 \u0d38\u0d3f\u0d31\u0d4d\u0d31\u0d3f"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092a\u094d\u0930\u093f\u091c\u094d\u092e \u0938\u093f\u091f\u0940"
+  },
+  {
+   "Language": 26,
+   "Text": "Prism City"
+  },
+  {
+   "Language": 27,
+   "Text": "Prism City"
+  },
+  {
+   "Language": 28,
+   "Text": "Prism City"
+  }
+ ]
+}

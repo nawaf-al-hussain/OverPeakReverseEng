@@ -1,0 +1,38 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 570425344
+ },
+ "m_Name": "Recorded (14)",
+ "m_Clip": {
+  "m_FileID": 0,
+  "m_PathID": 1433
+ },
+ "m_Position": {
+  "x": -1766.5731201171875,
+  "y": -81.72001647949219,
+  "z": 5151.509765625
+ },
+ "m_EulerAngles": {
+  "x": 357.43035888671875,
+  "y": 200.6005401611328,
+  "z": 3.816603899002075
+ },
+ "m_UseTrackMatchFields": 1,
+ "m_MatchTargetFields": 63,
+ "m_RemoveStartOffset": 0,
+ "m_ApplyFootIK": 1,
+ "m_Loop": 0,
+ "m_Version": 1,
+ "m_Rotation": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0,
+  "w": 1.0
+ }
+}

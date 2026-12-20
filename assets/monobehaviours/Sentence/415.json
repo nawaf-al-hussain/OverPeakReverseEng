@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Bloom (Label)",
+ "DefaultText": "Bloom",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u7efd\u653e"
+  },
+  {
+   "Language": 2,
+   "Text": "Floraci\u00f3n"
+  },
+  {
+   "Language": 3,
+   "Text": "Flor"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0411\u043b\u0443\u043c"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30d6\u30eb\u30fc\u30e0"
+  },
+  {
+   "Language": 6,
+   "Text": "\ube14\ub8f8"
+  },
+  {
+   "Language": 7,
+   "Text": "Bl\u00fcte"
+  },
+  {
+   "Language": 8,
+   "Text": "Floraison"
+  },
+  {
+   "Language": 9,
+   "Text": "Mekar"
+  },
+  {
+   "Language": 10,
+   "Text": "Bloom"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e1a\u0e25\u0e39\u0e21"
+  },
+  {
+   "Language": 12,
+   "Text": "Hoa"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0628\u0644\u0648\u0645"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092c\u094d\u0932\u0942\u092e"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0baa\u0bcd\u0bb3\u0bc2\u0bae\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d1\u05dc\u05d5\u05dd"
+  },
+  {
+   "Language": 17,
+   "Text": "Fioritura"
+  },
+  {
+   "Language": 18,
+   "Text": "Rozkwit"
+  },
+  {
+   "Language": 19,
+   "Text": "Mekar"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09ac\u09cd\u09b2\u09c1\u09ae"
+  },
+  {
+   "Language": 21,
+   "Text": "Bloom"
+  },
+  {
+   "Language": 22,
+   "Text": "Bloom"
+  },
+  {
+   "Language": 23,
+   "Text": "Bloom"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2c\u0d4d\u0d32\u0d42\u0d02"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092c\u094d\u0932\u0942\u092e"
+  },
+  {
+   "Language": 26,
+   "Text": "Bloom"
+  },
+  {
+   "Language": 27,
+   "Text": "Bloom"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0411\u043b\u0443\u043c"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 15904800768
+ },
+ "m_Name": "Static Method Signal",
+ "m_Time": 383.46666666666664,
+ "methodCalls": [
+  {
+   "methodName": "ResetLaser",
+   "stringArgument": "True",
+   "exposedObjectArgument": {
+    "exposedName": {
+     "id": "-1129183090"
+    },
+    "defaultValue": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "HelicopterChase_Start",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 2572
+ },
+ "subtitles": [
+  {
+   "_time": 0.104347825050354,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26291
+   }
+  },
+  {
+   "_time": 0.3247588276863098,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.40621650218963623,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26154
+   }
+  },
+  {
+   "_time": 0.49347826838493347,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27798
+   }
+  },
+  {
+   "_time": 0.6430867910385132,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.7739130258560181,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27151
+   }
+  },
+  {
+   "_time": 0.9260450005531311,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 28577
+   }
+  }
+ ]
+}

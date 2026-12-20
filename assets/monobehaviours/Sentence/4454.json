@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_02 (BumpReaction) (Bold) (0) (0)",
+ "DefaultText": "The hell was that?",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u90a3\u662f\u4ec0\u4e48\uff1f"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00bfQu\u00e9 diablos fue eso?"
+  },
+  {
+   "Language": 3,
+   "Text": "Que diabos foi isso?"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041a\u0430\u043a\u043e\u0433\u043e \u0447\u0435\u0440\u0442\u0430 \u044d\u0442\u043e \u0431\u044b\u043b\u043e?"
+  },
+  {
+   "Language": 5,
+   "Text": "\u3042\u308c\u306f\u4e00\u4f53\u4f55\u3060\u3063\u305f\u306e\u304b\uff1f"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub3c4\ub300\uccb4 \uadf8\uac8c \uadf8\uac70\uc600\uc5b4?"
+  },
+  {
+   "Language": 7,
+   "Text": "Zum Teufel war das?"
+  },
+  {
+   "Language": 8,
+   "Text": "Qu'est-ce que c'\u00e9tait ?"
+  },
+  {
+   "Language": 9,
+   "Text": "Apa itu tadi?"
+  },
+  {
+   "Language": 10,
+   "Text": "Bu da \u00f6yle miydi?"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e19\u0e31\u0e48\u0e19\u0e21\u0e31\u0e19\u0e1a\u0e49\u0e32\u0e40\u0e2b\u0e23\u0e2d?"
+  },
+  {
+   "Language": 12,
+   "Text": "C\u00e1i qu\u00e1i g\u00ec v\u1eady?"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u062c\u062d\u064a\u0645 \u0643\u0627\u0646 \u0630\u0644\u0643\u061f"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0906\u0916\u093c\u093f\u0930 \u0935\u0939 \u0915\u094d\u092f\u093e \u0925\u093e?"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bb0\u0b95\u0bae\u0bcd \u0b85\u0ba4\u0bc1\u0bb5\u0bbe?"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05dc\u05e2\u05d6\u05d0\u05d6\u05dc \u05d6\u05d4 \u05d4\u05d9\u05d4?"
+  },
+  {
+   "Language": 17,
+   "Text": "Che diavolo era quello?"
+  },
+  {
+   "Language": 18,
+   "Text": "Do cholery to by\u0142o?"
+  },
+  {
+   "Language": 19,
+   "Text": "Adakah itu?"
+  },
+  {
+   "Language": 20,
+   "Text": "\u099c\u09be\u09b9\u09be\u09a8\u09cd\u09a8\u09be\u09ae \u09af\u09c7 \u099b\u09bf\u09b2?"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1004\u101b\u1032\u1000\u103c\u102e\u1038\u101c\u102c\u1038\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "\u0160to je to bio vrag?"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0397 \u03ba\u03cc\u03bb\u03b1\u03c3\u03b7 \u03ae\u03c4\u03b1\u03bd \u03b1\u03c5\u03c4\u03cc;"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d05\u0d24\u0d3e\u0d2f\u0d3f\u0d30\u0d41\u0d28\u0d4d\u0d28\u0d41 \u0d28\u0d30\u0d15\u0d02?"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u094d\u092f\u094b \u0928\u0930\u0915 \u0925\u093f\u092f\u094b?"
+  },
+  {
+   "Language": 26,
+   "Text": "Naiba a fost asta?"
+  },
+  {
+   "Language": 27,
+   "Text": "Ang impiyerno ay iyon?"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0429\u043e \u0446\u0435 \u0431\u0443\u043b\u043e \u0432 \u0431\u0456\u0441\u0430?"
+  }
+ ]
+}

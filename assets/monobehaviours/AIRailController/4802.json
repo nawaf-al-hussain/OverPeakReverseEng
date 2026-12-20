@@ -1,0 +1,44 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1471
+ },
+ "m_Enabled": 0,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 13304332288
+ },
+ "m_Name": "",
+ "railwayManager": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "hoverHeight": 0.3499999940395355,
+ "arrivalDistance": 1.5,
+ "railAnchorDistance": 2.25,
+ "cruiseSpeed": 15.0,
+ "driveAcceleration": 100.0,
+ "HeadExtension": {
+  "m_FileID": 0,
+  "m_PathID": 1907
+ },
+ "rearSegments": [],
+ "rearSegmentSpacing": 64.0,
+ "positionRearSegmentsOnStart": 1,
+ "railSpring": 45.0,
+ "railDamping": 12.0,
+ "alignmentStrength": 30.0,
+ "angularDamping": 10.0,
+ "maxCorrectionAcceleration": 80.0,
+ "configurePlatformCollider": 1,
+ "platformSize": {
+  "x": 2.5,
+  "y": 0.20000000298023224,
+  "z": 5.0
+ },
+ "platformCenter": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ }
+}

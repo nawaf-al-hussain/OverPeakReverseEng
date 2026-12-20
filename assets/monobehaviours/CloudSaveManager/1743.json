@@ -1,0 +1,24 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 214
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 32833011712
+ },
+ "m_Name": "",
+ "SavedMessage": {
+  "m_FileID": 3,
+  "m_PathID": 316
+ },
+ "SaveFailedMessage": {
+  "m_FileID": 3,
+  "m_PathID": 315
+ },
+ "LoadFailedMessage": {
+  "m_FileID": 3,
+  "m_PathID": 314
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_01 (Struggle) (0) (3)",
+ "DefaultText": "I have a family...",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6211\u6709\u4e00\u4e2a\u5bb6\u5ead...\n\u8bf7"
+  },
+  {
+   "Language": 2,
+   "Text": "Tengo una familia..."
+  },
+  {
+   "Language": 3,
+   "Text": "Eu tenho uma fam\u00edlia..."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0423 \u043c\u0435\u043d\u044f \u0435\u0441\u0442\u044c \u0441\u0435\u043c\u044c\u044f..."
+  },
+  {
+   "Language": 5,
+   "Text": "\u79c1\u306b\u306f\u5bb6\u65cf\u304c\u3044\u307e\u3059..."
+  },
+  {
+   "Language": 6,
+   "Text": "\ub098\uc5d0\uac90 \uac00\uc871\uc774 \uc788\uc5b4\uc694..."
+  },
+  {
+   "Language": 7,
+   "Text": "Ich habe eine Familie..."
+  },
+  {
+   "Language": 8,
+   "Text": "J'ai une famille..."
+  },
+  {
+   "Language": 9,
+   "Text": "Saya punya keluarga..."
+  },
+  {
+   "Language": 10,
+   "Text": "Benim bir ailem var..."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e21\u0e35\u0e04\u0e23\u0e2d\u0e1a\u0e04\u0e23\u0e31\u0e27\u0e41\u0e25\u0e49\u0e27..."
+  },
+  {
+   "Language": 12,
+   "Text": "T\u00f4i c\u00f3 m\u1ed9t gia \u0111\u00ecnh...\nXin vui l\u00f2ng"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0644\u062f\u064a \u0639\u0627\u0626\u0644\u0629..."
+  },
+  {
+   "Language": 14,
+   "Text": "\u092e\u0947\u0930\u093e \u090f\u0915 \u092a\u0930\u093f\u0935\u093e\u0930 \u0939\u0948...\n\u0915\u0943\u092a\u092f\u093e"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b8e\u0ba9\u0b95\u0bcd\u0b95\u0bc1 \u0b92\u0bb0\u0bc1 \u0b95\u0bc1\u0b9f\u0bc1\u0bae\u0bcd\u0baa\u0bae\u0bcd \u0b89\u0bb3\u0bcd\u0bb3\u0ba4\u0bc1..."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d9\u05e9 \u05dc\u05d9 \u05de\u05e9\u05e4\u05d7\u05d4..."
+  },
+  {
+   "Language": 17,
+   "Text": "Ho una famiglia..."
+  },
+  {
+   "Language": 18,
+   "Text": "Mam rodzin\u0119..."
+  },
+  {
+   "Language": 19,
+   "Text": "Saya mempunyai keluarga...\nTolong"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09ae\u09be\u09b0 \u098f\u0995\u099f\u09bf \u09aa\u09b0\u09bf\u09ac\u09be\u09b0 \u0986\u099b\u09c7..."
+  },
+  {
+   "Language": 21,
+   "Text": "\u1004\u102b\u1037\u1019\u103e\u102c \u1019\u102d\u101e\u102c\u1038\u1005\u102f\u101b\u103e\u102d\u1010\u101a\u103a..."
+  },
+  {
+   "Language": 22,
+   "Text": "Imam obitelj..."
+  },
+  {
+   "Language": 23,
+   "Text": "\u0388\u03c7\u03c9 \u03bf\u03b9\u03ba\u03bf\u03b3\u03ad\u03bd\u03b5\u03b9\u03b1..."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d0e\u0d28\u0d3f\u0d15\u0d4d\u0d15\u0d4a\u0d30\u0d41 \u0d15\u0d41\u0d1f\u0d41\u0d02\u0d2c\u0d2e\u0d41\u0d23\u0d4d\u0d1f\u0d4d..."
+  },
+  {
+   "Language": 25,
+   "Text": "\u092e\u0947\u0930\u094b \u090f\u0909\u091f\u093e \u092a\u0930\u093f\u0935\u093e\u0930 \u091b..."
+  },
+  {
+   "Language": 26,
+   "Text": "Am o familie..."
+  },
+  {
+   "Language": 27,
+   "Text": "Mayroon akong pamilya..."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0423 \u043c\u0435\u043d\u0435 \u0454 \u0441\u0456\u043c'\u044f..."
+  }
+ ]
+}

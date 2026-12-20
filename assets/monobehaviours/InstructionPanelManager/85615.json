@@ -1,0 +1,24 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 591
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 33235664896
+ },
+ "m_Name": "",
+ "PanelPreset": {
+  "m_FileID": 2,
+  "m_PathID": 4751
+ },
+ "Parent": {
+  "m_FileID": 0,
+  "m_PathID": 84585
+ },
+ "fadeInDuration": 0.25,
+ "fadeOutDuration": 0.20000000298023224,
+ "timeInBetween": 0.0,
+ "pauseGameWhileShowing": 1
+}

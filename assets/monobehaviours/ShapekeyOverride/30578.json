@@ -1,0 +1,28 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3933
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 6123683840
+ },
+ "m_Name": "",
+ "_renderer": {
+  "m_FileID": 0,
+  "m_PathID": 22710
+ },
+ "_overrides": [
+  {
+   "Index": 0,
+   "Value": 100.0
+  },
+  {
+   "Index": 1,
+   "Value": 100.0
+  }
+ ],
+ "_clampWeights": 1,
+ "_applyEveryFrame": 0
+}

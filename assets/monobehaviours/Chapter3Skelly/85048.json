@@ -1,0 +1,137 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 87
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 27749515264
+ },
+ "m_Name": "",
+ "ChapterName": "Chapter 3",
+ "ChapterIndex": 3,
+ "AutoStart": 1,
+ "UseSave": 1,
+ "UseProgression": 1,
+ "Progression": [
+  {
+   "QuestType": 5,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 0,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 1,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 4,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 0,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 2,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 0,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 1,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 2,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 4,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  }
+ ],
+ "ProgressionOnChapterStart": 0,
+ "AutoRequestQuests": 1,
+ "ProgressionDifficulty": {
+  "m_FileID": 2,
+  "m_PathID": 4277
+ },
+ "RequestDelay": 12.0,
+ "ShowProgressionOnHUD": 1,
+ "ProgressionIconUnrevealed": {
+  "m_FileID": 2,
+  "m_PathID": 716
+ },
+ "ProgressionIconRevealed": {
+  "m_FileID": 2,
+  "m_PathID": 684
+ },
+ "ActiveStep": 0,
+ "SkellyStartKey": "Seq6A",
+ "SkellyDefeatedKey": "Seq6B",
+ "SkellyTalkEndKey": "Seq6C",
+ "SkellyRegion": {
+  "m_FileID": 0,
+  "m_PathID": 88888
+ },
+ "SkellyParent": {
+  "m_FileID": 0,
+  "m_PathID": 14443
+ },
+ "SkellyBoss": {
+  "m_FileID": 0,
+  "m_PathID": 87691
+ },
+ "DoctorRescue": {
+  "m_FileID": 0,
+  "m_PathID": 85041
+ },
+ "crimes": {
+  "m_FileID": 2,
+  "m_PathID": 4301
+ },
+ "toStatue": {
+  "m_FileID": 2,
+  "m_PathID": 4308
+ },
+ "defeatInfant": {
+  "m_FileID": 2,
+  "m_PathID": 4302
+ },
+ "retriveDr": {
+  "m_FileID": 2,
+  "m_PathID": 4312
+ },
+ "beforeSkel": {
+  "m_FileID": 2,
+  "m_PathID": 4394
+ },
+ "startSkel": {
+  "m_FileID": 2,
+  "m_PathID": 4396
+ },
+ "endSkel": {
+  "m_FileID": 2,
+  "m_PathID": 4395
+ },
+ "afterSkelTalkEnd": {
+  "m_FileID": 2,
+  "m_PathID": 4397
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "WhereStarBridgeHiding_MC",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 2658
+ },
+ "subtitles": [
+  {
+   "_time": 0.009793956764042377,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27537
+   }
+  },
+  {
+   "_time": 0.05431193858385086,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.12897782027721405,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27510
+   }
+  },
+  {
+   "_time": 0.1665937751531601,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.23060664534568787,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 30256
+   }
+  },
+  {
+   "_time": 0.25526314973831177,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26783
+   }
+  },
+  {
+   "_time": 0.30659767985343933,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.5473684072494507,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27172
+   }
+  },
+  {
+   "_time": 0.5797563195228577,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29946
+   }
+  },
+  {
+   "_time": 0.617692232131958,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.726830005645752,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26144
+   }
+  },
+  {
+   "_time": 0.7516170740127563,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29773
+   }
+  },
+  {
+   "_time": 0.7920376062393188,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.9353169202804565,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26660
+   }
+  }
+ ]
+}

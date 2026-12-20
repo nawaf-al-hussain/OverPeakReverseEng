@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "SkellyStart_2 (0)",
+ "DefaultText": "There you are...",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4f60\u5728\u8fd9\u91cc..."
+  },
+  {
+   "Language": 2,
+   "Text": "Ah\u00ed lo tienes..."
+  },
+  {
+   "Language": 3,
+   "Text": "A\u00ed est\u00e1 voc\u00ea..."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0412\u043e\u0442 \u0438 \u0432\u044b..."
+  },
+  {
+   "Language": 5,
+   "Text": "\u305d\u3053\u306b\u3044\u308b\u306e\u306f..."
+  },
+  {
+   "Language": 6,
+   "Text": "\uc800\uae30\uc694..."
+  },
+  {
+   "Language": 7,
+   "Text": "Da sind Sie..."
+  },
+  {
+   "Language": 8,
+   "Text": "Et voil\u00e0..."
+  },
+  {
+   "Language": 9,
+   "Text": "Itu dia..."
+  },
+  {
+   "Language": 10,
+   "Text": "\u0130\u015fte buradas\u0131n\u0131z..."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e21\u0e32\u0e41\u0e25\u0e49\u0e27\u0e04\u0e23\u0e31\u0e1a..."
+  },
+  {
+   "Language": 12,
+   "Text": "B\u1ea1n \u0111\u00e2y r\u1ed3i..."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0647\u0627 \u0623\u0646\u062a..."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0906\u092a \u0935\u0939\u093e\u0902 \u0939\u0948\u0902..."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b87\u0bb0\u0bc1\u0b95\u0bcd\u0b95\u0bbf\u0bb1\u0bc0\u0bb0\u0bcd\u0b95\u0bb3\u0bcd..."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05e0\u05d4 \u05d0\u05ea\u05d4..."
+  },
+  {
+   "Language": 17,
+   "Text": "Ecco qua..."
+  },
+  {
+   "Language": 18,
+   "Text": "Prosz\u0119 bardzo..."
+  },
+  {
+   "Language": 19,
+   "Text": "Di sana anda..."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09aa\u09a8\u09bf \u0986\u099b\u09c7\u09a8..."
+  },
+  {
+   "Language": 21,
+   "Text": "\u1019\u1004\u103a\u1038\u101b\u103e\u102d\u1010\u101a\u103a..."
+  },
+  {
+   "Language": 22,
+   "Text": "Tu ste..."
+  },
+  {
+   "Language": 23,
+   "Text": "\u039f\u03c1\u03af\u03c3\u03c4\u03b5..."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d05\u0d35\u0d3f\u0d1f\u0d46 \u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d7e..."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u094d\u092f\u0939\u093e\u0901 \u0924\u092a\u093e\u0908\u0902 \u0939\u0941\u0928\u0941\u0939\u0941\u0928\u094d\u091b..."
+  },
+  {
+   "Language": 26,
+   "Text": "Iat\u0103-v\u0103..."
+  },
+  {
+   "Language": 27,
+   "Text": "Andyan ka na..."
+  },
+  {
+   "Language": 28,
+   "Text": "\u041e\u0441\u044c \u0442\u0438..."
+  }
+ ]
+}

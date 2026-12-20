@@ -1,0 +1,75 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 13438550016
+ },
+ "m_Name": "Ice Beam",
+ "unique_id": "_ice_beam",
+ "Title": {
+  "m_FileID": 0,
+  "m_PathID": 26865
+ },
+ "Icon": {
+  "m_FileID": 0,
+  "m_PathID": 2989
+ },
+ "PreviewVideo": {
+  "m_FileID": 0,
+  "m_PathID": 3079
+ },
+ "Levels": [
+  {
+   "Description": {
+    "m_FileID": 0,
+    "m_PathID": 27162
+   },
+   "Tail": "",
+   "Cost": 3400
+  },
+  {
+   "Description": {
+    "m_FileID": 0,
+    "m_PathID": 26743
+   },
+   "Tail": " 5%",
+   "Cost": 1500
+  },
+  {
+   "Description": {
+    "m_FileID": 0,
+    "m_PathID": 26743
+   },
+   "Tail": " 10%",
+   "Cost": 2200
+  },
+  {
+   "Description": {
+    "m_FileID": 0,
+    "m_PathID": 26743
+   },
+   "Tail": " 15%",
+   "Cost": 3200
+  },
+  {
+   "Description": {
+    "m_FileID": 0,
+    "m_PathID": 26743
+   },
+   "Tail": " 20%",
+   "Cost": 4500
+  },
+  {
+   "Description": {
+    "m_FileID": 0,
+    "m_PathID": 26743
+   },
+   "Tail": " 25%",
+   "Cost": 6100
+  }
+ ]
+}

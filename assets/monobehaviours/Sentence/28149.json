@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "LuckyDraw_Title",
+ "DefaultText": "Free draw available",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u53ef\u514d\u8d39\u62bd\u5956"
+  },
+  {
+   "Language": 2,
+   "Text": "Sorteo gratuito disponible"
+  },
+  {
+   "Language": 3,
+   "Text": "Sorteio gr\u00e1tis dispon\u00edvel"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0414\u043e\u0441\u0442\u0443\u043f\u0435\u043d \u0431\u0435\u0441\u043f\u043b\u0430\u0442\u043d\u044b\u0439 \u0440\u043e\u0437\u044b\u0433\u0440\u044b\u0448"
+  },
+  {
+   "Language": 5,
+   "Text": "\u7121\u6599\u62bd\u9078\u3042\u308a"
+  },
+  {
+   "Language": 6,
+   "Text": "\ubb34\ub8cc \ucd94\ucca8 \uac00\ub2a5"
+  },
+  {
+   "Language": 7,
+   "Text": "Kostenlose Verlosung m\u00f6glich"
+  },
+  {
+   "Language": 8,
+   "Text": "Tirage gratuit disponible"
+  },
+  {
+   "Language": 9,
+   "Text": "Tersedia undian gratis"
+  },
+  {
+   "Language": 10,
+   "Text": "\u00dccretsiz \u00e7ekili\u015f mevcut"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e21\u0e35\u0e01\u0e32\u0e23\u0e2d\u0e2d\u0e01\u0e23\u0e32\u0e07\u0e27\u0e31\u0e25\u0e1f\u0e23\u0e35"
+  },
+  {
+   "Language": 12,
+   "Text": "C\u00f3 r\u00fat th\u0103m mi\u1ec5n ph\u00ed"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u0633\u062d\u0628 \u0627\u0644\u0645\u062c\u0627\u0646\u064a \u0645\u062a\u0627\u062d"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0928\u093f\u0903\u0936\u0941\u0932\u094d\u0915 \u0921\u094d\u0930\u093e \u0909\u092a\u0932\u092c\u094d\u0927 \u0939\u0948"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b87\u0bb2\u0bb5\u0b9a \u0b9f\u0bbf\u0bb0\u0bbe \u0b95\u0bbf\u0b9f\u0bc8\u0b95\u0bcd\u0b95\u0bbf\u0bb1\u0ba4\u0bc1"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05d2\u05e8\u05dc\u05d4 \u05d7\u05d9\u05e0\u05dd \u05d6\u05de\u05d9\u05e0\u05d4"
+  },
+  {
+   "Language": 17,
+   "Text": "Sorteggio gratuito disponibile"
+  },
+  {
+   "Language": 18,
+   "Text": "Dost\u0119pne bezp\u0142atne losowanie"
+  },
+  {
+   "Language": 19,
+   "Text": "Cabutan percuma tersedia"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09ac\u09bf\u09a8\u09be\u09ae\u09c2\u09b2\u09cd\u09af\u09c7 \u09a1\u09cd\u09b0 \u0989\u09aa\u09b2\u09ac\u09cd\u09a7"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u1001\u1019\u1032\u1037\u1006\u103d\u1032\u1014\u102d\u102f\u1004\u103a\u1015\u102b\u1015\u103c\u102e\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Dostupno besplatno izvla\u010denje"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0394\u03b9\u03b1\u03c4\u03af\u03b8\u03b5\u03c4\u03b1\u03b9 \u03b4\u03c9\u03c1\u03b5\u03ac\u03bd \u03ba\u03bb\u03ae\u03c1\u03c9\u03c3\u03b7"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d38\u0d57\u0d1c\u0d28\u0d4d\u0d2f \u0d28\u0d31\u0d41\u0d15\u0d4d\u0d15\u0d46\u0d1f\u0d41\u0d2a\u0d4d\u0d2a\u0d4d \u0d32\u0d2d\u0d4d\u0d2f\u0d2e\u0d3e\u0d23\u0d4d"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0928\u093f: \u0936\u0941\u0932\u094d\u0915 \u0921\u094d\u0930 \u0909\u092a\u0932\u092c\u094d\u0927 \u091b"
+  },
+  {
+   "Language": 26,
+   "Text": "Extragere gratuit\u0103 disponibil\u0103"
+  },
+  {
+   "Language": 27,
+   "Text": "Available ang libreng draw"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0414\u043e\u0441\u0442\u0443\u043f\u043d\u0438\u0439 \u0431\u0435\u0437\u043a\u043e\u0448\u0442\u043e\u0432\u043d\u0438\u0439 \u0440\u043e\u0437\u0456\u0433\u0440\u0430\u0448"
+  }
+ ]
+}

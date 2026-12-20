@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "FlightTut (Title)",
+ "DefaultText": "Flight Tutorial",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u98de\u884c\u6559\u7a0b"
+  },
+  {
+   "Language": 2,
+   "Text": "Tutorial de Vuelo"
+  },
+  {
+   "Language": 3,
+   "Text": "Tutorial de voo"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0423\u0447\u0435\u0431\u043d\u043e\u0435 \u043f\u043e\u0441\u043e\u0431\u0438\u0435 \u043f\u043e \u043f\u043e\u043b\u0435\u0442\u0443"
+  },
+  {
+   "Language": 5,
+   "Text": "\u98db\u884c\u30c1\u30e5\u30fc\u30c8\u30ea\u30a2\u30eb"
+  },
+  {
+   "Language": 6,
+   "Text": "\ube44\ud589 \ud29c\ud1a0\ub9ac\uc5bc"
+  },
+  {
+   "Language": 7,
+   "Text": "Flug-Tutorial"
+  },
+  {
+   "Language": 8,
+   "Text": "Tutoriel de vol"
+  },
+  {
+   "Language": 9,
+   "Text": "Tutorial Penerbangan"
+  },
+  {
+   "Language": 10,
+   "Text": "U\u00e7u\u015f E\u011fitimi"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e1a\u0e17\u0e0a\u0e48\u0e27\u0e22\u0e2a\u0e2d\u0e19\u0e01\u0e32\u0e23\u0e1a\u0e34\u0e19"
+  },
+  {
+   "Language": 12,
+   "Text": "H\u01b0\u1edbng d\u1eabn bay"
+  },
+  {
+   "Language": 13,
+   "Text": "\u062f\u0631\u0648\u0633 \u0627\u0644\u0637\u064a\u0631\u0627\u0646"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0909\u0921\u093c\u093e\u0928 \u091f\u094d\u092f\u0942\u091f\u094b\u0930\u093f\u092f\u0932"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bb5\u0bbf\u0bae\u0bbe\u0ba9 \u0baa\u0baf\u0bbf\u0bb1\u0bcd\u0b9a\u0bbf"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05d3\u05e8\u05db\u05ea \u05d8\u05d9\u05e1\u05d4"
+  },
+  {
+   "Language": 17,
+   "Text": "Tutorial di volo"
+  },
+  {
+   "Language": 18,
+   "Text": "Samouczek lotu"
+  },
+  {
+   "Language": 19,
+   "Text": "Tutorial Penerbangan"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09ab\u09cd\u09b2\u09be\u0987\u099f \u099f\u09bf\u0989\u099f\u09cb\u09b0\u09bf\u09af\u09bc\u09be\u09b2"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1015\u103b\u1036\u101e\u1014\u103a\u1038\u1019\u103e\u102f \u1000\u103b\u1030\u1010\u102d\u102f\u101b\u102e\u101b\u101a\u103a"
+  },
+  {
+   "Language": 22,
+   "Text": "Vodi\u010d za letenje"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039f\u03b4\u03b7\u03b3\u03cc\u03c2 \u03c0\u03c4\u03ae\u03c3\u03b7\u03c2"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2b\u0d4d\u0d32\u0d48\u0d31\u0d4d\u0d31\u0d4d \u0d1f\u0d4d\u0d2f\u0d42\u0d1f\u0d4d\u0d1f\u0d4b\u0d31\u0d3f\u0d2f\u0d7d"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0909\u0921\u093e\u0928 \u091f\u094d\u092f\u0942\u091f\u094b\u0930\u093f\u092f\u0932"
+  },
+  {
+   "Language": 26,
+   "Text": "Tutorial de zbor"
+  },
+  {
+   "Language": 27,
+   "Text": "Flight Tutorial"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041f\u0456\u0434\u0440\u0443\u0447\u043d\u0438\u043a \u0437 \u043f\u043e\u043b\u044c\u043e\u0442\u0456\u0432"
+  }
+ ]
+}

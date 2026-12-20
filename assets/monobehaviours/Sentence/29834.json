@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Mira_End (0)",
+ "DefaultText": "Almost got caught there.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5dee\u70b9\u5c31\u88ab\u6293\u4f4f\u4e86\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Casi me pillan all\u00ed."
+  },
+  {
+   "Language": 3,
+   "Text": "Quase fui pego l\u00e1."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0422\u0430\u043c \u0447\u0443\u0442\u044c \u043d\u0435 \u043f\u043e\u043f\u0430\u043b\u0441\u044f."
+  },
+  {
+   "Language": 5,
+   "Text": "\u5371\u3046\u304f\u6355\u307e\u308a\u305d\u3046\u306b\u306a\u308a\u307e\u3057\u305f\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uac70\uae30\uc5d0 \uac70\uc758 \uc7a1\ud790 \ubed4\ud588\uc5b4\uc694."
+  },
+  {
+   "Language": 7,
+   "Text": "Da w\u00e4re ich fast erwischt worden."
+  },
+  {
+   "Language": 8,
+   "Text": "J'ai failli m'y retrouver."
+  },
+  {
+   "Language": 9,
+   "Text": "Hampir tertangkap disana."
+  },
+  {
+   "Language": 10,
+   "Text": "Neredeyse orada yakalan\u0131yordum."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e01\u0e37\u0e2d\u0e1a\u0e42\u0e14\u0e19\u0e08\u0e31\u0e1a\u0e41\u0e25\u0e49\u0e27"
+  },
+  {
+   "Language": 12,
+   "Text": "Su\u00fdt b\u1ecb b\u1eaft \u1edf \u0111\u00f3."
+  },
+  {
+   "Language": 13,
+   "Text": "\u062a\u0645 \u0627\u0644\u0642\u0628\u0636 \u0639\u0644\u064a\u0647 \u062a\u0642\u0631\u064a\u0628\u064b\u0627 \u0647\u0646\u0627\u0643."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0932\u0917\u092d\u0917 \u0935\u0939\u0940\u0902 \u092b\u0902\u0938 \u0917\u092f\u093e\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b95\u0bbf\u0b9f\u0bcd\u0b9f\u0ba4\u0bcd\u0ba4\u0b9f\u0bcd\u0b9f \u0b85\u0b99\u0bcd\u0b95\u0bc1 \u0baa\u0bbf\u0b9f\u0bbf\u0baa\u0b9f\u0bcd\u0b9f\u0ba4\u0bc1."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05db\u05de\u05e2\u05d8 \u05e0\u05ea\u05e4\u05e1 \u05e9\u05dd."
+  },
+  {
+   "Language": 17,
+   "Text": "Sono quasi rimasto intrappolato l\u00ec."
+  },
+  {
+   "Language": 18,
+   "Text": "Prawie zosta\u0142em tam z\u0142apany."
+  },
+  {
+   "Language": 19,
+   "Text": "Hampir terperangkap di sana."
+  },
+  {
+   "Language": 20,
+   "Text": "\u09aa\u09cd\u09b0\u09be\u09af\u09bc \u09b8\u09c7\u0996\u09be\u09a8\u09c7\u0987 \u09a7\u09b0\u09be \u09aa\u09a1\u09bc\u09c7 \u09af\u09be\u09af\u09bc\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u1032\u1012\u102e\u1019\u103e\u102c\u1016\u1019\u103a\u1038\u101c\u102f\u1014\u102e\u1038\u1015\u102b\u1038\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Zamalo su me uhvatili."
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a3\u03c7\u03b5\u03b4\u03cc\u03bd \u03c0\u03b9\u03ac\u03c3\u03c4\u03b7\u03ba\u03b1\u03bd \u03b5\u03ba\u03b5\u03af."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d0f\u0d24\u0d3e\u0d23\u0d4d\u0d1f\u0d4d \u0d05\u0d35\u0d3f\u0d1f\u0d46 \u0d2a\u0d3f\u0d1f\u0d3f\u0d15\u0d4d\u0d15\u0d2a\u0d4d\u0d2a\u0d46\u0d1f\u0d4d\u0d1f\u0d41."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0932\u0917\u092d\u0917 \u0924\u094d\u092f\u0939\u093e\u0901 \u0938\u092e\u093e\u0924\u093f\u092f\u094b\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Aproape am fost prins acolo."
+  },
+  {
+   "Language": 27,
+   "Text": "Muntik nang mahuli doon."
+  },
+  {
+   "Language": 28,
+   "Text": "\u041c\u0430\u0439\u0436\u0435 \u043f\u043e\u043f\u0430\u0432\u0441\u044f \u0442\u0430\u043c."
+  }
+ ]
+}

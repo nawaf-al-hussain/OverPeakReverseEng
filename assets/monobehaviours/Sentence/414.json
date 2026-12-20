@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Dynamic Cloud (Label)",
+ "DefaultText": "Dynamic Cloud",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u52a8\u6001\u4e91"
+  },
+  {
+   "Language": 2,
+   "Text": "Nube din\u00e1mica"
+  },
+  {
+   "Language": 3,
+   "Text": "Nuvem Din\u00e2mica"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0414\u0438\u043d\u0430\u043c\u0438\u0447\u0435\u0441\u043a\u043e\u0435 \u043e\u0431\u043b\u0430\u043a\u043e"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30c0\u30a4\u30ca\u30df\u30c3\u30af\u30af\u30e9\u30a6\u30c9"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub3d9\uc801 \ud074\ub77c\uc6b0\ub4dc"
+  },
+  {
+   "Language": 7,
+   "Text": "Dynamische Cloud"
+  },
+  {
+   "Language": 8,
+   "Text": "Cloud dynamique"
+  },
+  {
+   "Language": 9,
+   "Text": "Awan Dinamis"
+  },
+  {
+   "Language": 10,
+   "Text": "Dinamik Bulut"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e44\u0e14\u0e19\u0e32\u0e21\u0e34\u0e01\u0e04\u0e25\u0e32\u0e27\u0e14\u0e4c"
+  },
+  {
+   "Language": 12,
+   "Text": "\u0110\u00e1m m\u00e2y \u0111\u1ed9ng"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u0633\u062d\u0627\u0628\u0629 \u0627\u0644\u062f\u064a\u0646\u0627\u0645\u064a\u0643\u064a\u0629"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0921\u093e\u092f\u0928\u0947\u092e\u093f\u0915 \u0915\u094d\u0932\u093e\u0909\u0921"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b9f\u0bc8\u0ba9\u0bae\u0bbf\u0b95\u0bcd \u0b95\u0bbf\u0bb3\u0bb5\u0bc1\u0b9f\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e2\u05e0\u05df \u05d3\u05d9\u05e0\u05de\u05d9"
+  },
+  {
+   "Language": 17,
+   "Text": "Cloud dinamico"
+  },
+  {
+   "Language": 18,
+   "Text": "Chmura dynamiczna"
+  },
+  {
+   "Language": 19,
+   "Text": "Awan Dinamik"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a1\u09be\u09af\u09bc\u09a8\u09be\u09ae\u09bf\u0995 \u0995\u09cd\u09b2\u09be\u0989\u09a1"
+  },
+  {
+   "Language": 21,
+   "Text": "Dynamic Cloud"
+  },
+  {
+   "Language": 22,
+   "Text": "Dynamic Cloud"
+  },
+  {
+   "Language": 23,
+   "Text": "Dynamic Cloud"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d21\u0d48\u0d28\u0d3e\u0d2e\u0d3f\u0d15\u0d4d \u0d15\u0d4d\u0d32\u0d57\u0d21\u0d4d"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0921\u093e\u092f\u0928\u093e\u092e\u093f\u0915 \u0915\u094d\u0932\u093e\u0909\u0921"
+  },
+  {
+   "Language": 26,
+   "Text": "Dynamic Cloud"
+  },
+  {
+   "Language": 27,
+   "Text": "Dynamic na Ulap"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0414\u0438\u043d\u0430\u043c\u0456\u0447\u043d\u0430 \u0445\u043c\u0430\u0440\u0430"
+  }
+ ]
+}

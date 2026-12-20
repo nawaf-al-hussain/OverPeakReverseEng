@@ -1,0 +1,25 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 18404605952
+ },
+ "m_Name": "Interior Population",
+ "Label": {
+  "m_FileID": 0,
+  "m_PathID": 397
+ },
+ "Description": {
+  "m_FileID": 0,
+  "m_PathID": 461
+ },
+ "Preview": {
+  "m_FileID": 0,
+  "m_PathID": 163
+ },
+ "Skip": 0
+}

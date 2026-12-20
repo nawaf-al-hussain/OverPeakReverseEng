@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "CloudSave_LoadFailed (Title)",
+ "DefaultText": "Load Failed",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u52a0\u8f7d\u5931\u8d25"
+  },
+  {
+   "Language": 2,
+   "Text": "Error de carga"
+  },
+  {
+   "Language": 3,
+   "Text": "Falha no carregamento"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041e\u0448\u0438\u0431\u043a\u0430 \u0437\u0430\u0433\u0440\u0443\u0437\u043a\u0438"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30ed\u30fc\u30c9\u306b\u5931\u6557\u3057\u307e\u3057\u305f"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub85c\ub4dc \uc2e4\ud328"
+  },
+  {
+   "Language": 7,
+   "Text": "Laden fehlgeschlagen"
+  },
+  {
+   "Language": 8,
+   "Text": "\u00c9chec du chargement"
+  },
+  {
+   "Language": 9,
+   "Text": "Pemuatan Gagal"
+  },
+  {
+   "Language": 10,
+   "Text": "Y\u00fckleme Ba\u015far\u0131s\u0131z"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e25\u0e49\u0e21\u0e40\u0e2b\u0e25\u0e27"
+  },
+  {
+   "Language": 12,
+   "Text": "kh\u00f4ng th\u00e0nh c\u00f4ng"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0641\u0634\u0644 \u0627\u0644\u062a\u062d\u0645\u064a\u0644"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0932\u094b\u0921 \u0935\u093f\u092b\u0932"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b8f\u0bb1\u0bcd\u0bb1 \u0bae\u0bc1\u0b9f\u0bbf\u0baf\u0bb5\u0bbf\u0bb2\u0bcd\u0bb2\u0bc8"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e0\u05db\u05e9\u05dc\u05d4"
+  },
+  {
+   "Language": 17,
+   "Text": "Caricamento non riuscito"
+  },
+  {
+   "Language": 18,
+   "Text": "\u0141adowanie nie powiod\u0142o si\u0119"
+  },
+  {
+   "Language": 19,
+   "Text": "Gagal"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b2\u09cb\u09a1 \u09ac\u09cd\u09af\u09b0\u09cd\u09a5 \u09b9\u09af\u09bc\u09c7\u099b\u09c7\u09f7"
+  },
+  {
+   "Language": 21,
+   "Text": "Load \u1019\u1021\u1031\u102c\u1004\u103a\u1019\u103c\u1004\u103a\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "U\u010ditavanje nije uspjelo"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0397 \u03c6\u03cc\u03c1\u03c4\u03c9\u03c3\u03b7 \u03b1\u03c0\u03ad\u03c4\u03c5\u03c7\u03b5"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d32\u0d4b\u0d21\u0d4d \u0d2a\u0d30\u0d3e\u0d1c\u0d2f\u0d2a\u0d4d\u0d2a\u0d46\u0d1f\u0d4d\u0d1f\u0d41"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0932\u094b\u0921 \u0905\u0938\u092b\u0932 \u092d\u092f\u094b"
+  },
+  {
+   "Language": 26,
+   "Text": "\u00eenc\u0103rcare e\u0219uat\u0103"
+  },
+  {
+   "Language": 27,
+   "Text": "Nabigo ang Pag-load"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041f\u043e\u043c\u0438\u043b\u043a\u0430 \u0437\u0430\u0432\u0430\u043d\u0442\u0430\u0436\u0435\u043d\u043d\u044f"
+  }
+ ]
+}

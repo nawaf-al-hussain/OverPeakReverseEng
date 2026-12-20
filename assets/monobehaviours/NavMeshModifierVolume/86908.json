@@ -1,0 +1,27 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 22034
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 9495904256
+ },
+ "m_Name": "",
+ "m_SerializedVersion": 0,
+ "m_Size": {
+  "x": 66.4000015258789,
+  "y": 21.489999771118164,
+  "z": 26.0
+ },
+ "m_Center": {
+  "x": 0.0,
+  "y": 8.9399995803833,
+  "z": 0.0
+ },
+ "m_Area": 1,
+ "m_AffectedAgents": [
+  -1
+ ]
+}

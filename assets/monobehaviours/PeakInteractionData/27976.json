@@ -1,0 +1,50 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 4177526784
+ },
+ "m_Name": "HeadSmash",
+ "AnimationName": "HeadSmash_E1",
+ "AnimationHash": 1512247302,
+ "CameraAnimation": {
+  "m_FileID": 0,
+  "m_PathID": 27899
+ },
+ "BoneAnchorPreset": {
+  "m_FileID": 0,
+  "m_PathID": 27892
+ },
+ "GroundCrack": 1,
+ "UseGore": 1,
+ "GoreType": 0,
+ "GoreTime": 1.9333332777023315,
+ "GoreShake": {
+  "m_FileID": 0,
+  "m_PathID": 27920
+ },
+ "UseLaser": 0,
+ "LaserTime": 0.75,
+ "Name": {
+  "m_FileID": 0,
+  "m_PathID": 26800
+ },
+ "Description": {
+  "m_FileID": 0,
+  "m_PathID": 26360
+ },
+ "Preview": {
+  "m_FileID": 0,
+  "m_PathID": 3099
+ },
+ "Icon": {
+  "m_FileID": 0,
+  "m_PathID": 2994
+ },
+ "SkillID": "_head_smash",
+ "UnlockByDefault": 0
+}

@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Return to the Fight (Title)",
+ "DefaultText": "Return to the Fight",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u91cd\u8fd4\u6218\u6597"
+  },
+  {
+   "Language": 2,
+   "Text": "Regreso a la Lucha"
+  },
+  {
+   "Language": 3,
+   "Text": "Retorno \u00e0 Luta"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0412\u043e\u0437\u0432\u0440\u0430\u0449\u0435\u043d\u0438\u0435 \u0432 \u0431\u043e\u0439"
+  },
+  {
+   "Language": 5,
+   "Text": "\u6226\u3044\u306b\u623b\u308b"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc804\ud22c \ubcf5\uadc0"
+  },
+  {
+   "Language": 7,
+   "Text": "R\u00fcckkehr zum Kampf"
+  },
+  {
+   "Language": 8,
+   "Text": "Retour au combat"
+  },
+  {
+   "Language": 9,
+   "Text": "Kembali ke Pertarungan"
+  },
+  {
+   "Language": 10,
+   "Text": "D\u00f6v\u00fc\u015fe D\u00f6n\u00fc\u015f"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e01\u0e25\u0e31\u0e1a\u0e44\u0e1b\u0e2a\u0e39\u0e48\u0e01\u0e32\u0e23\u0e15\u0e48\u0e2d\u0e2a\u0e39\u0e49"
+  },
+  {
+   "Language": 12,
+   "Text": "Tr\u1edf l\u1ea1i cu\u1ed9c chi\u1ebfn"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u0639\u0648\u062f\u0629 \u0625\u0644\u0649 \u0627\u0644\u0642\u062a\u0627\u0644"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0932\u0921\u093c\u093e\u0908 \u092e\u0947\u0902 \u0935\u093e\u092a\u0938\u0940"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b9a\u0ba3\u0bcd\u0b9f\u0bc8\u0b95\u0bcd\u0b95\u0bc1\u0ba4\u0bcd \u0ba4\u0bbf\u0bb0\u0bc1\u0bae\u0bcd\u0baa\u0bc1"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d7\u05d6\u05d5\u05e8 \u05dc\u05e7\u05e8\u05d1"
+  },
+  {
+   "Language": 17,
+   "Text": "Ritorno alla lotta"
+  },
+  {
+   "Language": 18,
+   "Text": "Powr\u00f3t do walki"
+  },
+  {
+   "Language": 19,
+   "Text": "Kembali ke Pertarungan"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b2\u09a1\u09bc\u09be\u0987\u09af\u09bc\u09c7 \u09ab\u09bf\u09b0\u09c7 \u09af\u09be\u09a8"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1010\u102d\u102f\u1000\u103a\u1015\u103d\u1032\u101e\u102d\u102f\u1037 \u1015\u103c\u1014\u103a\u101e\u103d\u102c\u1038\u101b\u1014\u103a"
+  },
+  {
+   "Language": 22,
+   "Text": "Povratak u borbu"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0395\u03c0\u03b9\u03c3\u03c4\u03c1\u03ad\u03c8\u03c4\u03b5 \u03c3\u03c4\u03bf\u03bd \u03b1\u03b3\u03ce\u03bd\u03b1"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2a\u0d4b\u0d30\u0d3e\u0d1f\u0d4d\u0d1f\u0d24\u0d4d\u0d24\u0d3f\u0d32\u0d47\u0d15\u0d4d\u0d15\u0d4d \u0d2e\u0d1f\u0d19\u0d4d\u0d19\u0d41\u0d15"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0932\u0921\u093e\u0908\u092e\u093e \u092b\u0930\u094d\u0915\u0928\u0941\u0939\u094b\u0938\u094d"
+  },
+  {
+   "Language": 26,
+   "Text": "\u00centoarce-te la lupt\u0103"
+  },
+  {
+   "Language": 27,
+   "Text": "Bumalik sa Labanan"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041f\u043e\u0432\u0435\u0440\u043d\u0435\u043d\u043d\u044f \u0434\u043e \u0431\u043e\u044e"
+  }
+ ]
+}

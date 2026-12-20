@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Seq5_AfterHelichaseEnd (1)",
+ "DefaultText": "I\u2019ll keep moving through the city.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6211\u5c06\u7ee7\u7eed\u7a7f\u8fc7\u57ce\u5e02\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Seguir\u00e9 movi\u00e9ndome por la ciudad."
+  },
+  {
+   "Language": 3,
+   "Text": "Continuarei andando pela cidade."
+  },
+  {
+   "Language": 4,
+   "Text": "\u042f \u043f\u0440\u043e\u0434\u043e\u043b\u0436\u0443 \u0434\u0432\u0438\u0433\u0430\u0442\u044c\u0441\u044f \u043f\u043e \u0433\u043e\u0440\u043e\u0434\u0443."
+  },
+  {
+   "Language": 5,
+   "Text": "\u8857\u4e2d\u3092\u8d70\u308a\u7d9a\u3051\u307e\u3059\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uacc4\uc18d\ud574\uc11c \ub3c4\uc2dc\ub97c \ud1b5\uacfc\ud558\uaca0\uc2b5\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "Ich werde weiter durch die Stadt ziehen."
+  },
+  {
+   "Language": 8,
+   "Text": "Je vais continuer \u00e0 me d\u00e9placer dans la ville."
+  },
+  {
+   "Language": 9,
+   "Text": "Saya akan terus bergerak melintasi kota."
+  },
+  {
+   "Language": 10,
+   "Text": "\u015eehirde ilerlemeye devam edece\u011fim."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e09\u0e31\u0e19\u0e08\u0e30\u0e40\u0e04\u0e25\u0e37\u0e48\u0e2d\u0e19\u0e15\u0e31\u0e27\u0e44\u0e1b\u0e17\u0e31\u0e48\u0e27\u0e40\u0e21\u0e37\u0e2d\u0e07\u0e15\u0e48\u0e2d\u0e44\u0e1b"
+  },
+  {
+   "Language": 12,
+   "Text": "T\u00f4i s\u1ebd ti\u1ebfp t\u1ee5c di chuy\u1ec3n trong th\u00e0nh ph\u1ed1."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0633\u0623\u0648\u0627\u0635\u0644 \u0627\u0644\u062a\u062d\u0631\u0643 \u0639\u0628\u0631 \u0627\u0644\u0645\u062f\u064a\u0646\u0629."
+  },
+  {
+   "Language": 14,
+   "Text": "\u092e\u0948\u0902 \u0936\u0939\u0930 \u092e\u0947\u0902 \u0918\u0942\u092e\u0924\u093e \u0930\u0939\u0942\u0902\u0917\u093e\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0b95\u0bb0\u0ba4\u0bcd\u0ba4\u0bbf\u0ba9\u0bcd \u0bb5\u0bb4\u0bbf\u0baf\u0bbe\u0b95 \u0ba8\u0b95\u0bb0\u0bcd\u0ba8\u0bcd\u0ba4\u0bc1 \u0b95\u0bca\u0ba3\u0bcd\u0b9f\u0bc7 \u0b87\u0bb0\u0bc1\u0baa\u0bcd\u0baa\u0bc7\u0ba9\u0bcd."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05e0\u05d9 \u05d0\u05de\u05e9\u05d9\u05da \u05dc\u05e0\u05d5\u05e2 \u05d1\u05e2\u05d9\u05e8."
+  },
+  {
+   "Language": 17,
+   "Text": "Continuer\u00f2 a muovermi per la citt\u00e0."
+  },
+  {
+   "Language": 18,
+   "Text": "B\u0119d\u0119 si\u0119 porusza\u0107 po mie\u015bcie."
+  },
+  {
+   "Language": 19,
+   "Text": "Saya akan terus bergerak melalui bandar."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09ae\u09bf \u09b6\u09b9\u09b0\u09c7\u09b0 \u09ae\u09a7\u09cd\u09af\u09c7 \u09a6\u09bf\u09af\u09bc\u09c7 \u099a\u09b2\u09a4\u09c7 \u09a5\u09be\u0995\u09ac\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1004\u102b \u1019\u103c\u102d\u102f\u1037\u1000\u102d\u102f \u1006\u1000\u103a\u101c\u103b\u103e\u1031\u102c\u1000\u103a\u1019\u101a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Nastavit \u0107u se kretati gradom."
+  },
+  {
+   "Language": 23,
+   "Text": "\u0398\u03b1 \u03c3\u03c5\u03bd\u03b5\u03c7\u03af\u03c3\u03c9 \u03bd\u03b1 \u03ba\u03c5\u03ba\u03bb\u03bf\u03c6\u03bf\u03c1\u03ce \u03c3\u03c4\u03b7\u03bd \u03c0\u03cc\u03bb\u03b7."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d1e\u0d3e\u0d7b \u0d28\u0d17\u0d30\u0d24\u0d4d\u0d24\u0d3f\u0d32\u0d42\u0d1f\u0d46 \u0d38\u0d1e\u0d4d\u0d1a\u0d30\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d28\u0d4d\u0d28\u0d24\u0d4d \u0d24\u0d41\u0d1f\u0d30\u0d41\u0d02."
+  },
+  {
+   "Language": 25,
+   "Text": "\u092e \u0938\u0939\u0930 \u0939\u0941\u0901\u0926\u0948 \u0939\u093f\u0901\u0921\u093f\u0930\u0939\u0928\u0947\u091b\u0941\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Voi continua s\u0103 m\u0103 mi\u0219c prin ora\u0219."
+  },
+  {
+   "Language": 27,
+   "Text": "Patuloy akong lilipat sa lungsod."
+  },
+  {
+   "Language": 28,
+   "Text": "\u042f \u0431\u0443\u0434\u0443 \u043f\u0440\u043e\u0434\u043e\u0432\u0436\u0443\u0432\u0430\u0442\u0438 \u0440\u0443\u0445\u0430\u0442\u0438\u0441\u044f \u043c\u0456\u0441\u0442\u043e\u043c."
+  }
+ ]
+}

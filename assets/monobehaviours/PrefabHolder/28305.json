@@ -1,0 +1,168 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 31826378752
+ },
+ "m_Name": "PrefabHolder[Effects]",
+ "containers": [
+  {
+   "ID": "Projectile",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 5723
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 10271
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 6580
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 5847
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 6581
+    }
+   ]
+  },
+  {
+   "ID": "Explosion",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 8121
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 8120
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 5069
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 8122
+    }
+   ]
+  },
+  {
+   "ID": "Smoke",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 12147
+    }
+   ]
+  },
+  {
+   "ID": "Miscs",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 5828
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 11508
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 10266
+    }
+   ]
+  },
+  {
+   "ID": "GroundImpact",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 11319
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 11320
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 11321
+    }
+   ]
+  },
+  {
+   "ID": "Fire",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 9475
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 6182
+    }
+   ]
+  },
+  {
+   "ID": "Ice",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 3777
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 3996
+    }
+   ]
+  },
+  {
+   "ID": "Water",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 7278
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 10419
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 8550
+    }
+   ]
+  },
+  {
+   "ID": "BulletImpact",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 6830
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 9926
+    }
+   ]
+  },
+  {
+   "ID": "Wind",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 7539
+    }
+   ]
+  }
+ ]
+}

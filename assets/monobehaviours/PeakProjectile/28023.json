@@ -1,0 +1,63 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 9462349824
+ },
+ "m_Name": "Thermal Beam",
+ "Name": {
+  "m_FileID": 0,
+  "m_PathID": 30022
+ },
+ "Description": {
+  "m_FileID": 0,
+  "m_PathID": 28720
+ },
+ "Preview": {
+  "m_FileID": 0,
+  "m_PathID": 3093
+ },
+ "Icon": {
+  "m_FileID": 0,
+  "m_PathID": 2991
+ },
+ "ProjectilePrefab": {
+  "m_FileID": 0,
+  "m_PathID": 30669
+ },
+ "Offset": {
+  "position": {
+   "x": -2.8851056413259357e-05,
+   "y": 0.002701409161090851,
+   "z": 0.0004946580156683922
+  },
+  "rotation": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  }
+ },
+ "SkillID": "_thermal_beam",
+ "UnlockByDefault": 1,
+ "EnergyConsumption": [
+  60.0,
+  55.0,
+  50.0,
+  45.0,
+  35.0,
+  30.0
+ ],
+ "ButtonIcon": {
+  "m_FileID": 0,
+  "m_PathID": 3043
+ },
+ "ButtonMaterial": {
+  "m_FileID": 0,
+  "m_PathID": 458
+ }
+}

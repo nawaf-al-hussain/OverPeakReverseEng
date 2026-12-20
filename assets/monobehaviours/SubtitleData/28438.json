@@ -1,0 +1,102 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "Whyalive_Borah",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 2886
+ },
+ "subtitles": [
+  {
+   "_time": 0.07549668848514557,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26772
+   }
+  },
+  {
+   "_time": 0.10264640301465988,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.17086093127727509,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26301
+   }
+  },
+  {
+   "_time": 0.2239583283662796,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.3152318000793457,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 28650
+   }
+  },
+  {
+   "_time": 0.39020517468452454,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.46357616782188416,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26828
+   }
+  },
+  {
+   "_time": 0.5588626861572266,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.6900662183761597,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 30217
+   }
+  },
+  {
+   "_time": 0.7377483248710632,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27262
+   }
+  },
+  {
+   "_time": 0.7890625,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.9536423683166504,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29159
+   }
+  }
+ ]
+}

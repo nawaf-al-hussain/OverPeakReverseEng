@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "SkellyStart (1)",
+ "DefaultText": "Let\u2019s see if you\u2019re really down there.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u8ba9\u6211\u4eec\u770b\u770b\u4f60\u662f\u5426\u771f\u7684\u5728\u90a3\u91cc\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "A ver si realmente est\u00e1s ah\u00ed abajo."
+  },
+  {
+   "Language": 3,
+   "Text": "Vamos ver se voc\u00ea realmente est\u00e1 a\u00ed."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0414\u0430\u0432\u0430\u0439 \u043f\u0440\u043e\u0432\u0435\u0440\u0438\u043c, \u0434\u0435\u0439\u0441\u0442\u0432\u0438\u0442\u0435\u043b\u044c\u043d\u043e \u043b\u0438 \u0442\u044b \u0442\u0430\u043c."
+  },
+  {
+   "Language": 5,
+   "Text": "\u3042\u306a\u305f\u304c\u672c\u5f53\u306b\u305d\u3053\u306b\u3044\u308b\u304b\u3069\u3046\u304b\u898b\u3066\u307f\u307e\u3057\u3087\u3046\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub2f9\uc2e0\uc774 \uc815\ub9d0\ub85c \uc800 \uc544\ub798\uc5d0 \uc788\ub294\uc9c0 \ud655\uc778\ud574 \ubcf4\uaca0\uc2b5\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "Mal sehen, ob Sie wirklich da unten sind."
+  },
+  {
+   "Language": 8,
+   "Text": "Voyons si vous \u00eates vraiment l\u00e0-bas."
+  },
+  {
+   "Language": 9,
+   "Text": "Mari kita lihat apakah Anda benar-benar ada di bawah sana."
+  },
+  {
+   "Language": 10,
+   "Text": "Bakal\u0131m ger\u00e7ekten orada m\u0131s\u0131n?"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e21\u0e32\u0e14\u0e39\u0e01\u0e31\u0e19\u0e27\u0e48\u0e32\u0e04\u0e38\u0e13\u0e08\u0e30\u0e2d\u0e22\u0e39\u0e48\u0e02\u0e49\u0e32\u0e07\u0e25\u0e48\u0e32\u0e07\u0e08\u0e23\u0e34\u0e07\u0e46 \u0e2b\u0e23\u0e37\u0e2d\u0e44\u0e21\u0e48"
+  },
+  {
+   "Language": 12,
+   "Text": "H\u00e3y xem b\u1ea1n c\u00f3 th\u1ef1c s\u1ef1 \u1edf d\u01b0\u1edbi \u0111\u00f3 kh\u00f4ng."
+  },
+  {
+   "Language": 13,
+   "Text": "\u062f\u0639\u0648\u0646\u0627 \u0646\u0631\u0649 \u0645\u0627 \u0625\u0630\u0627 \u0643\u0646\u062a \u062d\u0642\u064b\u0627 \u0647\u0646\u0627\u0643."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0906\u0907\u090f \u0926\u0947\u0916\u0947\u0902 \u0915\u093f \u0915\u094d\u092f\u093e \u0906\u092a \u0935\u093e\u0938\u094d\u0924\u0935 \u092e\u0947\u0902 \u0935\u0939\u093e\u0902 \u0939\u0948\u0902\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b89\u0ba3\u0bcd\u0bae\u0bc8\u0baf\u0bbf\u0bb2\u0bcd \u0b95\u0bc0\u0bb4\u0bc7 \u0b87\u0bb0\u0bc1\u0b95\u0bcd\u0b95\u0bbf\u0bb1\u0bc0\u0bb0\u0bcd\u0b95\u0bb3\u0bbe \u0b8e\u0ba9\u0bcd\u0bb1\u0bc1 \u0baa\u0bbe\u0bb0\u0bcd\u0baa\u0bcd\u0baa\u0bcb\u0bae\u0bcd."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d1\u05d5\u05d0 \u05e0\u05e8\u05d0\u05d4 \u05d0\u05dd \u200b\u200b\u05d0\u05ea\u05d4 \u05d1\u05d0\u05de\u05ea \u05e9\u05dd \u05dc\u05de\u05d8\u05d4."
+  },
+  {
+   "Language": 17,
+   "Text": "Vediamo se sei davvero laggi\u00f9."
+  },
+  {
+   "Language": 18,
+   "Text": "Zobaczmy, czy naprawd\u0119 jeste\u015b tam na dole."
+  },
+  {
+   "Language": 19,
+   "Text": "Mari lihat sama ada anda benar-benar berada di bawah sana."
+  },
+  {
+   "Language": 20,
+   "Text": "\u099a\u09b2\u09c1\u09a8 \u09a6\u09c7\u0996\u09bf \u0986\u09aa\u09a8\u09bf \u09b8\u09a4\u09cd\u09af\u09bf\u0987 \u09b8\u09c7\u0996\u09be\u09a8\u09c7 \u0986\u099b\u09c7\u09a8 \u0995\u09bf\u09a8\u09be\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101e\u1004\u103a\u1021\u1032\u1012\u102e\u1019\u103e\u102c \u1010\u1000\u101a\u103a\u101b\u1031\u102c\u1000\u103a\u1014\u1031\u101e\u101c\u102c\u1038 \u1000\u103c\u100a\u1037\u103a\u101b\u1021\u1031\u102c\u1004\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Da vidimo jeste li stvarno dolje."
+  },
+  {
+   "Language": 23,
+   "Text": "\u0391\u03c2 \u03b4\u03bf\u03cd\u03bc\u03b5 \u03b1\u03bd \u03b5\u03af\u03c3\u03c4\u03b5 \u03c0\u03c1\u03b1\u03b3\u03bc\u03b1\u03c4\u03b9\u03ba\u03ac \u03b5\u03ba\u03b5\u03af \u03ba\u03ac\u03c4\u03c9."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d7e \u0d36\u0d30\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d02 \u0d05\u0d35\u0d3f\u0d1f\u0d46\u0d2f\u0d41\u0d23\u0d4d\u0d1f\u0d4b \u0d0e\u0d28\u0d4d\u0d28\u0d4d \u0d28\u0d4b\u0d15\u0d4d\u0d15\u0d3e\u0d02."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u092a\u093e\u0908\u0902 \u0938\u093e\u0901\u091a\u094d\u091a\u0948 \u0924\u094d\u092f\u0939\u093e\u0901 \u0939\u0941\u0928\u0941\u0939\u0941\u0928\u094d\u091b \u092d\u0928\u0947 \u0939\u0947\u0930\u094c\u0902\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "S\u0103 vedem dac\u0103 e\u0219ti cu adev\u0103rat acolo."
+  },
+  {
+   "Language": 27,
+   "Text": "Tingnan natin kung nasa baba ka talaga."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0414\u0430\u0432\u0430\u0439\u0442\u0435 \u043f\u0435\u0440\u0435\u0432\u0456\u0440\u0438\u043c\u043e, \u0447\u0438 \u0441\u043f\u0440\u0430\u0432\u0434\u0456 \u0432\u0438 \u0442\u0430\u043c."
+  }
+ ]
+}

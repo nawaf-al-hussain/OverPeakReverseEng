@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "MC_Intro (6)",
+ "DefaultText": "until they finally killed me.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u76f4\u5230\u4ed6\u4eec\u6700\u540e\u6740\u4e86\u6211\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "hasta que finalmente me mataron."
+  },
+  {
+   "Language": 3,
+   "Text": "at\u00e9 que finalmente me mataram."
+  },
+  {
+   "Language": 4,
+   "Text": ", \u043f\u043e\u043a\u0430 \u043c\u0435\u043d\u044f \u043d\u0430\u043a\u043e\u043d\u0435\u0446 \u043d\u0435 \u0443\u0431\u0438\u043b\u0438."
+  },
+  {
+   "Language": 5,
+   "Text": "\u3064\u3044\u306b\u5f7c\u3089\u304c\u79c1\u3092\u6bba\u3059\u307e\u3067\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uadf8\ub4e4\uc774 \ub9c8\uce68\ub0b4 \ub098\ub97c \uc8fd\uc77c \ub54c\uae4c\uc9c0\uc694."
+  },
+  {
+   "Language": 7,
+   "Text": "bis sie mich schlie\u00dflich t\u00f6teten."
+  },
+  {
+   "Language": 8,
+   "Text": "jusqu'\u00e0 ce qu'ils me tuent finalement."
+  },
+  {
+   "Language": 9,
+   "Text": "sampai akhirnya mereka membunuhku."
+  },
+  {
+   "Language": 10,
+   "Text": "Sonunda beni \u00f6ld\u00fcrene kadar."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e08\u0e19\u0e01\u0e23\u0e30\u0e17\u0e31\u0e48\u0e07\u0e43\u0e19\u0e17\u0e35\u0e48\u0e2a\u0e38\u0e14\u0e1e\u0e27\u0e01\u0e40\u0e02\u0e32\u0e01\u0e47\u0e06\u0e48\u0e32\u0e09\u0e31\u0e19"
+  },
+  {
+   "Language": 12,
+   "Text": "cho \u0111\u1ebfn khi cu\u1ed1i c\u00f9ng h\u1ecd gi\u1ebft \u0111\u01b0\u1ee3c t\u00f4i."
+  },
+  {
+   "Language": 13,
+   "Text": "\u062d\u062a\u0649 \u0642\u062a\u0644\u0648\u0646\u064a \u0623\u062e\u064a\u0631\u064b\u0627."
+  },
+  {
+   "Language": 14,
+   "Text": "\u091c\u092c \u0924\u0915 \u0909\u0928\u094d\u0939\u094b\u0902\u0928\u0947 \u0905\u0902\u0924\u0924\u0903 \u092e\u0941\u091d\u0947 \u092e\u093e\u0930 \u0928\u0939\u0940\u0902 \u0921\u093e\u0932\u093e\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e2\u05d3 \u05e9\u05d4\u05dd \u05e1\u05d5\u05e3 \u05e1\u05d5\u05e3 \u05d4\u05e8\u05d2\u05d5 \u05d0\u05d5\u05ea\u05d9."
+  },
+  {
+   "Language": 17,
+   "Text": "finch\u00e9 non mi hanno finalmente ucciso."
+  },
+  {
+   "Language": 18,
+   "Text": ", a\u017c w ko\u0144cu mnie zabili."
+  },
+  {
+   "Language": 19,
+   "Text": "sehingga mereka akhirnya membunuh saya."
+  },
+  {
+   "Language": 20,
+   "Text": "\u09af\u09a4\u0995\u09cd\u09b7\u09a3 \u09a8\u09be \u09a4\u09be\u09b0\u09be \u09b6\u09c7\u09b7 \u09aa\u09b0\u09cd\u09af\u09a8\u09cd\u09a4 \u0986\u09ae\u09be\u0995\u09c7 \u09b9\u09a4\u09cd\u09af\u09be \u0995\u09b0\u09c7\u099b\u09c7\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1014\u1031\u102c\u1000\u103a\u1006\u102f\u1036\u1038\u1010\u1031\u102c\u1037 \u101e\u1030\u1010\u102d\u102f\u1037\u1000 \u1004\u102b\u1037\u1000\u102d\u102f\u101e\u1010\u103a\u1010\u1032\u1037\u1021\u1011\u102d\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "dok me kona\u010dno nisu ubili."
+  },
+  {
+   "Language": 23,
+   "Text": "\u03bc\u03ad\u03c7\u03c1\u03b9 \u03c0\u03bf\u03c5 \u03c4\u03b5\u03bb\u03b9\u03ba\u03ac \u03bc\u03b5 \u03c3\u03ba\u03cc\u03c4\u03c9\u03c3\u03b1\u03bd."
+  },
+  {
+   "Language": 24,
+   "Text": "."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u093f\u0928\u0940\u0939\u0930\u0942\u0932\u0947 \u0905\u0928\u094d\u0924\u0924\u0903 \u092e\u0932\u093e\u0908 \u092e\u093e\u0930\u0947\u0928\u0928\u094d\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "p\u00e2n\u0103 c\u00e2nd m-au ucis \u00een cele din urm\u0103."
+  },
+  {
+   "Language": 27,
+   "Text": "hanggang sa tuluyan na nila akong patayin."
+  },
+  {
+   "Language": 28,
+   "Text": ", \u043f\u043e\u043a\u0438 \u043c\u0435\u043d\u0435 \u043d\u0430\u0440\u0435\u0448\u0442\u0456 \u043d\u0435 \u0432\u0431\u0438\u043b\u0438."
+  }
+ ]
+}

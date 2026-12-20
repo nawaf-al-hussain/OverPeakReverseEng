@@ -1,0 +1,202 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 18943
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 4395630592
+ },
+ "m_Name": "",
+ "TargetCombat": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "animator": {
+  "m_FileID": 0,
+  "m_PathID": 83617
+ },
+ "turnSpeed": 5.0,
+ "repathInterval": 0.25,
+ "globalAttackCooldown": 5.0,
+ "FootStep": {
+  "category": "Foley",
+  "id": "Nullem",
+  "index": 0
+ },
+ "FootstepParticle": {
+  "category": "Enemies",
+  "id": "Nullem",
+  "index": 0
+ },
+ "footstepDamageRadius": 5.0,
+ "healthBar": {
+  "Name": {
+   "m_FileID": 3,
+   "m_PathID": 28082
+  },
+  "Preset": {
+   "category": "Interface",
+   "id": "HealthBar",
+   "index": 0
+  }
+ },
+ "deathState": "Dead",
+ "deadVFX": {
+  "category": "Enemies",
+  "id": "Nullem",
+  "index": 2
+ },
+ "OnDead": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "OnNullemStoneErruct": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "DeadShake": {
+  "category": "Effects",
+  "id": "Generics",
+  "index": 3
+ },
+ "groundSlamState": "GroundSlam",
+ "groundSlamRange": 10.0,
+ "groundSlamCooldown": 6.0,
+ "groundSlamForce": 35.0,
+ "SlamShake": {
+  "category": "Effects",
+  "id": "Generics",
+  "index": 4
+ },
+ "nearAttackState": "NearAttack",
+ "nearAttackRange": 3.25,
+ "nearAttackCooldown": 2.0,
+ "nearAttackForce": 22.0,
+ "AttackShake": {
+  "category": "Effects",
+  "id": "Generics",
+  "index": 2
+ },
+ "rockThrowState": "Throw",
+ "rockThrowMinDistance": 15.0,
+ "rockThrowCooldown": 5.0,
+ "rockAttachment": {
+  "m_FileID": 2,
+  "m_PathID": 4293
+ },
+ "rockDestruction": {
+  "category": "Destruction",
+  "id": "Props",
+  "index": 28
+ },
+ "rockAimMode": 2,
+ "rockArcHeight": 1.0,
+ "rockSpeed": 80.0,
+ "rockHitRadius": 2.0,
+ "rockHitForce": 25.0,
+ "rockTargetHeight": 1.0,
+ "rockCollisionMask": {
+  "m_Bits": 73
+ },
+ "enableNulliteStones": 1,
+ "agroState": "Agro",
+ "nulliteStonePrefab": {
+  "category": "Enemies",
+  "id": "Nullite",
+  "index": 0
+ },
+ "nulliteSpawnEffect": {
+  "category": "Enemies",
+  "id": "Nullem",
+  "index": 1
+ },
+ "nulliteStoneCount": {
+  "x": 3,
+  "y": 5
+ },
+ "nulliteSpawnPoints": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 38141
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 35339
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 30135
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27903
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 40466
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 30490
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 35434
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 40599
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 39731
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 41361
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 37969
+  }
+ ],
+ "nulliteSpawnRadius": {
+  "x": 35.0,
+  "y": 80.0
+ },
+ "nulliteGroundMask": {
+  "m_Bits": 4294967295
+ },
+ "nulliteGroundRayHeight": 20.0,
+ "nulliteGroundRayDistance": 50.0,
+ "protectedDamageMultiplier": 0.10000000149011612,
+ "nulliteRespawnDelay": 20.0,
+ "nulliteSpawnInterval": {
+  "x": 0.5,
+  "y": 2.0
+ },
+ "Throw_SFX": {
+  "category": "Enemy",
+  "id": "Nullem",
+  "index": 0
+ },
+ "Foley_SFX": {
+  "category": "Enemy",
+  "id": "Nullem",
+  "index": 1
+ },
+ "RockGrab_SFX": {
+  "category": "Enemy",
+  "id": "Nullem",
+  "index": 2
+ },
+ "Dead_SFX": {
+  "category": "Enemy",
+  "id": "Nullem",
+  "index": 3
+ }
+}

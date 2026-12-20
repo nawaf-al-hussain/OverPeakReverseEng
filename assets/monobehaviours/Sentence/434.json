@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Contrast (Label)",
+ "DefaultText": "Contrast",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5bf9\u6bd4"
+  },
+  {
+   "Language": 2,
+   "Text": "Contraste"
+  },
+  {
+   "Language": 3,
+   "Text": "Contraste"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041a\u043e\u043d\u0442\u0440\u0430\u0441\u0442"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30b3\u30f3\u30c8\u30e9\u30b9\u30c8"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub300\ube44"
+  },
+  {
+   "Language": 7,
+   "Text": "Kontrast"
+  },
+  {
+   "Language": 8,
+   "Text": "Contraste"
+  },
+  {
+   "Language": 9,
+   "Text": "Kontras"
+  },
+  {
+   "Language": 10,
+   "Text": "Kontrast"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e04\u0e2d\u0e19\u0e17\u0e23\u0e32\u0e2a\u0e15\u0e4c"
+  },
+  {
+   "Language": 12,
+   "Text": "S\u1ef1 t\u01b0\u01a1ng ph\u1ea3n"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0645\u0642\u0627\u0628\u0644\u0629"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0915\u0902\u091f\u094d\u0930\u093e\u0938\u094d\u091f"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bae\u0bbe\u0bb1\u0bc1\u0baa\u0bbe\u0b9f\u0bc1"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e0\u05d9\u05d2\u05d5\u05d3\u05d9\u05d5\u05ea"
+  },
+  {
+   "Language": 17,
+   "Text": "Contrasto"
+  },
+  {
+   "Language": 18,
+   "Text": "Kontrast"
+  },
+  {
+   "Language": 19,
+   "Text": "Kontras"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0995\u09a8\u099f\u09cd\u09b0\u09be\u09b8\u09cd\u099f"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u101c\u1004\u103a\u1038\u1021\u1019\u103e\u1031\u102c\u1004\u103a"
+  },
+  {
+   "Language": 22,
+   "Text": "Contrast"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0391\u03bd\u03c4\u03af\u03b8\u03b5\u03c3\u03b7"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d26\u0d43\u0d36\u0d4d\u0d2f\u0d24\u0d40\u0d35\u0d4d\u0d30\u0d24"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0915\u0928\u094d\u091f\u094d\u0930\u093e\u0938\u094d\u091f"
+  },
+  {
+   "Language": 26,
+   "Text": "Contrast"
+  },
+  {
+   "Language": 27,
+   "Text": "Contrast"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041a\u043e\u043d\u0442\u0440\u0430\u0441\u0442"
+  }
+ ]
+}

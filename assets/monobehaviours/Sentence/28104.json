@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Early_Hero_Title",
+ "DefaultText": "The city is asking after you",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u8fd9\u5ea7\u57ce\u5e02\u5728\u95ee\u4f60"
+  },
+  {
+   "Language": 2,
+   "Text": "La ciudad pregunta por ti"
+  },
+  {
+   "Language": 3,
+   "Text": "A cidade est\u00e1 perguntando por voc\u00ea"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0413\u043e\u0440\u043e\u0434 \u0441\u043f\u0440\u0430\u0448\u0438\u0432\u0430\u0435\u0442 \u043e \u0442\u0435\u0431\u0435"
+  },
+  {
+   "Language": 5,
+   "Text": "\u8857\u306f\u3042\u306a\u305f\u306e\u5f8c\u3092\u6c42\u3081\u3066\u3044\u307e\u3059"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub3c4\uc2dc\uac00 \ub2f9\uc2e0\uc758 \uc548\ubd80\ub97c \ubb3b\uace0 \uc788\uc2b5\ub2c8\ub2e4"
+  },
+  {
+   "Language": 7,
+   "Text": "Die Stadt fragt nach Ihnen"
+  },
+  {
+   "Language": 8,
+   "Text": "La ville demande apr\u00e8s vous"
+  },
+  {
+   "Language": 9,
+   "Text": "Kota ini menanyakan kabarmu"
+  },
+  {
+   "Language": 10,
+   "Text": "\u015eehir seni soruyor"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e21\u0e37\u0e2d\u0e07\u0e16\u0e32\u0e21\u0e2b\u0e32\u0e04\u0e38\u0e13"
+  },
+  {
+   "Language": 12,
+   "Text": "Th\u00e0nh ph\u1ed1 \u0111ang h\u1ecfi th\u0103m b\u1ea1n"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u0645\u062f\u064a\u0646\u0629 \u062a\u0633\u0623\u0644 \u0639\u0646\u0643"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0936\u0939\u0930 \u0906\u092a\u0938\u0947 \u092a\u0942\u091b \u0930\u0939\u093e \u0939\u0948"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0b95\u0bb0\u0bae\u0bcd \u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bc1\u0b95\u0bcd\u0b95\u0bc1\u0baa\u0bcd \u0baa\u0bbf\u0ba9\u0bcd \u0b95\u0bc7\u0b9f\u0bcd\u0b95\u0bbf\u0bb1\u0ba4\u0bc1"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05e2\u05d9\u05e8 \u05e9\u05d5\u05d0\u05dc\u05ea \u05d0\u05d7\u05e8\u05d9\u05da"
+  },
+  {
+   "Language": 17,
+   "Text": "La citt\u00e0 chiede di te"
+  },
+  {
+   "Language": 18,
+   "Text": "Miasto pyta o ciebie"
+  },
+  {
+   "Language": 19,
+   "Text": "Bandar ini meminta anda"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b6\u09b9\u09b0 \u0986\u09aa\u09a8\u09be\u0995\u09c7 \u099c\u09bf\u099c\u09cd\u099e\u09be\u09b8\u09be \u0995\u09b0\u099b\u09c7"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1019\u103c\u102d\u102f\u1037\u1000 \u1019\u1004\u103a\u1038\u1000\u102d\u102f \u1010\u1031\u102c\u1004\u103a\u1038\u1014\u1031\u1010\u101a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Grad pita za tobom"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0397 \u03c0\u03cc\u03bb\u03b7 \u03c3\u03b5 \u03b6\u03b7\u03c4\u03ac\u03b5\u03b9"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d17\u0d30\u0d02 \u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d7e\u0d15\u0d4d\u0d15\u0d4d \u0d2a\u0d3f\u0d28\u0d4d\u0d28\u0d3e\u0d32\u0d46 \u0d1a\u0d4b\u0d26\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d28\u0d4d\u0d28\u0d41"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0938\u0939\u0930\u0932\u0947 \u0924\u092a\u093e\u0908\u0932\u093e\u0908 \u0938\u094b\u0927\u093f\u0930\u0939\u0947\u0915\u094b \u091b"
+  },
+  {
+   "Language": 26,
+   "Text": "Ora\u0219ul v\u0103 \u00eentreab\u0103"
+  },
+  {
+   "Language": 27,
+   "Text": "Hinihiling ka ng lungsod"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041c\u0456\u0441\u0442\u043e \u043f\u0438\u0442\u0430\u0454 \u043f\u0440\u043e \u0432\u0430\u0441"
+  }
+ ]
+}

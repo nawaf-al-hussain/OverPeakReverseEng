@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Music Volume (Label)",
+ "DefaultText": "Music Volume",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u97f3\u4e50\u97f3\u91cf"
+  },
+  {
+   "Language": 2,
+   "Text": "Volumen de m\u00fasica"
+  },
+  {
+   "Language": 3,
+   "Text": "Volume da m\u00fasica"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0413\u0440\u043e\u043c\u043a\u043e\u0441\u0442\u044c \u043c\u0443\u0437\u044b\u043a\u0438"
+  },
+  {
+   "Language": 5,
+   "Text": "\u97f3\u697d\u306e\u97f3\u91cf"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc74c\uc545 \ubcfc\ub968"
+  },
+  {
+   "Language": 7,
+   "Text": "Musiklautst\u00e4rke"
+  },
+  {
+   "Language": 8,
+   "Text": "Volume de la musique"
+  },
+  {
+   "Language": 9,
+   "Text": "Volume Musik"
+  },
+  {
+   "Language": 10,
+   "Text": "M\u00fczik Sesi"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e23\u0e30\u0e14\u0e31\u0e1a\u0e40\u0e2a\u0e35\u0e22\u0e07\u0e40\u0e1e\u0e25\u0e07"
+  },
+  {
+   "Language": 12,
+   "Text": "\u00c2m l\u01b0\u1ee3ng nh\u1ea1c"
+  },
+  {
+   "Language": 13,
+   "Text": "\u062d\u062c\u0645 \u0627\u0644\u0645\u0648\u0633\u064a\u0642\u0649"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0938\u0902\u0917\u0940\u0924 \u0935\u0949\u0932\u094d\u092f\u0942\u092e"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b87\u0b9a\u0bc8 \u0ba4\u0bca\u0b95\u0bc1\u0ba4\u0bbf"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e2\u05d5\u05e6\u05de\u05ea \u05e7\u05d5\u05dc \u05de\u05d5\u05d6\u05d9\u05e7\u05d4"
+  },
+  {
+   "Language": 17,
+   "Text": "Volume della musica"
+  },
+  {
+   "Language": 18,
+   "Text": "G\u0142o\u015bno\u015b\u0107 muzyki"
+  },
+  {
+   "Language": 19,
+   "Text": "Kelantangan Muzik"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09ae\u09bf\u0989\u099c\u09bf\u0995 \u09ad\u09b2\u09bf\u0989\u09ae"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1010\u1031\u1038\u1002\u102e\u1010 \u1021\u101e\u1036\u1021\u1010\u102d\u102f\u1038\u1021\u1000\u103b\u101a\u103a"
+  },
+  {
+   "Language": 22,
+   "Text": "Glasno\u0107a glazbe"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0388\u03bd\u03c4\u03b1\u03c3\u03b7 \u03bc\u03bf\u03c5\u03c3\u03b9\u03ba\u03ae\u03c2"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d38\u0d02\u0d17\u0d40\u0d24 \u0d35\u0d4b\u0d33\u0d3f\u0d2f\u0d02"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0938\u0902\u0917\u0940\u0924 \u092d\u094b\u0932\u094d\u092f\u0941\u092e"
+  },
+  {
+   "Language": 26,
+   "Text": "Volumul muzicii"
+  },
+  {
+   "Language": 27,
+   "Text": "Dami ng Musika"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0413\u0443\u0447\u043d\u0456\u0441\u0442\u044c \u043c\u0443\u0437\u0438\u043a\u0438"
+  }
+ ]
+}

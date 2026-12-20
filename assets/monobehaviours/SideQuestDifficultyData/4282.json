@@ -1,0 +1,180 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 14461960192
+ },
+ "m_Name": "FreeMode",
+ "DifficultyName": "Free Mode",
+ "Tier": 10,
+ "Crime": {
+  "SpawnCount": {
+   "x": 5,
+   "y": 8
+  },
+  "RandomNulliteStoneCount": {
+   "x": 1,
+   "y": 3
+  },
+  "ShieldRatio": {
+   "x": 0.25,
+   "y": 0.5
+  },
+  "BlastShieldRatio": {
+   "x": 0.10000000149011612,
+   "y": 0.30000001192092896
+  },
+  "OutsideDuration": {
+   "x": 8.0,
+   "y": 12.0
+  },
+  "RandomCredits": {
+   "x": 600,
+   "y": 735
+  },
+  "RandomReputation": {
+   "x": 15,
+   "y": 21
+  },
+  "RandomFaliedReputation": {
+   "x": 26,
+   "y": 34
+  }
+ },
+ "SwimRescue": {
+  "QuestTimer": {
+   "x": 400.0,
+   "y": 440.0
+  },
+  "TargetToSave": {
+   "x": 2,
+   "y": 3
+  },
+  "RandomCredits": {
+   "x": 900,
+   "y": 1095
+  },
+  "RandomReputation": {
+   "x": 23,
+   "y": 31
+  },
+  "RandomFaliedReputation": {
+   "x": 38,
+   "y": 52
+  }
+ },
+ "StuckBetween": {
+  "QuestTimer": {
+   "x": 240.0,
+   "y": 270.0
+  },
+  "SpawnCount": {
+   "x": 3,
+   "y": 4
+  },
+  "RandomCredits": {
+   "x": 510,
+   "y": 630
+  },
+  "RandomReputation": {
+   "x": 13,
+   "y": 18
+  },
+  "RandomFaliedReputation": {
+   "x": 22,
+   "y": 29
+  }
+ },
+ "BuildingFire": {
+  "TotalTime": {
+   "x": 145.0,
+   "y": 170.0
+  },
+  "SpawnCount": {
+   "x": 9,
+   "y": 13
+  },
+  "RandomCredits": {
+   "x": 600,
+   "y": 735
+  },
+  "RandomReputation": {
+   "x": 15,
+   "y": 21
+  },
+  "RandomFaliedReputation": {
+   "x": 26,
+   "y": 34
+  }
+ },
+ "Meteor": {
+  "MaxCount": {
+   "x": 9,
+   "y": 13
+  },
+  "Cooldown": {
+   "x": 3.5,
+   "y": 5.5
+  },
+  "RandomCredits": {
+   "x": 420,
+   "y": 510
+  },
+  "RandomReputation": {
+   "x": 11,
+   "y": 14
+  },
+  "RandomFaliedReputation": {
+   "x": 18,
+   "y": 24
+  }
+ },
+ "PlaneFall": {
+  "InitialTimer": {
+   "x": 100.0,
+   "y": 120.0
+  },
+  "CatchDistanceThreshold": {
+   "x": 280.0,
+   "y": 330.0
+  },
+  "RandomCredits": {
+   "x": 660,
+   "y": 810
+  },
+  "RandomReputation": {
+   "x": 17,
+   "y": 23
+  },
+  "RandomFaliedReputation": {
+   "x": 28,
+   "y": 38
+  }
+ },
+ "Chase": {
+  "TimeOutTimer": {
+   "x": 5.5,
+   "y": 7.0
+  },
+  "TimeOutDistance": {
+   "x": 115.0,
+   "y": 140.0
+  },
+  "RandomCredits": {
+   "x": 540,
+   "y": 660
+  },
+  "RandomReputation": {
+   "x": 14,
+   "y": 19
+  },
+  "RandomFaliedReputation": {
+   "x": 23,
+   "y": 31
+  }
+ }
+}

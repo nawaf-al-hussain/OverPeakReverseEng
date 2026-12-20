@@ -1,0 +1,48 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3872
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 45617250304
+ },
+ "m_Name": "",
+ "Panel": {
+  "m_FileID": 0,
+  "m_PathID": 25672
+ },
+ "LayoutRoot": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "Title": {
+  "m_FileID": 0,
+  "m_PathID": 31381
+ },
+ "Content": {
+  "m_FileID": 0,
+  "m_PathID": 31482
+ },
+ "OkayButton": {
+  "m_FileID": 0,
+  "m_PathID": 31334
+ },
+ "CancleButton": {
+  "m_FileID": 0,
+  "m_PathID": 31926
+ },
+ "OnOkayClick": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "OnCancleClick": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "FadeDuration": 0.20000000298023224,
+ "PopScale": 1.2000000476837158
+}

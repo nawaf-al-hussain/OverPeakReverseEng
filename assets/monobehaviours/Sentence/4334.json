@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "PURSUIT ENDED",
+ "DefaultText": "<b>PURSUIT ENDED</b>",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "<b>\u8ffd\u6c42\u7ed3\u675f</b>"
+  },
+  {
+   "Language": 2,
+   "Text": "<b>PERSECUCI\u00d3N FINALIZADA</b>"
+  },
+  {
+   "Language": 3,
+   "Text": "<b>PERSEGUI\u00c7\u00c3O TERMINADA</b>"
+  },
+  {
+   "Language": 4,
+   "Text": "<b>\u041f\u041e\u0413\u041e\u0414\u0410 \u0417\u0410\u0412\u0415\u0420\u0428\u0415\u041d\u0410</b>"
+  },
+  {
+   "Language": 5,
+   "Text": "<b>\u8ffd\u8de1\u7d42\u4e86</b>"
+  },
+  {
+   "Language": 6,
+   "Text": "<b>\ucd94\uad6c \uc885\ub8cc</b>"
+  },
+  {
+   "Language": 7,
+   "Text": "<b>VERFOLGUNG ENDED</b>"
+  },
+  {
+   "Language": 8,
+   "Text": "<b>Poursuite termin\u00e9e</b>"
+  },
+  {
+   "Language": 9,
+   "Text": "<b>PURSUIT BERAKHIR</b>"
+  },
+  {
+   "Language": 10,
+   "Text": "<b>TAK\u0130P SONLANDI</b>"
+  },
+  {
+   "Language": 11,
+   "Text": "<b>PURSUIT \u0e2a\u0e34\u0e49\u0e19\u0e2a\u0e38\u0e14\u0e41\u0e25\u0e49\u0e27</b>"
+  },
+  {
+   "Language": 12,
+   "Text": "<b>PURSUIT K\u1ebeT TH\u00daC</b>"
+  },
+  {
+   "Language": 13,
+   "Text": "<b> \u0627\u0646\u062a\u0647\u062a \u0627\u0644\u0645\u0647\u0645\u0629</b>"
+  },
+  {
+   "Language": 14,
+   "Text": "<b>\u092a\u0930\u094d\u0938\u0941\u0907\u091f ENDED</b>"
+  },
+  {
+   "Language": 15,
+   "Text": "<b>PURSUIT END</b>"
+  },
+  {
+   "Language": 16,
+   "Text": "<b>PURSUIT ENDED</b>"
+  },
+  {
+   "Language": 17,
+   "Text": "<b>INSEGUIMENTO FINITO</b>"
+  },
+  {
+   "Language": 18,
+   "Text": "<b>PURSUIT ZAKO\u0143CZONY</b>"
+  },
+  {
+   "Language": 19,
+   "Text": "<b>KEJALAN BERAKHIR</b>"
+  },
+  {
+   "Language": 20,
+   "Text": "<b>PURSUIT ENDED</b>"
+  },
+  {
+   "Language": 21,
+   "Text": "<b>PURSUIT ENDED</b>"
+  },
+  {
+   "Language": 22,
+   "Text": "<b>POTJERA ZAVR\u0160ENA</b>"
+  },
+  {
+   "Language": 23,
+   "Text": "<b>PURSUIT ENDED</b>"
+  },
+  {
+   "Language": 24,
+   "Text": "<b>PURSUIT END</b>"
+  },
+  {
+   "Language": 25,
+   "Text": "<b>PURSUIT ENDED</b>"
+  },
+  {
+   "Language": 26,
+   "Text": "<b>PURSUIT ENDED</b>"
+  },
+  {
+   "Language": 27,
+   "Text": "<b>PURSUIT ENDED</b>"
+  },
+  {
+   "Language": 28,
+   "Text": "<b>\u041f\u041e\u0413\u041e\u041d\u042f \u0417\u0410\u0412\u0415\u0420\u0428\u0418\u041b\u0410</b>"
+  }
+ ]
+}

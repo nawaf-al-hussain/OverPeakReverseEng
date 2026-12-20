@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Researcher_1 (7)",
+ "DefaultText": " I repeat..",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6211\u91cd\u590d\u4e00\u904d.."
+  },
+  {
+   "Language": 2,
+   "Text": "Repito..\n\u00a1\u00a1"
+  },
+  {
+   "Language": 3,
+   "Text": "repito.."
+  },
+  {
+   "Language": 4,
+   "Text": "\u041f\u043e\u0432\u0442\u043e\u0440\u044f\u044e.."
+  },
+  {
+   "Language": 5,
+   "Text": "\u7e70\u308a\u8fd4\u3057\u307e\u3059\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\ubc18\ubcf5\ud569\ub2c8\ub2e4.."
+  },
+  {
+   "Language": 7,
+   "Text": "Ich wiederhole.."
+  },
+  {
+   "Language": 8,
+   "Text": "je r\u00e9p\u00e8te..\nL'OP DU SUJET"
+  },
+  {
+   "Language": 9,
+   "Text": "saya ulangi.."
+  },
+  {
+   "Language": 10,
+   "Text": "Tekrar ediyorum.."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e22\u0e49\u0e33.."
+  },
+  {
+   "Language": 12,
+   "Text": "t\u00f4i nh\u1eafc l\u1ea1i.."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0623\u0643\u0631\u0631.."
+  },
+  {
+   "Language": 14,
+   "Text": "\u092e\u0948\u0902 \u0926\u094b\u0939\u0930\u093e\u0924\u093e \u0939\u0942\u0902.."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bae\u0bc0\u0ba3\u0bcd\u0b9f\u0bc1\u0bae\u0bcd \u0b9a\u0bca\u0bb2\u0bcd\u0b95\u0bbf\u0bb1\u0bc7\u0ba9\u0bcd.."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05e0\u05d9 \u05d7\u05d5\u05d6\u05e8.."
+  },
+  {
+   "Language": 17,
+   "Text": "ripeto.."
+  },
+  {
+   "Language": 18,
+   "Text": "Powtarzam.."
+  },
+  {
+   "Language": 19,
+   "Text": "Saya ulangi.."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09ae\u09bf \u09aa\u09c1\u09a8\u09b0\u09be\u09ac\u09c3\u09a4\u09cd\u09a4\u09bf \u0995\u09b0\u099b\u09bf.."
+  },
+  {
+   "Language": 21,
+   "Text": "\u1004\u102b\u1011\u1015\u103a\u1015\u103c\u1031\u102c\u1010\u101a\u103a.."
+  },
+  {
+   "Language": 22,
+   "Text": "ponavljam.."
+  },
+  {
+   "Language": 23,
+   "Text": "\u0395\u03c0\u03b1\u03bd\u03b1\u03bb\u03b1\u03bc\u03b2\u03ac\u03bd\u03c9.."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d1e\u0d3e\u0d7b \u0d06\u0d35\u0d7c\u0d24\u0d4d\u0d24\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d28\u0d4d\u0d28\u0d41.."
+  },
+  {
+   "Language": 25,
+   "Text": "\u092e \u0926\u094b\u0939\u094b\u0930\u094d\u092f\u093e\u0909\u0901\u091b\u0941\u0964\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Repet.."
+  },
+  {
+   "Language": 27,
+   "Text": "inuulit ko.."
+  },
+  {
+   "Language": 28,
+   "Text": "\u041f\u043e\u0432\u0442\u043e\u0440\u044e\u044e.."
+  }
+ ]
+}

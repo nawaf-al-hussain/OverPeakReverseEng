@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Quality",
+ "DefaultText": "Quality",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u8d28\u91cf"
+  },
+  {
+   "Language": 2,
+   "Text": "Calidad"
+  },
+  {
+   "Language": 3,
+   "Text": "Qualidade"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041a\u0430\u0447\u0435\u0441\u0442\u0432\u043e"
+  },
+  {
+   "Language": 5,
+   "Text": "\u54c1\u8cea"
+  },
+  {
+   "Language": 6,
+   "Text": "\ud488\uc9c8"
+  },
+  {
+   "Language": 7,
+   "Text": "Qualit\u00e4t"
+  },
+  {
+   "Language": 8,
+   "Text": "Qualit\u00e9"
+  },
+  {
+   "Language": 9,
+   "Text": "Kualitas"
+  },
+  {
+   "Language": 10,
+   "Text": "Kalite"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e04\u0e38\u0e13\u0e20\u0e32\u0e1e"
+  },
+  {
+   "Language": 12,
+   "Text": "Ch\u1ea5t l\u01b0\u1ee3ng"
+  },
+  {
+   "Language": 13,
+   "Text": "\u062c\u0648\u062f\u0629"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0917\u0941\u0923\u0935\u0924\u094d\u0924\u093e"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba4\u0bb0\u0bae\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05d9\u05db\u05d5\u05ea"
+  },
+  {
+   "Language": 17,
+   "Text": "Qualit\u00e0"
+  },
+  {
+   "Language": 18,
+   "Text": "Jako\u015b\u0107"
+  },
+  {
+   "Language": 19,
+   "Text": "Kualiti"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0997\u09c1\u09a3\u09ae\u09be\u09a8"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u101b\u100a\u103a\u1021\u101e\u103d\u1031\u1038"
+  },
+  {
+   "Language": 22,
+   "Text": "Kvaliteta"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a0\u03bf\u03b9\u03cc\u03c4\u03b7\u03c4\u03b1"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d17\u0d41\u0d23\u0d28\u0d3f\u0d32\u0d35\u0d3e\u0d30\u0d02"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0917\u0941\u0923\u0938\u094d\u0924\u0930"
+  },
+  {
+   "Language": 26,
+   "Text": "Calitate"
+  },
+  {
+   "Language": 27,
+   "Text": "Kalidad"
+  },
+  {
+   "Language": 28,
+   "Text": "\u042f\u043a\u0456\u0441\u0442\u044c"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 256
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 5234491392
+ },
+ "m_Name": "",
+ "AndroidAppKey": "27fcabfdd",
+ "IOSAppKey": "27fe1e595",
+ "SessionGrace": 45.0,
+ "InterstitialCooldown": 60.0,
+ "MaxInterstitialsPerSession": 0,
+ "TestSuite": 0,
+ "SimulateInEditor": 1
+}

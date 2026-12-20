@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_01 (Panicing) (2) (2)",
+ "DefaultText": "He's gonna kill us!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4ed6\u4f1a\u6740\u4e86\u6211\u4eec\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1Nos va a matar!"
+  },
+  {
+   "Language": 3,
+   "Text": "Ele vai nos matar!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041e\u043d \u043d\u0430\u0441 \u0443\u0431\u044c\u0435\u0442!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u5f7c\u306f\u79c1\u305f\u3061\u3092\u6bba\u3059\u3064\u3082\u308a\u3067\u3059!"
+  },
+  {
+   "Language": 6,
+   "Text": "\uadf8 \uc0ac\ub78c\uc774 \uc6b0\ub9ac\ub97c \uc8fd\uc77c \uac70\uc608\uc694!"
+  },
+  {
+   "Language": 7,
+   "Text": "Er wird uns t\u00f6ten!"
+  },
+  {
+   "Language": 8,
+   "Text": "Il va nous tuer !"
+  },
+  {
+   "Language": 9,
+   "Text": "Dia akan membunuh kita!"
+  },
+  {
+   "Language": 10,
+   "Text": "Bizi \u00f6ld\u00fcrecek!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e02\u0e32\u0e08\u0e30\u0e06\u0e48\u0e32\u0e40\u0e23\u0e32!"
+  },
+  {
+   "Language": 12,
+   "Text": "Anh ta s\u1ebd gi\u1ebft ch\u00fang ta!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0633\u0648\u0641 \u064a\u0642\u062a\u0644\u0646\u0627!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0935\u0939 \u0939\u092e\u0947\u0902 \u092e\u093e\u0930 \u0921\u093e\u0932\u0947\u0917\u093e!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b85\u0bb5\u0bb0\u0bcd \u0b8e\u0b99\u0bcd\u0b95\u0bb3\u0bc8\u0b95\u0bcd \u0b95\u0bca\u0bb2\u0bcd\u0bb2\u0baa\u0bcd \u0baa\u0bcb\u0b95\u0bbf\u0bb1\u0bbe\u0bb0\u0bcd!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05d5\u05d0 \u05d4\u05d5\u05dc\u05da \u05dc\u05d4\u05e8\u05d5\u05d2 \u05d0\u05d5\u05ea\u05e0\u05d5!"
+  },
+  {
+   "Language": 17,
+   "Text": "Ci uccider\u00e0!"
+  },
+  {
+   "Language": 18,
+   "Text": "On nas zabije!"
+  },
+  {
+   "Language": 19,
+   "Text": "Dia akan bunuh kita!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b8\u09c7 \u0986\u09ae\u09be\u09a6\u09c7\u09b0 \u09ae\u09c7\u09b0\u09c7 \u09ab\u09c7\u09b2\u09ac\u09c7!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101e\u1030 \u1004\u102b\u1010\u102d\u102f\u1037\u1000\u102d\u102f \u101e\u1010\u103a\u1010\u1031\u102c\u1037\u1019\u101a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Ubit \u0107e nas!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0398\u03b1 \u03bc\u03b1\u03c2 \u03c3\u03ba\u03bf\u03c4\u03ce\u03c3\u03b5\u03b9!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d05\u0d35\u0d7b \u0d1e\u0d19\u0d4d\u0d19\u0d33\u0d46 \u0d15\u0d4a\u0d32\u0d4d\u0d32\u0d3e\u0d7b \u0d2a\u0d4b\u0d15\u0d41\u0d28\u0d4d\u0d28\u0d41!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0909\u0938\u0932\u0947 \u0939\u093e\u092e\u0940\u0932\u093e\u0908 \u092e\u093e\u0930\u094d\u0928\u0947\u091b!"
+  },
+  {
+   "Language": 26,
+   "Text": "O s\u0103 ne omoare!"
+  },
+  {
+   "Language": 27,
+   "Text": "Papatayin niya tayo!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u0456\u043d \u043d\u0430\u0441 \u0443\u0431'\u0454!"
+  }
+ ]
+}

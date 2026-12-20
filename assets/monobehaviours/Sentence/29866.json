@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "PeakUnit01 (UnlockMessage) (Title)",
+ "DefaultText": "Unlock Method",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u89e3\u9501\u65b9\u6cd5"
+  },
+  {
+   "Language": 2,
+   "Text": "M\u00e9todo de desbloqueo"
+  },
+  {
+   "Language": 3,
+   "Text": "M\u00e9todo de desbloqueio"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0421\u043f\u043e\u0441\u043e\u0431 \u0440\u0430\u0437\u0431\u043b\u043e\u043a\u0438\u0440\u043e\u0432\u043a\u0438"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30ed\u30c3\u30af\u89e3\u9664\u65b9\u6cd5"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc7a0\uae08 \ud574\uc81c \ubc29\ubc95"
+  },
+  {
+   "Language": 7,
+   "Text": "Entsperrmethode"
+  },
+  {
+   "Language": 8,
+   "Text": "M\u00e9thode de d\u00e9verrouillage"
+  },
+  {
+   "Language": 9,
+   "Text": "Buka Kunci Metode"
+  },
+  {
+   "Language": 10,
+   "Text": "Kilit A\u00e7ma Y\u00f6ntemi"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e27\u0e34\u0e18\u0e35\u0e01\u0e32\u0e23\u0e1b\u0e25\u0e14\u0e25\u0e47\u0e2d\u0e04"
+  },
+  {
+   "Language": 12,
+   "Text": "Ph\u01b0\u01a1ng ph\u00e1p m\u1edf kh\u00f3a"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0637\u0631\u064a\u0642\u0629 \u0641\u062a\u062d"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0905\u0928\u0932\u0949\u0915 \u0935\u093f\u0927\u093f"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba4\u0bbf\u0bb1\u0ba4\u0bcd\u0ba4\u0bb2\u0bcd \u0bae\u0bc1\u0bb1\u0bc8"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e9\u05d9\u05d8\u05ea \u05d1\u05d9\u05d8\u05d5\u05dc \u05e0\u05e2\u05d9\u05dc\u05d4"
+  },
+  {
+   "Language": 17,
+   "Text": "Metodo di sblocco"
+  },
+  {
+   "Language": 18,
+   "Text": "Metoda odblokowania"
+  },
+  {
+   "Language": 19,
+   "Text": "Kaedah Buka Kunci"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09a8\u09b2\u0995 \u09aa\u09a6\u09cd\u09a7\u09a4\u09bf"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101c\u1031\u102c\u1037\u1001\u103a\u1016\u103d\u1004\u1037\u103a\u1014\u100a\u103a\u1038"
+  },
+  {
+   "Language": 22,
+   "Text": "Metoda otklju\u010davanja"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039c\u03ad\u03b8\u03bf\u03b4\u03bf\u03c2 \u03be\u03b5\u03ba\u03bb\u03b5\u03b9\u03b4\u03ce\u03bc\u03b1\u03c4\u03bf\u03c2"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d05\u0d7a\u0d32\u0d4b\u0d15\u0d4d\u0d15\u0d4d \u0d30\u0d40\u0d24\u0d3f"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0905\u0928\u0932\u0915 \u0935\u093f\u0927\u093f"
+  },
+  {
+   "Language": 26,
+   "Text": "Metoda de deblocare"
+  },
+  {
+   "Language": 27,
+   "Text": "Paraan ng Pag-unlock"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041c\u0435\u0442\u043e\u0434 \u0440\u043e\u0437\u0431\u043b\u043e\u043a\u0443\u0432\u0430\u043d\u043d\u044f"
+  }
+ ]
+}

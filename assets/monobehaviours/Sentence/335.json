@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "REDEEM",
+ "DefaultText": "REDEEM",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5151\u6362"
+  },
+  {
+   "Language": 2,
+   "Text": "CANJEAR"
+  },
+  {
+   "Language": 3,
+   "Text": "RESGATAR"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041f\u041e\u041a\u0423\u041f\u0410\u0422\u042c"
+  },
+  {
+   "Language": 5,
+   "Text": "\u5f15\u304d\u63db\u3048\u308b"
+  },
+  {
+   "Language": 6,
+   "Text": "\uad50\ud658"
+  },
+  {
+   "Language": 7,
+   "Text": "EINL\u00d6SEN"
+  },
+  {
+   "Language": 8,
+   "Text": "\u00c9CHANGER"
+  },
+  {
+   "Language": 9,
+   "Text": "TUKARKAN"
+  },
+  {
+   "Language": 10,
+   "Text": "KULLANIN"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e41\u0e25\u0e01"
+  },
+  {
+   "Language": 12,
+   "Text": "\u0110\u1ed4I"
+  },
+  {
+   "Language": 13,
+   "Text": "\u064a\u0633\u062a\u0631\u062f"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0930\u093f\u0921\u0940\u092e"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bb0\u0bbf\u0b9f\u0bc0\u0bae\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05dc\u05b4\u05e4\u05b0\u05d3\u05d5\u05b9\u05ea"
+  },
+  {
+   "Language": 17,
+   "Text": "RISCATTA"
+  },
+  {
+   "Language": 18,
+   "Text": "WYKORZYSTAJ"
+  },
+  {
+   "Language": 19,
+   "Text": "TEBUS"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b0\u09bf\u09a1\u09bf\u09ae \u0995\u09b0\u09c1\u09a8"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1011\u102f\u1010\u103a\u101a\u1030\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "ISKUPI"
+  },
+  {
+   "Language": 23,
+   "Text": "REDEEM"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d31\u0d3f\u0d21\u0d40\u0d02"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0930\u093f\u0921\u093f\u092e"
+  },
+  {
+   "Language": 26,
+   "Text": "RUTILIZA\u021aI"
+  },
+  {
+   "Language": 27,
+   "Text": "REDEEM"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u0418\u041a\u0423\u041f\u0418\u0422\u0418"
+  }
+ ]
+}

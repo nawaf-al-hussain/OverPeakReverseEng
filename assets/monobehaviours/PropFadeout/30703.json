@@ -1,0 +1,16 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4909
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 39829110784
+ },
+ "m_Name": "",
+ "LifeDuration": 10.0,
+ "FadeDistance": 100.0,
+ "FadeDuration": 1.0,
+ "FrameStride": 8
+}

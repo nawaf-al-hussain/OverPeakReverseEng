@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Seq7_AfterSkellyTalkend (0)",
+ "DefaultText": "Nullite...",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u7eb3\u83b1\u7279..."
+  },
+  {
+   "Language": 2,
+   "Text": "Nullite..."
+  },
+  {
+   "Language": 3,
+   "Text": "Nullite..."
+  },
+  {
+   "Language": 4,
+   "Text": "\u041d\u0430\u043b\u043b\u0430\u0439\u0442..."
+  },
+  {
+   "Language": 5,
+   "Text": "\u30ca\u30e9\u30a4\u30c8..."
+  },
+  {
+   "Language": 6,
+   "Text": "\ub110\ub77c\uc774\ud2b8..."
+  },
+  {
+   "Language": 7,
+   "Text": "Nullite..."
+  },
+  {
+   "Language": 8,
+   "Text": "Nullite..."
+  },
+  {
+   "Language": 9,
+   "Text": "Nullite..."
+  },
+  {
+   "Language": 10,
+   "Text": "Nullite..."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e19\u0e31\u0e25\u0e44\u0e25\u0e15\u0e4c..."
+  },
+  {
+   "Language": 12,
+   "Text": "Nullite..."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0646\u0627\u0644\u064a\u062a..."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0928\u0932\u093e\u0907\u091f..."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bb2\u0bcd\u0bb2\u0bc8\u0b9f\u0bcd..."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e0\u05d0\u05dc\u05d9\u05d9\u05d8..."
+  },
+  {
+   "Language": 17,
+   "Text": "Nullite..."
+  },
+  {
+   "Language": 18,
+   "Text": "Nullite..."
+  },
+  {
+   "Language": 19,
+   "Text": "Nullite..."
+  },
+  {
+   "Language": 20,
+   "Text": "Nullite..."
+  },
+  {
+   "Language": 21,
+   "Text": "Nullite..."
+  },
+  {
+   "Language": 22,
+   "Text": "Nullite..."
+  },
+  {
+   "Language": 23,
+   "Text": "Nullite..."
+  },
+  {
+   "Language": 24,
+   "Text": "Nullite..."
+  },
+  {
+   "Language": 25,
+   "Text": "Nullite..."
+  },
+  {
+   "Language": 26,
+   "Text": "Nullite..."
+  },
+  {
+   "Language": 27,
+   "Text": "Nullite..."
+  },
+  {
+   "Language": 28,
+   "Text": "Nullite..."
+  }
+ ]
+}

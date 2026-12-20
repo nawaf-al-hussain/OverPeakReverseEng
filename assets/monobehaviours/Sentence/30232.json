@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "MC3_TalkEnd (0)",
+ "DefaultText": "Hundreds of clones won\u2019t change a damn thing.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6570\u767e\u4e2a\u514b\u9686\u4e0d\u4f1a\u6539\u53d8\u4efb\u4f55\u8be5\u6b7b\u7684\u4e8b\u60c5\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Cientos de clones no cambiar\u00e1n nada."
+  },
+  {
+   "Language": 3,
+   "Text": "Centenas de clones n\u00e3o mudar\u00e3o nada."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0421\u043e\u0442\u043d\u0438 \u043a\u043b\u043e\u043d\u043e\u0432 \u043d\u0438 \u0447\u0435\u0440\u0442\u0430 \u043d\u0435 \u0438\u0437\u043c\u0435\u043d\u044f\u0442."
+  },
+  {
+   "Language": 5,
+   "Text": "\u4f55\u767e\u3082\u306e\u30af\u30ed\u30fc\u30f3\u304c\u3042\u3063\u3066\u3082\u4f55\u3082\u5909\u308f\u308a\u307e\u305b\u3093\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc218\ubc31 \uac1c\uc758 \ud074\ub860\uc774 \uc788\uc5b4\ub3c4 \uc544\ubb34 \uac83\ub3c4 \ubc14\ub00c\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "Hunderte von Klonen werden \u00fcberhaupt nichts \u00e4ndern."
+  },
+  {
+   "Language": 8,
+   "Text": "Des centaines de clones ne changeront rien."
+  },
+  {
+   "Language": 9,
+   "Text": "Ratusan klon tidak akan mengubah apa pun."
+  },
+  {
+   "Language": 10,
+   "Text": "Y\u00fczlerce klon hi\u00e7bir \u015feyi de\u011fi\u015ftirmeyecek."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e42\u0e04\u0e25\u0e19\u0e19\u0e31\u0e1a\u0e23\u0e49\u0e2d\u0e22\u0e08\u0e30\u0e44\u0e21\u0e48\u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19\u0e41\u0e1b\u0e25\u0e07\u0e2d\u0e30\u0e44\u0e23\u0e1a\u0e49\u0e32\u0e46"
+  },
+  {
+   "Language": 12,
+   "Text": "H\u00e0ng tr\u0103m b\u1ea3n sao s\u1ebd kh\u00f4ng thay \u0111\u1ed5i \u0111\u01b0\u1ee3c \u0111i\u1ec1u g\u00ec c\u1ea3."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0645\u0626\u0627\u062a \u0627\u0644\u0646\u0633\u062e \u0627\u0644\u0645\u0633\u062a\u0646\u0633\u062e\u0629 \u0644\u0646 \u062a\u063a\u064a\u0631 \u0634\u064a\u0626\u064b\u0627."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0938\u0948\u0915\u0921\u093c\u094b\u0902 \u0915\u094d\u0932\u094b\u0928 \u0915\u094b\u0908 \u0916\u093e\u0938 \u092c\u0926\u0932\u093e\u0935 \u0928\u0939\u0940\u0902 \u0932\u093e\u090f\u0902\u0917\u0947\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bc2\u0bb1\u0bcd\u0bb1\u0bc1\u0b95\u0bcd\u0b95\u0ba3\u0b95\u0bcd\u0b95\u0bbe\u0ba9 \u0b95\u0bc1\u0bb3\u0bcb\u0ba9\u0bcd\u0b95\u0bb3\u0bcd \u0b8e\u0ba4\u0bc8\u0baf\u0bc1\u0bae\u0bcd \u0bae\u0bbe\u0bb1\u0bcd\u0bb1\u0bbe\u0ba4\u0bc1."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05de\u05d0\u05d5\u05ea \u05e9\u05d9\u05d1\u05d5\u05d8\u05d9\u05dd \u05dc\u05d0 \u05d9\u05e9\u05e0\u05d5 \u05d3\u05d1\u05e8 \u05dc\u05e2\u05d6\u05d0\u05d6\u05dc."
+  },
+  {
+   "Language": 17,
+   "Text": "Centinaia di cloni non cambieranno nulla."
+  },
+  {
+   "Language": 18,
+   "Text": "Setki klon\u00f3w niczego nie zmieni\u0105."
+  },
+  {
+   "Language": 19,
+   "Text": "Beratus-ratus klon tidak akan mengubah apa-apa."
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b6\u09a4 \u09b6\u09a4 \u0995\u09cd\u09b2\u09cb\u09a8 \u0995\u09cb\u09a8\u09cb \u099c\u0998\u09a8\u09cd\u09af \u099c\u09bf\u09a8\u09bf\u09b8 \u09aa\u09b0\u09bf\u09ac\u09b0\u09cd\u09a4\u09a8 \u0995\u09b0\u09ac\u09c7 \u09a8\u09be\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101b\u102c\u1014\u103e\u1004\u1037\u103a\u1001\u103b\u102e\u101e\u1031\u102c \u1000\u102d\u102f\u101a\u103a\u1015\u103d\u102c\u1038\u1019\u103b\u102c\u1038\u101e\u100a\u103a \u1006\u102d\u102f\u1038\u101b\u103d\u102c\u1038\u101e\u1031\u102c\u1021\u101b\u102c\u1000\u102d\u102f \u1015\u103c\u1031\u102c\u1004\u103a\u1038\u101c\u1032\u1019\u100a\u103a\u1019\u101f\u102f\u1010\u103a\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Stotine klonova ne\u0107e promijeniti ni\u0161ta."
+  },
+  {
+   "Language": 23,
+   "Text": "\u0395\u03ba\u03b1\u03c4\u03bf\u03bd\u03c4\u03ac\u03b4\u03b5\u03c2 \u03ba\u03bb\u03ce\u03bd\u03bf\u03b9 \u03b4\u03b5\u03bd \u03b8\u03b1 \u03b1\u03bb\u03bb\u03ac\u03be\u03bf\u03c5\u03bd \u03c4\u03af\u03c0\u03bf\u03c4\u03b1."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d42\u0d31\u0d41\u0d15\u0d23\u0d15\u0d4d\u0d15\u0d3f\u0d28\u0d4d \u0d15\u0d4d\u0d32\u0d4b\u0d23\u0d41\u0d15\u0d7e \u0d12\u0d30\u0d41 \u0d15\u0d3e\u0d30\u0d4d\u0d2f\u0d35\u0d41\u0d02 \u0d2e\u0d3e\u0d31\u0d4d\u0d31\u0d3f\u0d32\u0d4d\u0d32."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0938\u092f\u094c\u0902 \u0915\u094d\u0932\u094b\u0928\u0939\u0930\u0942\u0932\u0947 \u0915\u0941\u0928\u0948 \u092a\u0928\u093f \u0915\u0941\u0930\u093e \u092a\u0930\u093f\u0935\u0930\u094d\u0924\u0928 \u0917\u0930\u094d\u0926\u0948\u0928\u0928\u094d\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Sute de clone nu vor schimba nimic."
+  },
+  {
+   "Language": 27,
+   "Text": "Daan-daang mga clone ay hindi magbabago ng isang mapahamak na bagay."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0421\u043e\u0442\u043d\u0456 \u043a\u043b\u043e\u043d\u0456\u0432 \u043d\u0456\u0447\u043e\u0433\u043e \u043d\u0435 \u0437\u043c\u0456\u043d\u044f\u0442\u044c."
+  }
+ ]
+}

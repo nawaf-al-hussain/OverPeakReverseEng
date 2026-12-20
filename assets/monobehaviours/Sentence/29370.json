@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_01 (Struggle) (0) (0)",
+ "DefaultText": "Please... please!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u62dc\u6258...\u62dc\u6258\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1Por favor... por favor!"
+  },
+  {
+   "Language": 3,
+   "Text": "Por favor... por favor!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041f\u043e\u0436\u0430\u043b\u0443\u0439\u0441\u0442\u0430... \u043f\u043e\u0436\u0430\u043b\u0443\u0439\u0441\u0442\u0430!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u304a\u9858\u3044\u2026\u304a\u9858\u3044\u3057\u307e\u3059\uff01"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc81c\ubc1c... \uc81c\ubc1c!"
+  },
+  {
+   "Language": 7,
+   "Text": "Bitte... bitte!"
+  },
+  {
+   "Language": 8,
+   "Text": "S\u2019il vous pla\u00eet\u2026 s\u2019il vous pla\u00eet\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "Tolong... tolong!"
+  },
+  {
+   "Language": 10,
+   "Text": "L\u00fctfen... l\u00fctfen!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e44\u0e14\u0e49\u0e42\u0e1b\u0e23\u0e14... \u0e44\u0e14\u0e49\u0e42\u0e1b\u0e23\u0e14!"
+  },
+  {
+   "Language": 12,
+   "Text": "L\u00e0m \u01a1n... l\u00e0m \u01a1n!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0645\u0646 \u0641\u0636\u0644\u0643... \u0645\u0646 \u0641\u0636\u0644\u0643!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0915\u0943\u092a\u092f\u093e...\u0915\u0943\u092a\u092f\u093e!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0baa\u0bcd\u0bb3\u0bc0\u0bb8\u0bcd... \u0baa\u0bcd\u0bb3\u0bc0\u0bb8\u0bcd!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d1\u05d1\u05e7\u05e9\u05d4... \u05d1\u05d1\u05e7\u05e9\u05d4!"
+  },
+  {
+   "Language": 17,
+   "Text": "Per favore... per favore!"
+  },
+  {
+   "Language": 18,
+   "Text": "Prosz\u0119... prosz\u0119!"
+  },
+  {
+   "Language": 19,
+   "Text": "Tolong... tolong!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0985\u09a8\u09c1\u0997\u09cd\u09b0\u09b9 \u0995\u09b0\u09c7... \u0985\u09a8\u09c1\u0997\u09cd\u09b0\u09b9 \u0995\u09b0\u09c7!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1000\u103b\u1031\u1038\u1007\u1030\u1038\u1015\u103c\u102f\u104d..."
+  },
+  {
+   "Language": 22,
+   "Text": "Molim... molim!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a0\u03b1\u03c1\u03b1\u03ba\u03b1\u03bb\u03ce... \u03c0\u03b1\u03c1\u03b1\u03ba\u03b1\u03bb\u03ce!"
+  },
+  {
+   "Language": 24,
+   "Text": "Please... please!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0915\u0943\u092a\u092f\u093e... \u0915\u0943\u092a\u092f\u093e!"
+  },
+  {
+   "Language": 26,
+   "Text": "V\u0103 rog... v\u0103 rog!"
+  },
+  {
+   "Language": 27,
+   "Text": "Please... please!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0411\u0443\u0434\u044c \u043b\u0430\u0441\u043a\u0430... \u0431\u0443\u0434\u044c \u043b\u0430\u0441\u043a\u0430!"
+  }
+ ]
+}

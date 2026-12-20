@@ -1,0 +1,610 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1660944384
+ },
+ "m_Name": "PeakResource",
+ "Projectiles": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 28023
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28021
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28022
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28020
+  }
+ ],
+ "GoodInteraction": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 27973
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27974
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27977
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27978
+  }
+ ],
+ "EvilInteraction": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 27982
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27975
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27976
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27979
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27980
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27981
+  }
+ ],
+ "AllSuits": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 28004
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28002
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28007
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28005
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28003
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28009
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28008
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28001
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28010
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28006
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28011
+  }
+ ],
+ "AllSkillGroups": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 28210
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28229
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28221
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28214
+  }
+ ],
+ "PedProps": {
+  "m_FileID": 0,
+  "m_PathID": 28028
+ },
+ "InteriorMappedMaterials": {
+  "category": "PrismCity",
+  "id": "InteriorMapping"
+ },
+ "MessageBoxTemplate": {
+  "m_FileID": 0,
+  "m_PathID": 32305
+ },
+ "LoaderCanvas": {
+  "m_FileID": 0,
+  "m_PathID": 11412
+ },
+ "DamageLookup": {
+  "m_FileID": 0,
+  "m_PathID": 28244
+ },
+ "ReputationLookup": {
+  "m_FileID": 0,
+  "m_PathID": 28245
+ },
+ "CreditsLookup": {
+  "m_FileID": 0,
+  "m_PathID": 28243
+ },
+ "MusicMixer": {
+  "m_FileID": 0,
+  "m_PathID": 3072
+ },
+ "MusicVolumeParameter": "MusicVolume",
+ "Lightmap": {
+  "m_FileID": 0,
+  "m_PathID": 671
+ },
+ "LightmapOffset": {
+  "x": -2850.0,
+  "y": -2658.449951171875
+ },
+ "LightmapSize": 4000.0,
+ "DepthMorningBase": 0.0,
+ "DepthNightBase": -200.0,
+ "DepthFogHeight": {
+  "x": 50.0,
+  "y": 200.0
+ },
+ "DepthCameraHeightBlend": 250.0,
+ "DeptInvert": 0.0,
+ "Vehicle_Speaker": {
+  "m_FileID": 0,
+  "m_PathID": 28203
+ },
+ "NPCGender_Speaker": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 28206
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28204
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28207
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28205
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28202
+  }
+ ],
+ "PurchaseConfirmMessage": {
+  "category": "General",
+  "id": "General Messages",
+  "index": 0
+ },
+ "NotEnoughCreditsMessage": {
+  "category": "General",
+  "id": "General Messages",
+  "index": 1
+ },
+ "Notifications": {
+  "ChannelName": {
+   "m_FileID": 0,
+   "m_PathID": 28087
+  },
+  "ChannelDescription": {
+   "m_FileID": 0,
+   "m_PathID": 28086
+  },
+  "Comeback": {
+   "Title": {
+    "m_FileID": 0,
+    "m_PathID": 28093
+   },
+   "Messages": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 28088
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 28089
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 28090
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 28091
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 28092
+    }
+   ]
+  },
+  "DailyReward": {
+   "Title": {
+    "m_FileID": 0,
+    "m_PathID": 28099
+   },
+   "Messages": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 28094
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 28095
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 28096
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 28097
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 28098
+    }
+   ]
+  },
+  "LuckyDraw": {
+   "Title": {
+    "m_FileID": 0,
+    "m_PathID": 28149
+   },
+   "Messages": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 28145
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 28146
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 28147
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 28148
+    }
+   ]
+  },
+  "EarlyAbsence": {
+   "Neutral": {
+    "Title": {
+     "m_FileID": 0,
+     "m_PathID": 28109
+    },
+    "Messages": [
+     {
+      "m_FileID": 0,
+      "m_PathID": 28105
+     },
+     {
+      "m_FileID": 0,
+      "m_PathID": 28106
+     },
+     {
+      "m_FileID": 0,
+      "m_PathID": 28107
+     },
+     {
+      "m_FileID": 0,
+      "m_PathID": 28108
+     }
+    ]
+   },
+   "Hero": {
+    "Title": {
+     "m_FileID": 0,
+     "m_PathID": 28104
+    },
+    "Messages": [
+     {
+      "m_FileID": 0,
+      "m_PathID": 28100
+     },
+     {
+      "m_FileID": 0,
+      "m_PathID": 28101
+     },
+     {
+      "m_FileID": 0,
+      "m_PathID": 28102
+     },
+     {
+      "m_FileID": 0,
+      "m_PathID": 28103
+     }
+    ]
+   },
+   "Villain": {
+    "Title": {
+     "m_FileID": 0,
+     "m_PathID": 28114
+    },
+    "Messages": [
+     {
+      "m_FileID": 0,
+      "m_PathID": 28110
+     },
+     {
+      "m_FileID": 0,
+      "m_PathID": 28111
+     },
+     {
+      "m_FileID": 0,
+      "m_PathID": 28112
+     },
+     {
+      "m_FileID": 0,
+      "m_PathID": 28113
+     }
+    ]
+   }
+  },
+  "MidAbsence": {
+   "Neutral": {
+    "Title": {
+     "m_FileID": 0,
+     "m_PathID": 28159
+    },
+    "Messages": [
+     {
+      "m_FileID": 0,
+      "m_PathID": 28155
+     },
+     {
+      "m_FileID": 0,
+      "m_PathID": 28156
+     },
+     {
+      "m_FileID": 0,
+      "m_PathID": 28157
+     },
+     {
+      "m_FileID": 0,
+      "m_PathID": 28158
+     }
+    ]
+   },
+   "Hero": {
+    "Title": {
+     "m_FileID": 0,
+     "m_PathID": 28154
+    },
+    "Messages": [
+     {
+      "m_FileID": 0,
+      "m_PathID": 28150
+     },
+     {
+      "m_FileID": 0,
+      "m_PathID": 28151
+     },
+     {
+      "m_FileID": 0,
+      "m_PathID": 28152
+     },
+     {
+      "m_FileID": 0,
+      "m_PathID": 28153
+     }
+    ]
+   },
+   "Villain": {
+    "Title": {
+     "m_FileID": 0,
+     "m_PathID": 28164
+    },
+    "Messages": [
+     {
+      "m_FileID": 0,
+      "m_PathID": 28160
+     },
+     {
+      "m_FileID": 0,
+      "m_PathID": 28161
+     },
+     {
+      "m_FileID": 0,
+      "m_PathID": 28162
+     },
+     {
+      "m_FileID": 0,
+      "m_PathID": 28163
+     }
+    ]
+   }
+  },
+  "LateAbsence": {
+   "Neutral": {
+    "Title": {
+     "m_FileID": 0,
+     "m_PathID": 28124
+    },
+    "Messages": [
+     {
+      "m_FileID": 0,
+      "m_PathID": 28120
+     },
+     {
+      "m_FileID": 0,
+      "m_PathID": 28121
+     },
+     {
+      "m_FileID": 0,
+      "m_PathID": 28122
+     },
+     {
+      "m_FileID": 0,
+      "m_PathID": 28123
+     }
+    ]
+   },
+   "Hero": {
+    "Title": {
+     "m_FileID": 0,
+     "m_PathID": 28119
+    },
+    "Messages": [
+     {
+      "m_FileID": 0,
+      "m_PathID": 28115
+     },
+     {
+      "m_FileID": 0,
+      "m_PathID": 28116
+     },
+     {
+      "m_FileID": 0,
+      "m_PathID": 28117
+     },
+     {
+      "m_FileID": 0,
+      "m_PathID": 28118
+     }
+    ]
+   },
+   "Villain": {
+    "Title": {
+     "m_FileID": 0,
+     "m_PathID": 28129
+    },
+    "Messages": [
+     {
+      "m_FileID": 0,
+      "m_PathID": 28125
+     },
+     {
+      "m_FileID": 0,
+      "m_PathID": 28126
+     },
+     {
+      "m_FileID": 0,
+      "m_PathID": 28127
+     },
+     {
+      "m_FileID": 0,
+      "m_PathID": 28128
+     }
+    ]
+   }
+  },
+  "LongAbsence": {
+   "Neutral": {
+    "Title": {
+     "m_FileID": 0,
+     "m_PathID": 28139
+    },
+    "Messages": [
+     {
+      "m_FileID": 0,
+      "m_PathID": 28135
+     },
+     {
+      "m_FileID": 0,
+      "m_PathID": 28136
+     },
+     {
+      "m_FileID": 0,
+      "m_PathID": 28137
+     },
+     {
+      "m_FileID": 0,
+      "m_PathID": 28138
+     }
+    ]
+   },
+   "Hero": {
+    "Title": {
+     "m_FileID": 0,
+     "m_PathID": 28134
+    },
+    "Messages": [
+     {
+      "m_FileID": 0,
+      "m_PathID": 28130
+     },
+     {
+      "m_FileID": 0,
+      "m_PathID": 28131
+     },
+     {
+      "m_FileID": 0,
+      "m_PathID": 28132
+     },
+     {
+      "m_FileID": 0,
+      "m_PathID": 28133
+     }
+    ]
+   },
+   "Villain": {
+    "Title": {
+     "m_FileID": 0,
+     "m_PathID": 28144
+    },
+    "Messages": [
+     {
+      "m_FileID": 0,
+      "m_PathID": 28140
+     },
+     {
+      "m_FileID": 0,
+      "m_PathID": 28141
+     },
+     {
+      "m_FileID": 0,
+      "m_PathID": 28142
+     },
+     {
+      "m_FileID": 0,
+      "m_PathID": 28143
+     }
+    ]
+   }
+  }
+ }
+}

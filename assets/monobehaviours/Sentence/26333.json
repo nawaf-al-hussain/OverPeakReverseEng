@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Doctor4_TalkEnd (1)",
+ "DefaultText": "Oh, don't look so surprised.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u54e6\uff0c\u522b\u663e\u5f97\u90a3\u4e48\u60ca\u8bb6\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Oh, no parezcas tan sorprendido."
+  },
+  {
+   "Language": 3,
+   "Text": "Ah, n\u00e3o fique t\u00e3o surpreso."
+  },
+  {
+   "Language": 4,
+   "Text": "\u041e, \u043d\u0435 \u0432\u044b\u0433\u043b\u044f\u0434\u0438 \u0442\u0430\u043a\u0438\u043c \u0443\u0434\u0438\u0432\u043b\u0435\u043d\u043d\u044b\u043c."
+  },
+  {
+   "Language": 5,
+   "Text": "\u3042\u3042\u3001\u305d\u3093\u306a\u306b\u9a5a\u3044\u305f\u9854\u3092\u3057\u306a\u3044\u3067\u304f\u3060\u3055\u3044\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc544, \uadf8\ub807\uac8c \ub180\ub77c\uc9c0 \ub9c8\uc138\uc694."
+  },
+  {
+   "Language": 7,
+   "Text": "Oh, schauen Sie nicht so \u00fcberrascht."
+  },
+  {
+   "Language": 8,
+   "Text": "Oh, n'ayez pas l'air si surpris."
+  },
+  {
+   "Language": 9,
+   "Text": "Oh, jangan kaget begitu."
+  },
+  {
+   "Language": 10,
+   "Text": "Ah, o kadar \u015fa\u015f\u0131rm\u0131\u015f g\u00f6r\u00fcnme."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e42\u0e2d\u0e49 \u0e2d\u0e22\u0e48\u0e32\u0e40\u0e1e\u0e34\u0e48\u0e07\u0e15\u0e01\u0e43\u0e08\u0e44\u0e1b"
+  },
+  {
+   "Language": 12,
+   "Text": "\u1ed2, \u0111\u1eebng t\u1ecf ra ng\u1ea1c nhi\u00ean th\u1ebf."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0623\u0648\u0647\u060c \u0644\u0627 \u062a\u0628\u062f\u0648 \u0645\u062a\u0641\u0627\u062c\u0626\u064b\u0627 \u062c\u062f\u064b\u0627."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0913\u0939, \u0907\u0924\u0928\u093e \u0906\u0936\u094d\u091a\u0930\u094d\u092f\u091a\u0915\u093f\u0924 \u092e\u0924 \u0926\u0947\u0916\u094b\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b93, \u0b86\u0b9a\u0bcd\u0b9a\u0bb0\u0bbf\u0baf\u0baa\u0bcd\u0baa\u0b9f \u0bb5\u0bc7\u0ba3\u0bcd\u0b9f\u0bbe\u0bae\u0bcd."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05d5, \u05d0\u05dc \u05ea\u05e8\u05d0\u05d4 \u05db\u05dc \u05db\u05da \u05de\u05d5\u05e4\u05ea\u05e2."
+  },
+  {
+   "Language": 17,
+   "Text": "Oh, non essere cos\u00ec sorpreso."
+  },
+  {
+   "Language": 18,
+   "Text": "Och, nie b\u0105d\u017a taki zaskoczony."
+  },
+  {
+   "Language": 19,
+   "Text": "Oh, jangan terkejut sangat."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0993\u09b9, \u098f\u09a4 \u0985\u09ac\u09be\u0995 \u09b9\u09ac\u09c7\u09a8 \u09a8\u09be\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u102d\u102f\u1038\u104a \u101e\u102d\u1015\u103a\u1015\u103c\u102e\u1038 \u1019\u1021\u1036\u1037\u101e\u103c\u1015\u102b\u1014\u1032\u1037\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Oh, nemoj izgledati tako iznena\u0111eno."
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a9, \u03bc\u03b7\u03bd \u03c6\u03b1\u03af\u03bd\u03b5\u03c3\u03b1\u03b9 \u03c4\u03cc\u03c3\u03bf \u03ad\u03ba\u03c0\u03bb\u03b7\u03ba\u03c4\u03bf\u03c2."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d13, \u0d05\u0d19\u0d4d\u0d19\u0d28\u0d46 \u0d06\u0d36\u0d4d\u0d1a\u0d30\u0d4d\u0d2f\u0d2a\u0d4d\u0d2a\u0d46\u0d1f\u0d47\u0d23\u0d4d\u0d1f."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0913\u0939, \u0905\u091a\u092e\u094d\u092e \u0928\u092e\u093e\u0928\u094d\u0928\u0941\u0939\u094b\u0938\u094d\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Oh, nu ar\u0103ta at\u00e2t de surprins."
+  },
+  {
+   "Language": 27,
+   "Text": "Naku, huwag kang magtaka."
+  },
+  {
+   "Language": 28,
+   "Text": "\u041e, \u043d\u0435 \u0434\u0438\u0432\u0443\u0439\u0441\u044f \u0442\u0430\u043a\u0438\u043c \u0437\u0434\u0438\u0432\u043e\u0432\u0430\u043d\u0438\u043c."
+  }
+ ]
+}

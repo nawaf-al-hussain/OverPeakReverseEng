@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20434649088
+ },
+ "m_Name": "AlienMothership_Destruction_VATAsset",
+ "mesh": {
+  "m_FileID": 0,
+  "m_PathID": 916
+ },
+ "material": {
+  "m_FileID": 0,
+  "m_PathID": 83
+ },
+ "animationTexture": {
+  "m_FileID": 0,
+  "m_PathID": 733
+ },
+ "legacyAnimationClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "cellCount": 374,
+ "frameCount": 51,
+ "fps": 5.0,
+ "duration": 10.0
+}

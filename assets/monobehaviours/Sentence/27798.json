@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "HelicopterChase_Start (2)",
+ "DefaultText": "I'll finally be able to catch them.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6211\u7ec8\u4e8e\u80fd\u6293\u4f4f\u4ed6\u4eec\u4e86\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Finalmente podr\u00e9 atraparlos."
+  },
+  {
+   "Language": 3,
+   "Text": "Finalmente poderei captur\u00e1-los."
+  },
+  {
+   "Language": 4,
+   "Text": "\u041d\u0430\u043a\u043e\u043d\u0435\u0446-\u0442\u043e \u044f \u0441\u043c\u043e\u0433\u0443 \u0438\u0445 \u043f\u043e\u0439\u043c\u0430\u0442\u044c."
+  },
+  {
+   "Language": 5,
+   "Text": "\u3084\u3063\u3068\u6355\u307e\u3048\u3089\u308c\u307e\u3059\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub4dc\ub514\uc5b4 \uc7a1\uc744 \uc218 \uc788\uaca0\ub124\uc694."
+  },
+  {
+   "Language": 7,
+   "Text": "Ich werde sie endlich fangen k\u00f6nnen."
+  },
+  {
+   "Language": 8,
+   "Text": "Je vais enfin pouvoir les attraper."
+  },
+  {
+   "Language": 9,
+   "Text": "Akhirnya saya bisa menangkap mereka."
+  },
+  {
+   "Language": 10,
+   "Text": "Sonunda onlar\u0131 yakalayabilece\u011fim."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e43\u0e19\u0e17\u0e35\u0e48\u0e2a\u0e38\u0e14\u0e09\u0e31\u0e19\u0e01\u0e47\u0e08\u0e31\u0e1a\u0e1e\u0e27\u0e01\u0e21\u0e31\u0e19\u0e44\u0e14\u0e49\u0e41\u0e25\u0e49\u0e27"
+  },
+  {
+   "Language": 12,
+   "Text": "Cu\u1ed1i c\u00f9ng t\u00f4i c\u0169ng c\u00f3 th\u1ec3 b\u1eaft \u0111\u01b0\u1ee3c ch\u00fang."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0633\u0623\u062a\u0645\u0643\u0646 \u0623\u062e\u064a\u0631\u064b\u0627 \u0645\u0646 \u0627\u0644\u0625\u0645\u0633\u0627\u0643 \u0628\u0647\u0645."
+  },
+  {
+   "Language": 14,
+   "Text": "\u092e\u0948\u0902 \u0905\u0902\u0924\u0924\u0903 \u0909\u0928\u094d\u0939\u0947\u0902 \u092a\u0915\u0921\u093c\u0928\u0947 \u092e\u0947\u0902 \u0938\u0915\u094d\u0937\u092e \u0939\u094b \u091c\u093e\u090a\u0902\u0917\u093e\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bbe\u0ba9\u0bcd \u0b87\u0bb1\u0bc1\u0ba4\u0bbf\u0baf\u0bbe\u0b95 \u0b85\u0bb5\u0bb0\u0bcd\u0b95\u0bb3\u0bc8\u0baa\u0bcd \u0baa\u0bbf\u0b9f\u0bbf\u0b95\u0bcd\u0b95 \u0bae\u0bc1\u0b9f\u0bbf\u0baf\u0bc1\u0bae\u0bcd."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e1\u05d5\u05e3 \u05e1\u05d5\u05e3 \u05d0\u05d5\u05db\u05dc \u05dc\u05ea\u05e4\u05d5\u05e1 \u05d0\u05d5\u05ea\u05dd."
+  },
+  {
+   "Language": 17,
+   "Text": "Finalmente riuscir\u00f2 a catturarli."
+  },
+  {
+   "Language": 18,
+   "Text": "Wreszcie uda mi si\u0119 ich z\u0142apa\u0107."
+  },
+  {
+   "Language": 19,
+   "Text": "Saya akhirnya dapat menangkap mereka."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0985\u09ac\u09b6\u09c7\u09b7\u09c7 \u0986\u09ae\u09bf \u09a4\u09be\u09a6\u09c7\u09b0 \u09a7\u09b0\u09a4\u09c7 \u09b8\u0995\u09cd\u09b7\u09ae \u09b9\u09ac\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1014\u1031\u102c\u1000\u103a\u1006\u102f\u1036\u1038\u1010\u1031\u102c\u1037 \u101e\u1030\u1010\u102d\u102f\u1037\u1000\u102d\u102f \u1016\u1019\u103a\u1038\u1014\u102d\u102f\u1004\u103a\u1019\u101a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Napokon \u0107u ih mo\u0107i uhvatiti."
+  },
+  {
+   "Language": 23,
+   "Text": "\u0395\u03c0\u03b9\u03c4\u03ad\u03bb\u03bf\u03c5\u03c2 \u03b8\u03b1 \u03bc\u03c0\u03bf\u03c1\u03ad\u03c3\u03c9 \u03bd\u03b1 \u03c4\u03b1 \u03c0\u03b9\u03ac\u03c3\u03c9."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d12\u0d1f\u0d41\u0d35\u0d3f\u0d7d \u0d0e\u0d28\u0d3f\u0d15\u0d4d\u0d15\u0d4d \u0d05\u0d35\u0d30\u0d46 \u0d2a\u0d3f\u0d1f\u0d3f\u0d15\u0d4d\u0d15\u0d3e\u0d7b \u0d15\u0d34\u0d3f\u0d2f\u0d41\u0d02."
+  },
+  {
+   "Language": 25,
+   "Text": "\u092e \u0905\u0928\u094d\u0924\u0924\u0903 \u0924\u093f\u0928\u0940\u0939\u0930\u0942\u0932\u093e\u0908 \u0938\u092e\u093e\u0924\u094d\u0928 \u0938\u0915\u094d\u0937\u092e \u0939\u0941\u0928\u0947\u091b\u0941\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "\u00cen sf\u00e2r\u0219it voi reu\u0219i s\u0103-i prind."
+  },
+  {
+   "Language": 27,
+   "Text": "Sa wakas ay mahuhuli ko na sila."
+  },
+  {
+   "Language": 28,
+   "Text": "\u041d\u0430\u0440\u0435\u0448\u0442\u0456 \u044f \u0437\u043c\u043e\u0436\u0443 \u0457\u0445 \u0437\u043b\u043e\u0432\u0438\u0442\u0438."
+  }
+ ]
+}

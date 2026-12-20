@@ -1,0 +1,71 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 463
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 44207964160
+ },
+ "m_Name": "",
+ "peakController": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "findPeakAutomatically": 1,
+ "Points": [
+  {
+   "x": -3500.0,
+   "y": -200.0,
+   "z": -3200.0
+  },
+  {
+   "x": -3500.0,
+   "y": -200.0,
+   "z": 3000.0
+  },
+  {
+   "x": 2900.0,
+   "y": -200.0,
+   "z": 3000.0
+  },
+  {
+   "x": 2900.0,
+   "y": -200.0,
+   "z": -3200.0
+  }
+ ],
+ "lockHeight": 1,
+ "minimumHeight": -200.0,
+ "maximumHeight": 4800.0,
+ "lockPosition": 1,
+ "blockMotion": 1,
+ "ContactSFX": {
+  "category": "Effects",
+  "id": "Miscs",
+  "index": 1
+ },
+ "Volume": 0.30000001192092896,
+ "Message": {
+  "m_FileID": 2,
+  "m_PathID": 4336
+ },
+ "boundaryMaterial": {
+  "m_FileID": 3,
+  "m_PathID": 15
+ },
+ "inwardFacing": 1,
+ "gizmoFillColor": {
+  "r": 0.10000000149011612,
+  "g": 0.8500000238418579,
+  "b": 1.0,
+  "a": 0.18000000715255737
+ },
+ "boundaryRenderer": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "contactCooldown": 1.5,
+ "contactRetriggerDistance": 2.0
+}

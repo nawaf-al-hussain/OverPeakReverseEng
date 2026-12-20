@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Movie",
+ "DefaultText": "Movie",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u7535\u5f71"
+  },
+  {
+   "Language": 2,
+   "Text": "Pel\u00edcula"
+  },
+  {
+   "Language": 3,
+   "Text": "Filme"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0424\u0438\u043b\u044c\u043c"
+  },
+  {
+   "Language": 5,
+   "Text": "\u6620\u753b"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc601\ud654"
+  },
+  {
+   "Language": 7,
+   "Text": "Film"
+  },
+  {
+   "Language": 8,
+   "Text": "Film"
+  },
+  {
+   "Language": 9,
+   "Text": "Film"
+  },
+  {
+   "Language": 10,
+   "Text": "Film"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e20\u0e32\u0e1e\u0e22\u0e19\u0e15\u0e23\u0e4c"
+  },
+  {
+   "Language": 12,
+   "Text": "B\u1ed9 phim"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0641\u064a\u0644\u0645"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092e\u0942\u0935\u0940"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba4\u0bbf\u0bb0\u0bc8\u0baa\u0bcd\u0baa\u0b9f\u0bae\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e1\u05b6\u05e8\u05b6\u05d8"
+  },
+  {
+   "Language": 17,
+   "Text": "Filmato"
+  },
+  {
+   "Language": 18,
+   "Text": "Film"
+  },
+  {
+   "Language": 19,
+   "Text": "Filem"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09ae\u09c1\u09ad\u09bf"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101b\u102f\u1015\u103a\u101b\u103e\u1004\u103a"
+  },
+  {
+   "Language": 22,
+   "Text": "Film"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a4\u03b1\u03b9\u03bd\u03af\u03b1"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d38\u0d3f\u0d28\u0d3f\u0d2e"
+  },
+  {
+   "Language": 25,
+   "Text": "\u091a\u0932\u091a\u093f\u0924\u094d\u0930"
+  },
+  {
+   "Language": 26,
+   "Text": "Film"
+  },
+  {
+   "Language": 27,
+   "Text": "Pelikula"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0444\u0456\u043b\u044c\u043c"
+  }
+ ]
+}

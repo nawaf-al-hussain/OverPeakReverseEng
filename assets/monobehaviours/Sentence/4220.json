@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Seq5_AfterBeach (0)",
+ "DefaultText": "That frequency...",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u8be5\u9891\u7387..."
+  },
+  {
+   "Language": 2,
+   "Text": "Esa frecuencia..."
+  },
+  {
+   "Language": 3,
+   "Text": "Essa frequ\u00eancia..."
+  },
+  {
+   "Language": 4,
+   "Text": "\u042d\u0442\u0430 \u0447\u0430\u0441\u0442\u043e\u0442\u0430..."
+  },
+  {
+   "Language": 5,
+   "Text": "\u305d\u306e\u5468\u6ce2\u6570\u306f\u2026"
+  },
+  {
+   "Language": 6,
+   "Text": "\uadf8 \uc8fc\ud30c\uc218\ub294..."
+  },
+  {
+   "Language": 7,
+   "Text": "Diese Frequenz..."
+  },
+  {
+   "Language": 8,
+   "Text": "Cette fr\u00e9quence..."
+  },
+  {
+   "Language": 9,
+   "Text": "Frekuensi itu..."
+  },
+  {
+   "Language": 10,
+   "Text": "Bu frekans..."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e04\u0e27\u0e32\u0e21\u0e16\u0e35\u0e48\u0e19\u0e31\u0e49\u0e19..."
+  },
+  {
+   "Language": 12,
+   "Text": "T\u1ea7n s\u1ed1 \u0111\u00f3..."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0647\u0630\u0627 \u0627\u0644\u062a\u0631\u062f\u062f..."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0935\u0939 \u0906\u0935\u0943\u0924\u094d\u0924\u093f..."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b85\u0ba8\u0bcd\u0ba4 \u0b85\u0ba4\u0bbf\u0bb0\u0bcd\u0bb5\u0bc6\u0ba3\u0bcd..."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05ea\u05d3\u05e8 \u05d4\u05d6\u05d4..."
+  },
+  {
+   "Language": 17,
+   "Text": "Quella frequenza..."
+  },
+  {
+   "Language": 18,
+   "Text": "Ta cz\u0119stotliwo\u015b\u0107..."
+  },
+  {
+   "Language": 19,
+   "Text": "Kekerapan itu..."
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b8\u09c7\u0987 \u09ab\u09cd\u09b0\u09bf\u0995\u09cb\u09af\u09bc\u09c7\u09a8\u09cd\u09b8\u09bf..."
+  },
+  {
+   "Language": 21,
+   "Text": "\u1011\u102d\u102f\u1021\u1000\u103c\u102d\u1019\u103a\u101b\u1031..."
+  },
+  {
+   "Language": 22,
+   "Text": "Ta frekvencija..."
+  },
+  {
+   "Language": 23,
+   "Text": "\u0391\u03c5\u03c4\u03ae \u03b7 \u03c3\u03c5\u03c7\u03bd\u03cc\u03c4\u03b7\u03c4\u03b1..."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d06 \u0d06\u0d35\u0d43\u0d24\u0d4d\u0d24\u0d3f..."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u094d\u092f\u094b \u092b\u094d\u0930\u093f\u0915\u094d\u0935\u0947\u0928\u094d\u0938\u0940..."
+  },
+  {
+   "Language": 26,
+   "Text": "Frecven\u021ba aceea..."
+  },
+  {
+   "Language": 27,
+   "Text": "Ang dalas na iyon..."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0426\u044f \u0447\u0430\u0441\u0442\u043e\u0442\u0430..."
+  }
+ ]
+}

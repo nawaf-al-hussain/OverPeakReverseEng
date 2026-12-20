@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Doctor3_TalkEnd (6)",
+ "DefaultText": "And another takes their place.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u53e6\u4e00\u4e2a\u53d6\u4ee3\u4e86\u4ed6\u4eec\u7684\u4f4d\u7f6e\u3002\n\u518d\u6b21"
+  },
+  {
+   "Language": 2,
+   "Text": "Y otro ocupa su lugar."
+  },
+  {
+   "Language": 3,
+   "Text": "E outro toma o seu lugar."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0418 \u0438\u0445 \u043c\u0435\u0441\u0442\u043e \u0437\u0430\u043d\u0438\u043c\u0430\u0435\u0442 \u0435\u0449\u0435 \u043e\u0434\u0438\u043d."
+  },
+  {
+   "Language": 5,
+   "Text": "\u305d\u3057\u3066\u3001\u5225\u306e\u3082\u306e\u304c\u5f7c\u3089\u306e\u4ee3\u308f\u308a\u306b\u306a\u308a\u307e\u3059\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uadf8\ub9ac\uace0 \ub610 \ub2e4\ub978 \uc0ac\ub78c\uc774 \uadf8 \uc790\ub9ac\ub97c \ucc28\uc9c0\ud569\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "Und ein anderer tritt an ihre Stelle."
+  },
+  {
+   "Language": 8,
+   "Text": "Et un autre prend leur place."
+  },
+  {
+   "Language": 9,
+   "Text": "Dan satu lagi menggantikan mereka."
+  },
+  {
+   "Language": 10,
+   "Text": "Ve onlar\u0131n yerini bir ba\u015fkas\u0131 al\u0131yor."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e41\u0e25\u0e30\u0e2d\u0e35\u0e01\u0e04\u0e31\u0e19\u0e40\u0e02\u0e49\u0e32\u0e21\u0e32\u0e41\u0e17\u0e19\u0e17\u0e35\u0e48"
+  },
+  {
+   "Language": 12,
+   "Text": "V\u00e0 m\u1ed9t ng\u01b0\u1eddi kh\u00e1c thay th\u1ebf h\u1ecd."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0648\u0622\u062e\u0631 \u064a\u0623\u062e\u0630 \u0645\u0643\u0627\u0646\u0647\u0645."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0914\u0930 \u0926\u0942\u0938\u0930\u093e \u0909\u0928\u0915\u0940 \u091c\u0917\u0939 \u0932\u0947\u0924\u093e \u0939\u0948\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bae\u0bb1\u0bcd\u0bb1\u0bca\u0ba9\u0bcd\u0bb1\u0bc1 \u0b85\u0bb5\u0bb0\u0bcd\u0b95\u0bb3\u0bbf\u0ba9\u0bcd \u0b87\u0b9f\u0ba4\u0bcd\u0ba4\u0bc8\u0baa\u0bcd \u0baa\u0bbf\u0b9f\u0bbf\u0b95\u0bcd\u0b95\u0bbf\u0bb1\u0ba4\u0bc1.\n\u0bae\u0bc0\u0ba3\u0bcd\u0b9f\u0bc1\u0bae\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d5\u05e2\u05d5\u05d3 \u05d0\u05d7\u05d3 \u05ea\u05d5\u05e4\u05e1 \u05d0\u05ea \u05de\u05e7\u05d5\u05de\u05dd."
+  },
+  {
+   "Language": 17,
+   "Text": "E un altro prende il loro posto."
+  },
+  {
+   "Language": 18,
+   "Text": "A ich miejsce zajmuje inny."
+  },
+  {
+   "Language": 19,
+   "Text": "Dan seorang lagi mengambil tempat mereka."
+  },
+  {
+   "Language": 20,
+   "Text": "\u098f\u09ac\u0982 \u0985\u09a8\u09cd\u09af \u09a4\u09be\u09a6\u09c7\u09b0 \u099c\u09be\u09af\u09bc\u0997\u09be \u09a8\u09c7\u09af\u09bc\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1014\u103e\u1004\u1037\u103a \u1021\u1001\u103c\u102c\u1038\u101e\u1030\u1010\u102d\u102f\u1037\u1014\u1031\u101b\u102c\u101a\u1030\u101e\u100a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "A drugi dolazi na njihovo mjesto."
+  },
+  {
+   "Language": 23,
+   "Text": "\u039a\u03b1\u03b9 \u03ac\u03bb\u03bb\u03bf\u03c2 \u03c0\u03b1\u03af\u03c1\u03bd\u03b5\u03b9 \u03c4\u03b7 \u03b8\u03ad\u03c3\u03b7 \u03c4\u03bf\u03c5\u03c2."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d05\u0d35\u0d30\u0d41\u0d1f\u0d46 \u0d38\u0d4d\u0d25\u0d3e\u0d28\u0d24\u0d4d\u0d24\u0d4d \u0d2e\u0d31\u0d4d\u0d31\u0d4a\u0d28\u0d4d\u0d28\u0d4d."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0930 \u0905\u0930\u094d\u0915\u094b\u0932\u0947 \u0924\u093f\u0928\u0940\u0939\u0930\u0942\u0915\u094b \u0920\u093e\u0909\u0901 \u0932\u093f\u0928\u094d\u091b\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "\u0218i altul le ia locul."
+  },
+  {
+   "Language": 27,
+   "Text": "At isa pa ang pumalit sa kanila."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0406 \u0456\u043d\u0448\u0438\u0439 \u0437\u0430\u0439\u043c\u0430\u0454 \u0457\u0445 \u043c\u0456\u0441\u0446\u0435."
+  }
+ ]
+}

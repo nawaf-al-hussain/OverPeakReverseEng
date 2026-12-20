@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "SFX Volume (Label)",
+ "DefaultText": "SFX Volume",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "SFX \u5377"
+  },
+  {
+   "Language": 2,
+   "Text": "Volumen SFX"
+  },
+  {
+   "Language": 3,
+   "Text": "Volume SFX"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0422\u043e\u043c SFX"
+  },
+  {
+   "Language": 5,
+   "Text": "SFX \u30dc\u30ea\u30e5\u30fc\u30e0"
+  },
+  {
+   "Language": 6,
+   "Text": "SFX \ubcfc\ub968"
+  },
+  {
+   "Language": 7,
+   "Text": "SFX-Lautst\u00e4rke"
+  },
+  {
+   "Language": 8,
+   "Text": "Volume SFX"
+  },
+  {
+   "Language": 9,
+   "Text": "Volume SFX"
+  },
+  {
+   "Language": 10,
+   "Text": "SFX Birimi"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e1b\u0e23\u0e34\u0e21\u0e32\u0e13 SFX"
+  },
+  {
+   "Language": 12,
+   "Text": "Kh\u1ed1i l\u01b0\u1ee3ng SFX"
+  },
+  {
+   "Language": 13,
+   "Text": "\u062d\u062c\u0645 SFX"
+  },
+  {
+   "Language": 14,
+   "Text": "SFX \u0935\u0949\u0932\u094d\u092f\u0942\u092e"
+  },
+  {
+   "Language": 15,
+   "Text": "SFX \u0ba4\u0bca\u0b95\u0bc1\u0ba4\u0bbf"
+  },
+  {
+   "Language": 16,
+   "Text": "SFX \u05e0\u05e4\u05d7"
+  },
+  {
+   "Language": 17,
+   "Text": "Volume effetti sonori"
+  },
+  {
+   "Language": 18,
+   "Text": "G\u0142o\u015bno\u015b\u0107 SFX"
+  },
+  {
+   "Language": 19,
+   "Text": "SFX Kelantangan"
+  },
+  {
+   "Language": 20,
+   "Text": "SFX \u09ad\u09b2\u09bf\u0989\u09ae"
+  },
+  {
+   "Language": 21,
+   "Text": "SFX \u1021\u1010\u103d\u1032"
+  },
+  {
+   "Language": 22,
+   "Text": "SFX glasno\u0107a"
+  },
+  {
+   "Language": 23,
+   "Text": "SFX Volume"
+  },
+  {
+   "Language": 24,
+   "Text": "SFX \u0d35\u0d4b\u0d33\u0d3f\u0d2f\u0d02"
+  },
+  {
+   "Language": 25,
+   "Text": "SFX \u092d\u094b\u0932\u094d\u092f\u0941\u092e"
+  },
+  {
+   "Language": 26,
+   "Text": "SFX Volum"
+  },
+  {
+   "Language": 27,
+   "Text": "SFX Dami"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0422\u043e\u043c SFX"
+  }
+ ]
+}

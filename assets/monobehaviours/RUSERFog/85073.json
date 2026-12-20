@@ -1,0 +1,40 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 106
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 19461570560
+ },
+ "m_Name": "",
+ "mainCamera": {
+  "m_FileID": 0,
+  "m_PathID": 44096
+ },
+ "mainDirectional": {
+  "m_FileID": 0,
+  "m_PathID": 83633
+ },
+ "fogMaterial": {
+  "m_FileID": 0,
+  "m_PathID": 1
+ },
+ "compatibleMaterials": [],
+ "preset": {
+  "m_FileID": 2,
+  "m_PathID": 4441
+ },
+ "overridePreset": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "spacePreset": {
+  "m_FileID": 2,
+  "m_PathID": 4283
+ },
+ "spaceWeight": 0.0,
+ "globalFogIntensity": 1.0,
+ "renderPriority": -1
+}

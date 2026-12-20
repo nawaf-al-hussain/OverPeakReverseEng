@@ -1,0 +1,47 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5340
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 29678895104
+ },
+ "m_Name": "",
+ "QuestType": 0,
+ "AutoStart": 0,
+ "Difficulty": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "QuestMarker": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "Building": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "FirePrefab": {
+  "category": "Quest",
+  "id": "BuildingFire",
+  "index": 0
+ },
+ "fogZone": {
+  "m_FileID": 0,
+  "m_PathID": 30810
+ },
+ "screenMarker": {
+  "m_FileID": 0,
+  "m_PathID": 31702
+ },
+ "TotalTime": 120.0,
+ "RemainingTime": 0.0,
+ "QuestBar": {
+  "m_FileID": 0,
+  "m_PathID": 11622
+ },
+ "SpawnCount": 10,
+ "RandomBuildingChunkRange": 6
+}

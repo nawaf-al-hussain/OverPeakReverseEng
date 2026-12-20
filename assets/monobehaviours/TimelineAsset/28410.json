@@ -1,0 +1,61 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 37832622080
+ },
+ "m_Name": "ThugsCrime1",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 29248
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26847
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29614
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 30142
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26149
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29732
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29049
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26871
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 30039
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

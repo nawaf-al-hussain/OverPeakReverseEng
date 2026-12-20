@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Seq6_StartSkellyBoss (2)",
+ "DefaultText": "And what the fuck did he just bring out...?",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4ed6\u521a\u521a\u5230\u5e95\u62ff\u51fa\u4e86\u4ec0\u4e48\u2026\u2026\uff1f"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00bfY qu\u00e9 carajo acaba de sacar...?"
+  },
+  {
+   "Language": 3,
+   "Text": "E o que diabos ele acabou de trazer...?"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0418 \u0447\u0442\u043e, \u0447\u0435\u0440\u0442 \u0432\u043e\u0437\u044c\u043c\u0438, \u043e\u043d \u0442\u043e\u043b\u044c\u043a\u043e \u0447\u0442\u043e \u0432\u044b\u043d\u0435\u0441...?"
+  },
+  {
+   "Language": 5,
+   "Text": "\u305d\u308c\u3067\u5f7c\u306f\u4e00\u4f53\u4f55\u3092\u6301\u3061\u51fa\u3057\u305f\u306e\u3067\u3059\u304b...?"
+  },
+  {
+   "Language": 6,
+   "Text": "\uadf8\ub9ac\uace0 \uadf8 \uc0ac\ub78c\uc774 \ubc29\uae08 \ubb58 \uaebc\ub0c8\uc9c0...?"
+  },
+  {
+   "Language": 7,
+   "Text": "Und was zum Teufel hat er gerade rausgebracht...?"
+  },
+  {
+   "Language": 8,
+   "Text": "Et qu'est-ce qu'il vient de sortir... ?"
+  },
+  {
+   "Language": 9,
+   "Text": "Dan apa yang baru saja dia keluarkan...?"
+  },
+  {
+   "Language": 10,
+   "Text": "Peki az \u00f6nce ne ortaya \u00e7\u0131kard\u0131...?"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e41\u0e25\u0e49\u0e27\u0e40\u0e02\u0e32\u0e40\u0e2d\u0e32\u0e2d\u0e30\u0e44\u0e23\u0e2d\u0e2d\u0e01\u0e21\u0e32...?"
+  },
+  {
+   "Language": 12,
+   "Text": "V\u00e0 anh ta v\u1eeba mang c\u00e1i qu\u00e1i g\u00ec ra v\u1eady...?"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0648\u0645\u0627 \u0627\u0644\u0630\u064a \u0623\u062e\u0631\u062c\u0647 \u0644\u0644\u062a\u0648...\u061f"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0914\u0930 \u0935\u0939 \u0915\u094d\u092f\u093e \u092c\u0915\u0935\u093e\u0938 \u0932\u0947\u0915\u0930 \u0906\u092f\u093e...?"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bae\u0bc7\u0bb2\u0bc1\u0bae\u0bcd \u0b85\u0bb5\u0bb0\u0bcd \u0b8e\u0ba9\u0bcd\u0ba9 \u0bb5\u0bbf\u0ba8\u0bcd\u0ba4\u0bc8 \u0bb5\u0bc6\u0bb3\u0bbf\u0baf\u0bc7 \u0b95\u0bca\u0ba3\u0bcd\u0b9f\u0bc1 \u0bb5\u0ba8\u0bcd\u0ba4\u0bbe\u0bb0\u0bcd...?"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d5\u05de\u05d4 \u05dc\u05e2\u05d6\u05d0\u05d6\u05dc \u05d4\u05d5\u05d0 \u05d4\u05d5\u05e6\u05d9\u05d0 \u05d4\u05e8\u05d2\u05e2...?"
+  },
+  {
+   "Language": 17,
+   "Text": "E cosa cazzo ha appena tirato fuori...?"
+  },
+  {
+   "Language": 18,
+   "Text": "I co on do cholery w\u0142a\u015bnie wyci\u0105gn\u0105\u0142...?"
+  },
+  {
+   "Language": 19,
+   "Text": "Dan apa yang dia baru keluarkan...?"
+  },
+  {
+   "Language": 20,
+   "Text": "\u098f\u09ac\u0982 \u09b8\u09c7 \u098f\u0987\u09ae\u09be\u09a4\u09cd\u09b0 \u0995\u09c0 \u09ac\u09c7\u09b0 \u0995\u09b0\u09c7\u099b\u09c7...?"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1015\u103c\u102e\u1038\u1010\u1031\u102c\u1037 \u101e\u1030\u1021\u1001\u102f\u1019\u103e\u1011\u102f\u1010\u103a\u1001\u1032\u1037\u1010\u102c\u1000\u1018\u102c\u101c\u1032...?"
+  },
+  {
+   "Language": 22,
+   "Text": "I koji je kurac upravo iznio...?"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039a\u03b1\u03b9 \u03c4\u03b9 \u03c3\u03c4\u03bf \u03b4\u03b9\u03ac\u03bf\u03bb\u03bf \u03ad\u03b2\u03b3\u03b1\u03bb\u03b5...;"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2a\u0d3f\u0d28\u0d4d\u0d28\u0d46 \u0d05\u0d35\u0d7b \u0d0e\u0d28\u0d4d\u0d24\u0d4d \u0d35\u0d3f\u0d21\u0d4d\u0d22\u0d3f\u0d24\u0d4d\u0d24\u0d2e\u0d3e\u0d23\u0d4d \u0d2a\u0d41\u0d31\u0d24\u0d4d\u0d24\u0d46\u0d1f\u0d41\u0d24\u0d4d\u0d24\u0d24\u0d4d...?"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0905\u0928\u093f \u0909\u0938\u0932\u0947 \u092d\u0930\u094d\u0916\u0930 \u0915\u0947 \u0932\u094d\u092f\u093e\u092f\u094b...?"
+  },
+  {
+   "Language": 26,
+   "Text": "\u0218i ce dracu tocmai a scos...?"
+  },
+  {
+   "Language": 27,
+   "Text": "At ano ang inilabas niya...?"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0406 \u0449\u043e, \u0432 \u0431\u0456\u0441\u0430, \u0432\u0456\u043d \u0449\u043e\u0439\u043d\u043e \u0432\u0438\u043d\u0456\u0441...?"
+  }
+ ]
+}

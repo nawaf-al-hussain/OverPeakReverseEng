@@ -1,0 +1,25 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 44895830016
+ },
+ "m_Name": "CanvasGroupFadeClip",
+ "canvasGroup": {
+  "exposedName": {
+   "id": "1224304952"
+  },
+  "defaultValue": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  }
+ },
+ "template": {
+  "Alpha": 1.0,
+  "ControlActive": 1
+ }
+}

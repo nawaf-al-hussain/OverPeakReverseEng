@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "SkellyStart (3)",
+ "DefaultText": "Come on..!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u52a0\u6cb9..\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1Vamos..!"
+  },
+  {
+   "Language": 3,
+   "Text": "Vamos l\u00e1 ..!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0414\u0430\u0432\u0430\u0439..!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u3055\u3042\u2026!"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc5b4\uc11c..!"
+  },
+  {
+   "Language": 7,
+   "Text": "Komm schon..!"
+  },
+  {
+   "Language": 8,
+   "Text": "Allez..!"
+  },
+  {
+   "Language": 9,
+   "Text": "Ayo..!"
+  },
+  {
+   "Language": 10,
+   "Text": "Haydi..!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e2d\u0e32\u0e19\u0e48\u0e32..!"
+  },
+  {
+   "Language": 12,
+   "Text": "C\u1ed1 l\u00ean..!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0647\u064a\u0627..!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u091a\u0932\u094b..!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bb5\u0bbe\u0bb0\u0bc1\u0b99\u0bcd\u0b95\u0bb3\u0bcd..!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d9\u05d0\u05dc\u05dc\u05d4..!"
+  },
+  {
+   "Language": 17,
+   "Text": "Forza..!"
+  },
+  {
+   "Language": 18,
+   "Text": "No dalej...!"
+  },
+  {
+   "Language": 19,
+   "Text": "Ayuh..!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09b8\u09c1\u09a8..!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101c\u102c\u1015\u102b..!"
+  },
+  {
+   "Language": 22,
+   "Text": "Hajde..!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0388\u03bb\u03b1..!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d35\u0d30\u0d42..!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0906\u0909\u0928\u0941\u0939\u094b\u0938\u094d ..!"
+  },
+  {
+   "Language": 26,
+   "Text": "Haide..!"
+  },
+  {
+   "Language": 27,
+   "Text": "Halika..!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0414\u0430\u0432\u0430\u0439...!"
+  }
+ ]
+}

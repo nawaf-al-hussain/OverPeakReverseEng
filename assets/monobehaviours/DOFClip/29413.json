@@ -1,0 +1,17 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 38990249984
+ },
+ "m_Name": "DOFClip",
+ "DOFValue": {
+  "focusDistance": 23.700000762939453,
+  "aperture": -2.200000047683716,
+  "focalLength": 55.0
+ }
+}

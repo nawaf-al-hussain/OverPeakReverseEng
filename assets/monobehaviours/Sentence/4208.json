@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Seq10A_StartLab (1)",
+ "DefaultText": "now this whole place is going down.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u73b0\u5728\u6574\u4e2a\u5730\u65b9\u90fd\u5728\u4e0b\u964d\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "ahora todo este lugar se est\u00e1 cayendo."
+  },
+  {
+   "Language": 3,
+   "Text": "agora todo esse lugar est\u00e1 desmoronando."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0442\u0435\u043f\u0435\u0440\u044c \u0432\u0441\u0435 \u044d\u0442\u043e \u043c\u0435\u0441\u0442\u043e \u0440\u0443\u0448\u0438\u0442\u0441\u044f."
+  },
+  {
+   "Language": 5,
+   "Text": "\u4eca\u3001\u3053\u306e\u5834\u6240\u5168\u4f53\u304c\u5d29\u58ca\u3057\u3064\u3064\u3042\u308a\u307e\u3059\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc774\uc81c \uc774 \uacf3 \uc804\uccb4\uac00 \ubb34\ub108\uc9c0\uace0 \uc788\uc2b5\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "Jetzt geht dieser ganze Ort unter."
+  },
+  {
+   "Language": 8,
+   "Text": "maintenant, tout cet endroit est en train de s'effondrer."
+  },
+  {
+   "Language": 9,
+   "Text": "sekarang seluruh tempat ini akan runtuh."
+  },
+  {
+   "Language": 10,
+   "Text": "\u015fimdi b\u00fct\u00fcn bu yer y\u0131k\u0131l\u0131yor."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e15\u0e2d\u0e19\u0e19\u0e35\u0e49\u0e2a\u0e16\u0e32\u0e19\u0e17\u0e35\u0e48\u0e17\u0e31\u0e49\u0e07\u0e2b\u0e21\u0e14\u0e19\u0e35\u0e49\u0e01\u0e33\u0e25\u0e31\u0e07\u0e1e\u0e31\u0e07\u0e17\u0e25\u0e32\u0e22"
+  },
+  {
+   "Language": 12,
+   "Text": "gi\u1edd to\u00e0n b\u1ed9 n\u01a1i n\u00e0y s\u1eafp s\u1ee5p \u0111\u1ed5."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u0622\u0646 \u0647\u0630\u0627 \u0627\u0644\u0645\u0643\u0627\u0646 \u0628\u0623\u0643\u0645\u0644\u0647 \u064a\u0646\u0647\u0627\u0631."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0905\u092c \u092f\u0939 \u092a\u0942\u0930\u0940 \u091c\u0917\u0939 \u0916\u093c\u0924\u094d\u092e \u0939\u094b \u0930\u0939\u0940 \u0939\u0948\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b87\u0baa\u0bcd\u0baa\u0bcb\u0ba4\u0bc1 \u0b87\u0ba8\u0bcd\u0ba4 \u0bae\u0bc1\u0bb4\u0bc1 \u0b87\u0b9f\u0bae\u0bc1\u0bae\u0bcd \u0b95\u0bc1\u0bb1\u0bc8\u0ba8\u0bcd\u0ba4\u0bc1 \u0bb5\u0bb0\u0bc1\u0b95\u0bbf\u0bb1\u0ba4\u0bc1."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e2\u05db\u05e9\u05d9\u05d5 \u05db\u05dc \u05d4\u05de\u05e7\u05d5\u05dd \u05d4\u05d6\u05d4 \u05d9\u05d5\u05e8\u05d3."
+  },
+  {
+   "Language": 17,
+   "Text": "ora tutto questo posto sta crollando."
+  },
+  {
+   "Language": 18,
+   "Text": "teraz ca\u0142e to miejsce si\u0119 wali."
+  },
+  {
+   "Language": 19,
+   "Text": "kini seluruh tempat ini akan runtuh."
+  },
+  {
+   "Language": 20,
+   "Text": "\u098f\u0996\u09a8 \u098f\u0987 \u09aa\u09c1\u09b0\u09cb \u099c\u09be\u09af\u09bc\u0997\u09be \u09a8\u09bf\u099a\u09c7 \u09af\u09be\u099a\u09cd\u099b\u09c7\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u1001\u102f \u1012\u102e\u1014\u1031\u101b\u102c \u1010\u1005\u103a\u1001\u102f\u101c\u102f\u1036\u1038 \u1015\u103c\u102d\u102f\u1000\u103b\u1014\u1031\u1015\u102b\u1015\u103c\u102e\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "sada cijelo ovo mjesto propada."
+  },
+  {
+   "Language": 23,
+   "Text": "\u03c4\u03ce\u03c1\u03b1 \u03cc\u03bb\u03bf \u03b1\u03c5\u03c4\u03cc \u03c4\u03bf \u03bc\u03ad\u03c1\u03bf\u03c2 \u03ba\u03b1\u03c4\u03b1\u03c1\u03c1\u03ad\u03b5\u03b9."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d07\u0d2a\u0d4d\u0d2a\u0d4b\u0d7e \u0d08 \u0d38\u0d4d\u0d25\u0d32\u0d02 \u0d2e\u0d41\u0d34\u0d41\u0d35\u0d7b \u0d24\u0d3e\u0d34\u0d47\u0d15\u0d4d\u0d15\u0d4d \u0d2a\u0d4b\u0d15\u0d41\u0d28\u0d4d\u0d28\u0d41."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0905\u092c \u092f\u094b \u0938\u092e\u094d\u092a\u0942\u0930\u094d\u0923 \u0920\u093e\u0909\u0901 \u0924\u0932 \u0917\u0907\u0930\u0939\u0947\u0915\u094b \u091b\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "acum tot acest loc se pr\u0103bu\u0219e\u0219te."
+  },
+  {
+   "Language": 27,
+   "Text": "ngayon ang buong lugar na ito ay bumababa."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0442\u0435\u043f\u0435\u0440 \u0432\u0441\u0435 \u0446\u0435 \u043c\u0456\u0441\u0446\u0435 \u0440\u0443\u0439\u043d\u0443\u0454\u0442\u044c\u0441\u044f."
+  }
+ ]
+}

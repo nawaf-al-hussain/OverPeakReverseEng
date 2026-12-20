@@ -1,0 +1,126 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 542
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 8036286464
+ },
+ "m_Name": "",
+ "material": [
+  {
+   "m_FileID": 3,
+   "m_PathID": 154
+  },
+  {
+   "m_FileID": 3,
+   "m_PathID": 156
+  },
+  {
+   "m_FileID": 3,
+   "m_PathID": 158
+  },
+  {
+   "m_FileID": 3,
+   "m_PathID": 159
+  }
+ ],
+ "textures": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 91
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 89
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 84
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 74
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 55
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 107
+  },
+  {
+   "m_FileID": 3,
+   "m_PathID": 645
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 70
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 87
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 97
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 48
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 59
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 57
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 69
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 71
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 46
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 80
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 27
+  }
+ ],
+ "framesPerSecond": 10.0,
+ "startFrameDelay": 2.0,
+ "endFrameDelay": 2.0,
+ "cyclesPerBannerOffset": 3,
+ "StaticRenderer": {
+  "m_FileID": 0,
+  "m_PathID": 85673
+ },
+ "CrackMaterials": [
+  {
+   "m_FileID": 3,
+   "m_PathID": 158
+  },
+  {
+   "m_FileID": 3,
+   "m_PathID": 154
+  },
+  {
+   "m_FileID": 3,
+   "m_PathID": 157
+  }
+ ]
+}

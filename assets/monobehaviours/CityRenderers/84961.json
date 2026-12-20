@@ -1,0 +1,193 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 33
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 45902462976
+ },
+ "m_Name": "",
+ "staticRenderers": [
+  {
+   "type": 0,
+   "renderer": {
+    "m_FileID": 0,
+    "m_PathID": 85675
+   }
+  },
+  {
+   "type": 1,
+   "renderer": {
+    "m_FileID": 0,
+    "m_PathID": 85177
+   }
+  },
+  {
+   "type": 2,
+   "renderer": {
+    "m_FileID": 0,
+    "m_PathID": 85170
+   }
+  },
+  {
+   "type": 3,
+   "renderer": {
+    "m_FileID": 0,
+    "m_PathID": 85149
+   }
+  },
+  {
+   "type": 4,
+   "renderer": {
+    "m_FileID": 0,
+    "m_PathID": 85605
+   }
+  },
+  {
+   "type": 5,
+   "renderer": {
+    "m_FileID": 0,
+    "m_PathID": 85163
+   }
+  },
+  {
+   "type": 6,
+   "renderer": {
+    "m_FileID": 0,
+    "m_PathID": 85300
+   }
+  },
+  {
+   "type": 7,
+   "renderer": {
+    "m_FileID": 0,
+    "m_PathID": 85219
+   }
+  },
+  {
+   "type": 8,
+   "renderer": {
+    "m_FileID": 0,
+    "m_PathID": 85585
+   }
+  },
+  {
+   "type": 9,
+   "renderer": {
+    "m_FileID": 0,
+    "m_PathID": 85368
+   }
+  },
+  {
+   "type": 10,
+   "renderer": {
+    "m_FileID": 0,
+    "m_PathID": 85217
+   }
+  },
+  {
+   "type": 11,
+   "renderer": {
+    "m_FileID": 0,
+    "m_PathID": 85077
+   }
+  },
+  {
+   "type": 12,
+   "renderer": {
+    "m_FileID": 0,
+    "m_PathID": 85627
+   }
+  },
+  {
+   "type": 13,
+   "renderer": {
+    "m_FileID": 0,
+    "m_PathID": 85207
+   }
+  },
+  {
+   "type": 14,
+   "renderer": {
+    "m_FileID": 0,
+    "m_PathID": 85349
+   }
+  },
+  {
+   "type": 15,
+   "renderer": {
+    "m_FileID": 0,
+    "m_PathID": 85319
+   }
+  },
+  {
+   "type": 16,
+   "renderer": {
+    "m_FileID": 0,
+    "m_PathID": 85684
+   }
+  },
+  {
+   "type": 17,
+   "renderer": {
+    "m_FileID": 0,
+    "m_PathID": 85450
+   }
+  },
+  {
+   "type": 18,
+   "renderer": {
+    "m_FileID": 0,
+    "m_PathID": 85642
+   }
+  },
+  {
+   "type": 19,
+   "renderer": {
+    "m_FileID": 0,
+    "m_PathID": 85571
+   }
+  },
+  {
+   "type": 20,
+   "renderer": {
+    "m_FileID": 0,
+    "m_PathID": 84971
+   }
+  },
+  {
+   "type": 21,
+   "renderer": {
+    "m_FileID": 0,
+    "m_PathID": 85673
+   }
+  },
+  {
+   "type": 22,
+   "renderer": {
+    "m_FileID": 0,
+    "m_PathID": 85481
+   }
+  },
+  {
+   "type": 23,
+   "renderer": {
+    "m_FileID": 0,
+    "m_PathID": 85020
+   }
+  },
+  {
+   "type": 24,
+   "renderer": {
+    "m_FileID": 0,
+    "m_PathID": 85614
+   }
+  }
+ ],
+ "BuildingRenderer": {
+  "m_FileID": 0,
+  "m_PathID": 85049
+ }
+}

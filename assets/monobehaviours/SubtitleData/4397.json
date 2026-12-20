@@ -1,0 +1,60 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "Seq7_AfterSkellyTalkend",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 630
+ },
+ "subtitles": [
+  {
+   "_time": 0.03612716868519783,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4174
+   }
+  },
+  {
+   "_time": 0.15316642820835114,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4542
+   }
+  },
+  {
+   "_time": 0.34971097111701965,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.39387309551239014,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4202
+   }
+  },
+  {
+   "_time": 0.5567010045051575,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4148
+   }
+  },
+  {
+   "_time": 0.8403317928314209,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4215
+   }
+  }
+ ]
+}

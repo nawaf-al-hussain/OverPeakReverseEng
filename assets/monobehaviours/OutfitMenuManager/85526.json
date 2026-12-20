@@ -1,0 +1,90 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 519
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 43587207168
+ },
+ "m_Name": "",
+ "OutfitContainer": {
+  "m_FileID": 0,
+  "m_PathID": 84559
+ },
+ "OutfitUI_Template": {
+  "category": "Interface",
+  "id": "OutfitMenu",
+  "index": 0
+ },
+ "PreviewSuit": {
+  "m_FileID": 0,
+  "m_PathID": 85286
+ },
+ "PlayerSuit": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "EquipButton": {
+  "m_FileID": 0,
+  "m_PathID": 85617
+ },
+ "UnlockButton": {
+  "m_FileID": 0,
+  "m_PathID": 85128
+ },
+ "TryNowButton": {
+  "m_FileID": 0,
+  "m_PathID": 85321
+ },
+ "LockedButton": {
+  "m_FileID": 0,
+  "m_PathID": 85399
+ },
+ "CreditsLabel": {
+  "m_FileID": 0,
+  "m_PathID": 85679
+ },
+ "TryNowLabel": {
+  "m_FileID": 0,
+  "m_PathID": 85461
+ },
+ "PurchaseAudio": {
+  "category": "Interface",
+  "id": "OutfitSkill",
+  "index": 0
+ },
+ "EquipAudio": {
+  "category": "Interface",
+  "id": "OutfitSkill",
+  "index": 1
+ },
+ "SuitName": {
+  "m_FileID": 0,
+  "m_PathID": 85172
+ },
+ "SuitDescription": {
+  "m_FileID": 0,
+  "m_PathID": 85046
+ },
+ "MenuRoot": {
+  "m_FileID": 0,
+  "m_PathID": 84793
+ },
+ "OnTryNowRequested": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "TrialReplaceMessage": {
+  "category": "General",
+  "id": "Suits",
+  "index": 0
+ },
+ "TrialEndedMessage": {
+  "category": "General",
+  "id": "Suits",
+  "index": 1
+ }
+}

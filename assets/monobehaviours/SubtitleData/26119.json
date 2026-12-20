@@ -1,0 +1,39 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "Female_01 (Panicing) (0)",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 2364
+ },
+ "subtitles": [
+  {
+   "_time": 0.20730116963386536,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29523
+   }
+  },
+  {
+   "_time": 0.508474588394165,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26231
+   }
+  },
+  {
+   "_time": 0.9856584072113037,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 557
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 27934064640
+ },
+ "m_Name": "",
+ "action": 0,
+ "waypointIndex": 0,
+ "CollidersToIgnore": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 76656
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 76604
+  }
+ ],
+ "oncePerTrain": 1
+}

@@ -1,0 +1,39 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "Seq7_BeforeNullumBoss",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 571
+ },
+ "subtitles": [
+  {
+   "_time": 0.09278350323438644,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4183
+   }
+  },
+  {
+   "_time": 0.760644257068634,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.8321060538291931,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4530
+   }
+  }
+ ]
+}

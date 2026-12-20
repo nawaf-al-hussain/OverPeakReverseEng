@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Thugs (BumpReaction) (Timid) (3) (0)",
+ "DefaultText": "THE FUCK?!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4ed6\u5988\u7684\uff1f\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1\u00bfQUE MIERDA?!"
+  },
+  {
+   "Language": 3,
+   "Text": "QUE PORRA?!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041d\u0410\u0425\u0415\u0420?!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30af\u30bd?!"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc528\ubc1c?!"
+  },
+  {
+   "Language": 7,
+   "Text": "ZUM Teufel?!"
+  },
+  {
+   "Language": 8,
+   "Text": "LA BAISE ?!"
+  },
+  {
+   "Language": 9,
+   "Text": "APA?!"
+  },
+  {
+   "Language": 10,
+   "Text": "Lanet olsun mu?!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e44\u0e2d\u0e49\u0e40\u0e2b\u0e35\u0e49\u0e22!"
+  },
+  {
+   "Language": 12,
+   "Text": "C\u00c1I QU\u00c1I?!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u0644\u0639\u0646\u0629\u061f!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092c\u0915\u0935\u093e\u0938?!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba4\u0bbf \u0b83\u0baa\u0b95\u0bcd?!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05dc\u05e2\u05d6\u05d0\u05d6\u05dc?!"
+  },
+  {
+   "Language": 17,
+   "Text": "CAZZO?!"
+  },
+  {
+   "Language": 18,
+   "Text": "DO KURWA?!"
+  },
+  {
+   "Language": 19,
+   "Text": "SIalan?!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09ab\u09be\u0995?!"
+  },
+  {
+   "Language": 21,
+   "Text": "FUCK?!"
+  },
+  {
+   "Language": 22,
+   "Text": "KRAGA ?!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0393\u0391\u039c\u0391;!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d26 \u0d2b\u0d15\u0d4d\u0d15\u0d4d?!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0926 \u092b\u0915?!"
+  },
+  {
+   "Language": 26,
+   "Text": "dracu?!"
+  },
+  {
+   "Language": 27,
+   "Text": "THE FUCK?!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041d\u0410 \u0425\u0420\u042f?!"
+  }
+ ]
+}

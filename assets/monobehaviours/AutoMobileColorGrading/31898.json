@@ -1,0 +1,40 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 8213
+ },
+ "m_Enabled": 0,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 38017171456
+ },
+ "m_Name": "",
+ "tonemapMaterial": {
+  "m_FileID": 0,
+  "m_PathID": 5
+ },
+ "shader": {
+  "m_FileID": 0,
+  "m_PathID": 1215
+ },
+ "useAutoExposureMode": 1,
+ "adaptiveTextureSize": 32,
+ "middleGrey": 0.30000001192092896,
+ "white": 1.0,
+ "adaptionSpeed": 3.0,
+ "clampExposure": {
+  "x": 1.0,
+  "y": 2.0
+ },
+ "validRenderTextureFormat": 0,
+ "toneMapping": 0,
+ "OveralExposure": 0.24699999392032623,
+ "Contrast": 0.949999988079071,
+ "Saturation": 0.20100000500679016,
+ "Gamma": 0.550000011920929,
+ "Brightness": 1.0,
+ "vignetteIntensity": 0.10000000149011612,
+ "R": 0.0,
+ "G": 0.0,
+ "B": 0.0
+}

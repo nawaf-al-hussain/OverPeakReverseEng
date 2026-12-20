@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_01 (BumpReaction) (Timid) (0) (2)",
+ "DefaultText": "Please don't hurt me...",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u8bf7\u4e0d\u8981\u4f24\u5bb3\u6211......"
+  },
+  {
+   "Language": 2,
+   "Text": "Por favor no me hagas da\u00f1o..."
+  },
+  {
+   "Language": 3,
+   "Text": "Por favor, n\u00e3o me machuque..."
+  },
+  {
+   "Language": 4,
+   "Text": "\u041f\u043e\u0436\u0430\u043b\u0443\u0439\u0441\u0442\u0430, \u043d\u0435 \u0434\u0435\u043b\u0430\u0439\u0442\u0435 \u043c\u043d\u0435 \u0431\u043e\u043b\u044c\u043d\u043e..."
+  },
+  {
+   "Language": 5,
+   "Text": "\u3069\u3046\u304b\u79c1\u3092\u50b7\u3064\u3051\u306a\u3044\u3067\u304f\u3060\u3055\u3044..."
+  },
+  {
+   "Language": 6,
+   "Text": "\uc544\ud504\uc9c0 \ub9d0\uc544\uc8fc\uc138\uc694..."
+  },
+  {
+   "Language": 7,
+   "Text": "Bitte tu mir nicht weh..."
+  },
+  {
+   "Language": 8,
+   "Text": "S'il vous pla\u00eet, ne me faites pas de mal..."
+  },
+  {
+   "Language": 9,
+   "Text": "Tolong jangan sakiti aku..."
+  },
+  {
+   "Language": 10,
+   "Text": "L\u00fctfen beni incitme..."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e44\u0e14\u0e49\u0e42\u0e1b\u0e23\u0e14\u0e2d\u0e22\u0e48\u0e32\u0e17\u0e33\u0e23\u0e49\u0e32\u0e22\u0e09\u0e31\u0e19\u0e40\u0e25\u0e22..."
+  },
+  {
+   "Language": 12,
+   "Text": "Xin \u0111\u1eebng l\u00e0m t\u1ed5n th\u01b0\u01a1ng t\u00f4i..."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0645\u0646 \u0641\u0636\u0644\u0643 \u0644\u0627 \u062a\u0624\u0630\u064a\u0646\u064a..."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0915\u0943\u092a\u092f\u093e \u092e\u0941\u091d\u0947 \u091a\u094b\u091f \u0928 \u092a\u0939\u0941\u0901\u091a\u093e\u090f\u0901..."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba4\u0baf\u0bb5\u0bc1 \u0b9a\u0bc6\u0baf\u0bcd\u0ba4\u0bc1 \u0b8e\u0ba9\u0bcd\u0ba9\u0bc8 \u0b95\u0bbe\u0baf\u0baa\u0bcd\u0baa\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4\u0bbe\u0ba4\u0bc0\u0bb0\u0bcd\u0b95\u0bb3\u0bcd..."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d1\u05d1\u05e7\u05e9\u05d4 \u05d0\u05dc \u05ea\u05e4\u05d2\u05e2 \u05d1\u05d9..."
+  },
+  {
+   "Language": 17,
+   "Text": "Per favore, non farmi del male..."
+  },
+  {
+   "Language": 18,
+   "Text": "Prosz\u0119, nie r\u00f3b mi krzywdy..."
+  },
+  {
+   "Language": 19,
+   "Text": "Tolong jangan sakiti saya..."
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a6\u09af\u09bc\u09be \u0995\u09b0\u09c7 \u0986\u09ae\u09be\u0995\u09c7 \u0986\u0998\u09be\u09a4 \u0995\u09b0\u09ac\u09c7\u09a8 \u09a8\u09be..."
+  },
+  {
+   "Language": 21,
+   "Text": "\u1000\u103b\u1031\u1038\u1007\u1030\u1038\u1015\u103c\u102f\u1015\u103c\u102e\u1038 \u1004\u102b\u1037\u1000\u102d\u102f \u1019\u1011\u102d\u1001\u102d\u102f\u1000\u103a\u1005\u1031\u1014\u1032\u1037..."
+  },
+  {
+   "Language": 22,
+   "Text": "Molim te, nemoj me povrijediti..."
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a3\u03b5 \u03c0\u03b1\u03c1\u03b1\u03ba\u03b1\u03bb\u03ce \u03bc\u03b7 \u03bc\u03b5 \u03c0\u03bb\u03b7\u03b3\u03ce\u03bd\u03b5\u03b9\u03c2..."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d26\u0d2f\u0d35\u0d3e\u0d2f\u0d3f \u0d0e\u0d28\u0d4d\u0d28\u0d46 \u0d35\u0d47\u0d26\u0d28\u0d3f\u0d2a\u0d4d\u0d2a\u0d3f\u0d15\u0d4d\u0d15\u0d30\u0d41\u0d24\u0d4d..."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0915\u0943\u092a\u092f\u093e \u092e\u0932\u093e\u0908 \u0926\u0941\u0916\u093f\u0924 \u0928\u0917\u0930\u094d\u0928\u0941\u0939\u094b\u0938\u094d..."
+  },
+  {
+   "Language": 26,
+   "Text": "Te rog, nu m\u0103 r\u0103ni..."
+  },
+  {
+   "Language": 27,
+   "Text": "Mangyaring huwag mo akong saktan..."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0411\u0443\u0434\u044c \u043b\u0430\u0441\u043a\u0430, \u043d\u0435 \u0440\u043e\u0431\u0438 \u043c\u0435\u043d\u0456 \u0431\u043e\u043b\u044f\u0447\u0435..."
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "QuestStart2 (1)",
+ "DefaultText": "Better check that out.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6700\u597d\u68c0\u67e5\u4e00\u4e0b\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Ser\u00e1 mejor que compruebes eso."
+  },
+  {
+   "Language": 3,
+   "Text": "Melhor verificar isso."
+  },
+  {
+   "Language": 4,
+   "Text": "\u041b\u0443\u0447\u0448\u0435 \u044d\u0442\u043e \u043f\u0440\u043e\u0432\u0435\u0440\u0438\u0442\u044c."
+  },
+  {
+   "Language": 5,
+   "Text": "\u78ba\u8a8d\u3057\u305f\u307b\u3046\u304c\u3044\u3044\u3067\u3057\u3087\u3046\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\ud655\uc778\ud574 \ubcf4\uc138\uc694."
+  },
+  {
+   "Language": 7,
+   "Text": "Schauen Sie sich das besser an."
+  },
+  {
+   "Language": 8,
+   "Text": "Mieux vaut v\u00e9rifier \u00e7a."
+  },
+  {
+   "Language": 9,
+   "Text": "Lebih baik periksa itu."
+  },
+  {
+   "Language": 10,
+   "Text": "\u015euna bir baksan iyi olur."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e25\u0e2d\u0e07\u0e14\u0e39\u0e14\u0e35\u0e01\u0e27\u0e48\u0e32"
+  },
+  {
+   "Language": 12,
+   "Text": "T\u1ed1t h\u01a1n h\u00e3y ki\u1ec3m tra \u0111i\u1ec1u \u0111\u00f3."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0645\u0646 \u0627\u0644\u0623\u0641\u0636\u0644 \u0627\u0644\u062a\u062d\u0642\u0642 \u0645\u0646 \u0630\u0644\u0643."
+  },
+  {
+   "Language": 14,
+   "Text": "\u092c\u0947\u0939\u0924\u0930 \u0939\u094b\u0917\u093e \u0915\u093f \u0907\u0938\u0947 \u091c\u093e\u0902\u091a\u0947\u0902\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b85\u0ba4\u0bc8\u0b9a\u0bcd \u0b9a\u0bb0\u0bbf\u0baa\u0bbe\u0bb0\u0bcd\u0baa\u0bcd\u0baa\u0ba4\u0bc1 \u0ba8\u0bb2\u0bcd\u0bb2\u0ba4\u0bc1."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e2\u05d3\u05d9\u05e3 \u05dc\u05d1\u05d3\u05d5\u05e7 \u05d0\u05ea \u05d6\u05d4."
+  },
+  {
+   "Language": 17,
+   "Text": "Meglio verificarlo."
+  },
+  {
+   "Language": 18,
+   "Text": "Lepiej to sprawd\u017a."
+  },
+  {
+   "Language": 19,
+   "Text": "Lebih baik semak itu."
+  },
+  {
+   "Language": 20,
+   "Text": "\u098f\u099f\u09bf \u09aa\u09b0\u09c0\u0995\u09cd\u09b7\u09be \u0995\u09b0\u09c7 \u09a6\u09c7\u0996\u09c1\u09a8\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u1032\u1012\u102b\u1000\u102d\u102f \u1015\u102d\u102f\u1000\u1031\u102c\u1004\u103a\u1038\u1021\u1031\u102c\u1004\u103a \u1005\u1005\u103a\u1000\u103c\u100a\u1037\u103a\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Bolje provjeri to."
+  },
+  {
+   "Language": 23,
+   "Text": "\u0395\u03bb\u03ad\u03b3\u03be\u03c4\u03b5 \u03ba\u03b1\u03bb\u03cd\u03c4\u03b5\u03c1\u03b1 \u03b1\u03c5\u03c4\u03cc."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d05\u0d24\u0d4d \u0d2a\u0d30\u0d3f\u0d36\u0d4b\u0d27\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d28\u0d4d\u0d28\u0d24\u0d3e\u0d23\u0d4d \u0d28\u0d32\u0d4d\u0d32\u0d24\u0d4d."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0930\u093e\u092e\u094d\u0930\u094b\u0938\u0901\u0917 \u091c\u093e\u0901\u091a \u0917\u0930\u094d\u0928\u0941\u0939\u094b\u0938\u094d\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Mai bine verifica\u021bi asta."
+  },
+  {
+   "Language": 27,
+   "Text": "Mas mahusay na suriin iyon."
+  },
+  {
+   "Language": 28,
+   "Text": "\u041a\u0440\u0430\u0449\u0435 \u043f\u0435\u0440\u0435\u0432\u0456\u0440\u0442\u0435 \u0446\u0435."
+  }
+ ]
+}

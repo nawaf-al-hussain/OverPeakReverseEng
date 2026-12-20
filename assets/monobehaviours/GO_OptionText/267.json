@@ -1,0 +1,25 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 18404605952
+ },
+ "m_Name": "Controls Opacity",
+ "Label": {
+  "m_FileID": 0,
+  "m_PathID": 421
+ },
+ "Description": {
+  "m_FileID": 0,
+  "m_PathID": 405
+ },
+ "Preview": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "Skip": 0
+}

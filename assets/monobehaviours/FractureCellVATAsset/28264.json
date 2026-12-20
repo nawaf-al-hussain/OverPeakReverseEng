@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20434649088
+ },
+ "m_Name": "Bench_Frac_VATAsset",
+ "mesh": {
+  "m_FileID": 0,
+  "m_PathID": 1015
+ },
+ "material": {
+  "m_FileID": 0,
+  "m_PathID": 153
+ },
+ "animationTexture": {
+  "m_FileID": 0,
+  "m_PathID": 511
+ },
+ "legacyAnimationClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "cellCount": 44,
+ "frameCount": 11,
+ "fps": 5.0,
+ "duration": 2.0
+}

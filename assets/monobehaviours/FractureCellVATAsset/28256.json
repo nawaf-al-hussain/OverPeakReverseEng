@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20434649088
+ },
+ "m_Name": "InfantSkel_Body_Fracture_VATAsset",
+ "mesh": {
+  "m_FileID": 0,
+  "m_PathID": 993
+ },
+ "material": {
+  "m_FileID": 0,
+  "m_PathID": 86
+ },
+ "animationTexture": {
+  "m_FileID": 0,
+  "m_PathID": 724
+ },
+ "legacyAnimationClip": {
+  "m_FileID": 0,
+  "m_PathID": 1563
+ },
+ "cellCount": 107,
+ "frameCount": 91,
+ "fps": 15.0,
+ "duration": 6.0
+}

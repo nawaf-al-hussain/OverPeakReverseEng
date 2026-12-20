@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_03 (Panicing) (1) (0)",
+ "DefaultText": "HE'S GONE CRAZY!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4ed6\u75af\u4e86\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1SE HA VOLvido LOCO!"
+  },
+  {
+   "Language": 3,
+   "Text": "ELE FICOU LOUCO!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041e\u041d \u0421\u043e\u0448\u0435\u043b \u0441 \u0443\u043c\u0430!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u5f7c\u306f\u304a\u304b\u3057\u304f\u306a\u3063\u305f!"
+  },
+  {
+   "Language": 6,
+   "Text": "\uadf8\ub294 \ubbf8\ucce4\uc5b4\uc694!"
+  },
+  {
+   "Language": 7,
+   "Text": "ER IST VERR\u00dcCKT!"
+  },
+  {
+   "Language": 8,
+   "Text": "IL EST DEVENU FOU\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "DIA GILA!"
+  },
+  {
+   "Language": 10,
+   "Text": "\u00c7ILDIRDI!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e02\u0e32\u0e1a\u0e49\u0e32\u0e44\u0e1b\u0e41\u0e25\u0e49\u0e27!"
+  },
+  {
+   "Language": 12,
+   "Text": "ANH \u0110\u00c3 \u0110I\u00caN!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0644\u0642\u062f \u0623\u0635\u0628\u062d \u0645\u062c\u0646\u0648\u0646\u064b\u0627!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0935\u0939 \u092a\u093e\u0917\u0932 \u0939\u094b \u0917\u092f\u093e \u0939\u0948!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b85\u0bb5\u0bb0\u0bcd \u0baa\u0bc8\u0ba4\u0bcd\u0ba4\u0bbf\u0baf\u0bae\u0bbe\u0b95\u0bbf\u0bb5\u0bbf\u0b9f\u0bcd\u0b9f\u0bbe\u0bb0\u0bcd!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05d5\u05d0 \u05d4\u05e9\u05ea\u05d2\u05e2!"
+  },
+  {
+   "Language": 17,
+   "Text": "\u00c8 IMPAZZITO!"
+  },
+  {
+   "Language": 18,
+   "Text": "ON oszala\u0142!"
+  },
+  {
+   "Language": 19,
+   "Text": "DIA DAH GILA!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b8\u09c7 \u09aa\u09be\u0997\u09b2 \u09b9\u09af\u09bc\u09c7 \u0997\u09c7\u099b\u09c7!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101e\u1030 \u101b\u1030\u1038\u101e\u103d\u102c\u1038\u1015\u103c\u102e\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "ON JE POLUDIO!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a4\u03a1\u0395\u039b\u0391\u0398\u0397\u039a\u0395!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d05\u0d35\u0d7b \u0d2d\u0d4d\u0d30\u0d3e\u0d28\u0d4d\u0d24\u0d28\u0d3e\u0d2f\u0d3f!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u090a \u092a\u093e\u0917\u0932 \u092d\u090f\u0915\u094b \u091b!"
+  },
+  {
+   "Language": 26,
+   "Text": "A \u00ceNNEBUN!"
+  },
+  {
+   "Language": 27,
+   "Text": "NABALIW NA SIYA!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u0406\u041d \u0417\u0406\u0428\u0415\u041b \u0417 \u0411\u041e\u0416\u0415\u041b\u042f!"
+  }
+ ]
+}

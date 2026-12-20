@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_03 (WhileDriving) (2) (0)",
+ "DefaultText": "MOVE!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u79fb\u52a8\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1MU\u00c9VETE!"
+  },
+  {
+   "Language": 3,
+   "Text": "MOVA-SE!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0414\u0412\u0418\u0413\u0410\u0419\u0422\u0415\u0421\u042c!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u79fb\u52d5!"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc774\ub3d9!"
+  },
+  {
+   "Language": 7,
+   "Text": "BEWEGEN!"
+  },
+  {
+   "Language": 8,
+   "Text": "BOUGEZ\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "BERGERAK!"
+  },
+  {
+   "Language": 10,
+   "Text": "HAREKETE GE\u00c7!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e22\u0e49\u0e32\u0e22!"
+  },
+  {
+   "Language": 12,
+   "Text": "DI CHUY\u1ec2N!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u062a\u062d\u0631\u0643!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0939\u091f\u094b!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bae\u0bc2\u0bb5\u0bcd!"
+  },
+  {
+   "Language": 16,
+   "Text": "MOVE!"
+  },
+  {
+   "Language": 17,
+   "Text": "MUOVITI!"
+  },
+  {
+   "Language": 18,
+   "Text": "RUCH!"
+  },
+  {
+   "Language": 19,
+   "Text": "MOVE!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09ae\u09c1\u09ad!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101b\u103d\u103e\u1031\u1037\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "POKRENI!"
+  },
+  {
+   "Language": 23,
+   "Text": "MOVE!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2e\u0d42\u0d35\u0d4d!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0938\u093e\u0930\u094d\u0928\u0941\u0939\u094b\u0938\u094d!"
+  },
+  {
+   "Language": 26,
+   "Text": "MUTA\u021aI!"
+  },
+  {
+   "Language": 27,
+   "Text": "MOVE!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0420\u0423\u0428\u0410\u0419\u0421\u042f!"
+  }
+ ]
+}

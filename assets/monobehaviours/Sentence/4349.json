@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "HOW TO UNLOCK",
+ "DefaultText": "HOW TO UNLOCK ?",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5982\u4f55\u89e3\u9501\uff1f"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00bfC\u00d3MO DESBLOQUEAR?"
+  },
+  {
+   "Language": 3,
+   "Text": "COMO DESBLOQUEAR?"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041a\u0410\u041a \u0420\u0410\u0417\u0411\u041b\u041e\u041a\u0418\u0420\u041e\u0412\u0410\u0422\u042c?"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30ed\u30c3\u30af\u3092\u89e3\u9664\u3059\u308b\u306b\u306f?"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc7a0\uae08\uc744 \ud574\uc81c\ud558\ub294 \ubc29\ubc95?"
+  },
+  {
+   "Language": 7,
+   "Text": "WIE ENTSPERRT WERDEN?"
+  },
+  {
+   "Language": 8,
+   "Text": "COMMENT D\u00c9BLOQUER ?"
+  },
+  {
+   "Language": 9,
+   "Text": "BAGAIMANA CARA MEMBUKA?"
+  },
+  {
+   "Language": 10,
+   "Text": "K\u0130L\u0130T NASIL A\u00c7ILIR?"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e08\u0e30\u0e1b\u0e25\u0e14\u0e25\u0e47\u0e2d\u0e04\u0e44\u0e14\u0e49\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e44\u0e23?"
+  },
+  {
+   "Language": 12,
+   "Text": "L\u00c0M TH\u1ebe N\u00c0O \u0110\u1ec2 M\u1ede KH\u00d3A?"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0643\u064a\u0641\u064a\u0629 \u0641\u062a\u062d \u0627\u0644\u0642\u0641\u0644\u061f"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0905\u0928\u0932\u0949\u0915 \u0915\u0948\u0938\u0947 \u0915\u0930\u0947\u0902?"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b8e\u0baa\u0bcd\u0baa\u0b9f\u0bbf \u0ba4\u0bbf\u0bb1\u0baa\u0bcd\u0baa\u0ba4\u0bc1?"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05d9\u05da \u05dc\u05e4\u05ea\u05d5\u05d7?"
+  },
+  {
+   "Language": 17,
+   "Text": "COME SBLOCCARE?"
+  },
+  {
+   "Language": 18,
+   "Text": "JAK ODBLOKOWA\u0106?"
+  },
+  {
+   "Language": 19,
+   "Text": "BAGAIMANA NAK BUKA KUNCI ?"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0995\u09bf\u09ad\u09be\u09ac\u09c7 \u0986\u09a8\u09b2\u0995 \u0995\u09b0\u09ac\u09c7\u09a8?"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101c\u1031\u102c\u1037\u1001\u103a\u1016\u103d\u1004\u1037\u103a\u1014\u100a\u103a\u1038"
+  },
+  {
+   "Language": 22,
+   "Text": "KAKO OTKLJU\u010cATI?"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a0\u03a9\u03a3 \u039d\u0391 \u039e\u0395\u039a\u039b\u0395\u0399\u0394\u03a9\u0394\u03a9;"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d0e\u0d19\u0d4d\u0d19\u0d28\u0d46 \u0d05\u0d7a\u0d32\u0d4b\u0d15\u0d4d\u0d15\u0d4d \u0d1a\u0d46\u0d2f\u0d4d\u0d2f\u0d3e\u0d02?"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0915\u0938\u0930\u0940 \u0905\u0928\u0932\u0915 \u0917\u0930\u094d\u0928\u0947?"
+  },
+  {
+   "Language": 26,
+   "Text": "CUM SE DEBLOCEAZ\u0102?"
+  },
+  {
+   "Language": 27,
+   "Text": "PAANO I-UNLOCK?"
+  },
+  {
+   "Language": 28,
+   "Text": "\u042f\u041a \u0420\u041e\u0417\u0411\u041b\u041e\u041a\u0423\u0412\u0410\u0422\u0418?"
+  }
+ ]
+}

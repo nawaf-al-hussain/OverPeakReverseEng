@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "LABORATORY",
+ "DefaultText": "LABORATORY",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5b9e\u9a8c\u5ba4"
+  },
+  {
+   "Language": 2,
+   "Text": "LABORATORIO"
+  },
+  {
+   "Language": 3,
+   "Text": "LABORAT\u00d3RIO"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041b\u0410\u0411\u041e\u0420\u0410\u0422\u041e\u0420\u0418\u042f"
+  },
+  {
+   "Language": 5,
+   "Text": "\u7814\u7a76\u6240"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc2e4\ud5d8\uc2e4"
+  },
+  {
+   "Language": 7,
+   "Text": "LABOR"
+  },
+  {
+   "Language": 8,
+   "Text": "LABORATOIRE"
+  },
+  {
+   "Language": 9,
+   "Text": "LABORATORIUM"
+  },
+  {
+   "Language": 10,
+   "Text": "LABORATUVAR"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2b\u0e49\u0e2d\u0e07\u0e1b\u0e0f\u0e34\u0e1a\u0e31\u0e15\u0e34\u0e01\u0e32\u0e23"
+  },
+  {
+   "Language": 12,
+   "Text": "PH\u00d2NG TH\u00cd NGHI\u1ec6M"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0645\u0639\u0645\u0644"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092a\u094d\u0930\u092f\u094b\u0917\u0936\u093e\u0932\u093e"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b86\u0baf\u0bcd\u0bb5\u0b95\u0bae\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05de\u05e2\u05d1\u05d3\u05d4"
+  },
+  {
+   "Language": 17,
+   "Text": "LABORATORIO"
+  },
+  {
+   "Language": 18,
+   "Text": "LABORATORIUM"
+  },
+  {
+   "Language": 19,
+   "Text": "MAKMAL"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b2\u09cd\u09af\u09be\u09ac\u09b0\u09c7\u099f\u09b0\u09bf"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1013\u102c\u1010\u103a\u1001\u103d\u1032\u1001\u1014\u103a\u1038"
+  },
+  {
+   "Language": 22,
+   "Text": "LABORATORIJ"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0395\u03a1\u0393\u0391\u03a3\u03a4\u0397\u03a1\u0399\u039f"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d32\u0d2c\u0d4b\u0d31\u0d1f\u0d4d\u0d1f\u0d31\u0d3f"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092a\u094d\u0930\u092f\u094b\u0917\u0936\u093e\u0932\u093e"
+  },
+  {
+   "Language": 26,
+   "Text": "LABORATOR"
+  },
+  {
+   "Language": 27,
+   "Text": "LABORATORY"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041b\u0410\u0411\u041e\u0420\u0410\u0422\u041e\u0420\u0406\u042f"
+  }
+ ]
+}

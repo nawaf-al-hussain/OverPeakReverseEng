@@ -1,0 +1,85 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 37832622080
+ },
+ "m_Name": "IntroductionStart",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 29889
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26521
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27100
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27268
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27374
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29202
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29582
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29119
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29875
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28978
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26339
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26374
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27178
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29731
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26790
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

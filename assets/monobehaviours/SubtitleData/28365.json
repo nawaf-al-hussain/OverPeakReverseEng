@@ -1,0 +1,298 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "MC_Intro",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 2558
+ },
+ "subtitles": [
+  {
+   "_time": 0.003000000026077032,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26507
+   }
+  },
+  {
+   "_time": 0.03889627009630203,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.051434263586997986,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27674
+   }
+  },
+  {
+   "_time": 0.07323326915502548,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.08406154066324234,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 30088
+   }
+  },
+  {
+   "_time": 0.10954631119966507,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.12200000137090683,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27758
+   }
+  },
+  {
+   "_time": 0.1518000066280365,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.17399999499320984,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27050
+   }
+  },
+  {
+   "_time": 0.22735796868801117,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.25,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27358
+   }
+  },
+  {
+   "_time": 0.28999999165534973,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29132
+   }
+  },
+  {
+   "_time": 0.3176638185977936,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.32949015498161316,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29265
+   }
+  },
+  {
+   "_time": 0.36182335019111633,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 28756
+   }
+  },
+  {
+   "_time": 0.38279664516448975,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.40384653210639954,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29905
+   }
+  },
+  {
+   "_time": 0.4415954351425171,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.45299145579338074,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26620
+   }
+  },
+  {
+   "_time": 0.4843304753303528,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26758
+   }
+  },
+  {
+   "_time": 0.5019999742507935,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.5170940160751343,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27232
+   }
+  },
+  {
+   "_time": 0.5415977835655212,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.5641025900840759,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26973
+   }
+  },
+  {
+   "_time": 0.5888000130653381,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 30060
+   }
+  },
+  {
+   "_time": 0.6178147196769714,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26547
+   }
+  },
+  {
+   "_time": 0.6701071262359619,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.6783999800682068,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29198
+   }
+  },
+  {
+   "_time": 0.7139734625816345,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.7253566384315491,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27573
+   }
+  },
+  {
+   "_time": 0.7606837749481201,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.7820512652397156,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27021
+   }
+  },
+  {
+   "_time": 0.8140000104904175,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 28842
+   }
+  },
+  {
+   "_time": 0.8490028381347656,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26382
+   }
+  },
+  {
+   "_time": 0.8717948794364929,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.8846153616905212,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29228
+   }
+  },
+  {
+   "_time": 0.9074074029922485,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.9162999987602234,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 28483
+   }
+  },
+  {
+   "_time": 0.9480000138282776,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.9580000042915344,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29166
+   }
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1627389952
+ },
+ "m_Name": "Peak 2099",
+ "Name": {
+  "m_FileID": 0,
+  "m_PathID": 29880
+ },
+ "Description": {
+  "m_FileID": 0,
+  "m_PathID": 27783
+ },
+ "Icon": {
+  "m_FileID": 0,
+  "m_PathID": 3033
+ },
+ "Template": {
+  "m_FileID": 0,
+  "m_PathID": 30983
+ },
+ "UnlockByDefault": 0,
+ "CustomUnlock": 1,
+ "UnlockMessage": {
+  "m_FileID": 0,
+  "m_PathID": 29122
+ },
+ "Credits": 200,
+ "TryUsingAds": 1
+}

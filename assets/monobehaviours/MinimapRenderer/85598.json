@@ -1,0 +1,96 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 578
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 35735470080
+ },
+ "m_Name": "",
+ "_minimapCamera": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_minimapTexture": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "Interactable": 1,
+ "m_layerMask": {
+  "m_Bits": 268435456
+ },
+ "_minimapGroup": {
+  "m_FileID": 0,
+  "m_PathID": 451
+ },
+ "PlayerIndicator": {
+  "category": "Marker",
+  "id": "Marker",
+  "index": 1
+ },
+ "WaypointMarker": {
+  "category": "Marker",
+  "id": "Marker",
+  "index": 2
+ },
+ "WaypointPlaceAudio": {
+  "category": "Interface",
+  "id": "Marker",
+  "index": 1
+ },
+ "MarkerClickAudio": {
+  "category": "Interface",
+  "id": "Generic",
+  "index": 1
+ },
+ "dontControl": 0,
+ "_rotationOffset": {
+  "x": 45.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "_zoomMinMax": {
+  "x": 0.0,
+  "y": 1500.0
+ },
+ "_positonOffset": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": -100.0
+ },
+ "_zoomOut": 0.0,
+ "_miniMode": 1,
+ "_fov": 100.0,
+ "_offset": 150.0,
+ "_pauseMenu": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "ExcludeRegions": [],
+ "_mainElements": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "panThreshold": 50.0,
+ "zoomSpeed": 0.10000000149011612,
+ "panSpeed": 1.0,
+ "_pan": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "panBounds": {
+  "m_Center": {
+   "x": -700.0,
+   "y": 0.0,
+   "z": -500.0
+  },
+  "m_Extent": {
+   "x": 2940.5,
+   "y": 0.0,
+   "z": 3200.0
+  }
+ }
+}

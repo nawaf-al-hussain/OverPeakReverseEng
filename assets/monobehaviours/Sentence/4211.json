@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Back From the Dead (Title)",
+ "DefaultText": "Back From the Dead",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6b7b\u800c\u590d\u751f"
+  },
+  {
+   "Language": 2,
+   "Text": "De vuelta de la muerte"
+  },
+  {
+   "Language": 3,
+   "Text": "De volta dos mortos"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0412\u043e\u0437\u0432\u0440\u0430\u0449\u0435\u043d\u0438\u0435 \u0441 \u0442\u043e\u0433\u043e \u0441\u0432\u0435\u0442\u0430"
+  },
+  {
+   "Language": 5,
+   "Text": "\u6b7b\u304b\u3089\u306e\u5e30\u9084"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc8fd\uc74c\uc5d0\uc11c \ub3cc\uc544\uc624\ub2e4"
+  },
+  {
+   "Language": 7,
+   "Text": "Zur\u00fcck von den Toten"
+  },
+  {
+   "Language": 8,
+   "Text": "De retour d\u2019entre les morts"
+  },
+  {
+   "Language": 9,
+   "Text": "Kembali dari Kematian"
+  },
+  {
+   "Language": 10,
+   "Text": "\u00d6l\u00fcmden D\u00f6n\u00fc\u015f"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e01\u0e25\u0e31\u0e1a\u0e08\u0e32\u0e01\u0e04\u0e27\u0e32\u0e21\u0e15\u0e32\u0e22"
+  },
+  {
+   "Language": 12,
+   "Text": "Tr\u1edf v\u1ec1 t\u1eeb c\u00f5i ch\u1ebft"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0639\u0648\u062f\u0629 \u0645\u0646 \u0627\u0644\u0645\u0648\u062a"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092e\u094c\u0924 \u0938\u0947 \u0935\u093e\u092a\u0938\u0940"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bae\u0bb0\u0ba3\u0ba4\u0bcd\u0ba4\u0bbf\u0bb2\u0bbf\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bc1 \u0bae\u0bc0\u0ba3\u0bcd\u0b9f\u0bc1"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d1\u05d7\u05d6\u05e8\u05d4 \u05de\u05d4\u05de\u05ea\u05d9\u05dd"
+  },
+  {
+   "Language": 17,
+   "Text": "Di ritorno dalla morte"
+  },
+  {
+   "Language": 18,
+   "Text": "Powr\u00f3t zza grobu"
+  },
+  {
+   "Language": 19,
+   "Text": "Kembali dari Kematian"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09ae\u09c3\u09a4\u09cd\u09af\u09c1 \u09a5\u09c7\u0995\u09c7 \u09ab\u09c7\u09b0\u09be"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101e\u1031\u1001\u103c\u1004\u103a\u1038\u1019\u103e\u1015\u103c\u1014\u103a\u101c\u102c\u101e\u1030"
+  },
+  {
+   "Language": 22,
+   "Text": "Povratak iz mrtvih"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0395\u03c0\u03b9\u03c3\u03c4\u03c1\u03bf\u03c6\u03ae \u03b1\u03c0\u03cc \u03c4\u03bf\u03c5\u03c2 \u03bd\u03b5\u03ba\u03c1\u03bf\u03cd\u03c2"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2e\u0d30\u0d23\u0d24\u0d4d\u0d24\u0d3f\u0d7d\u0d28\u0d3f\u0d28\u0d4d\u0d28\u0d4a\u0d30\u0d41 \u0d24\u0d3f\u0d30\u0d3f\u0d1a\u0d4d\u0d1a\u0d41\u0d35\u0d30\u0d35\u0d4d"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092e\u0943\u0924\u094d\u092f\u0941\u092c\u093e\u091f \u092b\u093f\u0930\u094d\u0924\u093e"
+  },
+  {
+   "Language": 26,
+   "Text": "\u00centors din mor\u021bi"
+  },
+  {
+   "Language": 27,
+   "Text": "Pagbalik Mula sa Kamatayan"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041f\u043e\u0432\u0435\u0440\u043d\u0435\u043d\u043d\u044f \u0437 \u0442\u043e\u0433\u043e \u0441\u0432\u0456\u0442\u0443"
+  }
+ ]
+}

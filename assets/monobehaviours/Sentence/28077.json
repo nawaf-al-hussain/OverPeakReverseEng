@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "ALIEN SWARM",
+ "DefaultText": "ALIEN SWARM",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5916\u661f\u4eba\u7fa4"
+  },
+  {
+   "Language": 2,
+   "Text": "ENJAMBRE EXTRANJERO"
+  },
+  {
+   "Language": 3,
+   "Text": "ENXAME ALIEN\u00cdGENA"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0420\u041e\u0419 \u041f\u0420\u0418\u0428\u0415\u041b\u042c\u0426\u0415\u0412"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30a8\u30a4\u30ea\u30a2\u30f3\u306e\u7fa4\u308c"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc678\uacc4\uc778 \ub5bc"
+  },
+  {
+   "Language": 7,
+   "Text": "ALIEN-SCHWARM"
+  },
+  {
+   "Language": 8,
+   "Text": "ESSAI D'\u00c9TRANGERS"
+  },
+  {
+   "Language": 9,
+   "Text": "Kawanan ALIEN"
+  },
+  {
+   "Language": 10,
+   "Text": "UZAYLI S\u00dcR\u00dcS\u00dc"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e1d\u0e39\u0e07\u0e40\u0e2d\u0e40\u0e25\u0e35\u0e48\u0e22\u0e19"
+  },
+  {
+   "Language": 12,
+   "Text": "B\u1ed9 x\u01b0\u01a1ng tr\u1ebb s\u01a1 sinh"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0633\u0631\u0628 \u0627\u0644\u0643\u0627\u0626\u0646\u0627\u062a \u0627\u0644\u0641\u0636\u0627\u0626\u064a\u0629"
+  },
+  {
+   "Language": 14,
+   "Text": "\u090f\u0932\u093f\u092f\u0928 \u091d\u0941\u0902\u0921"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b8f\u0bb2\u0bbf\u0baf\u0ba9\u0bcd \u0ba4\u0bbf\u0bb0\u0bb3\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "SWARM \u05d7\u05d9\u05d9\u05d6\u05e8\u05d9\u05dd"
+  },
+  {
+   "Language": 17,
+   "Text": "SCIAME ALIENI"
+  },
+  {
+   "Language": 18,
+   "Text": "R\u00d3J OBCYCH"
+  },
+  {
+   "Language": 19,
+   "Text": "KUMPULAN ALIEN"
+  },
+  {
+   "Language": 20,
+   "Text": "\u098f\u09b2\u09bf\u09af\u09bc\u09c7\u09a8 \u099d\u09be\u0981\u0995"
+  },
+  {
+   "Language": 21,
+   "Text": "ALIEN SWARM"
+  },
+  {
+   "Language": 22,
+   "Text": "VANZEMALJSKI ROJ"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a3\u039c\u0397\u039c\u0391 \u0395\u039e\u03a9\u0393\u0395\u039d\u03a9\u039d"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d0f\u0d32\u0d3f\u0d2f\u0d7b \u0d15\u0d42\u0d1f\u0d4d\u0d1f\u0d02"
+  },
+  {
+   "Language": 25,
+   "Text": "ALIEN SWARM"
+  },
+  {
+   "Language": 26,
+   "Text": "SWARM ALIEN"
+  },
+  {
+   "Language": 27,
+   "Text": "ALIEN SWARM"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0427\u0423\u0416\u0418\u0419 \u0420\u0406\u0419"
+  }
+ ]
+}

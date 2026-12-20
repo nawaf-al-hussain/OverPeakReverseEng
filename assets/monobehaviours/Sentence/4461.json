@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_02 (Praising) (1) (0)",
+ "DefaultText": "Hey!!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u563f\uff01\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "Hola!!"
+  },
+  {
+   "Language": 3,
+   "Text": "Ei!!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041f\u0440\u0438\u0432\u0435\u0442!!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u3084\u3042!!"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc57c!!"
+  },
+  {
+   "Language": 7,
+   "Text": "Hallo!!"
+  },
+  {
+   "Language": 8,
+   "Text": "H\u00e9 !!"
+  },
+  {
+   "Language": 9,
+   "Text": "Hai!!"
+  },
+  {
+   "Language": 10,
+   "Text": "Merhaba!!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e2e\u0e49!!"
+  },
+  {
+   "Language": 12,
+   "Text": "N\u00e0y!!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0645\u0631\u062d\u0628\u064b\u0627!!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0905\u0930\u0947!!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b8f\u0baf\u0bcd!!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05d9\u05d9!!"
+  },
+  {
+   "Language": 17,
+   "Text": "Ehi!!"
+  },
+  {
+   "Language": 18,
+   "Text": "Hej!!"
+  },
+  {
+   "Language": 19,
+   "Text": "Hei!!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09b0\u09c7!!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101f\u1031\u1038!!"
+  },
+  {
+   "Language": 22,
+   "Text": "Hej!!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0393\u03b5\u03b9\u03b1 \u03c3\u03bf\u03c5!!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d39\u0d47\u0d2f\u0d4d!!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0939\u0947!!"
+  },
+  {
+   "Language": 26,
+   "Text": "Hei!!"
+  },
+  {
+   "Language": 27,
+   "Text": "Hoy!!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0413\u0435\u0439!!"
+  }
+ ]
+}

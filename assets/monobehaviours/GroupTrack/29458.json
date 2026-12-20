@@ -1,0 +1,70 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 41087401984
+ },
+ "m_Name": "Particles",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": 28423
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 26440
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 30120
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26289
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29306
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29042
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26719
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26424
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26057
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28990
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "Female_03 (Struggle) (0)",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 2751
+ },
+ "subtitles": [
+  {
+   "_time": 0.15492957830429077,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27333
+   }
+  },
+  {
+   "_time": 0.43770313262939453,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27851
+   }
+  }
+ ]
+}

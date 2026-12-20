@@ -1,0 +1,67 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 13438550016
+ },
+ "m_Name": "Health",
+ "unique_id": "_health",
+ "Title": {
+  "m_FileID": 0,
+  "m_PathID": 29037
+ },
+ "Icon": {
+  "m_FileID": 0,
+  "m_PathID": 2993
+ },
+ "PreviewVideo": {
+  "m_FileID": 0,
+  "m_PathID": 3094
+ },
+ "Levels": [
+  {
+   "Description": {
+    "m_FileID": 0,
+    "m_PathID": 29855
+   },
+   "Tail": " 5%",
+   "Cost": 900
+  },
+  {
+   "Description": {
+    "m_FileID": 0,
+    "m_PathID": 29855
+   },
+   "Tail": " 10%",
+   "Cost": 1700
+  },
+  {
+   "Description": {
+    "m_FileID": 0,
+    "m_PathID": 29855
+   },
+   "Tail": " 15%",
+   "Cost": 2900
+  },
+  {
+   "Description": {
+    "m_FileID": 0,
+    "m_PathID": 29855
+   },
+   "Tail": " 20%",
+   "Cost": 4600
+  },
+  {
+   "Description": {
+    "m_FileID": 0,
+    "m_PathID": 29855
+   },
+   "Tail": " 25%",
+   "Cost": 6900
+  }
+ ]
+}

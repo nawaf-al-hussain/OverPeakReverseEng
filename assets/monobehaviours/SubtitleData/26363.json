@@ -1,0 +1,39 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "Male_01 (Struggle) (0)",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 2414
+ },
+ "subtitles": [
+  {
+   "_time": 0.2584388256072998,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 28925
+   }
+  },
+  {
+   "_time": 0.4875739514827728,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26314
+   }
+  },
+  {
+   "_time": 0.7827004194259644,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26478
+   }
+  }
+ ]
+}

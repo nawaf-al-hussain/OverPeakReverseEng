@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "SWAT (Struggle) (4) (1)",
+ "DefaultText": "You damn monster!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4f60\u8fd9\u4e2a\u8be5\u6b7b\u7684\u602a\u7269\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1Maldito monstruo!"
+  },
+  {
+   "Language": 3,
+   "Text": "Seu maldito monstro!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0422\u044b \u0447\u0435\u0440\u0442\u043e\u0432 \u043c\u043e\u043d\u0441\u0442\u0440!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u3053\u306e\u30af\u30bd\u602a\u7269\u3081\uff01"
+  },
+  {
+   "Language": 6,
+   "Text": "\ube4c\uc5b4\uba39\uc744 \uad34\ubb3c\uc544!"
+  },
+  {
+   "Language": 7,
+   "Text": "Du verdammtes Monster!"
+  },
+  {
+   "Language": 8,
+   "Text": "Esp\u00e8ce de foutu monstre\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "Dasar monster sialan!"
+  },
+  {
+   "Language": 10,
+   "Text": "Seni lanet canavar!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e08\u0e49\u0e32\u0e2a\u0e31\u0e15\u0e27\u0e4c\u0e1b\u0e23\u0e30\u0e2b\u0e25\u0e32\u0e14!"
+  },
+  {
+   "Language": 12,
+   "Text": "\u0110\u1ed3 qu\u00e1i v\u1eadt ch\u1ebft ti\u1ec7t!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0623\u064a\u0647\u0627 \u0627\u0644\u0648\u062d\u0634 \u0627\u0644\u0644\u0639\u064a\u0646!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0924\u0941\u092e \u092c\u0939\u0941\u0924 \u0930\u093e\u0915\u094d\u0937\u0938 \u0939\u094b!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b85\u0b9f\u0b9f\u0bbe \u0b85\u0b9a\u0bc1\u0bb0\u0ba9\u0bc7!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05de\u05e4\u05dc\u05e6\u05ea \u05d0\u05e8\u05d5\u05e8\u05d4!"
+  },
+  {
+   "Language": 17,
+   "Text": "Maledetto mostro!"
+  },
+  {
+   "Language": 18,
+   "Text": "Ty cholerny potworze!"
+  },
+  {
+   "Language": 19,
+   "Text": "Awak raksasa sialan!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a4\u09c1\u09ae\u09bf \u0985\u09ad\u09bf\u09b6\u09be\u09aa \u09a6\u09be\u09a8\u09ac!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1019\u1004\u103a\u1038\u1000 \u1014\u1010\u103a\u1006\u102d\u102f\u1038\u1015\u1032\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Ti prokleto \u010dudovi\u0161te!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039a\u03b1\u03c4\u03b1\u03c1\u03b1\u03bc\u03ad\u03bd\u03bf \u03c4\u03ad\u03c1\u03b1\u03c2!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d40 \u0d28\u0d36\u0d3f\u0d1a\u0d4d\u0d1a \u0d30\u0d3e\u0d15\u0d4d\u0d37\u0d38\u0d7b!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u093f\u092e\u0940 \u0927\u093f\u0915\u094d\u0915\u093e\u0930 \u0930\u093e\u0915\u094d\u0937\u0938!"
+  },
+  {
+   "Language": 26,
+   "Text": "al naibii de monstru!"
+  },
+  {
+   "Language": 27,
+   "Text": "Dami mong halimaw!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0422\u0438 \u043f\u0440\u043e\u043a\u043b\u044f\u0442\u0438\u0439 \u043c\u043e\u043d\u0441\u0442\u0440!"
+  }
+ ]
+}

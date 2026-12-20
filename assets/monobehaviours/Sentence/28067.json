@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "R-USER Games",
+ "DefaultText": "R-USER Games",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "R-USER \u6e38\u620f"
+  },
+  {
+   "Language": 2,
+   "Text": "R-USUARIO Juegos"
+  },
+  {
+   "Language": 3,
+   "Text": "Jogos R-USER"
+  },
+  {
+   "Language": 4,
+   "Text": "R-USER \u0418\u0433\u0440\u044b"
+  },
+  {
+   "Language": 5,
+   "Text": "R-USER \u30b2\u30fc\u30e0"
+  },
+  {
+   "Language": 6,
+   "Text": "R-USER \uac8c\uc784"
+  },
+  {
+   "Language": 7,
+   "Text": "R-USER-Spiele"
+  },
+  {
+   "Language": 8,
+   "Text": "R-USER Jeux"
+  },
+  {
+   "Language": 9,
+   "Text": "R-PENGGUNA Game"
+  },
+  {
+   "Language": 10,
+   "Text": "R-USER Oyunlar\u0131"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e01\u0e21 R-USER"
+  },
+  {
+   "Language": 12,
+   "Text": "Tr\u00f2 ch\u01a1i R-USER"
+  },
+  {
+   "Language": 13,
+   "Text": "R-USER"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0906\u0930-\u092f\u0942\u091c\u0930 \u0917\u0947\u092e\u094d\u0938"
+  },
+  {
+   "Language": 15,
+   "Text": "R-USER \u0b95\u0bc7\u0bae\u0bcd\u0b95\u0bb3\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "R-USER \u05de\u05e9\u05d7\u05e7\u05d9\u05dd"
+  },
+  {
+   "Language": 17,
+   "Text": "Giochi R-USER"
+  },
+  {
+   "Language": 18,
+   "Text": "R-USER"
+  },
+  {
+   "Language": 19,
+   "Text": "R-USER Permainan"
+  },
+  {
+   "Language": 20,
+   "Text": "R-USER \u0997\u09c7\u09ae\u09b8"
+  },
+  {
+   "Language": 21,
+   "Text": "R-USER \u1002\u102d\u1019\u103a\u1038\u1019\u103b\u102c\u1038"
+  },
+  {
+   "Language": 22,
+   "Text": "R-USER igre"
+  },
+  {
+   "Language": 23,
+   "Text": "R-USER \u03a0\u03b1\u03b9\u03c7\u03bd\u03af\u03b4\u03b9\u03b1"
+  },
+  {
+   "Language": 24,
+   "Text": "R-USER \u0d17\u0d46\u0d2f\u0d3f\u0d2e\u0d41\u0d15\u0d7e"
+  },
+  {
+   "Language": 25,
+   "Text": "R-USER \u0916\u0947\u0932\u0939\u0930\u0942"
+  },
+  {
+   "Language": 26,
+   "Text": "Jocuri R-USER"
+  },
+  {
+   "Language": 27,
+   "Text": "R-USER na Laro"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0406\u0433\u0440\u0438 R-USER"
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Interior Mapping (Label)",
+ "DefaultText": "Interior Mapping",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5185\u90e8\u6620\u5c04"
+  },
+  {
+   "Language": 2,
+   "Text": "Mapeo de interiores"
+  },
+  {
+   "Language": 3,
+   "Text": "Mapeamento Interno"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0412\u043d\u0443\u0442\u0440\u0435\u043d\u043d\u044f\u044f \u043a\u0430\u0440\u0442\u0430"
+  },
+  {
+   "Language": 5,
+   "Text": "\u5185\u90e8\u30de\u30c3\u30d4\u30f3\u30b0"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub0b4\ubd80 \ub9e4\ud551"
+  },
+  {
+   "Language": 7,
+   "Text": "Innenraumkartierung"
+  },
+  {
+   "Language": 8,
+   "Text": "Cartographie int\u00e9rieure"
+  },
+  {
+   "Language": 9,
+   "Text": "Pemetaan Interior"
+  },
+  {
+   "Language": 10,
+   "Text": "\u0130\u00e7 Mekan Haritalamas\u0131"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e01\u0e32\u0e23\u0e17\u0e33\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e20\u0e32\u0e22\u0e43\u0e19"
+  },
+  {
+   "Language": 12,
+   "Text": "B\u1ea3n \u0111\u1ed3 n\u1ed9i th\u1ea5t"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0631\u0633\u0645 \u0627\u0644\u062e\u0631\u0627\u0626\u0637 \u0627\u0644\u062f\u0627\u062e\u0644\u064a\u0629"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0906\u0902\u0924\u0930\u093f\u0915 \u092e\u093e\u0928\u091a\u093f\u0924\u094d\u0930\u0923"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b89\u0bb3\u0bcd\u0ba4\u0bc1\u0bb1\u0bc8 \u0bae\u0bc7\u0baa\u0bcd\u0baa\u0bbf\u0b99\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05de\u05d9\u05e4\u05d5\u05d9 \u05e4\u05e0\u05d9\u05dd"
+  },
+  {
+   "Language": 17,
+   "Text": "Mappatura interni"
+  },
+  {
+   "Language": 18,
+   "Text": "Mapowanie wn\u0119trza"
+  },
+  {
+   "Language": 19,
+   "Text": "Pemetaan Dalaman"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0985\u09ad\u09cd\u09af\u09a8\u09cd\u09a4\u09b0\u09c0\u09a3 \u09ae\u09cd\u09af\u09be\u09aa\u09bf\u0982"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u1010\u103d\u1004\u103a\u1038\u1015\u102d\u102f\u1004\u103a\u1038\u1019\u103c\u1031\u1015\u102f\u1036\u1006\u103d\u1032\u1001\u103c\u1004\u103a\u1038\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Interior Mapping"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0395\u03c3\u03c9\u03c4\u03b5\u03c1\u03b9\u03ba\u03ae \u03c7\u03b1\u03c1\u03c4\u03bf\u03b3\u03c1\u03ac\u03c6\u03b7\u03c3\u03b7"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d07\u0d7b\u0d4d\u0d31\u0d40\u0d30\u0d3f\u0d2f\u0d7c \u0d2e\u0d3e\u0d2a\u0d4d\u0d2a\u0d3f\u0d02\u0d17\u0d4d"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0906\u0928\u094d\u0924\u0930\u093f\u0915 \u092e\u094d\u092f\u093e\u092a\u093f\u0919"
+  },
+  {
+   "Language": 26,
+   "Text": "Hart\u0103 interioar\u0103"
+  },
+  {
+   "Language": 27,
+   "Text": "Interior Mapping"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041a\u0430\u0440\u0442\u0430 \u0456\u043d\u0442\u0435\u0440'\u0454\u0440\u0443"
+  }
+ ]
+}

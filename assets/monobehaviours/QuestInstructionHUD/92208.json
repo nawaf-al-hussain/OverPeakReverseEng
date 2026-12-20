@@ -1,0 +1,31 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 8292
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 8187281408
+ },
+ "m_Name": "",
+ "Title": {
+  "m_FileID": 0,
+  "m_PathID": 85842
+ },
+ "Content": {
+  "m_FileID": 0,
+  "m_PathID": 92583
+ },
+ "Icon": {
+  "m_FileID": 0,
+  "m_PathID": 86477
+ },
+ "FillBar": {
+  "m_FileID": 0,
+  "m_PathID": 89427
+ },
+ "AllSidePadding": 8,
+ "IconPadding": 47,
+ "FillBarPadding": 15
+}

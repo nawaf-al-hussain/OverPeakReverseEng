@@ -1,0 +1,28 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 43167776768
+ },
+ "m_Name": "Brick",
+ "PropPrefab": {
+  "m_FileID": 0,
+  "m_PathID": 4225
+ },
+ "AttachBone": 18,
+ "PositionOffset": {
+  "x": -0.04100000113248825,
+  "y": 0.17000000178813934,
+  "z": 0.07500000298023224
+ },
+ "RotationOffset": {
+  "x": 31.593847274780273,
+  "y": 15.269890785217285,
+  "z": 117.52430725097656
+ },
+ "KeywordOffsets": []
+}

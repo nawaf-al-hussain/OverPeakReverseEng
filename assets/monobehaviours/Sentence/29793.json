@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_03 (BumpReaction) (Timid) (1) (0)",
+ "DefaultText": "Augh..",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u516b.."
+  },
+  {
+   "Language": 2,
+   "Text": "Ay.."
+  },
+  {
+   "Language": 3,
+   "Text": "Augh.."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0410\u0433.."
+  },
+  {
+   "Language": 5,
+   "Text": "8\u6708.."
+  },
+  {
+   "Language": 6,
+   "Text": "\uc73d.."
+  },
+  {
+   "Language": 7,
+   "Text": "Augh.."
+  },
+  {
+   "Language": 8,
+   "Text": "Ao\u00fbt.."
+  },
+  {
+   "Language": 9,
+   "Text": "Agustus.."
+  },
+  {
+   "Language": 10,
+   "Text": "A\u011fustos.."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2a.."
+  },
+  {
+   "Language": 12,
+   "Text": "Augh.."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0623\u063a\u0633\u0637\u0633.."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0905\u0918.."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b86\u0b95.."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05d5\u05d2\u05d5\u05e1\u05d8.."
+  },
+  {
+   "Language": 17,
+   "Text": "Augh.."
+  },
+  {
+   "Language": 18,
+   "Text": "Uch.."
+  },
+  {
+   "Language": 19,
+   "Text": "Aduh.."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09ab.."
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u1004\u103a\u1038.."
+  },
+  {
+   "Language": 22,
+   "Text": "Ah.."
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a9\u03c7.."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d13.."
+  },
+  {
+   "Language": 25,
+   "Text": "Augh.."
+  },
+  {
+   "Language": 26,
+   "Text": "Augh.."
+  },
+  {
+   "Language": 27,
+   "Text": "Augh.."
+  },
+  {
+   "Language": 28,
+   "Text": "\u041e\u0439.."
+  }
+ ]
+}

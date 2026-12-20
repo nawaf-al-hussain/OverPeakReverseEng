@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "WhereStarBridgeHiding_Borah (6)",
+ "DefaultText": "Call us whatever you want.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u8bf7\u968f\u65f6\u8054\u7cfb\u6211\u4eec\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Ll\u00e1manos como quieras."
+  },
+  {
+   "Language": 3,
+   "Text": "Ligue para n\u00f3s como quiser."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0417\u0432\u043e\u043d\u0438\u0442\u0435 \u043d\u0430\u043c, \u043a\u0430\u043a \u0445\u043e\u0442\u0438\u0442\u0435."
+  },
+  {
+   "Language": 5,
+   "Text": "\u304a\u6c17\u8efd\u306b\u304a\u96fb\u8a71\u304f\u3060\u3055\u3044\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc6d0\ud558\ub294 \ub300\ub85c \uc804\ud654\ud558\uc138\uc694."
+  },
+  {
+   "Language": 7,
+   "Text": "Rufen Sie uns an, wie Sie m\u00f6chten."
+  },
+  {
+   "Language": 8,
+   "Text": "Appelez-nous comme vous voulez."
+  },
+  {
+   "Language": 9,
+   "Text": "Hubungi kami apa pun yang Anda inginkan."
+  },
+  {
+   "Language": 10,
+   "Text": "Ne istersen bizi ara."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e42\u0e17\u0e23\u0e2b\u0e32\u0e40\u0e23\u0e32\u0e15\u0e32\u0e21\u0e17\u0e35\u0e48\u0e04\u0e38\u0e13\u0e15\u0e49\u0e2d\u0e07\u0e01\u0e32\u0e23"
+  },
+  {
+   "Language": 12,
+   "Text": "H\u00e3y g\u1ecdi cho ch\u00fang t\u00f4i b\u1ea5t c\u1ee9 \u0111i\u1ec1u g\u00ec b\u1ea1n mu\u1ed1n."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u062a\u0635\u0644 \u0628\u0646\u0627 \u0628\u0645\u0627 \u062a\u0631\u064a\u062f."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0906\u092a \u091c\u094b \u091a\u093e\u0939\u0947\u0902 \u0939\u092e\u0947\u0902 \u0915\u0949\u0932 \u0915\u0930\u0947\u0902\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b8e\u0ba9\u0bcd\u0ba9 \u0bb5\u0bc7\u0ba3\u0bcd\u0b9f\u0bc1\u0bae\u0bbe\u0ba9\u0bbe\u0bb2\u0bc1\u0bae\u0bcd \u0b8e\u0b99\u0bcd\u0b95\u0bb3\u0bc8 \u0b85\u0bb4\u0bc8\u0b95\u0bcd\u0b95\u0bb5\u0bc1\u0bae\u0bcd."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05ea\u05e7\u05e9\u05e8 \u05d0\u05dc\u05d9\u05e0\u05d5 \u05d0\u05d9\u05da \u05e9\u05ea\u05e8\u05e6\u05d4."
+  },
+  {
+   "Language": 17,
+   "Text": "Chiamaci come vuoi."
+  },
+  {
+   "Language": 18,
+   "Text": "Zadzwo\u0144 do nas, jak chcesz."
+  },
+  {
+   "Language": 19,
+   "Text": "Hubungi kami apa sahaja yang anda mahu."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09aa\u09a8\u09bf \u09af\u09be \u099a\u09be\u09a8 \u0986\u09ae\u09be\u09a6\u09c7\u09b0 \u0995\u09b2 \u0995\u09b0\u09c1\u09a8\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1000\u103b\u103d\u1014\u103a\u102f\u1015\u103a\u1010\u102d\u102f\u1037\u1000\u102d\u102f \u101e\u1004\u103a\u1021\u101c\u102d\u102f\u101b\u103e\u102d\u101e\u100a\u1037\u103a\u1021\u1010\u102d\u102f\u1004\u103a\u1038 \u1016\u102f\u1014\u103a\u1038\u1001\u1031\u102b\u103a\u1006\u102d\u102f\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Nazovite nas kako god \u017eelite."
+  },
+  {
+   "Language": 23,
+   "Text": "\u039a\u03b1\u03bb\u03ad\u03c3\u03c4\u03b5 \u03bc\u03b1\u03c2 \u03cc,\u03c4\u03b9 \u03b8\u03ad\u03bb\u03b5\u03c4\u03b5."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d7e\u0d15\u0d4d\u0d15\u0d4d \u0d06\u0d35\u0d36\u0d4d\u0d2f\u0d2e\u0d41\u0d33\u0d4d\u0d33\u0d24\u0d46\u0d28\u0d4d\u0d24\u0d41\u0d02 \u0d1e\u0d19\u0d4d\u0d19\u0d33\u0d46 \u0d35\u0d3f\u0d33\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d15."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u092a\u093e\u0908\u0932\u093e\u0908 \u091c\u0947 \u091a\u093e\u0939\u093e\u0928\u0941\u0939\u0941\u0928\u094d\u091b \u0939\u093e\u092e\u0940\u0932\u093e\u0908 \u0915\u0932 \u0917\u0930\u094d\u0928\u0941\u0939\u094b\u0938\u094d\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Suna\u021bi-ne oricum dori\u021bi."
+  },
+  {
+   "Language": 27,
+   "Text": "Tawagan kami kahit anong gusto mo."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0422\u0435\u043b\u0435\u0444\u043e\u043d\u0443\u0439\u0442\u0435 \u043d\u0430\u043c \u044f\u043a \u0437\u0430\u0432\u0433\u043e\u0434\u043d\u043e."
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Doctor4_TalkEnd (3)",
+ "DefaultText": "Of course we know how to break you.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6211\u4eec\u5f53\u7136\u77e5\u9053\u5982\u4f55\u6253\u8d25\u4f60\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Por supuesto que sabemos c\u00f3mo derrotarte."
+  },
+  {
+   "Language": 3,
+   "Text": "Claro que sabemos como quebrar voc\u00ea."
+  },
+  {
+   "Language": 4,
+   "Text": "\u041a\u043e\u043d\u0435\u0447\u043d\u043e, \u043c\u044b \u0437\u043d\u0430\u0435\u043c, \u043a\u0430\u043a \u0432\u0430\u0441 \u0441\u043b\u043e\u043c\u0430\u0442\u044c."
+  },
+  {
+   "Language": 5,
+   "Text": "\u3082\u3061\u308d\u3093\u3001\u79c1\u305f\u3061\u306f\u3042\u306a\u305f\u3092\u58ca\u3059\u65b9\u6cd5\u3092\u77e5\u3063\u3066\u3044\u307e\u3059\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\ubb3c\ub860 \uc6b0\ub9ac\ub294 \ub2f9\uc2e0\uc744 \ubb34\ub108\ub728\ub9ac\ub294 \ubc29\ubc95\uc744 \uc54c\uace0 \uc788\uc2b5\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "Nat\u00fcrlich wissen wir, wie wir Sie brechen k\u00f6nnen."
+  },
+  {
+   "Language": 8,
+   "Text": "Bien s\u00fbr, nous savons comment vous briser."
+  },
+  {
+   "Language": 9,
+   "Text": "Tentu saja kami tahu cara menghancurkan Anda."
+  },
+  {
+   "Language": 10,
+   "Text": "Elbette sizi nas\u0131l k\u0131raca\u011f\u0131m\u0131z\u0131 biliyoruz."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e41\u0e19\u0e48\u0e19\u0e2d\u0e19\u0e27\u0e48\u0e32\u0e40\u0e23\u0e32\u0e23\u0e39\u0e49\u0e27\u0e34\u0e18\u0e35\u0e2b\u0e31\u0e01\u0e2d\u0e01\u0e04\u0e38\u0e13"
+  },
+  {
+   "Language": 12,
+   "Text": "T\u1ea5t nhi\u00ean ch\u00fang t\u00f4i bi\u1ebft c\u00e1ch h\u1ea1 g\u1ee5c b\u1ea1n."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0628\u0627\u0644\u0637\u0628\u0639 \u0646\u0639\u0631\u0641 \u0643\u064a\u0641 \u0646\u0643\u0633\u0631\u0643."
+  },
+  {
+   "Language": 14,
+   "Text": "\u092c\u0947\u0936\u0915 \u0939\u092e \u091c\u093e\u0928\u0924\u0947 \u0939\u0948\u0902 \u0915\u093f \u0924\u0941\u092e\u094d\u0939\u0947\u0902 \u0915\u0948\u0938\u0947 \u0924\u094b\u0921\u093c\u0928\u093e \u0939\u0948\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bbf\u0b9a\u0bcd\u0b9a\u0baf\u0bae\u0bbe\u0b95 \u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bc8 \u0b8e\u0baa\u0bcd\u0baa\u0b9f\u0bbf \u0b89\u0b9f\u0bc8\u0baa\u0bcd\u0baa\u0ba4\u0bc1 \u0b8e\u0ba9\u0bcd\u0baa\u0ba4\u0bc1 \u0b8e\u0b99\u0bcd\u0b95\u0bb3\u0bc1\u0b95\u0bcd\u0b95\u0bc1\u0ba4\u0bcd \u0ba4\u0bc6\u0bb0\u0bbf\u0baf\u0bc1\u0bae\u0bcd."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05db\u05de\u05d5\u05d1\u05df \u05e9\u05d0\u05e0\u05d7\u05e0\u05d5 \u05d9\u05d5\u05d3\u05e2\u05d9\u05dd \u05d0\u05d9\u05da \u05dc\u05e9\u05d1\u05d5\u05e8 \u05d0\u05d5\u05ea\u05da."
+  },
+  {
+   "Language": 17,
+   "Text": "Ovviamente sappiamo come farti a pezzi."
+  },
+  {
+   "Language": 18,
+   "Text": "Oczywi\u015bcie, \u017ce wiemy, jak ci\u0119 z\u0142ama\u0107."
+  },
+  {
+   "Language": 19,
+   "Text": "Sudah tentu kami tahu cara untuk memecahkan anda."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0985\u09ac\u09b6\u09cd\u09af\u0987 \u0986\u09ae\u09b0\u09be \u099c\u09be\u09a8\u09bf \u0995\u09bf\u09ad\u09be\u09ac\u09c7 \u0986\u09aa\u09a8\u09be\u0995\u09c7 \u09ad\u09be\u0999\u09a4\u09c7 \u09b9\u09af\u09bc\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101f\u102f\u1010\u103a\u1015\u102b\u1010\u101a\u103a \u1019\u1004\u103a\u1038\u1000\u102d\u102f \u1018\u101a\u103a\u101c\u102d\u102f\u1001\u103d\u1032\u101b\u1019\u101a\u103a\u1006\u102d\u102f\u1010\u102c \u1004\u102b\u1010\u102d\u102f\u1037\u101e\u102d\u1010\u101a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Naravno da znamo kako te slomiti."
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a6\u03c5\u03c3\u03b9\u03ba\u03ac \u03be\u03ad\u03c1\u03bf\u03c5\u03bc\u03b5 \u03c0\u03ce\u03c2 \u03bd\u03b1 \u03c3\u03b5 \u03c3\u03c0\u03ac\u03c3\u03bf\u03c5\u03bc\u03b5."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d24\u0d40\u0d7c\u0d1a\u0d4d\u0d1a\u0d2f\u0d3e\u0d2f\u0d41\u0d02 \u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d33\u0d46 \u0d0e\u0d19\u0d4d\u0d19\u0d28\u0d46 \u0d24\u0d15\u0d7c\u0d15\u0d4d\u0d15\u0d23\u0d2e\u0d46\u0d28\u0d4d\u0d28\u0d4d \u0d1e\u0d19\u0d4d\u0d19\u0d7e\u0d15\u0d4d\u0d15\u0d31\u0d3f\u0d2f\u0d3e\u0d02."
+  },
+  {
+   "Language": 25,
+   "Text": "\u092a\u0915\u094d\u0915\u0948 \u092a\u0928\u093f \u0939\u093e\u092e\u0940 \u0924\u092a\u093e\u0908\u0902\u0932\u093e\u0908 \u0915\u0938\u0930\u0940 \u0924\u094b\u0921\u094d\u0928\u0947 \u0925\u093e\u0939\u093e \u091b\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Bine\u00een\u021beles c\u0103 \u0219tim cum s\u0103 te distrugem."
+  },
+  {
+   "Language": 27,
+   "Text": "Syempre alam namin kung paano ka sisirain."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0417\u0432\u0438\u0447\u0430\u0439\u043d\u043e, \u043c\u0438 \u0437\u043d\u0430\u0454\u043c\u043e, \u044f\u043a \u0432\u0430\u0441 \u0437\u043b\u0430\u043c\u0430\u0442\u0438."
+  }
+ ]
+}

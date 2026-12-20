@@ -1,0 +1,39 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "Seq6_EndSkellyBoss",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 566
+ },
+ "subtitles": [
+  {
+   "_time": 0.04160475358366966,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4196
+   }
+  },
+  {
+   "_time": 0.3381924331188202,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.43090638518333435,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4474
+   }
+  }
+ ]
+}

@@ -1,0 +1,660 @@
+{
+ "meshes": {
+  "19_______19_0.008.obj": {
+   "web": "meshes/19_______19_0.008.glb",
+   "bytes_src": 341088,
+   "bytes_web": 77396
+  },
+  "Aeroplane.obj": {
+   "web": "meshes/Aeroplane.glb",
+   "bytes_src": 319743,
+   "bytes_web": 66464
+  },
+  "AeroplaneParked.obj": {
+   "web": "meshes/AeroplaneParked.glb",
+   "bytes_src": 454171,
+   "bytes_web": 94684
+  },
+  "Aeroplane_Destroyed1.obj": {
+   "web": "meshes/Aeroplane_Destroyed1.glb",
+   "bytes_src": 47204,
+   "bytes_web": 12004
+  },
+  "Aeroplane_Destroyed2.obj": {
+   "web": "meshes/Aeroplane_Destroyed2.glb",
+   "bytes_src": 46378,
+   "bytes_web": 11300
+  },
+  "Aeroplane_Destroyed3.obj": {
+   "web": "meshes/Aeroplane_Destroyed3.glb",
+   "bytes_src": 132417,
+   "bytes_web": 28588
+  },
+  "Aeroplane_Destroyed4.obj": {
+   "web": "meshes/Aeroplane_Destroyed4.glb",
+   "bytes_src": 129726,
+   "bytes_web": 28072
+  },
+  "Aeroplane_LOD.obj": {
+   "web": "meshes/Aeroplane_LOD.glb",
+   "bytes_src": 125604,
+   "bytes_web": 27436
+  },
+  "Airport_COL.obj": {
+   "web": "meshes/Airport_COL.glb",
+   "bytes_src": 35522,
+   "bytes_web": 10124
+  },
+  "Airport_LOD0.obj": {
+   "web": "meshes/Airport_LOD0.glb",
+   "bytes_src": 1057240,
+   "bytes_web": 294932
+  },
+  "Airport_LOD1.obj": {
+   "web": "meshes/Airport_LOD1.glb",
+   "bytes_src": 20247,
+   "bytes_web": 7380
+  },
+  "AlertBox.obj": {
+   "web": "meshes/AlertBox.glb",
+   "bytes_src": 9877,
+   "bytes_web": 3780
+  },
+  "AlertLight.obj": {
+   "web": "meshes/AlertLight.glb",
+   "bytes_src": 872,
+   "bytes_web": 1684
+  },
+  "AlienLarva_Fracture_MergedMesh.obj": {
+   "web": "meshes/AlienLarva_Fracture_MergedMesh.glb",
+   "bytes_src": 262999,
+   "bytes_web": 49180
+  },
+  "AlienLarva_VAT_Mesh.obj": {
+   "web": "meshes/AlienLarva_VAT_Mesh.glb",
+   "bytes_src": 117198,
+   "bytes_web": 26548
+  },
+  "AlienMotherShip.obj": {
+   "web": "meshes/AlienMotherShip.glb",
+   "bytes_src": 1498011,
+   "bytes_web": 331100
+  },
+  "AlienMothership_Destruction_MergedMesh.obj": {
+   "web": "meshes/AlienMothership_Destruction_MergedMesh.glb",
+   "bytes_src": 6767223,
+   "bytes_web": 1284252
+  },
+  "All_Wheels.obj": {
+   "web": "meshes/All_Wheels.glb",
+   "bytes_src": 103022,
+   "bytes_web": 25840
+  },
+  "Alpha Gradient Quad.obj": {
+   "web": "meshes/Alpha Gradient Quad.glb",
+   "bytes_src": 1186,
+   "bytes_web": 1960
+  },
+  "AngelStatueCutscene.obj": {
+   "web": "meshes/AngelStatueCutscene.glb",
+   "bytes_src": 551649,
+   "bytes_web": 113004
+  },
+  "AngelStatue_Fracture_MergedMesh.obj": {
+   "web": "meshes/AngelStatue_Fracture_MergedMesh.glb",
+   "bytes_src": 1248128,
+   "bytes_web": 256040
+  },
+  "AnimatedBillboard_Fracture_MergedMesh.obj": {
+   "web": "meshes/AnimatedBillboard_Fracture_MergedMesh.glb",
+   "bytes_src": 629750,
+   "bytes_web": 145160
+  },
+  "Antenna.001.obj": {
+   "web": "meshes/Antenna.001.glb",
+   "bytes_src": 8167,
+   "bytes_web": 3404
+  },
+  "Antenna.obj": {
+   "web": "meshes/Antenna.glb",
+   "bytes_src": 7886,
+   "bytes_web": 3248
+  },
+  "Apple.obj": {
+   "web": "meshes/Apple.glb",
+   "bytes_src": 20800,
+   "bytes_web": 5980
+  },
+  "Asteriod1_LOD0.obj": {
+   "web": "meshes/Asteriod1_LOD0.glb",
+   "bytes_src": 28491,
+   "bytes_web": 8588
+  },
+  "Asteriod1_LOD1.obj": {
+   "web": "meshes/Asteriod1_LOD1.glb",
+   "bytes_src": 5114,
+   "bytes_web": 2684
+  },
+  "Asteroid1_Fractured_MergedMesh.obj": {
+   "web": "meshes/Asteroid1_Fractured_MergedMesh.glb",
+   "bytes_src": 532898,
+   "bytes_web": 105560
+  },
+  "Asteroid2_Fracture_MergedMesh.obj": {
+   "web": "meshes/Asteroid2_Fracture_MergedMesh.glb",
+   "bytes_src": 652787,
+   "bytes_web": 130004
+  },
+  "Asteroid2_LOD0.obj": {
+   "web": "meshes/Asteroid2_LOD0.glb",
+   "bytes_src": 47408,
+   "bytes_web": 13120
+  }
+ },
+ "textures": {
+  "01_BaseColor.png": {
+   "web": "textures/01_BaseColor.webp",
+   "bytes_src": 278040,
+   "bytes_web": 68918
+  },
+  "1.png": {
+   "web": "textures/1.webp",
+   "bytes_src": 492595,
+   "bytes_web": 127940
+  },
+  "2.5Selection.png": {
+   "web": "textures/2.5Selection.webp",
+   "bytes_src": 1841,
+   "bytes_web": 866
+  },
+  "2BSelection.png": {
+   "web": "textures/2BSelection.webp",
+   "bytes_src": 2666,
+   "bytes_web": 1188
+  },
+  "3Selection.png": {
+   "web": "textures/3Selection.webp",
+   "bytes_src": 1912,
+   "bytes_web": 902
+  },
+  "4Star.png": {
+   "web": "textures/4Star.webp",
+   "bytes_src": 2676,
+   "bytes_web": 1524
+  },
+  "85mmflare.png": {
+   "web": "textures/85mmflare.webp",
+   "bytes_src": 54677,
+   "bytes_web": 4940
+  },
+  "AboutUs.png": {
+   "web": "textures/AboutUs.webp",
+   "bytes_src": 9914,
+   "bytes_web": 4296
+  },
+  "AmbientOcculsion.png": {
+   "web": "textures/AmbientOcculsion.webp",
+   "bytes_src": 193569,
+   "bytes_web": 30146
+  },
+  "AngryCroud_Zoomed.png": {
+   "web": "textures/AngryCroud_Zoomed.webp",
+   "bytes_src": 10854,
+   "bytes_web": 4972
+  },
+  "AntiAliasing.png": {
+   "web": "textures/AntiAliasing.webp",
+   "bytes_src": 141307,
+   "bytes_web": 19606
+  },
+  "AreaTex.png": {
+   "web": "textures/AreaTex.webp",
+   "bytes_src": 31486,
+   "bytes_web": 6864
+  },
+  "Atlas.png": {
+   "web": "textures/Atlas.webp",
+   "bytes_src": 117318,
+   "bytes_web": 35162
+  },
+  "Background.png": {
+   "web": "textures/Background.webp",
+   "bytes_src": 669,
+   "bytes_web": 386
+  },
+  "Billboard_D.png": {
+   "web": "textures/Billboard_D.webp",
+   "bytes_src": 267851,
+   "bytes_web": 104180
+  },
+  "Blank_Icon.png": {
+   "web": "textures/Blank_Icon.webp",
+   "bytes_src": 4882,
+   "bytes_web": 2216
+  },
+  "Blob.png": {
+   "web": "textures/Blob.webp",
+   "bytes_src": 582,
+   "bytes_web": 308
+  },
+  "Bloom.png": {
+   "web": "textures/Bloom.webp",
+   "bytes_src": 194500,
+   "bytes_web": 27918
+  },
+  "Brightness.png": {
+   "web": "textures/Brightness.webp",
+   "bytes_src": 181259,
+   "bytes_web": 22734
+  },
+  "BuildingStoreFontsAtlas_D3.png": {
+   "web": "textures/BuildingStoreFontsAtlas_D3.webp",
+   "bytes_src": 160858,
+   "bytes_web": 18316
+  },
+  "Button_Attack.png": {
+   "web": "textures/Button_Attack.webp",
+   "bytes_src": 18381,
+   "bytes_web": 8276
+  },
+  "Button_Boost.png": {
+   "web": "textures/Button_Boost.webp",
+   "bytes_src": 15284,
+   "bytes_web": 7542
+  },
+  "Button_Flame.png": {
+   "web": "textures/Button_Flame.webp",
+   "bytes_src": 12860,
+   "bytes_web": 5956
+  },
+  "Button_Flight.png": {
+   "web": "textures/Button_Flight.webp",
+   "bytes_src": 3184,
+   "bytes_web": 1942
+  },
+  "Button_Force.png": {
+   "web": "textures/Button_Force.webp",
+   "bytes_src": 11399,
+   "bytes_web": 5548
+  },
+  "Button_Hover.png": {
+   "web": "textures/Button_Hover.webp",
+   "bytes_src": 4757,
+   "bytes_web": 2474
+  },
+  "Button_Laser.png": {
+   "web": "textures/Button_Laser.webp",
+   "bytes_src": 13129,
+   "bytes_web": 6388
+  },
+  "Button_Peak.png": {
+   "web": "textures/Button_Peak.webp",
+   "bytes_src": 1783,
+   "bytes_web": 992
+  },
+  "Button_Telekinesis.png": {
+   "web": "textures/Button_Telekinesis.webp",
+   "bytes_src": 14271,
+   "bytes_web": 6974
+  },
+  "Button_Wind.png": {
+   "web": "textures/Button_Wind.webp",
+   "bytes_src": 14473,
+   "bytes_web": 6428
+  }
+ },
+ "rusrtex_pack": {
+  "01_Normal.png": {
+   "web": "pack/01_Normal.webp",
+   "bytes_src": 397116,
+   "bytes_web": 233690
+  },
+  "1.png": {
+   "web": "pack/1.webp",
+   "bytes_src": 26441,
+   "bytes_web": 3312
+  },
+  "1_N.png": {
+   "web": "pack/1_N.webp",
+   "bytes_src": 11317,
+   "bytes_web": 4462
+  },
+  "2.png": {
+   "web": "pack/2.webp",
+   "bytes_src": 8554,
+   "bytes_web": 2980
+  },
+  "2_N.png": {
+   "web": "pack/2_N.webp",
+   "bytes_src": 8526,
+   "bytes_web": 3058
+  },
+  "3.png": {
+   "web": "pack/3.webp",
+   "bytes_src": 22609,
+   "bytes_web": 2600
+  },
+  "4.png": {
+   "web": "pack/4.webp",
+   "bytes_src": 25023,
+   "bytes_web": 2856
+  },
+  "5.png": {
+   "web": "pack/5.webp",
+   "bytes_src": 50507,
+   "bytes_web": 7368
+  },
+  "6.png": {
+   "web": "pack/6.webp",
+   "bytes_src": 45992,
+   "bytes_web": 7484
+  },
+  "7.png": {
+   "web": "pack/7.webp",
+   "bytes_src": 48113,
+   "bytes_web": 8190
+  },
+  "8.png": {
+   "web": "pack/8.webp",
+   "bytes_src": 45216,
+   "bytes_web": 7490
+  },
+  "Aeroplane Map.png": {
+   "web": "pack/Aeroplane Map.webp",
+   "bytes_src": 13098,
+   "bytes_web": 4166
+  },
+  "Aeroplane_D.png": {
+   "web": "pack/Aeroplane_D.webp",
+   "bytes_src": 828673,
+   "bytes_web": 95962
+  },
+  "Aeroplane_D_LOD.png": {
+   "web": "pack/Aeroplane_D_LOD.webp",
+   "bytes_src": 63880,
+   "bytes_web": 10528
+  },
+  "AlertLight.png": {
+   "web": "pack/AlertLight.webp",
+   "bytes_src": 11186,
+   "bytes_web": 1444
+  },
+  "AlienBlood.png": {
+   "web": "pack/AlienBlood.webp",
+   "bytes_src": 98602,
+   "bytes_web": 18260
+  },
+  "AlienLarva_D.png": {
+   "web": "pack/AlienLarva_D.webp",
+   "bytes_src": 570436,
+   "bytes_web": 226772
+  },
+  "AlienLarva_E.png": {
+   "web": "pack/AlienLarva_E.webp",
+   "bytes_src": 8353,
+   "bytes_web": 1484
+  },
+  "AlienMotherShip_D.png": {
+   "web": "pack/AlienMotherShip_D.webp",
+   "bytes_src": 1682960,
+   "bytes_web": 578354
+  },
+  "AlienMotherShip_E.png": {
+   "web": "pack/AlienMotherShip_E.webp",
+   "bytes_src": 20174,
+   "bytes_web": 3376
+  },
+  "AngelStatueCutscene_D.png": {
+   "web": "pack/AngelStatueCutscene_D.webp",
+   "bytes_src": 346108,
+   "bytes_web": 169674
+  },
+  "Animated_Atlas1.png": {
+   "web": "pack/Animated_Atlas1.webp",
+   "bytes_src": 516749,
+   "bytes_web": 79744
+  },
+  "Animated_Atlas2.png": {
+   "web": "pack/Animated_Atlas2.webp",
+   "bytes_src": 485182,
+   "bytes_web": 62382
+  },
+  "Apple.png": {
+   "web": "pack/Apple.webp",
+   "bytes_src": 34516,
+   "bytes_web": 12932
+  },
+  "Asteroid_D.png": {
+   "web": "pack/Asteroid_D.webp",
+   "bytes_src": 363196,
+   "bytes_web": 154962
+  },
+  "BaseAtlas3.png": {
+   "web": "pack/BaseAtlas3.webp",
+   "bytes_src": 10781463,
+   "bytes_web": 3886642
+  },
+  "Bench_D.png": {
+   "web": "pack/Bench_D.webp",
+   "bytes_src": 309049,
+   "bytes_web": 103020
+  },
+  "BigSmoke_8x4.png": {
+   "web": "pack/BigSmoke_8x4.webp",
+   "bytes_src": 637081,
+   "bytes_web": 231010
+  },
+  "BillBoard_Atlas.png": {
+   "web": "pack/BillBoard_Atlas.webp",
+   "bytes_src": 1171853,
+   "bytes_web": 165322
+  },
+  "BillboardMap.png": {
+   "web": "pack/BillboardMap.webp",
+   "bytes_src": 147769,
+   "bytes_web": 23756
+  }
+ },
+ "audio": {
+  "AMB_HELICARRIEREXT.wav.wav": {
+   "web": "audio/AMB_HELICARRIEREXT.wav.ogg",
+   "bytes_src": 4483794,
+   "bytes_web": 361525
+  },
+  "Airplane_Loop.wav.wav": {
+   "web": "audio/Airplane_Loop.wav.ogg",
+   "bytes_src": 785876,
+   "bytes_web": 59365
+  },
+  "AlienLarva_Explode_01.wav.wav": {
+   "web": "audio/AlienLarva_Explode_01.wav.ogg",
+   "bytes_src": 88364,
+   "bytes_web": 11347
+  },
+  "AlienLarva_Explode_02.wav.wav": {
+   "web": "audio/AlienLarva_Explode_02.wav.ogg",
+   "bytes_src": 81452,
+   "bytes_web": 12074
+  },
+  "AlienLarva_Explode_03.wav.wav": {
+   "web": "audio/AlienLarva_Explode_03.wav.ogg",
+   "bytes_src": 78636,
+   "bytes_web": 11738
+  },
+  "AlienLarva_Idle_01.wav.wav": {
+   "web": "audio/AlienLarva_Idle_01.wav.ogg",
+   "bytes_src": 318172,
+   "bytes_web": 42025
+  },
+  "AlienLarva_Idle_02.wav.wav": {
+   "web": "audio/AlienLarva_Idle_02.wav.ogg",
+   "bytes_src": 170284,
+   "bytes_web": 25974
+  },
+  "AlienLarva_Idle_03.wav.wav": {
+   "web": "audio/AlienLarva_Idle_03.wav.ogg",
+   "bytes_src": 133794,
+   "bytes_web": 21393
+  },
+  "AlienLarva_Idle_04.wav.wav": {
+   "web": "audio/AlienLarva_Idle_04.wav.ogg",
+   "bytes_src": 175282,
+   "bytes_web": 27585
+  },
+  "AlienLarva_Impact.wav.wav": {
+   "web": "audio/AlienLarva_Impact.wav.ogg",
+   "bytes_src": 124460,
+   "bytes_web": 15124
+  },
+  "AlienLarva_Projectile_Loop.wav.wav": {
+   "web": "audio/AlienLarva_Projectile_Loop.wav.ogg",
+   "bytes_src": 159938,
+   "bytes_web": 17886
+  },
+  "AlienLarva_Spit_01.wav.wav": {
+   "web": "audio/AlienLarva_Spit_01.wav.ogg",
+   "bytes_src": 64046,
+   "bytes_web": 9382
+  },
+  "AlienLarva_Spit_02.wav.wav": {
+   "web": "audio/AlienLarva_Spit_02.wav.ogg",
+   "bytes_src": 57756,
+   "bytes_web": 8992
+  },
+  "AlienLarva_Spit_03.wav.wav": {
+   "web": "audio/AlienLarva_Spit_03.wav.ogg",
+   "bytes_src": 94860,
+   "bytes_web": 11929
+  },
+  "AlienLarva_Spit_04.wav.wav": {
+   "web": "audio/AlienLarva_Spit_04.wav.ogg",
+   "bytes_src": 103470,
+   "bytes_web": 13749
+  },
+  "Asylum Slaughter.wav.wav": {
+   "web": "audio/Asylum Slaughter.wav.ogg",
+   "bytes_src": 34281516,
+   "bytes_web": 2021327
+  },
+  "BRK_GLASSLRG1.wav.wav": {
+   "web": "audio/BRK_GLASSLRG1.wav.ogg",
+   "bytes_src": 152300,
+   "bytes_web": 21481
+  },
+  "BRK_GLASSLRG2.wav.wav": {
+   "web": "audio/BRK_GLASSLRG2.wav.ogg",
+   "bytes_src": 152316,
+   "bytes_web": 21166
+  },
+  "BRK_GLASSLRG3.wav.wav": {
+   "web": "audio/BRK_GLASSLRG3.wav.ogg",
+   "bytes_src": 154908,
+   "bytes_web": 21179
+  },
+  "BalloonPop.wav.wav": {
+   "web": "audio/BalloonPop.wav.ogg",
+   "bytes_src": 836816,
+   "bytes_web": 64053
+  },
+  "BassDrop.wav.wav": {
+   "web": "audio/BassDrop.wav.ogg",
+   "bytes_src": 1340972,
+   "bytes_web": 77783
+  },
+  "BeachAmb.wav.wav": {
+   "web": "audio/BeachAmb.wav.ogg",
+   "bytes_src": 2752556,
+   "bytes_web": 219480
+  },
+  "BigFlesh (1).wav.wav": {
+   "web": "audio/BigFlesh (1).wav.ogg",
+   "bytes_src": 59516,
+   "bytes_web": 9856
+  },
+  "BigFlesh (2).wav.wav": {
+   "web": "audio/BigFlesh (2).wav.ogg",
+   "bytes_src": 55876,
+   "bytes_web": 8836
+  },
+  "BigFlesh (3).wav.wav": {
+   "web": "audio/BigFlesh (3).wav.ogg",
+   "bytes_src": 51732,
+   "bytes_web": 9459
+  },
+  "Billboard_Destruction_1.wav.wav": {
+   "web": "audio/Billboard_Destruction_1.wav.ogg",
+   "bytes_src": 88616,
+   "bytes_web": 15004
+  },
+  "Billboard_Destruction_2.wav.wav": {
+   "web": "audio/Billboard_Destruction_2.wav.ogg",
+   "bytes_src": 112138,
+   "bytes_web": 18073
+  },
+  "Billboard_Destruction_3.wav.wav": {
+   "web": "audio/Billboard_Destruction_3.wav.ogg",
+   "bytes_src": 112142,
+   "bytes_web": 18197
+  },
+  "BloodBash_01.wav.wav": {
+   "web": "audio/BloodBash_01.wav.ogg",
+   "bytes_src": 154806,
+   "bytes_web": 22439
+  },
+  "BloodBash_02.wav.wav": {
+   "web": "audio/BloodBash_02.wav.ogg",
+   "bytes_src": 122702,
+   "bytes_web": 18320
+  },
+  "BloodBash_03.wav.wav": {
+   "web": "audio/BloodBash_03.wav.ogg",
+   "bytes_src": 216194,
+   "bytes_web": 29454
+  },
+  "BloodExplode_01.wav.wav": {
+   "web": "audio/BloodExplode_01.wav.ogg",
+   "bytes_src": 171470,
+   "bytes_web": 23167
+  },
+  "BloodExplode_02.wav.wav": {
+   "web": "audio/BloodExplode_02.wav.ogg",
+   "bytes_src": 153528,
+   "bytes_web": 22169
+  },
+  "BloodExplode_03.wav.wav": {
+   "web": "audio/BloodExplode_03.wav.ogg",
+   "bytes_src": 200128,
+   "bytes_web": 28306
+  },
+  "BloodExplode_04.wav.wav": {
+   "web": "audio/BloodExplode_04.wav.ogg",
+   "bytes_src": 184426,
+   "bytes_web": 25060
+  },
+  "BloodTrailScratch.wav.wav": {
+   "web": "audio/BloodTrailScratch.wav.ogg",
+   "bytes_src": 448806,
+   "bytes_web": 53488
+  },
+  "Blood_Hit_1.wav.wav": {
+   "web": "audio/Blood_Hit_1.wav.ogg",
+   "bytes_src": 137488,
+   "bytes_web": 13902
+  },
+  "Blood_Hit_2.wav.wav": {
+   "web": "audio/Blood_Hit_2.wav.ogg",
+   "bytes_src": 187468,
+   "bytes_web": 18310
+  },
+  "Blood_Hit_3.wav.wav": {
+   "web": "audio/Blood_Hit_3.wav.ogg",
+   "bytes_src": 176444,
+   "bytes_web": 19175
+  },
+  "Boat.wav.wav": {
+   "web": "audio/Boat.wav.ogg",
+   "bytes_src": 98348,
+   "bytes_web": 12662
+  }
+ }
+}

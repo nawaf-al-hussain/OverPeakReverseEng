@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20434649088
+ },
+ "m_Name": "HeadDis_VertexAnimation_VATAsset",
+ "mesh": {
+  "m_FileID": 0,
+  "m_PathID": 786
+ },
+ "material": {
+  "m_FileID": 0,
+  "m_PathID": 320
+ },
+ "animationTexture": {
+  "m_FileID": 0,
+  "m_PathID": 734
+ },
+ "legacyAnimationClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "cellCount": 308,
+ "frameCount": 12,
+ "fps": 15.0,
+ "duration": 0.7000000476837158
+}

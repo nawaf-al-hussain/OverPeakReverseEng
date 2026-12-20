@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Destroy the Helicopter (Title)",
+ "DefaultText": "Destroy the Helicopter",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6467\u6bc1\u76f4\u5347\u673a"
+  },
+  {
+   "Language": 2,
+   "Text": "Destruye el helic\u00f3ptero"
+  },
+  {
+   "Language": 3,
+   "Text": "Destrua o helic\u00f3ptero"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0423\u043d\u0438\u0447\u0442\u043e\u0436\u0438\u0442\u044c \u0432\u0435\u0440\u0442\u043e\u043b\u0435\u0442"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30d8\u30ea\u30b3\u30d7\u30bf\u30fc\u3092\u7834\u58ca\u3059\u308b"
+  },
+  {
+   "Language": 6,
+   "Text": "\ud5ec\ub9ac\ucf65\ud130 \ud30c\uad34"
+  },
+  {
+   "Language": 7,
+   "Text": "Zerst\u00f6re den Hubschrauber"
+  },
+  {
+   "Language": 8,
+   "Text": "D\u00e9truire l'h\u00e9licopt\u00e8re"
+  },
+  {
+   "Language": 9,
+   "Text": "Hancurkan Helikopter"
+  },
+  {
+   "Language": 10,
+   "Text": "Helikopteri Yok Edin"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e17\u0e33\u0e25\u0e32\u0e22\u0e40\u0e2e\u0e25\u0e34\u0e04\u0e2d\u0e1b\u0e40\u0e15\u0e2d\u0e23\u0e4c"
+  },
+  {
+   "Language": 12,
+   "Text": "Ti\u00eau di\u1ec7t tr\u1ef1c th\u0103ng"
+  },
+  {
+   "Language": 13,
+   "Text": "\u062a\u062f\u0645\u064a\u0631 \u0627\u0644\u0645\u0631\u0648\u062d\u064a\u0629"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0939\u0947\u0932\u0940\u0915\u0949\u092a\u094d\u091f\u0930 \u0915\u094b \u0928\u0937\u094d\u091f \u0915\u0930\u0947\u0902"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bb9\u0bc6\u0bb2\u0bbf\u0b95\u0bbe\u0baa\u0bcd\u0b9f\u0bb0\u0bc8 \u0b85\u0bb4\u0bbf\u0b95\u0bcd\u0b95\u0bb5\u0bc1\u0bae\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05dc\u05d4\u05e9\u05de\u05d9\u05d3 \u05d0\u05ea \u05d4\u05de\u05e1\u05d5\u05e7"
+  },
+  {
+   "Language": 17,
+   "Text": "Distruggi l'elicottero"
+  },
+  {
+   "Language": 18,
+   "Text": "Zniszcz helikopter"
+  },
+  {
+   "Language": 19,
+   "Text": "Musnahkan Helikopter"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b9\u09c7\u09b2\u09bf\u0995\u09aa\u09cd\u099f\u09be\u09b0 \u09a7\u09cd\u09ac\u0982\u09b8 \u0995\u09b0\u09c1\u09a8"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101b\u101f\u1010\u103a\u101a\u102c\u1009\u103a\u1000\u102d\u102f \u1016\u103b\u1000\u103a\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Uni\u0161ti helikopter"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039a\u03b1\u03c4\u03b1\u03c3\u03c4\u03c1\u03ad\u03c8\u03c4\u03b5 \u03c4\u03bf \u03b5\u03bb\u03b9\u03ba\u03cc\u03c0\u03c4\u03b5\u03c1\u03bf"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d39\u0d46\u0d32\u0d3f\u0d15\u0d4b\u0d2a\u0d4d\u0d31\u0d4d\u0d31\u0d7c \u0d28\u0d36\u0d3f\u0d2a\u0d4d\u0d2a\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d15"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0939\u0947\u0932\u093f\u0915\u092a\u094d\u091f\u0930 \u0928\u0937\u094d\u091f \u0917\u0930\u094d\u0928\u0941\u0939\u094b\u0938\u094d"
+  },
+  {
+   "Language": 26,
+   "Text": "Distruge elicopterul"
+  },
+  {
+   "Language": 27,
+   "Text": "Wasakin ang Helicopter"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0417\u043d\u0438\u0449\u0438\u0442\u0438 \u0432\u0435\u0440\u0442\u043e\u043b\u0456\u0442"
+  }
+ ]
+}

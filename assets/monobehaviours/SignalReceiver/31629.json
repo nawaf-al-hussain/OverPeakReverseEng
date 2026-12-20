@@ -1,0 +1,111 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 8161
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 44811943936
+ },
+ "m_Name": "",
+ "m_Events": {
+  "m_Signals": [
+   {
+    "m_FileID": 0,
+    "m_PathID": 28385
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": 28386
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": 28389
+   }
+  ],
+  "m_Events": [
+   {
+    "m_PersistentCalls": {
+     "m_Calls": [
+      {
+       "m_Target": {
+        "m_FileID": 0,
+        "m_PathID": 12127
+       },
+       "m_TargetAssemblyTypeName": "UnityEngine.GameObject, UnityEngine",
+       "m_MethodName": "SetActive",
+       "m_Mode": 6,
+       "m_Arguments": {
+        "m_ObjectArgument": {
+         "m_FileID": 0,
+         "m_PathID": 0
+        },
+        "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 0.0,
+        "m_StringArgument": "",
+        "m_BoolArgument": 1
+       },
+       "m_CallState": 2
+      }
+     ]
+    }
+   },
+   {
+    "m_PersistentCalls": {
+     "m_Calls": [
+      {
+       "m_Target": {
+        "m_FileID": 0,
+        "m_PathID": 11105
+       },
+       "m_TargetAssemblyTypeName": "UnityEngine.GameObject, UnityEngine",
+       "m_MethodName": "SetActive",
+       "m_Mode": 6,
+       "m_Arguments": {
+        "m_ObjectArgument": {
+         "m_FileID": 0,
+         "m_PathID": 0
+        },
+        "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 0.0,
+        "m_StringArgument": "",
+        "m_BoolArgument": 1
+       },
+       "m_CallState": 2
+      }
+     ]
+    }
+   },
+   {
+    "m_PersistentCalls": {
+     "m_Calls": [
+      {
+       "m_Target": {
+        "m_FileID": 0,
+        "m_PathID": 6282
+       },
+       "m_TargetAssemblyTypeName": "UnityEngine.GameObject, UnityEngine",
+       "m_MethodName": "SetActive",
+       "m_Mode": 6,
+       "m_Arguments": {
+        "m_ObjectArgument": {
+         "m_FileID": 0,
+         "m_PathID": 0
+        },
+        "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 0.0,
+        "m_StringArgument": "",
+        "m_BoolArgument": 1
+       },
+       "m_CallState": 2
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

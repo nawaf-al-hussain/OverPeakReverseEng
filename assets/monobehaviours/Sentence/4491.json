@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_02 (Panicing) (0) (0)",
+ "DefaultText": "HE'S SLAUGHTERING EVERYONE!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4ed6\u6b63\u5728\u5c60\u6740\u6240\u6709\u4eba\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1EST\u00c1 MATANDO A TODOS!"
+  },
+  {
+   "Language": 3,
+   "Text": "ELE EST\u00c1 MATANDO TODOS!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041e\u041d \u0412\u0421\u0415\u0425 \u0423\u0411\u0418\u0412\u0410\u0415\u0422!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u5f7c\u306f\u5168\u54e1\u3092\u8650\u6bba\u3057\u3066\u3044\u307e\u3059!"
+  },
+  {
+   "Language": 6,
+   "Text": "\uadf8\ub294 \ubaa8\ub450\ub97c \ud559\uc0b4\ud558\uace0 \uc788\uc5b4\uc694!"
+  },
+  {
+   "Language": 7,
+   "Text": "ER SCHLACHTET ALLE!"
+  },
+  {
+   "Language": 8,
+   "Text": "IL abat tout le monde\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "DIA MEMBANTAI SEMUA ORANG!"
+  },
+  {
+   "Language": 10,
+   "Text": "HERKES\u0130 KES\u0130YOR!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e02\u0e32\u0e01\u0e33\u0e25\u0e31\u0e07\u0e2a\u0e31\u0e07\u0e2b\u0e32\u0e23\u0e17\u0e38\u0e01\u0e04\u0e19!"
+  },
+  {
+   "Language": 12,
+   "Text": "ANH \u0110ANG GI\u1ebeT M\u1eccI M\u1eccI NG\u01af\u1edcI!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0625\u0646\u0647 \u064a\u0630\u0628\u062d \u0627\u0644\u062c\u0645\u064a\u0639!\n\u062a\u0634\u063a\u064a\u0644"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0935\u0939 \u0939\u0930 \u0915\u093f\u0938\u0940 \u0915\u093e \u0935\u0927 \u0915\u0930 \u0930\u0939\u093e \u0939\u0948!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b85\u0bb5\u0bb0\u0bcd \u0b85\u0ba9\u0bc8\u0bb5\u0bb0\u0bc8\u0baf\u0bc1\u0bae\u0bcd \u0baa\u0b9f\u0bc1\u0b95\u0bca\u0bb2\u0bc8 \u0b9a\u0bc6\u0baf\u0bcd\u0b95\u0bbf\u0bb1\u0bbe\u0bb0\u0bcd!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05d5\u05d0 \u05e6\u05d5\u05d7\u05e7 \u05d0\u05ea \u05db\u05d5\u05dc\u05dd!"
+  },
+  {
+   "Language": 17,
+   "Text": "STA MACELLANDO TUTTI!"
+  },
+  {
+   "Language": 18,
+   "Text": "ON WSZYSTKICH WYRZUCA!"
+  },
+  {
+   "Language": 19,
+   "Text": "DIA MENYEMBELIH SEMUA ORANG!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b8\u09c7 \u09b8\u09ac\u09be\u0987\u0995\u09c7 \u099c\u09ac\u09be\u0987 \u0995\u09b0\u099b\u09c7!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101e\u1030\u1000 \u101c\u1030\u1010\u102d\u102f\u1004\u103a\u1038\u1000\u102d\u102f \u101e\u1010\u103a\u1014\u1031\u1010\u101a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "ON SVE POKOLJE!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a3\u03a6\u0391\u0395\u0399 \u039f\u039b\u039f\u03a5\u03a3!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d05\u0d35\u0d7b \u0d0e\u0d32\u0d4d\u0d32\u0d3e\u0d35\u0d30\u0d47\u0d2f\u0d41\u0d02 \u0d15\u0d4a\u0d32\u0d4d\u0d32\u0d41\u0d28\u0d4d\u0d28\u0d41!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0909\u0938\u0932\u0947 \u0938\u092c\u0948\u0932\u093e\u0908 \u092e\u093e\u0930\u094d\u0926\u0948 \u091b!"
+  },
+  {
+   "Language": 26,
+   "Text": "\u00ceNC\u0102 PE TO\u021aI!"
+  },
+  {
+   "Language": 27,
+   "Text": "PINAPATAY NIYA LAHAT!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u0406\u041d \u0412\u0418\u0411\u0418\u0412\u0410\u0404 \u0412\u0421\u0406\u0425!"
+  }
+ ]
+}

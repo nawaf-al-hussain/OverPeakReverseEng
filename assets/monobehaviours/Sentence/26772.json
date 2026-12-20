@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Whyalive_Borah (0)",
+ "DefaultText": "What?",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4ec0\u4e48\uff1f"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00bfQu\u00e9?"
+  },
+  {
+   "Language": 3,
+   "Text": "O qu\u00ea?"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0427\u0442\u043e?"
+  },
+  {
+   "Language": 5,
+   "Text": "\u3048\uff1f"
+  },
+  {
+   "Language": 6,
+   "Text": "\ubb50?"
+  },
+  {
+   "Language": 7,
+   "Text": "Was?"
+  },
+  {
+   "Language": 8,
+   "Text": "Quoi ?"
+  },
+  {
+   "Language": 9,
+   "Text": "Apa?"
+  },
+  {
+   "Language": 10,
+   "Text": "Ne?"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2d\u0e30\u0e44\u0e23?"
+  },
+  {
+   "Language": 12,
+   "Text": "C\u00e1i g\u00ec?"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0645\u0627\u0630\u0627\u061f"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0915\u094d\u092f\u093e?"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b8e\u0ba9\u0bcd\u0ba9?"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05de\u05d4?"
+  },
+  {
+   "Language": 17,
+   "Text": "Cosa?"
+  },
+  {
+   "Language": 18,
+   "Text": "Co?"
+  },
+  {
+   "Language": 19,
+   "Text": "Apa?"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0995\u09bf?"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1018\u102c\u101c\u1032?"
+  },
+  {
+   "Language": 22,
+   "Text": "\u0160to?"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a4\u03b9;"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d0e\u0d28\u0d4d\u0d24\u0d3e\u0d23\u0d4d?"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0915\u0947 \u0939\u094b?"
+  },
+  {
+   "Language": 26,
+   "Text": "Ce?"
+  },
+  {
+   "Language": 27,
+   "Text": "Ano?"
+  },
+  {
+   "Language": 28,
+   "Text": "What?"
+  }
+ ]
+}

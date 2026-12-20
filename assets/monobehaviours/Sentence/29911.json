@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Thugs (Cursing) (0) (0)",
+ "DefaultText": "TAKE HIM DOWN!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6253\u5012\u4ed6\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1D\u00c9BALO!"
+  },
+  {
+   "Language": 3,
+   "Text": "DEIXE-O PARA BAIXO!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0421\u041d\u0418\u041c\u0418\u0422\u0415 \u0415\u0413\u041e!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u5f7c\u3092\u5012\u305b\uff01"
+  },
+  {
+   "Language": 6,
+   "Text": "\uadf8\ub97c \uc4f0\ub7ec\ub728\ub9ac\uc138\uc694!"
+  },
+  {
+   "Language": 7,
+   "Text": "Nimm ihn runter!"
+  },
+  {
+   "Language": 8,
+   "Text": "DESCENDEZ-LE\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "BAWA DIA!"
+  },
+  {
+   "Language": 10,
+   "Text": "ONU \u0130ND\u0130R\u0130N!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e1e\u0e32\u0e40\u0e02\u0e32\u0e25\u0e07\u0e44\u0e1b!"
+  },
+  {
+   "Language": 12,
+   "Text": "H\u00c3Y H\u00c3Y XU\u1ed0NG!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u062e\u0630\u0647 \u0625\u0644\u0649 \u0627\u0644\u0623\u0633\u0641\u0644!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0909\u0938\u0947 \u0928\u0940\u091a\u0947 \u0932\u0947 \u091c\u093e\u0913!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b85\u0bb5\u0ba9\u0bc8 \u0b95\u0bc0\u0bb4\u0bc7 \u0b87\u0bb1\u0b95\u0bcd\u0b95\u0bc1!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05ea\u05d5\u05e8\u05d9\u05d3 \u05d0\u05d5\u05ea\u05d5!"
+  },
+  {
+   "Language": 17,
+   "Text": "PORTALO GI\u00d9!"
+  },
+  {
+   "Language": 18,
+   "Text": "ZABIERZ GO!"
+  },
+  {
+   "Language": 19,
+   "Text": "BAWAH DIA!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a4\u09be\u0995\u09c7 \u09a8\u09bf\u099a\u09c7 \u09a8\u09bf\u09af\u09bc\u09c7 \u09af\u09be\u09a8!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101e\u1030\u1037\u1000\u102d\u102f \u1016\u103c\u102f\u1010\u103a\u101c\u102d\u102f\u1000\u103a\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "SKINI GA!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039a\u0391\u03a4\u0395\u0392\u0391\u03a3\u03a4\u0395 \u03a4\u039f\u039d!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d05\u0d35\u0d28\u0d46 \u0d24\u0d3e\u0d34\u0d46\u0d2f\u0d3f\u0d31\u0d15\u0d4d\u0d15\u0d42!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0909\u0939\u093e\u0901\u0932\u093e\u0908 \u0924\u0932 \u0932\u0948\u091c\u093e\u0928\u0941\u0939\u094b\u0938\u094d!"
+  },
+  {
+   "Language": 26,
+   "Text": "D\u0102-L JOS!"
+  },
+  {
+   "Language": 27,
+   "Text": "IBABA MO SYA!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0417\u0411\u0406\u0419\u0422\u0415 \u0419\u041e\u0413\u041e!"
+  }
+ ]
+}

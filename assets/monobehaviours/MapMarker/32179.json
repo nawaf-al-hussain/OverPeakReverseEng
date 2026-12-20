@@ -1,0 +1,63 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 9210
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 7247757312
+ },
+ "m_Name": "",
+ "Target": {
+  "m_FileID": 0,
+  "m_PathID": 20322
+ },
+ "Offset": {
+  "x": 0.0,
+  "y": 0.5,
+  "z": 0.0
+ },
+ "BaseScale": 0.02500000037252903,
+ "ScaleClamp": {
+  "x": 0.019999999552965164,
+  "y": 9.0
+ },
+ "Visible": 1,
+ "UseMarker3D": 1,
+ "Marker3D": {
+  "category": "Marker",
+  "id": "Internal3D",
+  "index": 0
+ },
+ "MarkerColor": {
+  "r": 0.6875109672546387,
+  "g": 0.0,
+  "b": 1.0,
+  "a": 1.0
+ },
+ "YRotation": 0,
+ "MinimapRotation": 0,
+ "YRotationOffset": 0.0,
+ "YXZ_RotationOffset": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "UseBlinker": 0,
+ "Blinker": {
+  "category": "",
+  "id": "",
+  "index": -1
+ },
+ "BlinkerExpansion": 10.0,
+ "BlinkerSpeed": 1.0,
+ "Selectable": 0,
+ "isSelected": 0,
+ "SelectedColor": {
+  "r": 1.0,
+  "g": 1.0,
+  "b": 1.0,
+  "a": 1.0
+ }
+}

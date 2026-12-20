@@ -1,0 +1,25 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 197
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 45583695872
+ },
+ "m_Name": "",
+ "BulletTrail": {
+  "category": "Effects",
+  "id": "Projectile",
+  "index": 0
+ },
+ "ShieldPreset": {
+  "m_FileID": 2,
+  "m_PathID": 4675
+ },
+ "Mech": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

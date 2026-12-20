@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Doctor4_TalkEnd (12)",
+ "DefaultText": "to bring you to your knees.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u8ba9\u4f60\u8dea\u4e0b\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "para ponerte de rodillas."
+  },
+  {
+   "Language": 3,
+   "Text": "para deix\u00e1-lo de joelhos."
+  },
+  {
+   "Language": 4,
+   "Text": ", \u0447\u0442\u043e\u0431\u044b \u043f\u043e\u0441\u0442\u0430\u0432\u0438\u0442\u044c \u0432\u0430\u0441 \u043d\u0430 \u043a\u043e\u043b\u0435\u043d\u0438."
+  },
+  {
+   "Language": 5,
+   "Text": "\u3067\u3072\u3056\u307e\u305a\u3044\u3066\u304f\u3060\u3055\u3044\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uac00 \ub2f9\uc2e0\uc744 \ubb34\ub98e\uafc7\uac8c \ud560 \uac83\uc785\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": ", um Sie in die Knie zu zwingen."
+  },
+  {
+   "Language": 8,
+   "Text": "pour vous mettre \u00e0 genoux."
+  },
+  {
+   "Language": 9,
+   "Text": "untuk membuat Anda bertekuk lutut."
+  },
+  {
+   "Language": 10,
+   "Text": "sizi dizlerinize \u00e7\u00f6kt\u00fcrecek."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e17\u0e35\u0e48\u0e08\u0e30\u0e17\u0e33\u0e43\u0e2b\u0e49\u0e04\u0e38\u0e13\u0e04\u0e38\u0e01\u0e40\u0e02\u0e48\u0e32\u0e25\u0e07"
+  },
+  {
+   "Language": 12,
+   "Text": "\u0111\u1ec3 khi\u1ebfn b\u1ea1n ph\u1ea3i qu\u1ef3 g\u1ed1i."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0644\u062a\u062c\u0639\u0644\u0643 \u062a\u062c\u062b\u0648 \u0639\u0644\u0649 \u0631\u0643\u0628\u062a\u064a\u0643."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0906\u092a\u0915\u094b \u0918\u0941\u091f\u0928\u094b\u0902 \u092a\u0930 \u0932\u093e\u0928\u0947 \u0915\u0947 \u0932\u093f\u090f\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bc8 \u0bae\u0ba3\u0bcd\u0b9f\u0bbf\u0baf\u0bbf\u0b9f\u0bc1\u0bae\u0bcd."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05db\u05d3\u05d9 \u05dc\u05d4\u05e8\u05d9\u05dd \u05d0\u05d5\u05ea\u05da \u05e2\u05dc \u05d4\u05d1\u05e8\u05db\u05d9\u05d9\u05dd."
+  },
+  {
+   "Language": 17,
+   "Text": "per metterti in ginocchio."
+  },
+  {
+   "Language": 18,
+   "Text": ", kt\u00f3ry powali Ci\u0119 na kolana."
+  },
+  {
+   "Language": 19,
+   "Text": "untuk membawa anda berlutut."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09aa\u09a8\u09be\u0995\u09c7 \u0986\u09aa\u09a8\u09be\u09b0 \u09b9\u09be\u0981\u099f\u09c1\u09a4\u09c7 \u0986\u09a8\u09a4\u09c7\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101e\u100a\u103a \u101e\u1004\u1037\u103a\u1021\u102c\u1038 \u1012\u1030\u1038\u1011\u1031\u102c\u1000\u103a\u1001\u102d\u102f\u1004\u103a\u1038\u1005\u1031\u1015\u102b\u101e\u100a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "da te baci na koljena."
+  },
+  {
+   "Language": 23,
+   "Text": "\u03b3\u03b9\u03b1 \u03bd\u03b1 \u03c3\u03b1\u03c2 \u03b3\u03bf\u03bd\u03b1\u03c4\u03af\u03c3\u03b5\u03b9."
+  },
+  {
+   "Language": 24,
+   "Text": "."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u092a\u093e\u0908\u0902\u0932\u093e\u0908 \u0906\u092b\u094d\u0928\u094b \u0918\u0941\u0901\u0921\u093e\u092e\u093e \u0932\u094d\u092f\u093e\u0909\u0928\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "pentru a v\u0103 aduce \u00een genunchi."
+  },
+  {
+   "Language": 27,
+   "Text": "para mapaluhod ka."
+  },
+  {
+   "Language": 28,
+   "Text": ", \u0449\u043e\u0431 \u043f\u043e\u0441\u0442\u0430\u0432\u0438\u0442\u0438 \u0432\u0430\u0441 \u043d\u0430 \u043a\u043e\u043b\u0456\u043d\u0430."
+  }
+ ]
+}

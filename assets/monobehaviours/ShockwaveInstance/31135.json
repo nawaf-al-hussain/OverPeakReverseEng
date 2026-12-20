@@ -1,0 +1,15 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 9574
+ },
+ "m_Enabled": 0,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 4194304000
+ },
+ "m_Name": "",
+ "Speed": 2.5,
+ "OnlyWave": 0,
+ "SFX": 0
+}

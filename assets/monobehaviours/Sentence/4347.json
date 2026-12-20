@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "EQUIP",
+ "DefaultText": "EQUIP",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u88c5\u5907"
+  },
+  {
+   "Language": 2,
+   "Text": "EQUIPAR"
+  },
+  {
+   "Language": 3,
+   "Text": "EQUIPAR"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041e\u0411\u041e\u0420\u0423\u0414\u041e\u0412\u0410\u041d\u0418\u0415"
+  },
+  {
+   "Language": 5,
+   "Text": "\u88c5\u5099"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc7a5\ube44"
+  },
+  {
+   "Language": 7,
+   "Text": "AUSR\u00dcSTUNG"
+  },
+  {
+   "Language": 8,
+   "Text": "\u00c9QUIPER"
+  },
+  {
+   "Language": 9,
+   "Text": "MELENGKAPI"
+  },
+  {
+   "Language": 10,
+   "Text": "EK\u0130PMANI"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e15\u0e34\u0e14\u0e15\u0e31\u0e49\u0e07"
+  },
+  {
+   "Language": 12,
+   "Text": "THI\u1ebeT B\u1eca"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u062a\u0628\u0639"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0909\u092a\u0915\u0930\u0923"
+  },
+  {
+   "Language": 15,
+   "Text": "EQUIP"
+  },
+  {
+   "Language": 16,
+   "Text": "EQUIP"
+  },
+  {
+   "Language": 17,
+   "Text": "ATTREZZ"
+  },
+  {
+   "Language": 18,
+   "Text": "WYPOSA\u017bY\u0106"
+  },
+  {
+   "Language": 19,
+   "Text": "EQUIP"
+  },
+  {
+   "Language": 20,
+   "Text": "EQUIP"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1005\u1000\u103a\u1000\u102d\u101b\u102d\u101a\u102c"
+  },
+  {
+   "Language": 22,
+   "Text": "OPREMI"
+  },
+  {
+   "Language": 23,
+   "Text": "EQUIP"
+  },
+  {
+   "Language": 24,
+   "Text": "EQUIP"
+  },
+  {
+   "Language": 25,
+   "Text": "EQUIP"
+  },
+  {
+   "Language": 26,
+   "Text": "ECHIPARE"
+  },
+  {
+   "Language": 27,
+   "Text": "EQUIP"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041e\u0421\u041d\u0410\u0429\u0415\u041d\u041d\u042f"
+  }
+ ]
+}

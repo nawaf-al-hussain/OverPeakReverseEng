@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "High Five (Title)",
+ "DefaultText": "High Five",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u9ad8\u4e94"
+  },
+  {
+   "Language": 2,
+   "Text": "Choca esos cinco"
+  },
+  {
+   "Language": 3,
+   "Text": "Toca aqui cinco"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0414\u0430\u0439 \u043f\u044f\u0442\u044c"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30cf\u30a4\u30bf\u30c3\u30c1"
+  },
+  {
+   "Language": 6,
+   "Text": "\ud558\uc774\ud30c\uc774\ube0c"
+  },
+  {
+   "Language": 7,
+   "Text": "High Five"
+  },
+  {
+   "Language": 8,
+   "Text": "High Five"
+  },
+  {
+   "Language": 9,
+   "Text": "Lima Besar"
+  },
+  {
+   "Language": 10,
+   "Text": "\u00c7ak bir be\u015flik"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e44\u0e2e\u0e44\u0e1f\u0e27\u0e4c"
+  },
+  {
+   "Language": 12,
+   "Text": "Cao N\u0103m"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0639\u0627\u0644\u064a\u0629 \u062e\u0645\u0633\u0629"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0939\u093e\u0908 \u092b\u093e\u0907\u0935"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bb9\u0bc8 \u0b83\u0baa\u0bc8\u0bb5\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "High Five"
+  },
+  {
+   "Language": 17,
+   "Text": "Il cinque"
+  },
+  {
+   "Language": 18,
+   "Text": "Pi\u0105tka"
+  },
+  {
+   "Language": 19,
+   "Text": "High Five"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b9\u09be\u0987 \u09ab\u09be\u0987\u09ad"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1019\u103c\u1004\u1037\u103a\u1019\u102c\u1038\u101e\u1031\u102c\u1004\u102b\u1038"
+  },
+  {
+   "Language": 22,
+   "Text": "Daj pet"
+  },
+  {
+   "Language": 23,
+   "Text": "High Five"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d39\u0d48 \u0d2b\u0d48\u0d35\u0d4d"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0909\u091a\u094d\u091a \u092a\u093e\u0901\u091a"
+  },
+  {
+   "Language": 26,
+   "Text": "High Five"
+  },
+  {
+   "Language": 27,
+   "Text": "High Five"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0414\u0430\u0439 \u043f'\u044f\u0442\u044c"
+  }
+ ]
+}

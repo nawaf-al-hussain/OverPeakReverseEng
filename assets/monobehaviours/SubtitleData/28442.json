@@ -1,0 +1,130 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "Doctor3_TalkEnd",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 2623
+ },
+ "subtitles": [
+  {
+   "_time": 0.009155645966529846,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29110
+   }
+  },
+  {
+   "_time": 0.053916580975055695,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.12817904353141785,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27464
+   }
+  },
+  {
+   "_time": 0.18311291933059692,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29073
+   }
+  },
+  {
+   "_time": 0.2797558605670929,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26485
+   }
+  },
+  {
+   "_time": 0.3377416133880615,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 28881
+   }
+  },
+  {
+   "_time": 0.36622583866119385,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27834
+   }
+  },
+  {
+   "_time": 0.4059002995491028,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26225
+   }
+  },
+  {
+   "_time": 0.4598168730735779,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29139
+   }
+  },
+  {
+   "_time": 0.48524925112724304,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29150
+   }
+  },
+  {
+   "_time": 0.5188199281692505,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29736
+   }
+  },
+  {
+   "_time": 0.5635808706283569,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29143
+   }
+  },
+  {
+   "_time": 0.6541200280189514,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26678
+   }
+  },
+  {
+   "_time": 0.800610363483429,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26111
+   }
+  },
+  {
+   "_time": 0.896236002445221,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29710
+   }
+  },
+  {
+   "_time": 0.9786368012428284,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26377
+   }
+  }
+ ]
+}

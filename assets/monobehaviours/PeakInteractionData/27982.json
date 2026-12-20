@@ -1,0 +1,50 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 4177526784
+ },
+ "m_Name": "TorsoBlast",
+ "AnimationName": "Laser_E1",
+ "AnimationHash": -1867288024,
+ "CameraAnimation": {
+  "m_FileID": 0,
+  "m_PathID": 27900
+ },
+ "BoneAnchorPreset": {
+  "m_FileID": 0,
+  "m_PathID": 27894
+ },
+ "GroundCrack": 0,
+ "UseGore": 1,
+ "GoreType": 0,
+ "GoreTime": 1.5,
+ "GoreShake": {
+  "m_FileID": 0,
+  "m_PathID": 27920
+ },
+ "UseLaser": 1,
+ "LaserTime": 0.8999999761581421,
+ "Name": {
+  "m_FileID": 0,
+  "m_PathID": 26802
+ },
+ "Description": {
+  "m_FileID": 0,
+  "m_PathID": 26717
+ },
+ "Preview": {
+  "m_FileID": 0,
+  "m_PathID": 3084
+ },
+ "Icon": {
+  "m_FileID": 0,
+  "m_PathID": 2992
+ },
+ "SkillID": "_torso_blast",
+ "UnlockByDefault": 0
+}

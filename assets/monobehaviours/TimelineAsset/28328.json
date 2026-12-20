@@ -1,0 +1,69 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 37832622080
+ },
+ "m_Name": "AlienInvasionStart",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 28788
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28501
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27536
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26922
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26580
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29796
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29755
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29960
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29331
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27248
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26480
+  }
+ ],
+ "m_FixedDuration": 19.666666666666668,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

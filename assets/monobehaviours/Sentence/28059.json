@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Sound Effects",
+ "DefaultText": "Sound Effects",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u97f3\u6548"
+  },
+  {
+   "Language": 2,
+   "Text": "Efectos de sonido"
+  },
+  {
+   "Language": 3,
+   "Text": "Efeitos sonoros"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0417\u0432\u0443\u043a\u043e\u0432\u044b\u0435 \u044d\u0444\u0444\u0435\u043a\u0442\u044b"
+  },
+  {
+   "Language": 5,
+   "Text": "\u52b9\u679c\u97f3"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc74c\ud5a5 \ud6a8\uacfc"
+  },
+  {
+   "Language": 7,
+   "Text": "Soundeffekte"
+  },
+  {
+   "Language": 8,
+   "Text": "Effets sonores"
+  },
+  {
+   "Language": 9,
+   "Text": "Efek Suara"
+  },
+  {
+   "Language": 10,
+   "Text": "Ses Efektleri"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e2d\u0e1f\u0e40\u0e1f\u0e01\u0e15\u0e4c\u0e40\u0e2a\u0e35\u0e22\u0e07"
+  },
+  {
+   "Language": 12,
+   "Text": "Hi\u1ec7u \u1ee9ng \u00e2m thanh"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u0645\u0624\u062b\u0631\u0627\u062a \u0627\u0644\u0635\u0648\u062a\u064a\u0629"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0927\u094d\u0935\u0928\u093f \u092a\u094d\u0930\u092d\u093e\u0935"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b92\u0bb2\u0bbf \u0bb5\u0bbf\u0bb3\u0bc8\u0bb5\u0bc1\u0b95\u0bb3\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05e4\u05e7\u05d8\u05d9\u05dd \u05e7\u05d5\u05dc\u05d9\u05d9\u05dd"
+  },
+  {
+   "Language": 17,
+   "Text": "Effetti sonori"
+  },
+  {
+   "Language": 18,
+   "Text": "Efekty d\u017awi\u0119kowe"
+  },
+  {
+   "Language": 19,
+   "Text": "Kesan Bunyi"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b8\u09be\u0989\u09a8\u09cd\u09a1 \u098f\u09ab\u09c7\u0995\u09cd\u099f"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u101e\u1036\u1021\u1000\u103b\u102d\u102f\u1038\u101e\u1000\u103a\u101b\u1031\u102c\u1000\u103a\u1019\u103e\u102f\u1019\u103b\u102c\u1038"
+  },
+  {
+   "Language": 22,
+   "Text": "Zvu\u010dni efekti"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0397\u03c7\u03b7\u03c4\u03b9\u03ba\u03ac \u03b5\u03c6\u03ad"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d38\u0d57\u0d23\u0d4d\u0d1f\u0d4d \u0d07\u0d2b\u0d15\u0d4d\u0d31\u0d4d\u0d31\u0d41\u0d15\u0d7e"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0927\u094d\u0935\u0928\u093f \u092a\u094d\u0930\u092d\u093e\u0935\u0939\u0930\u0942"
+  },
+  {
+   "Language": 26,
+   "Text": "Efecte sonore"
+  },
+  {
+   "Language": 27,
+   "Text": "Mga Sound Effect"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0417\u0432\u0443\u043a\u043e\u0432\u0456 \u0435\u0444\u0435\u043a\u0442\u0438"
+  }
+ ]
+}

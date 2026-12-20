@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "NULLEM",
+ "DefaultText": "NULLEM",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u7ebd\u52d2\u59c6"
+  },
+  {
+   "Language": 2,
+   "Text": "NULLEM"
+  },
+  {
+   "Language": 3,
+   "Text": "NULO"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041d\u0423\u041b\u041b\u0415\u041c"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30cc\u30ec\u30e0"
+  },
+  {
+   "Language": 6,
+   "Text": "NULLEM"
+  },
+  {
+   "Language": 7,
+   "Text": "NULLEM"
+  },
+  {
+   "Language": 8,
+   "Text": "NULLEM"
+  },
+  {
+   "Language": 9,
+   "Text": "NULLEM\nJEMBATAN BINTANG"
+  },
+  {
+   "Language": 10,
+   "Text": "NULLEM"
+  },
+  {
+   "Language": 11,
+   "Text": "NULLEM"
+  },
+  {
+   "Language": 12,
+   "Text": "NULLEM"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0646\u0648\u0644\u064a\u0645"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0928\u094d\u092f\u0942\u0932\u092e"
+  },
+  {
+   "Language": 15,
+   "Text": "NULLEM"
+  },
+  {
+   "Language": 16,
+   "Text": "NULLEM"
+  },
+  {
+   "Language": 17,
+   "Text": "NULLEM"
+  },
+  {
+   "Language": 18,
+   "Text": "NULLEM"
+  },
+  {
+   "Language": 19,
+   "Text": "NULLEM"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a8\u09c1\u09b2\u09c7\u09ae"
+  },
+  {
+   "Language": 21,
+   "Text": "NULLEM"
+  },
+  {
+   "Language": 22,
+   "Text": "NULLEM"
+  },
+  {
+   "Language": 23,
+   "Text": "NULLEM"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d41\u0d32\u0d4d\u0d32\u0d02"
+  },
+  {
+   "Language": 25,
+   "Text": "nullem"
+  },
+  {
+   "Language": 26,
+   "Text": "NULLEM"
+  },
+  {
+   "Language": 27,
+   "Text": "NULLEM"
+  },
+  {
+   "Language": 28,
+   "Text": "NULLEM"
+  }
+ ]
+}

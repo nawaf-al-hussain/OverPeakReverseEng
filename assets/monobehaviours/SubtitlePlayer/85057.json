@@ -1,0 +1,25 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 95
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 39627784192
+ },
+ "m_Name": "",
+ "currentSubtitles": [],
+ "text": {
+  "m_FileID": 0,
+  "m_PathID": 85467
+ },
+ "language": 0,
+ "autoLoadLanguage": 1,
+ "SubtitleMode": 3,
+ "VOffset": 10.0,
+ "LowerLetterbox": {
+  "m_FileID": 0,
+  "m_PathID": 84536
+ }
+}

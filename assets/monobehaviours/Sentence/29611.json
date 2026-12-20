@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Force Blow (Name)",
+ "DefaultText": "Force Blow",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5f3a\u529b\u6253\u51fb"
+  },
+  {
+   "Language": 2,
+   "Text": "Golpe de fuerza"
+  },
+  {
+   "Language": 3,
+   "Text": "Golpe de For\u00e7a"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0421\u0438\u043b\u043e\u0432\u043e\u0439 \u0443\u0434\u0430\u0440"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30d5\u30a9\u30fc\u30b9\u30d6\u30ed\u30fc"
+  },
+  {
+   "Language": 6,
+   "Text": "\uac15\uc81c \ud0c0\uaca9"
+  },
+  {
+   "Language": 7,
+   "Text": "Kraftschlag"
+  },
+  {
+   "Language": 8,
+   "Text": "Coup forc\u00e9"
+  },
+  {
+   "Language": 9,
+   "Text": "Pukulan Paksa"
+  },
+  {
+   "Language": 10,
+   "Text": "Kuvvet Darbesi"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e41\u0e23\u0e07\u0e23\u0e30\u0e40\u0e1a\u0e34\u0e14"
+  },
+  {
+   "Language": 12,
+   "Text": "L\u1ef1c \u0111\u00f2n"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0642\u0648\u0629 \u0627\u0644\u0636\u0631\u0628\u0629"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092b\u094b\u0930\u094d\u0938 \u092c\u094d\u0932\u094b"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b83\u0baa\u0bcb\u0bb0\u0bcd\u0bb8\u0bcd \u0baa\u0bcd\u0bb3\u0bcb"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05de\u05db\u05d4 \u05d1\u05db\u05d5\u05d7"
+  },
+  {
+   "Language": 17,
+   "Text": "Colpo di forza"
+  },
+  {
+   "Language": 18,
+   "Text": "Cios si\u0142owy"
+  },
+  {
+   "Language": 19,
+   "Text": "Pukulan Paksa"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09ab\u09cb\u09b0\u09cd\u09b8 \u09ac\u09cd\u09b2\u09cb"
+  },
+  {
+   "Language": 21,
+   "Text": "Force Blow"
+  },
+  {
+   "Language": 22,
+   "Text": "Sna\u017eni udarac"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0394\u03c5\u03bd\u03b1\u03c4\u03cc \u03c7\u03c4\u03cd\u03c0\u03b7\u03bc\u03b1\n\u03a4\u03bf"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2b\u0d4b\u0d34\u0d4d\u0d38\u0d4d \u0d2c\u0d4d\u0d32\u0d4b"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092c\u0932 \u092a\u094d\u0930\u0939\u093e\u0930"
+  },
+  {
+   "Language": 26,
+   "Text": "Lovitur\u0103 de for\u021b\u0103"
+  },
+  {
+   "Language": 27,
+   "Text": "Puwersang Putok\nBinubuksan ng"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0421\u0438\u043b\u043e\u0432\u0438\u0439 \u0443\u0434\u0430\u0440"
+  }
+ ]
+}

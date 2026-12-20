@@ -1,0 +1,62 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5103
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 4714397696
+ },
+ "m_Name": "",
+ "Head": {
+  "m_FileID": 0,
+  "m_PathID": 21658
+ },
+ "Hips": {
+  "m_FileID": 0,
+  "m_PathID": 21721
+ },
+ "Spine": {
+  "m_FileID": 0,
+  "m_PathID": 21649
+ },
+ "LeftLeg": {
+  "m_FileID": 0,
+  "m_PathID": 21712
+ },
+ "RightLeg": {
+  "m_FileID": 0,
+  "m_PathID": 21677
+ },
+ "LeftArm": {
+  "m_FileID": 0,
+  "m_PathID": 21686
+ },
+ "RightArm": {
+  "m_FileID": 0,
+  "m_PathID": 21684
+ },
+ "FallTorque": {
+  "x": 0.0,
+  "y": 10000.0,
+  "z": 20000.0
+ },
+ "HeadExplodeMesh": {
+  "m_FileID": 0,
+  "m_PathID": 4994
+ },
+ "SpineExplodeMesh": {
+  "m_FileID": 0,
+  "m_PathID": 7060
+ },
+ "ImpactSFX": {
+  "category": "Blood",
+  "id": "BodyFall"
+ },
+ "FreezeVFX": {
+  "category": "Effects",
+  "id": "Ice",
+  "index": 0
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Thugs (BumpReaction) (Timid) (4) (0)",
+ "DefaultText": "SON OF A BITCH!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u738b\u516b\u86cb\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1HIJO DE PERRA!"
+  },
+  {
+   "Language": 3,
+   "Text": "FILHO DA PUTA!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0421\u0423\u041a\u0418\u041d \u0421\u042b\u041d!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30af\u30bd\u91ce\u90ce\uff01"
+  },
+  {
+   "Language": 6,
+   "Text": "\uac1c\uc790\uc2dd!"
+  },
+  {
+   "Language": 7,
+   "Text": "Hurensohn!"
+  },
+  {
+   "Language": 8,
+   "Text": "FILS DE PUCHE !"
+  },
+  {
+   "Language": 9,
+   "Text": "ANAK!"
+  },
+  {
+   "Language": 10,
+   "Text": "Orospu \u00e7ocu\u011fu!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e44\u0e2d\u0e49\u0e2a\u0e32\u0e23\u0e40\u0e25\u0e27!"
+  },
+  {
+   "Language": 12,
+   "Text": "CON CH\u00d3!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0628\u0646 \u0627\u0644\u0639\u0627\u0647\u0631\u0629!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u090f\u0915 \u0915\u0941\u0924\u093f\u092f\u093e \u0915\u093e \u092c\u0947\u091f\u093e!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b9a\u0ba9\u0bcd \u0b86\u0b83\u0baa\u0bcd \u0b8e \u0baa\u0bbf\u0b9a\u0bcd!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d1\u05df \u05d6\u05d5\u05e0\u05d4!"
+  },
+  {
+   "Language": 17,
+   "Text": "FIGLIO DI PUTTANA!"
+  },
+  {
+   "Language": 18,
+   "Text": "SKURWA!"
+  },
+  {
+   "Language": 19,
+   "Text": "ANAK BISANG!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u098f\u0995\u099f\u09bf \u0995\u09c1\u09a4\u09cd\u09a4\u09be\u09b0 \u099b\u09c7\u09b2\u09c7!"
+  },
+  {
+   "Language": 21,
+   "Text": "BITCH \u104f\u101e\u102c\u1038\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Ku\u010dkin SIN!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a3\u039a\u03a5\u039b\u0391\u03a3!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d38\u0d7a \u0d13\u0d2b\u0d4d \u0d0e \u0d2c\u0d3f\u0d1a\u0d4d\u0d1a\u0d4d!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0915\u0941\u0924\u093f\u092f\u093e\u0915\u094b \u091b\u094b\u0930\u093e!"
+  },
+  {
+   "Language": 26,
+   "Text": "FIUL DE CATEA!"
+  },
+  {
+   "Language": 27,
+   "Text": "ANAK NG BITCH!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0421\u0423\u041a\u0418\u0419 \u0421\u0418\u041d!"
+  }
+ ]
+}

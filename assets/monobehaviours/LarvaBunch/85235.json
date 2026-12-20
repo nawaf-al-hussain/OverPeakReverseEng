@@ -1,0 +1,135 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 264
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 41389391872
+ },
+ "m_Name": "",
+ "AlienMesh": {
+  "m_FileID": 2,
+  "m_PathID": 339
+ },
+ "AlienMaterial": {
+  "m_FileID": 3,
+  "m_PathID": 82
+ },
+ "VisualOffset": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "VisualEulerOffset": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "VisualScale": {
+  "x": 1.0,
+  "y": 1.0,
+  "z": 1.0
+ },
+ "ShadowCasting": 0,
+ "ReceiveShadows": 0,
+ "SpawnPoints": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 22471
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 22470
+  }
+ ],
+ "AlienPrefab": {
+  "category": "Enemies",
+  "id": "AlienLarva",
+  "index": 0
+ },
+ "SpawnInterval": 0.5,
+ "MaxCount": 50,
+ "TargetCount": 50,
+ "ForceKinematicProxies": 1,
+ "Target": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "MoveSpeed": 8.0,
+ "MoveSpeedMultiplier": {
+  "x": 0.800000011920929,
+  "y": 1.2000000476837158
+ },
+ "Acceleration": 25.0,
+ "TurnSpeed": 50.0,
+ "InnerRadius": 30.0,
+ "OuterRadius": 60.0,
+ "ArrivalDistance": 0.3499999940395355,
+ "FollowTargetY": 1,
+ "TargetHeightOffset": 0.0,
+ "VerticalOffsetRange": {
+  "x": -15.0,
+  "y": 15.0
+ },
+ "AlienIdleSFX": {
+  "category": "Enemy",
+  "id": "AlienLarva",
+  "index": 0
+ },
+ "AlienIdleCooldown": {
+  "x": 2.0,
+  "y": 5.0
+ },
+ "AlienRadius": 2.0,
+ "AvoidanceStrength": 10.0,
+ "AlienProjectile": {
+  "category": "Effects",
+  "id": "Projectile",
+  "index": 4
+ },
+ "AlienProjectileSFX": {
+  "category": "Enemy",
+  "id": "AlienLarva",
+  "index": 1
+ },
+ "MaxProjectileCount": 10,
+ "ProjectileLimitRetryDelay": 0.5,
+ "ProjectileCooldown": {
+  "x": 1.5,
+  "y": 3.0
+ },
+ "GlobalProjectileCooldown": {
+  "x": 0.5,
+  "y": 2.0
+ },
+ "ProjectileRange": 100.0,
+ "ProjectileSpawnHeight": 0.20000000298023224,
+ "ProjectileForwardOffset": 0.5,
+ "AlienDeadVFX": {
+  "category": "Enemies",
+  "id": "AlienLarva",
+  "index": 1
+ },
+ "OnDead": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "HealthBar": {
+  "Name": {
+   "m_FileID": 3,
+   "m_PathID": 28084
+  },
+  "Preset": {
+   "category": "Interface",
+   "id": "HealthBar",
+   "index": 0
+  }
+ },
+ "CurrentCount": 0,
+ "TotalSpawned": 0,
+ "CurrentProjectileCount": 0,
+ "KilledCount": 0
+}

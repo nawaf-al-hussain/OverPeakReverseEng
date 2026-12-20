@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_01 (BumpReaction) (Timid) (0) (0)",
+ "DefaultText": "S-Sorry about that!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "S-\u62b1\u6b49\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "S-\u00a1Lo siento!"
+  },
+  {
+   "Language": 3,
+   "Text": "S-Desculpe por isso!"
+  },
+  {
+   "Language": 4,
+   "Text": "S-\u0418\u0437\u0432\u0438\u043d\u0438\u0442\u0435!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u305d\u3001\u305d\u308c\u306f\u3054\u3081\u3093\u306a\u3055\u3044!"
+  },
+  {
+   "Language": 6,
+   "Text": "S-\uc8c4\uc1a1\ud574\uc694!"
+  },
+  {
+   "Language": 7,
+   "Text": "S-Tut mir leid!"
+  },
+  {
+   "Language": 8,
+   "Text": "S-D\u00e9sol\u00e9 pour \u00e7a\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "M-Maaf soal itu!"
+  },
+  {
+   "Language": 10,
+   "Text": "S-Bunun i\u00e7in \u00f6z\u00fcr dilerim!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e04-\u0e02\u0e2d\u0e2d\u0e20\u0e31\u0e22\u0e14\u0e49\u0e27\u0e22!"
+  },
+  {
+   "Language": 12,
+   "Text": "X-Xin l\u1ed7i v\u1ec1 \u0111i\u1ec1u \u0111\u00f3!"
+  },
+  {
+   "Language": 13,
+   "Text": "S- \u0622\u0633\u0641 \u0644\u0630\u0644\u0643!"
+  },
+  {
+   "Language": 14,
+   "Text": "S-\u0907\u0938\u0915\u0947 \u0932\u093f\u090f \u0915\u094d\u0937\u092e\u093e \u0915\u0930\u0947\u0902!"
+  },
+  {
+   "Language": 15,
+   "Text": "S-\u0b85\u0ba4\u0bb1\u0bcd\u0b95\u0bc1 \u0bae\u0ba9\u0bcd\u0ba9\u0bbf\u0b95\u0bcd\u0b95\u0bb5\u0bc1\u0bae\u0bcd!"
+  },
+  {
+   "Language": 16,
+   "Text": "S-\u05e1\u05dc\u05d9\u05d7\u05d4 \u05e2\u05dc \u05d6\u05d4!"
+  },
+  {
+   "Language": 17,
+   "Text": "S-Mi dispiace!"
+  },
+  {
+   "Language": 18,
+   "Text": "S-przepraszam za to!"
+  },
+  {
+   "Language": 19,
+   "Text": "S-Maaf tentang itu!"
+  },
+  {
+   "Language": 20,
+   "Text": "S-\u098f\u09b0 \u099c\u09a8\u09cd\u09af \u09a6\u09c1\u0983\u0996\u09bf\u09a4!"
+  },
+  {
+   "Language": 21,
+   "Text": "S- \u1021\u1032\u1012\u102b\u1021\u1010\u103d\u1000\u103a \u1010\u1031\u102c\u1004\u103a\u1038\u1015\u1014\u103a\u1015\u102b\u1010\u101a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "S-Oprosti zbog toga!"
+  },
+  {
+   "Language": 23,
+   "Text": "S-\u03a3\u03c5\u03b3\u03b3\u03bd\u03ce\u03bc\u03b7 \u03b3\u03b9' \u03b1\u03c5\u03c4\u03cc!"
+  },
+  {
+   "Language": 24,
+   "Text": "S-\u0d05\u0d24\u0d3f\u0d7d \u0d16\u0d47\u0d26\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d28\u0d4d\u0d28\u0d41!"
+  },
+  {
+   "Language": 25,
+   "Text": "S- \u092f\u0938\u0915\u094b \u0932\u093e\u0917\u093f \u092e\u093e\u092b \u0917\u0930\u094d\u0928\u0941\u0939\u094b\u0938\u094d!"
+  },
+  {
+   "Language": 26,
+   "Text": "S-Ne pare r\u0103u pentru asta!"
+  },
+  {
+   "Language": 27,
+   "Text": "S-Paumanhin tungkol doon!"
+  },
+  {
+   "Language": 28,
+   "Text": "S-\u0412\u0438\u0431\u0430\u0447\u0442\u0435!"
+  }
+ ]
+}

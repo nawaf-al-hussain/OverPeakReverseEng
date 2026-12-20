@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Chase Mira (Title)",
+ "DefaultText": "Chase Mira",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5927\u901a \u7c73\u62c9"
+  },
+  {
+   "Language": 2,
+   "Text": "Chase Mira"
+  },
+  {
+   "Language": 3,
+   "Text": "Persegui\u00e7\u00e3o Mira"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0427\u0435\u0439\u0437 \u041c\u0438\u0440\u0430"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30c1\u30a7\u30a4\u30b9 \u30df\u30e9"
+  },
+  {
+   "Language": 6,
+   "Text": "\uccb4\uc774\uc2a4 \ubbf8\ub77c"
+  },
+  {
+   "Language": 7,
+   "Text": "Chase Mira"
+  },
+  {
+   "Language": 8,
+   "Text": "Chasse Mira"
+  },
+  {
+   "Language": 9,
+   "Text": "Mengejar Mira"
+  },
+  {
+   "Language": 10,
+   "Text": "Takip Mira"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e44\u0e25\u0e48\u0e25\u0e48\u0e32 \u0e21\u0e35\u0e23\u0e32"
+  },
+  {
+   "Language": 12,
+   "Text": "\u0110u\u1ed5i theo Mira"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0645\u0637\u0627\u0631\u062f\u0629 \u0645\u064a\u0631\u0627"
+  },
+  {
+   "Language": 14,
+   "Text": "\u091a\u0947\u091c\u093c \u092e\u0940\u0930\u093e"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b9a\u0bc7\u0bb8\u0bcd \u0bae\u0bc0\u0bb0\u0bbe"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e6'\u05d9\u05d9\u05e1 \u05de\u05d9\u05e8\u05d4"
+  },
+  {
+   "Language": 17,
+   "Text": "Inseguimento Mira"
+  },
+  {
+   "Language": 18,
+   "Text": "Po\u015bcig Mira"
+  },
+  {
+   "Language": 19,
+   "Text": "Kejar Mira"
+  },
+  {
+   "Language": 20,
+   "Text": "\u099a\u09c7\u099c Mira"
+  },
+  {
+   "Language": 21,
+   "Text": "Chase Mira"
+  },
+  {
+   "Language": 22,
+   "Text": "Chase Mira"
+  },
+  {
+   "Language": 23,
+   "Text": "Chase Mira"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d1a\u0d47\u0d38\u0d4d Mira"
+  },
+  {
+   "Language": 25,
+   "Text": "\u091a\u0947\u0938 Mira"
+  },
+  {
+   "Language": 26,
+   "Text": "Chase Mira"
+  },
+  {
+   "Language": 27,
+   "Text": "Habulin Mira"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0427\u0435\u0439\u0437 Mira"
+  }
+ ]
+}

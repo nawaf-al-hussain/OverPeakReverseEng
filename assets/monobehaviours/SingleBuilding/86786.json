@@ -1,0 +1,44 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 14781
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 39158022144
+ },
+ "m_Name": "",
+ "widthCount": 8,
+ "heightCount": 5,
+ "depthCount": 4,
+ "localBounds": {
+  "m_Center": {
+   "x": -3.0517578125e-05,
+   "y": 20.0,
+   "z": -1.9073486328125e-06
+  },
+  "m_Extent": {
+   "x": 32.00005340576172,
+   "y": 20.000003814697266,
+   "z": 16.00002098083496
+  }
+ },
+ "propCheckBounds": {
+  "m_Center": {
+   "x": -3.0517578125e-05,
+   "y": 20.0,
+   "z": -1.9073486328125e-06
+  },
+  "m_Extent": {
+   "x": 33.00005340576172,
+   "y": 26.000003814697266,
+   "z": 17.00002098083496
+  }
+ },
+ "boxCollider": {
+  "m_FileID": 0,
+  "m_PathID": 77714
+ },
+ "Health": 75
+}

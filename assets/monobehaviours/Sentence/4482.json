@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_02 (Struggle) (2) (3)",
+ "DefaultText": "I don't wanna die like this!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6211\u4e0d\u60f3\u5c31\u8fd9\u6837\u6b7b\u6389\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1No quiero morir as\u00ed!"
+  },
+  {
+   "Language": 3,
+   "Text": "N\u00e3o quero morrer assim!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u042f \u043d\u0435 \u0445\u043e\u0447\u0443 \u0432\u043e\u0442 \u0442\u0430\u043a \u0443\u043c\u0438\u0440\u0430\u0442\u044c!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u3053\u306e\u307e\u307e\u3067\u306f\u6b7b\u306b\u305f\u304f\u306a\u3044\uff01"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc774\ub300\ub85c \uc8fd\uace0 \uc2f6\uc9c0 \uc54a\uc544\uc694!"
+  },
+  {
+   "Language": 7,
+   "Text": "Ich will nicht so sterben!"
+  },
+  {
+   "Language": 8,
+   "Text": "Je ne veux pas mourir comme \u00e7a !"
+  },
+  {
+   "Language": 9,
+   "Text": "Saya tidak ingin mati seperti ini!"
+  },
+  {
+   "Language": 10,
+   "Text": "Bu \u015fekilde \u00f6lmek istemiyorum!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e09\u0e31\u0e19\u0e44\u0e21\u0e48\u0e2d\u0e22\u0e32\u0e01\u0e15\u0e32\u0e22\u0e41\u0e1a\u0e1a\u0e19\u0e35\u0e49!"
+  },
+  {
+   "Language": 12,
+   "Text": "T\u00f4i kh\u00f4ng mu\u1ed1n ch\u1ebft nh\u01b0 th\u1ebf n\u00e0y!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0644\u0627 \u0623\u0631\u064a\u062f \u0623\u0646 \u0623\u0645\u0648\u062a \u0628\u0647\u0630\u0647 \u0627\u0644\u0637\u0631\u064a\u0642\u0629!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092e\u0948\u0902 \u0907\u0938 \u0924\u0930\u0939 \u092e\u0930\u0928\u093e \u0928\u0939\u0940\u0902 \u091a\u093e\u0939\u0924\u093e!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bbe\u0ba9\u0bcd \u0b87\u0baa\u0bcd\u0baa\u0b9f\u0bbf \u0b87\u0bb1\u0b95\u0bcd\u0b95 \u0bb5\u0bbf\u0bb0\u0bc1\u0bae\u0bcd\u0baa\u0bb5\u0bbf\u0bb2\u0bcd\u0bb2\u0bc8!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05e0\u05d9 \u05dc\u05d0 \u05e8\u05d5\u05e6\u05d4 \u05dc\u05de\u05d5\u05ea \u05db\u05db\u05d4!"
+  },
+  {
+   "Language": 17,
+   "Text": "Non voglio morire cos\u00ec!"
+  },
+  {
+   "Language": 18,
+   "Text": "Nie chc\u0119 tak umiera\u0107!"
+  },
+  {
+   "Language": 19,
+   "Text": "Saya tidak mahu mati seperti ini!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09ae\u09bf \u098f\u09ad\u09be\u09ac\u09c7 \u09ae\u09b0\u09a4\u09c7 \u099a\u09be\u0987 \u09a8\u09be!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1004\u102b\u1012\u102e\u101c\u102d\u102f\u1019\u101e\u1031\u1001\u103b\u1004\u103a\u1018\u1030\u1038\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Ne \u017eelim ovako umrijeti!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0394\u03b5\u03bd \u03b8\u03ad\u03bb\u03c9 \u03bd\u03b1 \u03c0\u03b5\u03b8\u03ac\u03bd\u03c9 \u03ad\u03c4\u03c3\u03b9!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d0e\u0d28\u0d3f\u0d15\u0d4d\u0d15\u0d4d \u0d07\u0d19\u0d4d\u0d19\u0d28\u0d46 \u0d2e\u0d30\u0d3f\u0d15\u0d4d\u0d15\u0d23\u0d2e\u0d46\u0d28\u0d4d\u0d28\u0d3f\u0d32\u0d4d\u0d32!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092e \u092f\u0938\u0930\u0940 \u092e\u0930\u094d\u0928 \u091a\u093e\u0939\u0928\u094d\u0928!"
+  },
+  {
+   "Language": 26,
+   "Text": "Nu vreau s\u0103 mor a\u0219a!"
+  },
+  {
+   "Language": 27,
+   "Text": "Hindi ko gustong mamatay ng ganito!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u042f \u043d\u0435 \u0445\u043e\u0447\u0443 \u0442\u0430\u043a \u043f\u043e\u043c\u0435\u0440\u0442\u0438!"
+  }
+ ]
+}

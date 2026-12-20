@@ -1,0 +1,21 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 36742103040
+ },
+ "m_Name": "LightGroupAsset",
+ "targetObject": {
+  "exposedName": {
+   "id": "1624816385"
+  },
+  "defaultValue": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  }
+ }
+}

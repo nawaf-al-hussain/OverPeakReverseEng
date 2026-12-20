@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Yes",
+ "DefaultText": "Yes",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6709"
+  },
+  {
+   "Language": 2,
+   "Text": "S\u00ed"
+  },
+  {
+   "Language": 3,
+   "Text": "Sim\nCOMUNIDADE E MODS"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0414\u0430"
+  },
+  {
+   "Language": 5,
+   "Text": "\u306f\u3044"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc608"
+  },
+  {
+   "Language": 7,
+   "Text": "Ja"
+  },
+  {
+   "Language": 8,
+   "Text": "Oui\nCOMMUNAUT\u00c9 ET MODS"
+  },
+  {
+   "Language": 9,
+   "Text": "Ya\nKOMUNITAS & MOD"
+  },
+  {
+   "Language": 10,
+   "Text": "Evet"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e43\u0e0a\u0e48"
+  },
+  {
+   "Language": 12,
+   "Text": "C\u00f3"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0646\u0639\u0645"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0939\u093e\u0901"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b86\u0bae\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05db\u05df"
+  },
+  {
+   "Language": 17,
+   "Text": "S\u00ec"
+  },
+  {
+   "Language": 18,
+   "Text": "Tak"
+  },
+  {
+   "Language": 19,
+   "Text": "Ya"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b9\u09cd\u09af\u09be\u0981"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101f\u102f\u1010\u103a\u1000\u1032\u1037"
+  },
+  {
+   "Language": 22,
+   "Text": "Da"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039d\u03b1\u03b9"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d05\u0d24\u0d46"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0939\u094b"
+  },
+  {
+   "Language": 26,
+   "Text": "Da"
+  },
+  {
+   "Language": 27,
+   "Text": "Oo"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0422\u0430\u043a"
+  }
+ ]
+}

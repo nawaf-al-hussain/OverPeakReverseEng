@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20434649088
+ },
+ "m_Name": "Asteroid2_Fracture_VATAsset",
+ "mesh": {
+  "m_FileID": 0,
+  "m_PathID": 925
+ },
+ "material": {
+  "m_FileID": 0,
+  "m_PathID": 151
+ },
+ "animationTexture": {
+  "m_FileID": 0,
+  "m_PathID": 493
+ },
+ "legacyAnimationClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "cellCount": 48,
+ "frameCount": 26,
+ "fps": 5.0,
+ "duration": 5.0
+}

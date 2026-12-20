@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Continue",
+ "DefaultText": "Continue",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u7ee7\u7eed"
+  },
+  {
+   "Language": 2,
+   "Text": "Continuar"
+  },
+  {
+   "Language": 3,
+   "Text": "Continuar"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041f\u0440\u043e\u0434\u043e\u043b\u0436\u0438\u0442\u044c"
+  },
+  {
+   "Language": 5,
+   "Text": "\u7d9a\u3051\u308b"
+  },
+  {
+   "Language": 6,
+   "Text": "\uacc4\uc18d"
+  },
+  {
+   "Language": 7,
+   "Text": "Weiter"
+  },
+  {
+   "Language": 8,
+   "Text": "Continuer"
+  },
+  {
+   "Language": 9,
+   "Text": "Lanjutkan"
+  },
+  {
+   "Language": 10,
+   "Text": "Devam Et"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e14\u0e33\u0e40\u0e19\u0e34\u0e19\u0e01\u0e32\u0e23\u0e15\u0e48\u0e2d"
+  },
+  {
+   "Language": 12,
+   "Text": "Ti\u1ebfp t\u1ee5c"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0645\u062a\u0627\u0628\u0639\u0629"
+  },
+  {
+   "Language": 14,
+   "Text": "\u091c\u093e\u0930\u0940 \u0930\u0916\u0947\u0902"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba4\u0bca\u0b9f\u0bb0\u0bb5\u0bc1\u0bae\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05de\u05e9\u05da"
+  },
+  {
+   "Language": 17,
+   "Text": "Continua"
+  },
+  {
+   "Language": 18,
+   "Text": "Kontynuuj"
+  },
+  {
+   "Language": 19,
+   "Text": "Teruskan"
+  },
+  {
+   "Language": 20,
+   "Text": "\u099a\u09be\u09b2\u09bf\u09af\u09bc\u09c7 \u09af\u09be\u09a8"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1006\u1000\u103a\u101b\u1014\u103a"
+  },
+  {
+   "Language": 22,
+   "Text": "Nastavi"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a3\u03c5\u03bd\u03ad\u03c7\u03b5\u03b9\u03b1"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d24\u0d41\u0d1f\u0d30\u0d41\u0d15"
+  },
+  {
+   "Language": 25,
+   "Text": "\u091c\u093e\u0930\u0940 \u0930\u093e\u0916\u094d\u0928\u0941\u0939\u094b\u0938\u094d"
+  },
+  {
+   "Language": 26,
+   "Text": "Continua\u021bi"
+  },
+  {
+   "Language": 27,
+   "Text": "Magpatuloy"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041f\u0440\u043e\u0434\u043e\u0432\u0436\u0438\u0442\u0438"
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 577
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 32212254720
+ },
+ "m_Name": "",
+ "DetailedDestruction": 1,
+ "BuildingDestruction": {},
+ "DestructionShakeLoop": {
+  "m_FileID": 2,
+  "m_PathID": 4251
+ },
+ "HospitalMarker": {
+  "m_FileID": 0,
+  "m_PathID": 46050
+ },
+ "CityCull": 0,
+ "CityMeshs": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 44105
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 44100
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 44110
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 46701
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 44104
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 44106
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 44109
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 44102
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 44112
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 44114
+  }
+ ],
+ "FlyHeightLimit": 500.0,
+ "FlyHeightLimitMessage": {
+  "m_FileID": 2,
+  "m_PathID": 4333
+ },
+ "FlyHeightLimitOn": 0,
+ "WaterMesh": {
+  "m_FileID": 0,
+  "m_PathID": 44100
+ },
+ "Water_High": {
+  "m_FileID": 3,
+  "m_PathID": 21
+ },
+ "Water_Potato": {
+  "m_FileID": 3,
+  "m_PathID": 20
+ }
+}

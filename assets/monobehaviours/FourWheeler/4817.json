@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1652
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1929379840
+ },
+ "m_Name": "",
+ "ColorPalette": {
+  "m_FileID": 0,
+  "m_PathID": 4269
+ },
+ "VehicleLight": {
+  "m_FileID": 0,
+  "m_PathID": 893
+ },
+ "FreezeMultiplier": 1.0,
+ "VehicleBodyForFire": {
+  "m_FileID": 0,
+  "m_PathID": 3345
+ },
+ "FireScale": 2.0,
+ "EngineExplodeSpeed": 1.0,
+ "LiftOffset": 0.3499999940395355,
+ "LiftCameraDistance": 6.0,
+ "NPC_RagdollOnCollide": 1,
+ "CanPark": 1,
+ "PursuitVehicle": 0,
+ "SteerValue": 0.0,
+ "Health": 100.0,
+ "ManualBreak": 0,
+ "isGrounded": 0,
+ "PanicMode": 0,
+ "TyreMeshes": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 3325
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3176
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3313
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3213
+  }
+ ],
+ "TyreMaterials": [
+  {
+   "m_FileID": 4,
+   "m_PathID": 302
+  },
+  {
+   "m_FileID": 4,
+   "m_PathID": 299
+  },
+  {
+   "m_FileID": 4,
+   "m_PathID": 300
+  }
+ ],
+ "LOD0": {
+  "m_FileID": 0,
+  "m_PathID": 1610
+ },
+ "LOD1": {
+  "m_FileID": 0,
+  "m_PathID": 1327
+ },
+ "com": {
+  "x": 0.0,
+  "y": 0.30000001192092896,
+  "z": 0.44999998807907104
+ },
+ "Front": {
+  "x": 0.0,
+  "y": 0.4000000059604645,
+  "z": 1.715000033378601
+ },
+ "Back": {
+  "x": 0.0,
+  "y": 0.4000000059604645,
+  "z": -1.715000033378601
+ },
+ "layerMask": {
+  "id": "Vehicle Ground Detection"
+ },
+ "distance": 1.0,
+ "AntiFlipWeight": 50.0,
+ "wheelRadius": 0.4797136187553406,
+ "suspensionLimit": {
+  "x": 0.23802614212036133,
+  "y": 0.5738256573677063
+ },
+ "suspensionTravel": 0.5,
+ "hoverForce": 20.0,
+ "hoverDamp": 2.0,
+ "frictionForce": 50.0,
+ "frontLeftWheel": {
+  "m_FileID": 0,
+  "m_PathID": 3023
+ },
+ "frontRightWheel": {
+  "m_FileID": 0,
+  "m_PathID": 2212
+ },
+ "rearWheelsMesh": {
+  "m_FileID": 0,
+  "m_PathID": 2099
+ },
+ "VehicleBody": {
+  "m_FileID": 0,
+  "m_PathID": 2977
+ },
+ "pitchAmount": 2.0,
+ "pitchSpeed": 5.0,
+ "rollAmount": 2.0,
+ "rollSpeed": 5.0,
+ "maxSteerAngle": 45.0
+}

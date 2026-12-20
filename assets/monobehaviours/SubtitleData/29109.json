@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "Female_03 (BumpReaction) (Fanatic) (1)",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 2929
+ },
+ "subtitles": [
+  {
+   "_time": 0.3022751808166504,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29147
+   }
+  },
+  {
+   "_time": 0.6598049998283386,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27555
+   }
+  }
+ ]
+}

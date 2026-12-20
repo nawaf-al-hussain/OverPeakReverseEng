@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Doctor2_TalkEnd (0)",
+ "DefaultText": "Nice try.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4e0d\u9519\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Buen intento."
+  },
+  {
+   "Language": 3,
+   "Text": "Boa tentativa."
+  },
+  {
+   "Language": 4,
+   "Text": "\u041d\u0435\u043f\u043b\u043e\u0445\u0430\u044f \u043f\u043e\u043f\u044b\u0442\u043a\u0430."
+  },
+  {
+   "Language": 5,
+   "Text": "\u60dc\u3057\u304b\u3063\u305f\u306d\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc798 \ud574\ubcf4\uc168\ub124\uc694."
+  },
+  {
+   "Language": 7,
+   "Text": "Netter Versuch."
+  },
+  {
+   "Language": 8,
+   "Text": "Bien essay\u00e9."
+  },
+  {
+   "Language": 9,
+   "Text": "Usaha yang bagus."
+  },
+  {
+   "Language": 10,
+   "Text": "G\u00fczel deneme."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e1e\u0e22\u0e32\u0e22\u0e32\u0e21\u0e44\u0e14\u0e49\u0e14\u0e35\u0e19\u0e30"
+  },
+  {
+   "Language": 12,
+   "Text": "C\u1ed1 g\u1eafng t\u1ed1t \u0111\u1ea5y."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0645\u062d\u0627\u0648\u0644\u0629 \u062c\u064a\u062f\u0629."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0905\u091a\u094d\u091b\u0940 \u0915\u094b\u0936\u093f\u0936\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bb2\u0bcd\u0bb2 \u0bae\u0bc1\u0baf\u0bb1\u0bcd\u0b9a\u0bbf."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e0\u05d9\u05e1\u05d9\u05d5\u05df \u05e0\u05d7\u05de\u05d3."
+  },
+  {
+   "Language": 17,
+   "Text": "Bel tentativo."
+  },
+  {
+   "Language": 18,
+   "Text": "\u0141adna pr\u00f3ba."
+  },
+  {
+   "Language": 19,
+   "Text": "Percubaan yang bagus."
+  },
+  {
+   "Language": 20,
+   "Text": "\u09ad\u09be\u09b2\u09cb \u099a\u09c7\u09b7\u09cd\u099f\u09be\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1000\u1031\u102c\u1004\u103a\u1038\u1010\u1032\u1037\u1000\u103c\u102d\u102f\u1038\u1005\u102c\u1038\u1019\u103e\u102f\u1015\u1032\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Lijep poku\u0161aj."
+  },
+  {
+   "Language": 23,
+   "Text": "\u039a\u03b1\u03bb\u03ae \u03c0\u03c1\u03bf\u03c3\u03c0\u03ac\u03b8\u03b5\u03b9\u03b1."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d32\u0d4d\u0d32 \u0d36\u0d4d\u0d30\u0d2e\u0d02."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0930\u093e\u092e\u094d\u0930\u094b \u092a\u094d\u0930\u092f\u093e\u0938\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Bun\u0103 \u00eencercare."
+  },
+  {
+   "Language": 27,
+   "Text": "Magandang pagsubok."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0413\u0430\u0440\u043d\u0430 \u0441\u043f\u0440\u043e\u0431\u0430."
+  }
+ ]
+}

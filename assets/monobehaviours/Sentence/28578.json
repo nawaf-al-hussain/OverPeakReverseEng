@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_03 (BumpReaction) (Timid) (0) (0)",
+ "DefaultText": "Oh...",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u54e6..."
+  },
+  {
+   "Language": 2,
+   "Text": "Oh..."
+  },
+  {
+   "Language": 3,
+   "Text": "Ah..."
+  },
+  {
+   "Language": 4,
+   "Text": "\u041e\u0445..."
+  },
+  {
+   "Language": 5,
+   "Text": "\u3042\u3042..."
+  },
+  {
+   "Language": 6,
+   "Text": "\uc544..."
+  },
+  {
+   "Language": 7,
+   "Text": "Oh..."
+  },
+  {
+   "Language": 8,
+   "Text": "Oh..."
+  },
+  {
+   "Language": 9,
+   "Text": "Oh..."
+  },
+  {
+   "Language": 10,
+   "Text": "Ah..."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e42\u0e2d\u0e49..."
+  },
+  {
+   "Language": 12,
+   "Text": "\u1ed2..."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0623\u0648\u0647..."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0913\u0939..."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b93..."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05d4..."
+  },
+  {
+   "Language": 17,
+   "Text": "Oh..."
+  },
+  {
+   "Language": 18,
+   "Text": "Och..."
+  },
+  {
+   "Language": 19,
+   "Text": "Oh..."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0993\u09b9..."
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u102d\u102f\u1038..."
+  },
+  {
+   "Language": 22,
+   "Text": "Oh..."
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a9\u03c7..."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d13..."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0913\u0939..."
+  },
+  {
+   "Language": 26,
+   "Text": "Oh..."
+  },
+  {
+   "Language": 27,
+   "Text": "Ay..."
+  },
+  {
+   "Language": 28,
+   "Text": "\u041e\u0439..."
+  }
+ ]
+}

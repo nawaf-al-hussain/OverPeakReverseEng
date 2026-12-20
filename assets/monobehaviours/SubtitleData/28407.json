@@ -1,0 +1,116 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "Researcher_1",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 2838
+ },
+ "subtitles": [
+  {
+   "_time": 0.023282887414097786,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 30205
+   }
+  },
+  {
+   "_time": 0.10942956805229187,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26714
+   }
+  },
+  {
+   "_time": 0.18160651624202728,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26680
+   }
+  },
+  {
+   "_time": 0.3038416802883148,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26552
+   }
+  },
+  {
+   "_time": 0.38998836278915405,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27046
+   }
+  },
+  {
+   "_time": 0.4563445746898651,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27689
+   }
+  },
+  {
+   "_time": 0.5636311769485474,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27529
+   }
+  },
+  {
+   "_time": 0.6426076889038086,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27799
+   }
+  },
+  {
+   "_time": 0.6728754639625549,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27723
+   }
+  },
+  {
+   "_time": 0.7671711444854736,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 28950
+   }
+  },
+  {
+   "_time": 0.8032596111297607,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27152
+   }
+  },
+  {
+   "_time": 0.8288707733154297,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 28617
+   }
+  },
+  {
+   "_time": 0.8766006827354431,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29556
+   }
+  },
+  {
+   "_time": 0.9125000238418579,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  }
+ ]
+}

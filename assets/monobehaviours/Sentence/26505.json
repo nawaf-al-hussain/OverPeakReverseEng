@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_01 (BumpReaction) (Timid) (0) (1)",
+ "DefaultText": "I-I'm so sorry!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6211\u3001\u6211\u5f88\u62b1\u6b49\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1Lo siento mucho!"
+  },
+  {
+   "Language": 3,
+   "Text": "E-me desculpe!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u042f-\u043c\u043d\u0435 \u043e\u0447\u0435\u043d\u044c \u0436\u0430\u043b\u044c!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u308f\u3001\u3054\u3081\u3093\u306a\u3055\u3044\uff01"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc800, \uc815\ub9d0 \uc8c4\uc1a1\ud574\uc694!"
+  },
+  {
+   "Language": 7,
+   "Text": "Es tut mir so leid!"
+  },
+  {
+   "Language": 8,
+   "Text": "Je-je suis vraiment d\u00e9sol\u00e9\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "A-aku minta maaf!"
+  },
+  {
+   "Language": 10,
+   "Text": "\u00c7ok \u00fczg\u00fcn\u00fcm!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e09\u0e31\u0e19-\u0e09\u0e31\u0e19\u0e02\u0e2d\u0e42\u0e17\u0e29\u0e08\u0e23\u0e34\u0e07\u0e46!"
+  },
+  {
+   "Language": 12,
+   "Text": "T\u00f4i-t\u00f4i r\u1ea5t xin l\u1ed7i!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0623\u0646\u0627-\u0623\u0646\u0627 \u0622\u0633\u0641 \u062c\u062f\u064b\u0627!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092e\u0948\u0902-\u092e\u0941\u091d\u0947 \u092c\u0939\u0941\u0924 \u0916\u0947\u0926 \u0939\u0948!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bbe\u0ba9\u0bcd-\u0ba8\u0bbe\u0ba9\u0bcd \u0bae\u0bbf\u0b95\u0bb5\u0bc1\u0bae\u0bcd \u0bb5\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bc1\u0b95\u0bbf\u0bb1\u0bc7\u0ba9\u0bcd!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05e0\u05d9-\u05d0\u05e0\u05d9 \u05db\u05dc \u05db\u05da \u05de\u05e6\u05d8\u05e2\u05e8!"
+  },
+  {
+   "Language": 17,
+   "Text": "I-mi dispiace tanto!"
+  },
+  {
+   "Language": 18,
+   "Text": "J-tak mi przykro!"
+  },
+  {
+   "Language": 19,
+   "Text": "S-Saya minta maaf!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09ae\u09bf-\u0986\u09ae\u09bf \u09a6\u09c1\u0983\u0996\u09bf\u09a4!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1004\u102b-\u1010\u1031\u102c\u1004\u103a\u1038\u1015\u1014\u103a\u1015\u102b\u1010\u101a\u103a"
+  },
+  {
+   "Language": 22,
+   "Text": "Tako mi je \u017eao!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039b\u03c5\u03c0\u03ac\u03bc\u03b1\u03b9 \u03c0\u03bf\u03bb\u03cd!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d1e\u0d3e\u0d7b-\u0d0e\u0d28\u0d4d\u0d28\u0d4b\u0d1f\u0d4d \u0d15\u0d4d\u0d37\u0d2e\u0d3f\u0d15\u0d4d\u0d15\u0d23\u0d02!"
+  },
+  {
+   "Language": 25,
+   "Text": "I-\u092e\u0932\u093e\u0908 \u0927\u0947\u0930\u0948 \u092e\u093e\u092b \u0917\u0930\u094d\u0928\u0941\u0939\u094b\u0938\u094d!"
+  },
+  {
+   "Language": 26,
+   "Text": "\u00cemi pare foarte r\u0103u!"
+  },
+  {
+   "Language": 27,
+   "Text": "I-I'm so sorry!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041c\u0435\u043d\u0456 \u0434\u0443\u0436\u0435 \u0448\u043a\u043e\u0434\u0430!"
+  }
+ ]
+}

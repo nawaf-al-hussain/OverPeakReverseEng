@@ -1,0 +1,321 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 45432700928
+ },
+ "m_Name": "NPCSmash",
+ "duration": 2.799999952316284,
+ "yawCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.14285755157470703,
+    "inSlope": -12.900484085083008,
+    "outSlope": -12.900484085083008,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.10201117396354675,
+    "value": -1.1731359958648682,
+    "inSlope": 11.43927001953125,
+    "outSlope": -22.391658782958984,
+    "weightedMode": 0,
+    "inWeight": 0.8266376852989197,
+    "outWeight": 0.23421871662139893
+   },
+   {
+    "time": 0.49146631360054016,
+    "value": -69.53437042236328,
+    "inSlope": -200.45494079589844,
+    "outSlope": -200.45494079589844,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.6571672558784485,
+    "value": -28.624465942382812,
+    "inSlope": 165.40032958984375,
+    "outSlope": 165.40032958984375,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 1.0,
+    "value": 0.14285755157470703,
+    "inSlope": 83.91065979003906,
+    "outSlope": 83.91065979003906,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "pitchCurve": {
+  "m_Curve": [
+   {
+    "time": 0.001560211181640625,
+    "value": 6.857147216796875,
+    "inSlope": 0.5370551347732544,
+    "outSlope": 0.5370551347732544,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.41546210646629333,
+    "value": 7.079435348510742,
+    "inSlope": 47.9998664855957,
+    "outSlope": 47.9998664855957,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.6671968102455139,
+    "value": 31.11070442199707,
+    "inSlope": 17.087947845458984,
+    "outSlope": 17.087947845458984,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 1.0,
+    "value": 10.71426773071289,
+    "inSlope": 39.409873962402344,
+    "outSlope": 39.409873962402344,
+    "weightedMode": 0,
+    "inWeight": 0.23580236732959747,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "distanceCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 5.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 0.41480425000190735,
+    "value": 4.982218265533447,
+    "inSlope": -0.0693507194519043,
+    "outSlope": -0.0693507194519043,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.7492366433143616,
+    "value": 6.0570068359375,
+    "inSlope": -0.05951299890875816,
+    "outSlope": -0.05951299890875816,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 1.0,
+    "value": 4.952383995056152,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "xOffsetCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.14285755157470703,
+    "inSlope": 0.8118403553962708,
+    "outSlope": 0.8118403553962708,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.40605294704437256,
+    "value": 0.4725077152252197,
+    "inSlope": 0.7489299774169922,
+    "outSlope": 0.7489299774169922,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.13664725422859192
+   },
+   {
+    "time": 0.6626740097999573,
+    "value": 1.405362844467163,
+    "inSlope": -0.6959097981452942,
+    "outSlope": -0.6959097981452942,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 1.0,
+    "value": 0.14285755157470703,
+    "inSlope": -3.7426860332489014,
+    "outSlope": -3.7426860332489014,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "yOffsetCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 0.34229251742362976,
+    "value": 0.09516647458076477,
+    "inSlope": 0.5128961205482483,
+    "outSlope": 0.5128961205482483,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.30012422800064087
+   },
+   {
+    "time": 0.5479999780654907,
+    "value": 0.8551084399223328,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.6590431332588196,
+    "value": -0.06409218907356262,
+    "inSlope": -1.3096539974212646,
+    "outSlope": -1.3096539974212646,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 1.0,
+    "value": 0.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "fovCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 45.590484619140625,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 0.18006430566310883,
+    "value": 45.590484619140625,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.5335263609886169,
+    "value": 46.874000549316406,
+    "inSlope": 20.39522933959961,
+    "outSlope": 20.39522933959961,
+    "weightedMode": 0,
+    "inWeight": 0.18871508538722992,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.6546351313591003,
+    "value": 8.162090301513672,
+    "inSlope": -8.045065879821777,
+    "outSlope": -8.045065879821777,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.7565672993659973,
+    "value": 43.03455352783203,
+    "inSlope": 82.26691436767578,
+    "outSlope": 82.26691436767578,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.2867291271686554
+   },
+   {
+    "time": 1.0,
+    "value": 45.590484619140625,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "previewModel": {
+  "m_FileID": 0,
+  "m_PathID": 4226
+ },
+ "previewClip": {
+  "m_FileID": 0,
+  "m_PathID": 1711
+ },
+ "previewClipSpeed": 1.0,
+ "targetOffset": {
+  "x": 0.0,
+  "y": 1.0,
+  "z": 0.0
+ }
+}

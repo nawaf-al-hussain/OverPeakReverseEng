@@ -1,0 +1,37 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 906
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1526726656
+ },
+ "m_Name": "",
+ "_particleSystem": {
+  "m_FileID": 0,
+  "m_PathID": 3941
+ },
+ "Follow": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "raycastDistance": 0.4000000059604645,
+ "Layer": {
+  "id": "Ground"
+ },
+ "rotationOffsetMin": {
+  "x": -25.0,
+  "y": 90.0,
+  "z": -90.0
+ },
+ "rotationOffsetMax": {
+  "x": 25.0,
+  "y": 90.0,
+  "z": -90.0
+ },
+ "heightOffset": 0.05000000074505806,
+ "updateDistance": 0.20000000298023224,
+ "updateInterval": 0.10000000149011612
+}

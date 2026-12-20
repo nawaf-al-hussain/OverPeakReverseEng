@@ -1,0 +1,24 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 510
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 12616466432
+ },
+ "m_Name": "",
+ "AndroidAdUnitId": "15b2vssv0qinm1b1",
+ "IOSAdUnitId": "cz92dl3jhdl1osw6",
+ "QuietMode": 0,
+ "RetryDelay": 2.0,
+ "MaxRetryDelay": 64.0,
+ "ShowTimeout": 10.0,
+ "ShowLoadingOverlay": 1,
+ "OnRewardEarned": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ }
+}

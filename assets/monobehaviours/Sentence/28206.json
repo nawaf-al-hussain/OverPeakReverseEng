@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Unknown",
+ "DefaultText": "Unknown",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u672a\u77e5"
+  },
+  {
+   "Language": 2,
+   "Text": "Desconocido"
+  },
+  {
+   "Language": 3,
+   "Text": "Desconhecido"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041d\u0435\u0438\u0437\u0432\u0435\u0441\u0442\u043d\u043e"
+  },
+  {
+   "Language": 5,
+   "Text": "\u4e0d\u660e"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc54c \uc218 \uc5c6\uc74c"
+  },
+  {
+   "Language": 7,
+   "Text": "Unbekannt"
+  },
+  {
+   "Language": 8,
+   "Text": "Inconnu"
+  },
+  {
+   "Language": 9,
+   "Text": "Tidak Diketahui"
+  },
+  {
+   "Language": 10,
+   "Text": "Bilinmiyor"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e44\u0e21\u0e48\u0e17\u0e23\u0e32\u0e1a"
+  },
+  {
+   "Language": 12,
+   "Text": "Kh\u00f4ng x\u00e1c \u0111\u1ecbnh\nNg\u01b0\u1eddi ph\u1ee5 n\u1eef"
+  },
+  {
+   "Language": 13,
+   "Text": "\u063a\u064a\u0631 \u0645\u0639\u0631\u0648\u0641"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0905\u091c\u094d\u091e\u093e\u0924"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba4\u0bc6\u0bb0\u0bbf\u0baf\u0bb5\u0bbf\u0bb2\u0bcd\u0bb2\u0bc8"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05dc\u05d0 \u05d9\u05d3\u05d5\u05e2"
+  },
+  {
+   "Language": 17,
+   "Text": "Sconosciuto"
+  },
+  {
+   "Language": 18,
+   "Text": "Nieznany"
+  },
+  {
+   "Language": 19,
+   "Text": "Tidak diketahui"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0985\u099c\u09be\u09a8\u09be"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u1019\u100a\u103a\u1019\u101e\u102d"
+  },
+  {
+   "Language": 22,
+   "Text": "Nepoznato"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0386\u03b3\u03bd\u03c9\u03c3\u03c4\u03bf"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d05\u0d1c\u0d4d\u0d1e\u0d3e\u0d24\u0d02"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0905\u091c\u094d\u091e\u093e\u0924"
+  },
+  {
+   "Language": 26,
+   "Text": "Necunoscut"
+  },
+  {
+   "Language": 27,
+   "Text": "Hindi alam"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041d\u0435\u0432\u0456\u0434\u043e\u043c\u043e"
+  }
+ ]
+}

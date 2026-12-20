@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "FREE DRAW",
+ "DefaultText": "FREE DRAW",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u514d\u8d39\u62bd\u5956"
+  },
+  {
+   "Language": 2,
+   "Text": "SORTEO GRATIS"
+  },
+  {
+   "Language": 3,
+   "Text": "SORTEIO GRATUITO"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0411\u0415\u0421\u041f\u041b\u0410\u0422\u041d\u0410\u042f \u0420\u041e\u0417\u042b\u0413\u0420\u042b\u0428\u041a\u0410"
+  },
+  {
+   "Language": 5,
+   "Text": "\u7121\u6599\u62bd\u9078"
+  },
+  {
+   "Language": 6,
+   "Text": "\ubb34\ub8cc \ucd94\ucca8"
+  },
+  {
+   "Language": 7,
+   "Text": "KOSTENLOSE AUSZEICHNUNG"
+  },
+  {
+   "Language": 8,
+   "Text": "TIRAGE GRATUIT"
+  },
+  {
+   "Language": 9,
+   "Text": "GAMBAR GRATIS"
+  },
+  {
+   "Language": 10,
+   "Text": "SERBEST \u00c7EK\u0130L\u0130\u015e"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e27\u0e32\u0e14\u0e1f\u0e23\u0e35"
+  },
+  {
+   "Language": 12,
+   "Text": "R\u00daT MI\u1ec4N PH\u00cd"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0633\u062d\u0628 \u0645\u062c\u0627\u0646\u064a"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092e\u0941\u092b\u093c\u094d\u0924 \u0921\u094d\u0930\u093e"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b87\u0bb2\u0bb5\u0b9a \u0b9f\u0bbf\u0bb0\u0bbe"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e6\u05d9\u05d5\u05e8 \u05d7\u05d9\u05e0\u05dd"
+  },
+  {
+   "Language": 17,
+   "Text": "SORTEGGIO GRATUITO"
+  },
+  {
+   "Language": 18,
+   "Text": "DARMOWE LOSOWANIE"
+  },
+  {
+   "Language": 19,
+   "Text": "CABUTAN PERCUMA"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09ac\u09bf\u09a8\u09be\u09ae\u09c2\u09b2\u09cd\u09af\u09c7 \u09a1\u09cd\u09b0"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u1001\u1019\u1032\u1037\u1006\u103d\u1032\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "BESPLATNO IZVLA\u010cENJE"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0394\u03a9\u03a1\u0395\u0391\u039d \u039a\u039b\u0397\u03a1\u03a9\u03a3\u0397"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d38\u0d57\u0d1c\u0d28\u0d4d\u0d2f \u0d28\u0d31\u0d41\u0d15\u0d4d\u0d15\u0d46\u0d1f\u0d41\u0d2a\u0d4d\u0d2a\u0d4d"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0928\u093f: \u0936\u0941\u0932\u094d\u0915 \u0921\u094d\u0930"
+  },
+  {
+   "Language": 26,
+   "Text": "TRAGERE GRATUIT\u0102"
+  },
+  {
+   "Language": 27,
+   "Text": "LIBRENG DRAW"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0411\u0415\u0417\u041a\u041e\u0428\u0422\u041e\u0412\u041d\u0418\u0419 \u0420\u041e\u0417\u0406\u0413\u0420\u0410\u0428"
+  }
+ ]
+}

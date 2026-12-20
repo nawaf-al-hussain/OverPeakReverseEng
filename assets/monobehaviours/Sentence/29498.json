@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_03 (Praising) (0) (0)",
+ "DefaultText": "Not many people would carry that kind of responsibility.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6ca1\u6709\u591a\u5c11\u4eba\u4f1a\u627f\u62c5\u8fd9\u79cd\u8d23\u4efb\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "No mucha gente asumir\u00eda ese tipo de responsabilidad."
+  },
+  {
+   "Language": 3,
+   "Text": "Poucas pessoas assumiriam esse tipo de responsabilidade."
+  },
+  {
+   "Language": 4,
+   "Text": "\u041d\u0435 \u043c\u043d\u043e\u0433\u0438\u0435 \u043b\u044e\u0434\u0438 \u0432\u043e\u0437\u044c\u043c\u0443\u0442 \u043d\u0430 \u0441\u0435\u0431\u044f \u0442\u0430\u043a\u0443\u044e \u200b\u200b\u043e\u0442\u0432\u0435\u0442\u0441\u0442\u0432\u0435\u043d\u043d\u043e\u0441\u0442\u044c."
+  },
+  {
+   "Language": 5,
+   "Text": "\u305d\u306e\u3088\u3046\u306a\u8cac\u4efb\u3092\u8ca0\u3048\u308b\u4eba\u306f\u591a\u304f\u3042\u308a\u307e\u305b\u3093\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uadf8\ub7f0 \ucc45\uc784\uc744 \uc9c0\ub294 \uc0ac\ub78c\uc740 \ub9ce\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "Nicht viele Menschen w\u00fcrden eine solche Verantwortung tragen."
+  },
+  {
+   "Language": 8,
+   "Text": "Peu de gens assumeraient ce genre de responsabilit\u00e9."
+  },
+  {
+   "Language": 9,
+   "Text": "Tidak banyak orang yang mau memikul tanggung jawab seperti itu."
+  },
+  {
+   "Language": 10,
+   "Text": "Pek \u00e7ok ki\u015fi bu t\u00fcr bir sorumlulu\u011fu ta\u015f\u0131maz."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e21\u0e35\u0e44\u0e21\u0e48\u0e01\u0e35\u0e48\u0e04\u0e19\u0e17\u0e35\u0e48\u0e21\u0e35\u0e04\u0e27\u0e32\u0e21\u0e23\u0e31\u0e1a\u0e1c\u0e34\u0e14\u0e0a\u0e2d\u0e1a\u0e41\u0e1a\u0e1a\u0e19\u0e31\u0e49\u0e19"
+  },
+  {
+   "Language": 12,
+   "Text": "Kh\u00f4ng c\u00f3 nhi\u1ec1u ng\u01b0\u1eddi ch\u1ecbu tr\u00e1ch nhi\u1ec7m nh\u01b0 v\u1eady."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0644\u0646 \u064a\u062a\u062d\u0645\u0644 \u0627\u0644\u0643\u062b\u064a\u0631 \u0645\u0646 \u0627\u0644\u0623\u0634\u062e\u0627\u0635 \u0647\u0630\u0627 \u0627\u0644\u0646\u0648\u0639 \u0645\u0646 \u0627\u0644\u0645\u0633\u0624\u0648\u0644\u064a\u0629."
+  },
+  {
+   "Language": 14,
+   "Text": "\u092c\u0939\u0941\u0924 \u0938\u0947 \u0932\u094b\u0917 \u0907\u0938 \u0924\u0930\u0939 \u0915\u0940 \u091c\u093c\u093f\u092e\u094d\u092e\u0947\u0926\u093e\u0930\u0940 \u0928\u0939\u0940\u0902 \u0928\u093f\u092d\u093e\u090f\u0902\u0917\u0947\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b87\u0ba4\u0bc1\u0baa\u0bcb\u0ba9\u0bcd\u0bb1 \u0baa\u0bca\u0bb1\u0bc1\u0baa\u0bcd\u0baa\u0bc8 \u0baa\u0bb2\u0bb0\u0bcd \u0b9a\u0bc1\u0bae\u0b95\u0bcd\u0b95 \u0bae\u0bbe\u0b9f\u0bcd\u0b9f\u0bbe\u0bb0\u0bcd\u0b95\u0bb3\u0bcd."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05dc\u05d0 \u05d4\u05e8\u05d1\u05d4 \u05d0\u05e0\u05e9\u05d9\u05dd \u05d9\u05d9\u05e9\u05d0\u05d5 \u05d1\u05d0\u05d7\u05e8\u05d9\u05d5\u05ea \u05db\u05d6\u05d5."
+  },
+  {
+   "Language": 17,
+   "Text": "Non molte persone si assumerebbero questo tipo di responsabilit\u00e0."
+  },
+  {
+   "Language": 18,
+   "Text": "Niewiele os\u00f3b ponios\u0142oby tak\u0105 odpowiedzialno\u015b\u0107."
+  },
+  {
+   "Language": 19,
+   "Text": "Tidak ramai yang akan memikul tanggungjawab seperti itu."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0985\u09a8\u09c7\u0995 \u09b2\u09cb\u0995\u0987 \u098f\u0987 \u09a7\u09b0\u09a8\u09c7\u09b0 \u09a6\u09be\u09af\u09bc\u09bf\u09a4\u09cd\u09ac \u09ac\u09b9\u09a8 \u0995\u09b0\u09ac\u09c7 \u09a8\u09be\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1011\u102d\u102f\u1000\u1032\u1037\u101e\u102d\u102f\u1037\u101e\u1031\u102c \u1010\u102c\u101d\u1014\u103a\u1000\u102d\u102f \u101c\u1030\u1019\u103b\u102c\u1038\u1005\u103d\u102c \u1011\u1019\u103a\u1038\u1006\u1031\u102c\u1004\u103a\u1000\u103c\u1019\u100a\u103a\u1019\u101f\u102f\u1010\u103a\u1015\u1031\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Malo bi ljudi snosilo takvu vrstu odgovornosti."
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a0\u03bf\u03bb\u03bb\u03bf\u03af \u03ac\u03bd\u03b8\u03c1\u03c9\u03c0\u03bf\u03b9 \u03b4\u03b5\u03bd \u03b8\u03b1 \u03c6\u03ad\u03c1\u03bf\u03c5\u03bd \u03b1\u03c5\u03c4\u03cc \u03c4\u03bf \u03b5\u03af\u03b4\u03bf\u03c2 \u03b5\u03c5\u03b8\u03cd\u03bd\u03b7\u03c2."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d05\u0d24\u0d4d\u0d24\u0d30\u0d02 \u0d09\u0d24\u0d4d\u0d24\u0d30\u0d35\u0d3e\u0d26\u0d3f\u0d24\u0d4d\u0d24\u0d02 \u0d05\u0d27\u0d3f\u0d15\u0d2e\u0d3e\u0d30\u0d41\u0d02 \u0d35\u0d39\u0d3f\u0d15\u0d4d\u0d15\u0d3f\u0d32\u0d4d\u0d32."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0927\u0947\u0930\u0948 \u092e\u093e\u0928\u093f\u0938\u0939\u0930\u0942\u0932\u0947 \u0924\u094d\u092f\u0938\u094d\u0924\u094b \u091c\u093f\u092e\u094d\u092e\u0947\u0935\u093e\u0930\u0940 \u0935\u0939\u0928 \u0917\u0930\u094d\u0928\u0947\u091b\u0948\u0928\u0928\u094d\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Nu mul\u021bi oameni ar avea astfel de responsabilitate."
+  },
+  {
+   "Language": 27,
+   "Text": "Hindi maraming tao ang may ganitong uri ng responsibilidad."
+  },
+  {
+   "Language": 28,
+   "Text": "\u041d\u0435 \u0442\u0430\u043a \u0431\u0430\u0433\u0430\u0442\u043e \u043b\u044e\u0434\u0435\u0439 \u0432\u0437\u044f\u043b\u0438 \u0431 \u043d\u0430 \u0441\u0435\u0431\u0435 \u0442\u0430\u043a\u0443 \u0432\u0456\u0434\u043f\u043e\u0432\u0456\u0434\u0430\u043b\u044c\u043d\u0456\u0441\u0442\u044c."
+  }
+ ]
+}

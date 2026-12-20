@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Seq10_AfterAlienBoss (2)",
+ "DefaultText": "Time to get back to Earth..",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u662f\u65f6\u5019\u8fd4\u56de\u5730\u7403\u4e86.."
+  },
+  {
+   "Language": 2,
+   "Text": "Es hora de volver a la Tierra.."
+  },
+  {
+   "Language": 3,
+   "Text": "Hora de voltar \u00e0 Terra."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0412\u0440\u0435\u043c\u044f \u0432\u043e\u0437\u0432\u0440\u0430\u0449\u0430\u0442\u044c\u0441\u044f \u043d\u0430 \u0417\u0435\u043c\u043b\u044e.."
+  },
+  {
+   "Language": 5,
+   "Text": "\u5730\u7403\u306b\u623b\u308b\u6642\u9593\u3067\u3059\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc774\uc81c \uc9c0\uad6c\ub85c \ub3cc\uc544\uac08 \uc2dc\uac04.."
+  },
+  {
+   "Language": 7,
+   "Text": "Zeit, zur Erde zur\u00fcckzukehren."
+  },
+  {
+   "Language": 8,
+   "Text": "Il est temps de revenir sur Terre.."
+  },
+  {
+   "Language": 9,
+   "Text": "Saatnya kembali ke Bumi.."
+  },
+  {
+   "Language": 10,
+   "Text": "D\u00fcnya'ya d\u00f6nme zaman\u0131.."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e44\u0e14\u0e49\u0e40\u0e27\u0e25\u0e32\u0e01\u0e25\u0e31\u0e1a\u0e42\u0e25\u0e01.."
+  },
+  {
+   "Language": 12,
+   "Text": "\u0110\u00e3 \u0111\u1ebfn l\u00fac quay tr\u1edf l\u1ea1i Tr\u00e1i \u0111\u1ea5t.."
+  },
+  {
+   "Language": 13,
+   "Text": "\u062d\u0627\u0646 \u0648\u0642\u062a \u0627\u0644\u0639\u0648\u062f\u0629 \u0625\u0644\u0649 \u0627\u0644\u0623\u0631\u0636.."
+  },
+  {
+   "Language": 14,
+   "Text": "\u092a\u0943\u0925\u094d\u0935\u0940 \u092a\u0930 \u0935\u093e\u092a\u0938 \u0906\u0928\u0947 \u0915\u093e \u0938\u092e\u092f.."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0baa\u0bc2\u0bae\u0bbf\u0b95\u0bcd\u0b95\u0bc1\u0ba4\u0bcd \u0ba4\u0bbf\u0bb0\u0bc1\u0bae\u0bcd\u0baa\u0bc1\u0bb5\u0ba4\u0bb1\u0bcd\u0b95\u0bbe\u0ba9 \u0ba8\u0bc7\u0bb0\u0bae\u0bcd.."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05d2\u05d9\u05e2 \u05d4\u05d6\u05de\u05df \u05dc\u05d7\u05d6\u05d5\u05e8 \u05dc\u05db\u05d3\u05d5\u05e8 \u05d4\u05d0\u05e8\u05e5.."
+  },
+  {
+   "Language": 17,
+   "Text": "\u00c8 ora di tornare sulla Terra.."
+  },
+  {
+   "Language": 18,
+   "Text": "Czas wr\u00f3ci\u0107 na Ziemi\u0119.."
+  },
+  {
+   "Language": 19,
+   "Text": "Masa untuk kembali ke Bumi.."
+  },
+  {
+   "Language": 20,
+   "Text": "\u09aa\u09c3\u09a5\u09bf\u09ac\u09c0\u09a4\u09c7 \u09ab\u09bf\u09b0\u09c7 \u0986\u09b8\u09be\u09b0 \u09b8\u09ae\u09af\u09bc.."
+  },
+  {
+   "Language": 21,
+   "Text": "\u1000\u1019\u1039\u1018\u102c\u1019\u103c\u1031\u101e\u102d\u102f\u1037\u1015\u103c\u1014\u103a\u101b\u1014\u103a\u1021\u1001\u103b\u102d\u1014\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Vrijeme je da se vratimo na Zemlju.."
+  },
+  {
+   "Language": 23,
+   "Text": "\u038f\u03c1\u03b1 \u03bd\u03b1 \u03b5\u03c0\u03b9\u03c3\u03c4\u03c1\u03ad\u03c8\u03bf\u03c5\u03bc\u03b5 \u03c3\u03c4\u03b7 \u0393\u03b7.."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2d\u0d42\u0d2e\u0d3f\u0d2f\u0d3f\u0d32\u0d47\u0d15\u0d4d\u0d15\u0d4d \u0d2e\u0d1f\u0d19\u0d4d\u0d19\u0d3e\u0d28\u0d41\u0d33\u0d4d\u0d33 \u0d38\u0d2e\u0d2f\u0d02.."
+  },
+  {
+   "Language": 25,
+   "Text": "\u092a\u0943\u0925\u094d\u0935\u0940\u092e\u093e \u092b\u0930\u094d\u0915\u093f\u0928\u0947 \u0938\u092e\u092f .."
+  },
+  {
+   "Language": 26,
+   "Text": "E timpul s\u0103 ne \u00eentoarcem pe P\u0103m\u00e2nt.."
+  },
+  {
+   "Language": 27,
+   "Text": "Oras na para makabalik sa Earth.."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0427\u0430\u0441 \u043f\u043e\u0432\u0435\u0440\u0442\u0430\u0442\u0438\u0441\u044f \u043d\u0430 \u0417\u0435\u043c\u043b\u044e.."
+  }
+ ]
+}

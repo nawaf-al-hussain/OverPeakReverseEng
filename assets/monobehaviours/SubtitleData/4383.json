@@ -1,0 +1,39 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "Seq10A_StartLab",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 639
+ },
+ "subtitles": [
+  {
+   "_time": 0.06332842260599136,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4165
+   }
+  },
+  {
+   "_time": 0.4089595377445221,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.4815905690193176,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4208
+   }
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Level of Detail (Label)",
+ "DefaultText": "Level of Detail (LOD)",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u7ec6\u8282\u7ea7\u522b (LOD)"
+  },
+  {
+   "Language": 2,
+   "Text": "Nivel de detalle (LOD)"
+  },
+  {
+   "Language": 3,
+   "Text": "N\u00edvel de detalhe (LOD)"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0423\u0440\u043e\u0432\u0435\u043d\u044c \u0434\u0435\u0442\u0430\u043b\u0438\u0437\u0430\u0446\u0438\u0438 (LOD)"
+  },
+  {
+   "Language": 5,
+   "Text": "\u8a73\u7d30\u30ec\u30d9\u30eb (LOD)"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc138\ubd80 \uc218\uc900(LOD)"
+  },
+  {
+   "Language": 7,
+   "Text": "Detaillierungsgrad (LOD)"
+  },
+  {
+   "Language": 8,
+   "Text": "Niveau de d\u00e9tail (LOD)"
+  },
+  {
+   "Language": 9,
+   "Text": "Tingkat Detail (LOD)"
+  },
+  {
+   "Language": 10,
+   "Text": "Ayr\u0131nt\u0131 D\u00fczeyi (LOD)"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e23\u0e30\u0e14\u0e31\u0e1a\u0e23\u0e32\u0e22\u0e25\u0e30\u0e40\u0e2d\u0e35\u0e22\u0e14 (LOD)"
+  },
+  {
+   "Language": 12,
+   "Text": "M\u1ee9c \u0111\u1ed9 chi ti\u1ebft (LOD)"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0645\u0633\u062a\u0648\u0649 \u0627\u0644\u062a\u0641\u0627\u0635\u064a\u0644 (LOD)"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0935\u093f\u0935\u0930\u0923 \u0915\u093e \u0938\u094d\u0924\u0930 (LOD)"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bb5\u0bbf\u0bb5\u0bb0\u0ba4\u0bcd\u0ba4\u0bbf\u0ba9\u0bcd \u0ba8\u0bbf\u0bb2\u0bc8 (LOD)"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e8\u05de\u05ea \u05e4\u05d9\u05e8\u05d5\u05d8 (LOD)"
+  },
+  {
+   "Language": 17,
+   "Text": "Livello di dettaglio (LOD)"
+  },
+  {
+   "Language": 18,
+   "Text": "Poziom szczeg\u00f3\u0142owo\u015bci (LOD)"
+  },
+  {
+   "Language": 19,
+   "Text": "Tahap Perincian (LOD)"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b2\u09c7\u09ad\u09c7\u09b2 \u0985\u09ab \u09a1\u09bf\u099f\u09c7\u0987\u09b2 (LOD)"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u101e\u1031\u1038\u1005\u102d\u1010\u103a\u1021\u1006\u1004\u1037\u103a (LOD)"
+  },
+  {
+   "Language": 22,
+   "Text": "Razina detalja (LOD)"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0395\u03c0\u03af\u03c0\u03b5\u03b4\u03bf \u03bb\u03b5\u03c0\u03c4\u03bf\u03bc\u03ad\u03c1\u03b5\u03b9\u03b1\u03c2 (LOD)"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d32\u0d46\u0d35\u0d7d \u0d32\u0d46\u0d35\u0d7d (LOD)"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0935\u093f\u0935\u0930\u0923\u0915\u094b \u0938\u094d\u0924\u0930 (LOD)"
+  },
+  {
+   "Language": 26,
+   "Text": "Nivel de detaliu (LOD)"
+  },
+  {
+   "Language": 27,
+   "Text": "Level of Detail (LOD)"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0420\u0456\u0432\u0435\u043d\u044c \u0434\u0435\u0442\u0430\u043b\u0456\u0437\u0430\u0446\u0456\u0457 (LOD)"
+  }
+ ]
+}

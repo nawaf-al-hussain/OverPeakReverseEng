@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Thugs (BumpReaction) (Timid) (2) (0)",
+ "DefaultText": "SHIT!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5988\u7684\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1MIERDA!"
+  },
+  {
+   "Language": 3,
+   "Text": "MERDA!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0414\u0415\u0420\u042c\u041c\u041e!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30af\u30bd\uff01"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc820\uc7a5!"
+  },
+  {
+   "Language": 7,
+   "Text": "SCHEISSE!"
+  },
+  {
+   "Language": 8,
+   "Text": "MERDE\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "SIALAN!"
+  },
+  {
+   "Language": 10,
+   "Text": "bok!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e2b\u0e35\u0e49\u0e22!"
+  },
+  {
+   "Language": 12,
+   "Text": "CH\u1ebeT!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u0642\u0631\u0641!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092c\u0915\u0935\u093e\u0938!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bb7\u0bbf\u0b9f\u0bcd!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d7\u05e8\u05d0!"
+  },
+  {
+   "Language": 17,
+   "Text": "MERDA!"
+  },
+  {
+   "Language": 18,
+   "Text": "KURWA!"
+  },
+  {
+   "Language": 19,
+   "Text": "SHIT!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b6\u09bf\u099f!"
+  },
+  {
+   "Language": 21,
+   "Text": "SHIT\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Sranje!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a3\u039a\u0391\u039b\u0391!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d37\u0d3f\u0d31\u0d4d\u0d31\u0d4d!"
+  },
+  {
+   "Language": 25,
+   "Text": "SHIT!"
+  },
+  {
+   "Language": 26,
+   "Text": "rahat!"
+  },
+  {
+   "Language": 27,
+   "Text": "SHIT!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0413\u0410\u0419\u041d\u041e!"
+  }
+ ]
+}

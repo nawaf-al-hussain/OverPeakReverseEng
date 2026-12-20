@@ -1,0 +1,59 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 44845498368
+ },
+ "m_Name": "VigarousShake",
+ "target": 1,
+ "amplitude": 2.0,
+ "frequency": 6.0,
+ "duration": 1.0,
+ "blendOverLifetime": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.00714111328125,
+    "inSlope": 2.0024044513702393,
+    "outSlope": 2.0024044513702393,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.4958333373069763,
+    "value": 1.0,
+    "inSlope": 0.035152047872543335,
+    "outSlope": 0.035152047872543335,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.5106294751167297
+   },
+   {
+    "time": 0.7998108863830566,
+    "value": 0.9976214170455933,
+    "inSlope": -0.06402945518493652,
+    "outSlope": -0.06402945518493652,
+    "weightedMode": 0,
+    "inWeight": 0.5518965125083923,
+    "outWeight": 0.36102280020713806
+   },
+   {
+    "time": 1.0,
+    "value": 0.00714111328125,
+    "inSlope": -4.947722911834717,
+    "outSlope": -4.947722911834717,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ }
+}

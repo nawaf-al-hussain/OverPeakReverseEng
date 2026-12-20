@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1272
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 402653184
+ },
+ "m_Name": "",
+ "spawnPoint": {
+  "m_FileID": 0,
+  "m_PathID": 2465
+ },
+ "Rope": {
+  "m_FileID": 0,
+  "m_PathID": 3773
+ },
+ "MuzzlePoint": {
+  "m_FileID": 0,
+  "m_PathID": 2933
+ },
+ "MissileCooldown": {
+  "x": 5.0,
+  "y": 8.0
+ },
+ "ropeResolution": 15,
+ "wiggleAmplitude": 0.20000000298023224,
+ "wiggleFrequency": 0.5,
+ "agentTwistAngle": 15.0
+}

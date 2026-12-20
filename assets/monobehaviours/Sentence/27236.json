@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "WhatWasTheSignal_Borah (7)",
+ "DefaultText": "Dormant specimens.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4f11\u7720\u6807\u672c\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Espec\u00edmenes latentes."
+  },
+  {
+   "Language": 3,
+   "Text": "Amostras dormentes."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0421\u043f\u044f\u0449\u0438\u0435 \u044d\u043a\u0437\u0435\u043c\u043f\u043b\u044f\u0440\u044b."
+  },
+  {
+   "Language": 5,
+   "Text": "\u4f11\u7720\u4e2d\u306e\u6a19\u672c\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\ud734\uba74 \ud45c\ubcf8."
+  },
+  {
+   "Language": 7,
+   "Text": "Ruhende Exemplare."
+  },
+  {
+   "Language": 8,
+   "Text": "Sp\u00e9cimens dormants."
+  },
+  {
+   "Language": 9,
+   "Text": "Spesimen tidak aktif."
+  },
+  {
+   "Language": 10,
+   "Text": "Hareketsiz \u00f6rnekler."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e15\u0e31\u0e27\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e17\u0e35\u0e48\u0e44\u0e21\u0e48\u0e21\u0e35\u0e01\u0e32\u0e23\u0e40\u0e04\u0e25\u0e37\u0e48\u0e2d\u0e19\u0e44\u0e2b\u0e27"
+  },
+  {
+   "Language": 12,
+   "Text": "M\u1eabu v\u1eadt kh\u00f4ng ho\u1ea1t \u0111\u1ed9ng."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u0639\u064a\u0646\u0627\u062a \u0627\u0644\u062e\u0627\u0645\u0644\u0629."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0928\u093f\u0937\u094d\u0915\u094d\u0930\u093f\u092f \u0928\u092e\u0942\u0928\u0947\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b9a\u0bc6\u0baf\u0bb2\u0bb1\u0bcd\u0bb1 \u0bae\u0bbe\u0ba4\u0bbf\u0bb0\u0bbf\u0b95\u0bb3\u0bcd."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d3\u05d2\u05d9\u05de\u05d5\u05ea \u05e8\u05d3\u05d5\u05de\u05d5\u05ea."
+  },
+  {
+   "Language": 17,
+   "Text": "Esemplari dormienti."
+  },
+  {
+   "Language": 18,
+   "Text": "U\u015bpione okazy."
+  },
+  {
+   "Language": 19,
+   "Text": "Spesimen tidak aktif."
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b8\u09c1\u09aa\u09cd\u09a4 \u09a8\u09ae\u09c1\u09a8\u09be\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u1019\u103c\u102f\u1036\u1014\u1019\u1030\u1014\u102c\u1019\u103b\u102c\u1038\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Uspavani primjerci."
+  },
+  {
+   "Language": 23,
+   "Text": "\u0394\u03b5\u03af\u03b3\u03bc\u03b1\u03c4\u03b1 \u03c3\u03b5 \u03bb\u03b1\u03bd\u03b8\u03ac\u03bd\u03bf\u03c5\u03c3\u03b1 \u03ba\u03b1\u03c4\u03ac\u03c3\u03c4\u03b1\u03c3\u03b7."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2a\u0d4d\u0d30\u0d35\u0d7c\u0d24\u0d4d\u0d24\u0d28\u0d30\u0d39\u0d3f\u0d24\u0d2e\u0d3e\u0d2f \u0d2e\u0d3e\u0d24\u0d43\u0d15\u0d15\u0d7e."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0928\u093f\u0937\u094d\u0915\u094d\u0930\u093f\u092f \u0928\u092e\u0942\u0928\u093e\u0939\u0930\u0942\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Exemplare latente."
+  },
+  {
+   "Language": 27,
+   "Text": "Mga natutulog na specimen."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0421\u043f\u043b\u044f\u0447\u0456 \u0437\u0440\u0430\u0437\u043a\u0438."
+  }
+ ]
+}

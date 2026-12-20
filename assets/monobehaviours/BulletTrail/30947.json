@@ -1,0 +1,29 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5723
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 25165824000
+ },
+ "m_Name": "",
+ "Speed": 100.0,
+ "MaxTravelDistance": 500.0,
+ "ImpactSpark": {
+  "category": "Effects",
+  "id": "BulletImpact",
+  "index": 0
+ },
+ "ImpactGround": {
+  "category": "Effects",
+  "id": "BulletImpact",
+  "index": 1
+ },
+ "BulletPassby": {
+  "category": "Effects",
+  "id": "BulletPassby",
+  "index": 0
+ }
+}

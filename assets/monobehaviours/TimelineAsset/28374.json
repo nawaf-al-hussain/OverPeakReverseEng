@@ -1,0 +1,81 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 37832622080
+ },
+ "m_Name": "Mira_Start",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 26328
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29564
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28897
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27762
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 30177
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26879
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 30276
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29598
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29193
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27412
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29842
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26427
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26045
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26088
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 14008975360
+ },
+ "m_Name": "HoverTut",
+ "Title": {
+  "m_FileID": 0,
+  "m_PathID": 26548
+ },
+ "Description": {
+  "m_FileID": 0,
+  "m_PathID": 29957
+ },
+ "Icon": {
+  "m_FileID": 0,
+  "m_PathID": 3024
+ },
+ "PreviewVideo": {
+  "m_FileID": 0,
+  "m_PathID": 3105
+ }
+}

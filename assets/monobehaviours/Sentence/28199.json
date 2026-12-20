@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Very Small",
+ "DefaultText": "Very Small",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u975e\u5e38\u5c0f"
+  },
+  {
+   "Language": 2,
+   "Text": "Muy peque\u00f1o"
+  },
+  {
+   "Language": 3,
+   "Text": "Muito Pequeno"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041e\u0447\u0435\u043d\u044c \u043c\u0430\u043b\u0435\u043d\u044c\u043a\u0438\u0439"
+  },
+  {
+   "Language": 5,
+   "Text": "\u975e\u5e38\u306b\u5c0f\u3055\u3044"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub9e4\uc6b0 \uc791\uc74c"
+  },
+  {
+   "Language": 7,
+   "Text": "Sehr klein"
+  },
+  {
+   "Language": 8,
+   "Text": "Tr\u00e8s petit"
+  },
+  {
+   "Language": 9,
+   "Text": "Sangat Kecil"
+  },
+  {
+   "Language": 10,
+   "Text": "\u00c7ok K\u00fc\u00e7\u00fck"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e25\u0e47\u0e01\u0e21\u0e32\u0e01"
+  },
+  {
+   "Language": 12,
+   "Text": "R\u1ea5t Nh\u1ecf"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0635\u063a\u064a\u0631 \u062c\u062f\u064b\u0627"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092c\u0939\u0941\u0924 \u091b\u094b\u091f\u093e"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bae\u0bbf\u0b95\u0bb5\u0bc1\u0bae\u0bcd \u0b9a\u0bbf\u0bb1\u0bbf\u0baf\u0ba4\u0bc1"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e7\u05d8\u05df \u05de\u05d0\u05d5\u05d3"
+  },
+  {
+   "Language": 17,
+   "Text": "Molto piccolo"
+  },
+  {
+   "Language": 18,
+   "Text": "Bardzo ma\u0142y"
+  },
+  {
+   "Language": 19,
+   "Text": "Sangat Kecil"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0996\u09c1\u09ac \u099b\u09cb\u099f"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u101c\u103d\u1014\u103a\u101e\u1031\u1038\u1004\u101a\u103a\u101e\u100a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Vrlo mali"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a0\u03bf\u03bb\u03cd \u03bc\u03b9\u03ba\u03c1\u03cc"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d35\u0d33\u0d30\u0d46 \u0d1a\u0d46\u0d31\u0d41\u0d24\u0d4d"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0927\u0947\u0930\u0948 \u0938\u093e\u0928\u094b"
+  },
+  {
+   "Language": 26,
+   "Text": "Foarte mic"
+  },
+  {
+   "Language": 27,
+   "Text": "Napakaliit"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0414\u0443\u0436\u0435 \u043c\u0430\u043b\u0435\u043d\u044c\u043a\u0438\u0439"
+  }
+ ]
+}

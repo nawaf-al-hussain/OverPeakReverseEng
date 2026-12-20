@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Tip7",
+ "DefaultText": "You can travel beyond the city and into space.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u60a8\u53ef\u4ee5\u7a7f\u8d8a\u57ce\u5e02\uff0c\u8fdb\u5165\u592a\u7a7a\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Puedes viajar m\u00e1s all\u00e1 de la ciudad y al espacio."
+  },
+  {
+   "Language": 3,
+   "Text": "Voc\u00ea pode viajar para al\u00e9m da cidade e para o espa\u00e7o."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0412\u044b \u0441\u043c\u043e\u0436\u0435\u0442\u0435 \u043f\u0443\u0442\u0435\u0448\u0435\u0441\u0442\u0432\u043e\u0432\u0430\u0442\u044c \u0437\u0430 \u043f\u0440\u0435\u0434\u0435\u043b\u044b \u0433\u043e\u0440\u043e\u0434\u0430 \u0438 \u0432 \u043a\u043e\u0441\u043c\u043e\u0441."
+  },
+  {
+   "Language": 5,
+   "Text": "\u90fd\u5e02\u3092\u8d85\u3048\u3066\u5b87\u5b99\u3078\u65c5\u3059\u308b\u3053\u3068\u304c\u3067\u304d\u307e\u3059\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub3c4\uc2dc\ub97c \ub118\uc5b4 \uc6b0\uc8fc\ub85c \uc5ec\ud589\uc744 \ub5a0\ub0a0 \uc218 \uc788\uc2b5\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "Sie k\u00f6nnen \u00fcber die Stadt hinaus und in den Weltraum reisen."
+  },
+  {
+   "Language": 8,
+   "Text": "Vous pouvez voyager au-del\u00e0 de la ville et dans l'espace."
+  },
+  {
+   "Language": 9,
+   "Text": "Anda dapat melakukan perjalanan ke luar kota dan ke luar angkasa."
+  },
+  {
+   "Language": 10,
+   "Text": "\u015eehrin \u00f6tesine ve uzaya seyahat edebilirsiniz."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e04\u0e38\u0e13\u0e2a\u0e32\u0e21\u0e32\u0e23\u0e16\u0e40\u0e14\u0e34\u0e19\u0e17\u0e32\u0e07\u0e19\u0e2d\u0e01\u0e40\u0e21\u0e37\u0e2d\u0e07\u0e41\u0e25\u0e30\u0e2a\u0e39\u0e48\u0e2d\u0e27\u0e01\u0e32\u0e28\u0e44\u0e14\u0e49"
+  },
+  {
+   "Language": 12,
+   "Text": "B\u1ea1n c\u00f3 th\u1ec3 du h\u00e0nh ra ngo\u00e0i th\u00e0nh ph\u1ed1 v\u00e0 v\u00e0o kh\u00f4ng gian."
+  },
+  {
+   "Language": 13,
+   "Text": "\u064a\u0645\u0643\u0646\u0643 \u0627\u0644\u0633\u0641\u0631 \u062e\u0627\u0631\u062c \u0627\u0644\u0645\u062f\u064a\u0646\u0629 \u0625\u0644\u0649 \u0627\u0644\u0641\u0636\u0627\u0621."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0906\u092a \u0936\u0939\u0930 \u0938\u0947 \u092c\u093e\u0939\u0930 \u0914\u0930 \u0905\u0902\u0924\u0930\u093f\u0915\u094d\u0937 \u092e\u0947\u0902 \u092f\u093e\u0924\u094d\u0930\u093e \u0915\u0930 \u0938\u0915\u0924\u0947 \u0939\u0948\u0902\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0ba8\u0b95\u0bb0\u0ba4\u0bcd\u0ba4\u0bc8\u0ba4\u0bcd \u0ba4\u0bbe\u0ba3\u0bcd\u0b9f\u0bbf \u0bb5\u0bbf\u0ba3\u0bcd\u0bb5\u0bc6\u0bb3\u0bbf\u0b95\u0bcd\u0b95\u0bc1 \u0baa\u0baf\u0ba3\u0bbf\u0b95\u0bcd\u0b95\u0bb2\u0bbe\u0bae\u0bcd."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05ea\u05d4 \u05d9\u05db\u05d5\u05dc \u05dc\u05e0\u05e1\u05d5\u05e2 \u05de\u05e2\u05d1\u05e8 \u05dc\u05e2\u05d9\u05e8 \u05d5\u05d0\u05dc \u05d4\u05d7\u05dc\u05dc."
+  },
+  {
+   "Language": 17,
+   "Text": "Puoi viaggiare oltre la citt\u00e0 e nello spazio."
+  },
+  {
+   "Language": 18,
+   "Text": "Mo\u017cesz podr\u00f3\u017cowa\u0107 poza miasto i w kosmos."
+  },
+  {
+   "Language": 19,
+   "Text": "Anda boleh mengembara ke luar bandar dan ke angkasa lepas."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09aa\u09a8\u09bf \u09b6\u09b9\u09b0 \u099b\u09be\u09a1\u09bc\u09bf\u09af\u09bc\u09c7 \u09ae\u09b9\u09be\u0995\u09be\u09b6\u09c7 \u09ad\u09cd\u09b0\u09ae\u09a3 \u0995\u09b0\u09a4\u09c7 \u09aa\u09be\u09b0\u09c7\u09a8\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101e\u1004\u103a\u101e\u100a\u103a \u1019\u103c\u102d\u102f\u1037\u1000\u102d\u102f \u1000\u103b\u1031\u102c\u103a\u101c\u103d\u1014\u103a\u104d \u1021\u102c\u1000\u102c\u101e\u1011\u1032\u101e\u102d\u102f\u1037 \u101e\u103d\u102c\u1038\u101c\u102c\u1014\u102d\u102f\u1004\u103a\u101e\u100a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Mo\u017eete putovati izvan grada i u svemir."
+  },
+  {
+   "Language": 23,
+   "Text": "\u039c\u03c0\u03bf\u03c1\u03b5\u03af\u03c4\u03b5 \u03bd\u03b1 \u03c4\u03b1\u03be\u03b9\u03b4\u03ad\u03c8\u03b5\u03c4\u03b5 \u03c0\u03ad\u03c1\u03b1 \u200b\u200b\u03b1\u03c0\u03cc \u03c4\u03b7\u03bd \u03c0\u03cc\u03bb\u03b7 \u03ba\u03b1\u03b9 \u03c3\u03c4\u03bf \u03b4\u03b9\u03ac\u03c3\u03c4\u03b7\u03bc\u03b1."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d7e\u0d15\u0d4d\u0d15\u0d4d \u0d28\u0d17\u0d30\u0d24\u0d4d\u0d24\u0d3f\u0d28\u0d2a\u0d4d\u0d2a\u0d41\u0d31\u0d24\u0d4d\u0d24\u0d47\u0d15\u0d4d\u0d15\u0d41\u0d02 \u0d2c\u0d39\u0d3f\u0d30\u0d3e\u0d15\u0d3e\u0d36\u0d24\u0d4d\u0d24\u0d47\u0d15\u0d4d\u0d15\u0d41\u0d02 \u0d2f\u0d3e\u0d24\u0d4d\u0d30 \u0d1a\u0d46\u0d2f\u0d4d\u0d2f\u0d3e\u0d02."
+  },
+  {
+   "Language": 25,
+   "Text": "You can travel beyond the city and into space."
+  },
+  {
+   "Language": 26,
+   "Text": "Pute\u021bi c\u0103l\u0103tori dincolo de ora\u0219 \u0219i \u00een spa\u021biu."
+  },
+  {
+   "Language": 27,
+   "Text": "Maaari kang maglakbay sa kabila ng lungsod at sa kalawakan."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u0438 \u043c\u043e\u0436\u0435\u0442\u0435 \u043f\u043e\u0434\u043e\u0440\u043e\u0436\u0443\u0432\u0430\u0442\u0438 \u0437\u0430 \u043c\u0435\u0436\u0456 \u043c\u0456\u0441\u0442\u0430 \u0442\u0430 \u0432 \u043a\u043e\u0441\u043c\u043e\u0441."
+  }
+ ]
+}

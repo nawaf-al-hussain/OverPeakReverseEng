@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Victim1_2 (2)",
+ "DefaultText": "We\u2019ll do whatever you say!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4f60\u8bf4\u4ec0\u4e48\u6211\u4eec\u5c31\u505a\u4ec0\u4e48\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1Haremos lo que t\u00fa digas!"
+  },
+  {
+   "Language": 3,
+   "Text": "Faremos o que voc\u00ea disser!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041c\u044b \u0441\u0434\u0435\u043b\u0430\u0435\u043c \u0432\u0441\u0435, \u0447\u0442\u043e \u0432\u044b \u0441\u043a\u0430\u0436\u0435\u0442\u0435!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u3042\u306a\u305f\u306e\u8a00\u3046\u3053\u3068\u306f\u4f55\u3067\u3082\u805e\u304d\u307e\u3059\uff01"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub2f9\uc2e0\uc774 \uc2dc\ud0a4\ub294 \ub300\ub85c \ud558\uaca0\uc2b5\ub2c8\ub2e4!"
+  },
+  {
+   "Language": 7,
+   "Text": "Wir tun, was Sie sagen!"
+  },
+  {
+   "Language": 8,
+   "Text": "Nous ferons tout ce que vous dites\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "Kami akan melakukan apa pun yang Anda katakan!"
+  },
+  {
+   "Language": 10,
+   "Text": "Ne dersen onu yapaca\u011f\u0131z!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e23\u0e32\u0e08\u0e30\u0e17\u0e33\u0e17\u0e38\u0e01\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e17\u0e35\u0e48\u0e04\u0e38\u0e13\u0e1e\u0e39\u0e14!"
+  },
+  {
+   "Language": 12,
+   "Text": "Ch\u00fang t\u00f4i s\u1ebd l\u00e0m b\u1ea5t c\u1ee9 \u0111i\u1ec1u g\u00ec b\u1ea1n n\u00f3i!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0633\u0646\u0641\u0639\u0644 \u0643\u0644 \u0645\u0627 \u062a\u0642\u0648\u0644\u0647!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0906\u092a \u091c\u094b \u0915\u0939\u0947\u0902\u0917\u0947 \u0939\u092e \u0935\u0939\u0940 \u0915\u0930\u0947\u0902\u0917\u0947!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b8e\u0ba9\u0bcd\u0ba9 \u0b9a\u0bca\u0ba9\u0bcd\u0ba9\u0bbe\u0bb2\u0bc1\u0bae\u0bcd \u0b9a\u0bc6\u0baf\u0bcd\u0bb5\u0bcb\u0bae\u0bcd!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05e0\u05d7\u05e0\u05d5 \u05e0\u05e2\u05e9\u05d4 \u05db\u05dc \u05de\u05d4 \u05e9\u05ea\u05d2\u05d9\u05d3!"
+  },
+  {
+   "Language": 17,
+   "Text": "Faremo qualunque cosa tu dica!"
+  },
+  {
+   "Language": 18,
+   "Text": "Zrobimy wszystko, co powiesz!"
+  },
+  {
+   "Language": 19,
+   "Text": "Kami akan melakukan apa sahaja yang anda katakan!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09aa\u09a8\u09bf \u09af\u09be \u09ac\u09b2\u09ac\u09c7\u09a8 \u0986\u09ae\u09b0\u09be \u09a4\u09be\u0987 \u0995\u09b0\u09ac!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1004\u102b\u1010\u102d\u102f\u1037\u1000 \u1019\u1004\u103a\u1038\u1015\u103c\u1031\u102c\u101e\u1019\u103b\u103e\u1000\u102d\u102f \u101c\u102f\u1015\u103a\u1019\u101a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "U\u010dinit \u0107emo \u0161to god ka\u017eete!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0398\u03b1 \u03ba\u03ac\u03bd\u03bf\u03c5\u03bc\u03b5 \u03cc,\u03c4\u03b9 \u03c0\u03b5\u03af\u03c4\u03b5!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d7e \u0d2a\u0d31\u0d2f\u0d41\u0d28\u0d4d\u0d28\u0d24\u0d46\u0d28\u0d4d\u0d24\u0d41\u0d02 \u0d1e\u0d19\u0d4d\u0d19\u0d7e \u0d1a\u0d46\u0d2f\u0d4d\u0d2f\u0d41\u0d02!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u092a\u093e\u0908\u0932\u0947 \u091c\u0947 \u092d\u0928\u094d\u0928\u0941\u0939\u0941\u0928\u094d\u091b \u0939\u093e\u092e\u0940 \u0917\u0930\u094d\u0928\u0947\u091b\u094c\u0902!"
+  },
+  {
+   "Language": 26,
+   "Text": "Vom face orice spui!"
+  },
+  {
+   "Language": 27,
+   "Text": "Gagawin namin ang anumang sasabihin mo!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041c\u0438 \u0437\u0440\u043e\u0431\u0438\u043c\u043e \u0432\u0441\u0435, \u0449\u043e \u0432\u0438 \u0441\u043a\u0430\u0436\u0435\u0442\u0435!"
+  }
+ ]
+}

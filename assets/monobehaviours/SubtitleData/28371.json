@@ -1,0 +1,74 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "Mira_End",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 2906
+ },
+ "subtitles": [
+  {
+   "_time": 0.09179415553808212,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29834
+   }
+  },
+  {
+   "_time": 0.2767733037471771,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.35744088888168335,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26096
+   }
+  },
+  {
+   "_time": 0.6175243258476257,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.6450058221817017,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26089
+   }
+  },
+  {
+   "_time": 0.7287899851799011,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.7663421630859375,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26706
+   }
+  },
+  {
+   "_time": 0.905424177646637,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27676
+   }
+  }
+ ]
+}

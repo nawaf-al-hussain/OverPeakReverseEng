@@ -1,0 +1,135 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 25014829056
+ },
+ "m_Name": "MaterialHolder[PrismCity]",
+ "containers": [
+  {
+   "ID": "Building",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 25
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 28
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 29
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 23
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 24
+    }
+   ]
+  },
+  {
+   "ID": "NightEmission",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 25
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 28
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 23
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 24
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 24
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 220
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 144
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 27
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 40
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 225
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 217
+    }
+   ]
+  },
+  {
+   "ID": "Minimap",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 65
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 66
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 69
+    }
+   ]
+  },
+  {
+   "ID": "RoomVarient",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 33
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 34
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 35
+    }
+   ]
+  },
+  {
+   "ID": "InteriorMapping",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 25
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 28
+    }
+   ]
+  }
+ ]
+}

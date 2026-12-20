@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "UNLOCK",
+ "DefaultText": "UNLOCK",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u89e3\u9501"
+  },
+  {
+   "Language": 2,
+   "Text": "DESBLOQUEO"
+  },
+  {
+   "Language": 3,
+   "Text": "DESBLOQUEAR"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0420\u0410\u0417\u0411\u041b\u041e\u041a\u0418\u0420\u041e\u0412\u0410\u0422\u042c"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30ed\u30c3\u30af\u89e3\u9664"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc7a0\uae08 \ud574\uc81c"
+  },
+  {
+   "Language": 7,
+   "Text": "ENTSPERREN"
+  },
+  {
+   "Language": 8,
+   "Text": "D\u00c9VERROUILLER"
+  },
+  {
+   "Language": 9,
+   "Text": "BUKA"
+  },
+  {
+   "Language": 10,
+   "Text": "K\u0130L\u0130D\u0130 A\u00c7"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e1b\u0e25\u0e14\u0e25\u0e47\u0e2d\u0e04"
+  },
+  {
+   "Language": 12,
+   "Text": "M\u1ede KH\u00d3A"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0641\u062a\u062d"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0905\u0928\u0932\u0949\u0915"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b85\u0ba9\u0bcd\u0bb2\u0bbe\u0b95\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e4\u05ea\u05d9\u05d7\u05ea \u05e0\u05e2\u05d9\u05dc\u05d4"
+  },
+  {
+   "Language": 17,
+   "Text": "SBLOCCO"
+  },
+  {
+   "Language": 18,
+   "Text": "ODBLOKUJ"
+  },
+  {
+   "Language": 19,
+   "Text": "BUKA KUNCI"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09a8\u09b2\u0995 \u0995\u09b0\u09c1\u09a8"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101e\u1031\u102c\u1037\u1016\u103d\u1004\u1037\u103a\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "OTKLJU\u010cAJ"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039e\u0395\u039a\u039b\u0395\u0399\u0394\u03a9\u039c\u0391"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d05\u0d7a\u0d32\u0d4b\u0d15\u0d4d\u0d15\u0d4d \u0d1a\u0d46\u0d2f\u0d4d\u0d2f\u0d41\u0d15"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0905\u0928\u0932\u0915 \u0917\u0930\u094d\u0928\u0941\u0939\u094b\u0938\u094d"
+  },
+  {
+   "Language": 26,
+   "Text": "DEBLOCARE"
+  },
+  {
+   "Language": 27,
+   "Text": "I-unlock"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0420\u041e\u0417\u0411\u041b\u041e\u041a\u0423\u0412\u0410\u0422\u0418"
+  }
+ ]
+}

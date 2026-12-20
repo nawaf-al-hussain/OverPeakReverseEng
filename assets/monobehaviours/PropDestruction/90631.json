@@ -1,0 +1,40 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5911
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1761607680
+ },
+ "m_Name": "",
+ "GenericMode": 1,
+ "DestructionLinkSource": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "staticEntityType": 0,
+ "AutoRegisterLaserTarget": 1,
+ "AutoRegisterCombatTarget": 0,
+ "DestructionPrefab": {
+  "category": "",
+  "id": "",
+  "index": -1
+ },
+ "CameraShake": {
+  "category": "",
+  "id": "",
+  "index": -1
+ },
+ "CameraShakeRadius": 0.0,
+ "TouchDestruction": 0,
+ "useDestroyNearby": 0,
+ "DestroyNearbyRadius": 12.0,
+ "Health": 1.0,
+ "HitDamage": 1.0,
+ "UseHitCooldown": 1,
+ "HitCooldown": 0.10000000149011612,
+ "ApplyInternalMPB": 0,
+ "ApplyInstancePositionProperty": 0
+}

@@ -1,0 +1,31 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 13824425984
+ },
+ "m_Name": "Auth_ConfirmLogout",
+ "Title": {
+  "m_FileID": 0,
+  "m_PathID": 254
+ },
+ "Content": {
+  "m_FileID": 0,
+  "m_PathID": 256
+ },
+ "OnlyOkayButton": 0,
+ "OkayButton": {
+  "m_FileID": 0,
+  "m_PathID": 364
+ },
+ "CancleButton": {
+  "m_FileID": 0,
+  "m_PathID": 368
+ },
+ "ClickOkayForURL": 0,
+ "URL": ""
+}

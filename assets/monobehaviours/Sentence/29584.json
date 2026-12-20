@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_03 (Cursing) (0) (1)",
+ "DefaultText": "doesn't mean you own the place.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5e76\u4e0d\u610f\u5473\u7740\u60a8\u62e5\u6709\u8be5\u5730\u65b9\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "no significa que seas due\u00f1o del lugar."
+  },
+  {
+   "Language": 3,
+   "Text": "n\u00e3o significa que voc\u00ea \u00e9 o dono do lugar."
+  },
+  {
+   "Language": 4,
+   "Text": "\u043d\u0435 \u043e\u0437\u043d\u0430\u0447\u0430\u0435\u0442, \u0447\u0442\u043e \u044d\u0442\u043e \u043c\u0435\u0441\u0442\u043e \u043f\u0440\u0438\u043d\u0430\u0434\u043b\u0435\u0436\u0438\u0442 \u0432\u0430\u043c."
+  },
+  {
+   "Language": 5,
+   "Text": "\u306f\u3001\u3042\u306a\u305f\u304c\u305d\u306e\u5834\u6240\u3092\u6240\u6709\u3057\u3066\u3044\u308b\u3068\u3044\u3046\u610f\u5473\u3067\u306f\u3042\u308a\u307e\u305b\u3093\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uac00 \uadc0\ud558\uac00 \ud574\ub2f9 \uc7a5\uc18c\ub97c \uc18c\uc720\ud558\uace0 \uc788\ub2e4\ub294 \uc758\ubbf8\ub294 \uc544\ub2d9\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "bedeutet nicht, dass Ihnen der Ort geh\u00f6rt."
+  },
+  {
+   "Language": 8,
+   "Text": "ne signifie pas que vous \u00eates propri\u00e9taire du logement."
+  },
+  {
+   "Language": 9,
+   "Text": "bukan berarti Anda pemilik tempat tersebut."
+  },
+  {
+   "Language": 10,
+   "Text": "buran\u0131n sahibi oldu\u011funuz anlam\u0131na gelmez."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e2b\u0e21\u0e32\u0e22\u0e04\u0e27\u0e32\u0e21\u0e27\u0e48\u0e32\u0e04\u0e38\u0e13\u0e40\u0e1b\u0e47\u0e19\u0e40\u0e08\u0e49\u0e32\u0e02\u0e2d\u0e07\u0e2a\u0e16\u0e32\u0e19\u0e17\u0e35\u0e48"
+  },
+  {
+   "Language": 12,
+   "Text": "kh\u00f4ng c\u00f3 ngh\u0129a l\u00e0 b\u1ea1n s\u1edf h\u1eefu n\u01a1i n\u00e0y."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0644\u0627 \u064a\u0639\u0646\u064a \u0623\u0646\u0643 \u062a\u0645\u0644\u0643 \u0627\u0644\u0645\u0643\u0627\u0646."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0915\u093e \u092e\u0924\u0932\u092c \u092f\u0939 \u0928\u0939\u0940\u0902 \u0939\u0948 \u0915\u093f \u0906\u092a \u0909\u0938 \u091c\u0917\u0939 \u0915\u0947 \u092e\u093e\u0932\u093f\u0915 \u0939\u0948\u0902\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b8e\u0ba9\u0bcd\u0bb1\u0bbe\u0bb2\u0bcd \u0b85\u0ba8\u0bcd\u0ba4 \u0b87\u0b9f\u0bae\u0bcd \u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bc1\u0b95\u0bcd\u0b95\u0bc1 \u0b9a\u0bca\u0ba8\u0bcd\u0ba4\u0bae\u0bbe\u0ba9\u0ba4\u0bc1 \u0b8e\u0ba9\u0bcd\u0bb1\u0bc1 \u0b85\u0bb0\u0bcd\u0ba4\u0bcd\u0ba4\u0bae\u0bb2\u0bcd\u0bb2."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05dc\u05d0 \u05d0\u05d5\u05de\u05e8 \u05e9\u05d0\u05ea\u05d4 \u05d4\u05d1\u05e2\u05dc\u05d9\u05dd \u05e9\u05dc \u05d4\u05de\u05e7\u05d5\u05dd."
+  },
+  {
+   "Language": 17,
+   "Text": "non significa che il posto sia tuo."
+  },
+  {
+   "Language": 18,
+   "Text": "nie oznacza, \u017ce jeste\u015b w\u0142a\u015bcicielem tego miejsca."
+  },
+  {
+   "Language": 19,
+   "Text": "tidak bermakna anda memiliki tempat itu."
+  },
+  {
+   "Language": 20,
+   "Text": "\u098f\u09b0 \u09ae\u09be\u09a8\u09c7 \u098f\u0987 \u09a8\u09af\u09bc \u09af\u09c7 \u0986\u09aa\u09a8\u09bf \u099c\u09be\u09af\u09bc\u0997\u09be\u09b0 \u09ae\u09be\u09b2\u09bf\u0995\u09f7"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101e\u100a\u103a \u101e\u1004\u1037\u103a\u1014\u1031\u101b\u102c\u1000\u102d\u102f \u1015\u102d\u102f\u1004\u103a\u1006\u102d\u102f\u1004\u103a\u101e\u100a\u103a\u101f\u102f \u1019\u1006\u102d\u102f\u101c\u102d\u102f\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "ne zna\u010di da ste vlasnik mjesta."
+  },
+  {
+   "Language": 23,
+   "Text": "\u03b4\u03b5\u03bd \u03c3\u03b7\u03bc\u03b1\u03af\u03bd\u03b5\u03b9 \u03cc\u03c4\u03b9 \u03c3\u03b1\u03c2 \u03b1\u03bd\u03ae\u03ba\u03b5\u03b9 \u03c4\u03bf \u03bc\u03ad\u03c1\u03bf\u03c2."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d0e\u0d28\u0d4d\u0d28\u0d3e\u0d7d \u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d33\u0d41\u0d1f\u0d46 \u0d09\u0d1f\u0d2e\u0d38\u0d4d\u0d25\u0d24\u0d2f\u0d3f\u0d32\u0d41\u0d33\u0d4d\u0d33 \u0d38\u0d4d\u0d25\u0d32\u0d02 \u0d05\u0d7c\u0d24\u0d4d\u0d25\u0d2e\u0d3e\u0d15\u0d4d\u0d15\u0d41\u0d28\u0d4d\u0d28\u0d3f\u0d32\u0d4d\u0d32."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0915\u094b \u092e\u0924\u0932\u092c \u0924\u092a\u093e\u0908\u0902 \u0920\u093e\u0909\u0901\u0915\u094b \u0938\u094d\u0935\u093e\u092e\u093f\u0924\u094d\u0935\u092e\u093e \u0939\u0941\u0928\u0941\u0939\u0941\u0928\u094d\u091b \u092d\u0928\u094d\u0928\u0947 \u0939\u094b\u0907\u0928\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "nu \u00eenseamn\u0103 c\u0103 de\u021bine\u021bi locul."
+  },
+  {
+   "Language": 27,
+   "Text": "ay hindi nangangahulugang pagmamay-ari mo ang lugar."
+  },
+  {
+   "Language": 28,
+   "Text": "\u043d\u0435 \u043e\u0437\u043d\u0430\u0447\u0430\u0454, \u0449\u043e \u0446\u0435 \u043c\u0456\u0441\u0446\u0435 \u0432\u0430\u043c \u043d\u0430\u043b\u0435\u0436\u0438\u0442\u044c."
+  }
+ ]
+}

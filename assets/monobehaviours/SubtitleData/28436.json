@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "SkellyStart_2",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 2669
+ },
+ "subtitles": [
+  {
+   "_time": 0.03613177314400673,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27704
+   }
+  },
+  {
+   "_time": 0.5597484111785889,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29975
+   }
+  }
+ ]
+}

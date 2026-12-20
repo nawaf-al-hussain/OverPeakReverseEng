@@ -1,0 +1,74 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "Doctor1_TalkEnd",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 2417
+ },
+ "subtitles": [
+  {
+   "_time": 0.07226354628801346,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27697
+   }
+  },
+  {
+   "_time": 0.23722051084041595,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.2515723407268524,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 28832
+   }
+  },
+  {
+   "_time": 0.44234800338745117,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.5526036024093628,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 28713
+   }
+  },
+  {
+   "_time": 0.6099893450737,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27867
+   }
+  },
+  {
+   "_time": 0.7383849024772644,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 28976
+   }
+  },
+  {
+   "_time": 0.9507337808609009,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  }
+ ]
+}

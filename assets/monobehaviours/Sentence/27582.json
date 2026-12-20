@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_01 (Panicing) (0) (0)",
+ "DefaultText": "Holy shit!!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5929\u554a\uff01\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1\u00a1Mierda!!"
+  },
+  {
+   "Language": 3,
+   "Text": "Puta merda!!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0427\u0435\u0440\u0442 \u043f\u043e\u0431\u0435\u0440\u0438!!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u306a\u3093\u3066\u3053\u3068\u3060!!"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc774\ub7f0 \uc820\uc7a5!!"
+  },
+  {
+   "Language": 7,
+   "Text": "Heilige Schei\u00dfe!!"
+  },
+  {
+   "Language": 8,
+   "Text": "Putain de merde !!"
+  },
+  {
+   "Language": 9,
+   "Text": "sial!!"
+  },
+  {
+   "Language": 10,
+   "Text": "Lanet olsun!!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e44\u0e2d\u0e49\u0e40\u0e27\u0e23!!"
+  },
+  {
+   "Language": 12,
+   "Text": "Ch\u1ebft ti\u1ec7t!!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u0642\u0631\u0641 \u0627\u0644\u0645\u0642\u062f\u0633!!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092a\u0935\u093f\u0924\u094d\u0930 \u092c\u0915\u0935\u093e\u0938!!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bb9\u0bcb\u0bb2\u0bbf \u0bb7\u0bbf\u0b9f\u0bcd!!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05d5\u05dc\u05d9 \u05e9\u05d9\u05d8!!"
+  },
+  {
+   "Language": 17,
+   "Text": "Santo cielo!!"
+  },
+  {
+   "Language": 18,
+   "Text": "Jasna cholera!!"
+  },
+  {
+   "Language": 19,
+   "Text": "Sial!!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09aa\u09ac\u09bf\u09a4\u09cd\u09b0 \u09ac\u09bf\u09b7\u09cd\u09a0\u09be!!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101e\u1014\u1037\u103a\u200b\u101b\u103e\u1004\u103a\u1038\u200b\u101e\u1031\u102c\u1005\u1000\u102c\u1038"
+  },
+  {
+   "Language": 22,
+   "Text": "Sranje!!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0391\u03b3\u03af\u03b1 \u03c3\u03ba\u03b1\u03c4\u03ac!!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d39\u0d4b\u0d33\u0d3f \u0d37\u0d3f\u0d31\u0d4d\u0d31\u0d4d!!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0939\u094b\u0932\u0940 \u0936\u093f\u091f!!"
+  },
+  {
+   "Language": 26,
+   "Text": "La dracu!!"
+  },
+  {
+   "Language": 27,
+   "Text": "Banal na tae!!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0411\u043e\u0436\u0435 \u0447\u043e\u0440\u0442!"
+  }
+ ]
+}

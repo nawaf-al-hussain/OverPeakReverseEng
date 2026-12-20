@@ -1,0 +1,64 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 12482248704
+ },
+ "m_Name": "NotoSans",
+ "fonts": {
+  "items": [
+   {
+    "m_FileID": 0,
+    "m_PathID": 177
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": 181
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": 179
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": 187
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": 182
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": 186
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": 183
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": 188
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": 185
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": 184
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": 180
+   }
+  ]
+ },
+ "fallbackStack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

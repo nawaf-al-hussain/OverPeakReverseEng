@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "WhereStarBridgeHiding_Borah (10)",
+ "DefaultText": "See how much closer that gets you.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u770b\u770b\u8fd9\u80fd\u8ba9\u4f60\u79bb\u6211\u4eec\u6709\u591a\u8fd1\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Mira cu\u00e1nto m\u00e1s te acerca esto."
+  },
+  {
+   "Language": 3,
+   "Text": "Veja o quanto isso deixa voc\u00ea mais perto."
+  },
+  {
+   "Language": 4,
+   "Text": "\u041f\u043e\u0441\u043c\u043e\u0442\u0440\u0438\u0442\u0435, \u043d\u0430\u0441\u043a\u043e\u043b\u044c\u043a\u043e \u044d\u0442\u043e \u0432\u0430\u0441 \u043f\u0440\u0438\u0431\u043b\u0438\u0437\u0438\u0442."
+  },
+  {
+   "Language": 5,
+   "Text": "\u305d\u308c\u304c\u3069\u308c\u3060\u3051\u8fd1\u3065\u304f\u304b\u3092\u898b\u3066\u304f\u3060\u3055\u3044\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc774\uac83\uc774 \ub2f9\uc2e0\uc5d0\uac8c \uc5bc\ub9c8\ub098 \ub354 \uac00\uae4c\uc6cc\uc9c0\ub294\uc9c0 \ud655\uc778\ud574 \ubcf4\uc138\uc694."
+  },
+  {
+   "Language": 7,
+   "Text": "Sehen Sie, wie viel n\u00e4her Sie damit kommen."
+  },
+  {
+   "Language": 8,
+   "Text": "Voyez \u00e0 quel point cela vous rapproche."
+  },
+  {
+   "Language": 9,
+   "Text": "Lihat seberapa dekat hal itu membuat Anda."
+  },
+  {
+   "Language": 10,
+   "Text": "Bunun sizi ne kadar yakla\u015ft\u0131rd\u0131\u011f\u0131n\u0131 g\u00f6r\u00fcn."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e14\u0e39\u0e27\u0e48\u0e32\u0e08\u0e30\u0e17\u0e33\u0e43\u0e2b\u0e49\u0e04\u0e38\u0e13\u0e40\u0e02\u0e49\u0e32\u0e43\u0e01\u0e25\u0e49\u0e44\u0e14\u0e49\u0e41\u0e04\u0e48\u0e44\u0e2b\u0e19"
+  },
+  {
+   "Language": 12,
+   "Text": "H\u00e3y xem \u0111i\u1ec1u \u0111\u00f3 \u0111\u01b0a b\u1ea1n \u0111\u1ebfn g\u1ea7n h\u01a1n bao nhi\u00eau."
+  },
+  {
+   "Language": 13,
+   "Text": "\u062a\u0639\u0631\u0641 \u0639\u0644\u0649 \u0645\u062f\u0649 \u0642\u0631\u0628\u0643 \u0645\u0646 \u0630\u0644\u0643."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0926\u0947\u0916\u0947\u0902 \u0915\u093f \u092f\u0939 \u0906\u092a\u0915\u094b \u0915\u093f\u0924\u0928\u093e \u0915\u0930\u0940\u092c \u0932\u093e\u0924\u093e \u0939\u0948\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b85\u0ba4\u0bc1 \u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bc8 \u0b8e\u0bb5\u0bcd\u0bb5\u0bb3\u0bb5\u0bc1 \u0ba8\u0bc6\u0bb0\u0bc1\u0b95\u0bcd\u0b95\u0bae\u0bbe\u0b95\u0bcd\u0b95\u0bc1\u0b95\u0bbf\u0bb1\u0ba4\u0bc1 \u0b8e\u0ba9\u0bcd\u0baa\u0ba4\u0bc8\u0baa\u0bcd \u0baa\u0bbe\u0bb0\u0bcd\u0b95\u0bcd\u0b95\u0bb5\u0bc1\u0bae\u0bcd."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e8\u05d0\u05d4 \u05db\u05de\u05d4 \u05d6\u05d4 \u05de\u05e7\u05e8\u05d1 \u05d0\u05d5\u05ea\u05da."
+  },
+  {
+   "Language": 17,
+   "Text": "Scopri quanto questo ti avvicina."
+  },
+  {
+   "Language": 18,
+   "Text": "Zobacz, jak bardzo Ci\u0119 to przybli\u017cy."
+  },
+  {
+   "Language": 19,
+   "Text": "Lihat sejauh mana ia membawa anda lebih dekat."
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a6\u09c7\u0996\u09c1\u09a8 \u098f\u099f\u09bf \u0986\u09aa\u09a8\u09be\u0995\u09c7 \u0995\u09a4\u099f\u09be \u0995\u09be\u099b\u09c7 \u09a8\u09bf\u09af\u09bc\u09c7 \u09af\u09be\u09af\u09bc\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1019\u100a\u103a\u1019\u103b\u103e\u1015\u102d\u102f\u104d\u1014\u102e\u1038\u101e\u100a\u103a\u1000\u102d\u102f \u1000\u103c\u100a\u1037\u103a\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Vidite koliko ste to bli\u017ee."
+  },
+  {
+   "Language": 23,
+   "Text": "\u0394\u03b5\u03af\u03c4\u03b5 \u03c0\u03cc\u03c3\u03bf \u03c0\u03b9\u03bf \u03ba\u03bf\u03bd\u03c4\u03ac \u03c3\u03b1\u03c2 \u03c6\u03ad\u03c1\u03bd\u03b5\u03b9 \u03b1\u03c5\u03c4\u03cc."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d05\u0d24\u0d4d \u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d33\u0d46 \u0d0e\u0d24\u0d4d\u0d30\u0d24\u0d4d\u0d24\u0d4b\u0d33\u0d02 \u0d05\u0d1f\u0d41\u0d2a\u0d4d\u0d2a\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d28\u0d4d\u0d28\u0d41\u0d35\u0d46\u0d28\u0d4d\u0d28\u0d4d \u0d15\u0d3e\u0d23\u0d41\u0d15."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0939\u0947\u0930\u094d\u0928\u0941\u0939\u094b\u0938\u094d \u092f\u0938\u0932\u0947 \u0924\u092a\u093e\u0908\u0902\u0932\u093e\u0908 \u0915\u0924\u093f \u0928\u091c\u093f\u0915 \u092a\u0941\u0930\u094d\u200d\u092f\u093e\u0909\u0901\u091b\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Vezi c\u00e2t de mult te apropie."
+  },
+  {
+   "Language": 27,
+   "Text": "Tingnan kung gaano ka papalapit."
+  },
+  {
+   "Language": 28,
+   "Text": "\u041f\u043e\u0434\u0438\u0432\u0456\u0442\u044c\u0441\u044f, \u043d\u0430\u0441\u043a\u0456\u043b\u044c\u043a\u0438 \u0446\u0435 \u0431\u043b\u0438\u0436\u0447\u0435 \u0434\u043e \u0432\u0430\u0441."
+  }
+ ]
+}

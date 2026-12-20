@@ -1,0 +1,42 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 8589934592
+ },
+ "m_Name": "Civilian Terror",
+ "GroupTitle": {
+  "m_FileID": 0,
+  "m_PathID": 26591
+ },
+ "Skills": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 28215
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28216
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28217
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28218
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28219
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28220
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "MIRA",
+ "DefaultText": "MIRA",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u7c73\u62c9"
+  },
+  {
+   "Language": 2,
+   "Text": "MIRA"
+  },
+  {
+   "Language": 3,
+   "Text": "MIRA"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041c\u0418\u0420\u0410"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30df\u30e9"
+  },
+  {
+   "Language": 6,
+   "Text": "\ubbf8\ub77c"
+  },
+  {
+   "Language": 7,
+   "Text": "MIRA"
+  },
+  {
+   "Language": 8,
+   "Text": "MIRA"
+  },
+  {
+   "Language": 9,
+   "Text": "MIRA"
+  },
+  {
+   "Language": 10,
+   "Text": "M\u0130RA"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e21\u0e34\u0e23\u0e48\u0e32"
+  },
+  {
+   "Language": 12,
+   "Text": "MIRA"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0645\u064a\u0631\u0627"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092e\u0940\u0930\u093e"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bae\u0bbf\u0bb0\u0bbe"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05de\u05d9\u05e8\u05d4"
+  },
+  {
+   "Language": 17,
+   "Text": "MIRA"
+  },
+  {
+   "Language": 18,
+   "Text": "MIRA"
+  },
+  {
+   "Language": 19,
+   "Text": "MIRA"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09ae\u09bf\u09b0\u09be"
+  },
+  {
+   "Language": 21,
+   "Text": "MIRA"
+  },
+  {
+   "Language": 22,
+   "Text": "MIRA"
+  },
+  {
+   "Language": 23,
+   "Text": "MIRA"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2e\u0d3f\u0d31"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092e\u0940\u0930\u093e"
+  },
+  {
+   "Language": 26,
+   "Text": "MIRA"
+  },
+  {
+   "Language": 27,
+   "Text": "MIRA"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041c\u0406\u0420\u0410"
+  }
+ ]
+}

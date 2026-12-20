@@ -1,0 +1,30 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5918
+ },
+ "m_Enabled": 0,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 41607495680
+ },
+ "m_Name": "",
+ "ExplodeParticle": {
+  "category": "Effects",
+  "id": "Explosion",
+  "index": 2
+ },
+ "MeteorMesh": {
+  "m_FileID": 0,
+  "m_PathID": 9679
+ },
+ "MeteorParticles": {
+  "m_FileID": 0,
+  "m_PathID": 23050
+ },
+ "Speed": 60.0,
+ "meteorQuest": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

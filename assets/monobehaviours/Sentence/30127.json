@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_02 (Praising) (1) (0)",
+ "DefaultText": "Thanks for looking out for all of us, OverPeak.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u611f\u8c22\u60a8\u5bf9\u6211\u4eec\u6240\u6709\u4eba\u7684\u7167\u987e\uff0c\u6b27\u5f17\u76ae\u514b\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Gracias por cuidar de todos nosotros, OverPeak."
+  },
+  {
+   "Language": 3,
+   "Text": "Obrigado por cuidar de todos n\u00f3s, OverPeak."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0421\u043f\u0430\u0441\u0438\u0431\u043e, \u0447\u0442\u043e \u0437\u0430\u0431\u043e\u0442\u0438\u0442\u0435\u0441\u044c \u043e\u0431\u043e \u0432\u0441\u0435\u0445 \u043d\u0430\u0441, \u041e\u0432\u0435\u0440\u043f\u0438\u043a."
+  },
+  {
+   "Language": 5,
+   "Text": "\u30aa\u30fc\u30d0\u30fc\u30d4\u30fc\u30af \u7686\u3055\u3093\u3001\u6c17\u306b\u304b\u3051\u3066\u3044\u305f\u3060\u304d\u3042\u308a\u304c\u3068\u3046\u3054\u3056\u3044\u307e\u3059\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc624\ubc84\ud53c\ud06c \uc6b0\ub9ac \ubaa8\ub450\ub97c \ucc3e\uc544\uc8fc\uc154\uc11c \uac10\uc0ac\ud569\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "Vielen Dank, dass Sie sich um uns alle gek\u00fcmmert haben, OverPeak."
+  },
+  {
+   "Language": 8,
+   "Text": "Merci de veiller sur nous tous, OverPeak."
+  },
+  {
+   "Language": 9,
+   "Text": "Terima kasih telah memperhatikan kami semua, OverPeak."
+  },
+  {
+   "Language": 10,
+   "Text": "Hepimize g\u00f6z kulak oldu\u011funuz i\u00e7in te\u015fekk\u00fcr ederiz, OverPeak."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e02\u0e2d\u0e1a\u0e04\u0e38\u0e13\u0e17\u0e35\u0e48\u0e04\u0e2d\u0e22\u0e14\u0e39\u0e41\u0e25\u0e1e\u0e27\u0e01\u0e40\u0e23\u0e32\u0e17\u0e38\u0e01\u0e04\u0e19 \u0e42\u0e2d\u0e40\u0e27\u0e2d\u0e23\u0e4c\u0e1e\u0e35\u0e01"
+  },
+  {
+   "Language": 12,
+   "Text": "C\u1ea3m \u01a1n t\u1ea5t c\u1ea3 ch\u00fang t\u00f4i \u0111\u00e3 quan t\u00e2m t\u1edbi ch\u00fang t\u00f4i, OverPeak."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0634\u0643\u0631\u064b\u0627 \u0644\u0627\u0647\u062a\u0645\u0627\u0645\u0643 \u0628\u0646\u0627 \u062c\u0645\u064a\u0639\u064b\u0627\u060c \u0623\u0648\u0641\u0631 \u0628\u064a\u0643."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0939\u092e \u0938\u092d\u0940 \u0915\u093e \u0927\u094d\u092f\u093e\u0928 \u0930\u0916\u0928\u0947 \u0915\u0947 \u0932\u093f\u090f \u0927\u0928\u094d\u092f\u0935\u093e\u0926, \u0913\u0935\u0930\u092a\u0940\u0915\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b8e\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b85\u0ba9\u0bc8\u0bb5\u0bb0\u0bc8\u0baf\u0bc1\u0bae\u0bcd \u0b95\u0bb5\u0ba9\u0bbf\u0ba4\u0bcd\u0ba4\u0bc1\u0b95\u0bcd\u0b95\u0bca\u0ba3\u0bcd\u0b9f\u0ba4\u0bb1\u0bcd\u0b95\u0bc1 \u0ba8\u0ba9\u0bcd\u0bb1\u0bbf, \u0b93\u0bb5\u0bb0\u0bcd\u0baa\u0bc0\u0b95\u0bcd."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05ea\u05d5\u05d3\u05d4 \u05e9\u05d3\u05d0\u05d2\u05ea \u05dc\u05db\u05d5\u05dc\u05e0\u05d5, \u05d0\u05d5\u05d1\u05e8\u05e4\u05d9\u05e7."
+  },
+  {
+   "Language": 17,
+   "Text": "Grazie per esserti preso cura di tutti noi, OverPeak."
+  },
+  {
+   "Language": 18,
+   "Text": "Dzi\u0119kuj\u0119 za opiek\u0119 nad nami wszystkimi, OverPeak."
+  },
+  {
+   "Language": 19,
+   "Text": "Terima kasih kerana memerhatikan kami semua, OverPeak."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09ae\u09be\u09a6\u09c7\u09b0 \u09b8\u0995\u09b2\u09c7\u09b0 \u0996\u09cb\u0981\u099c \u0995\u09b0\u09be\u09b0 \u099c\u09a8\u09cd\u09af \u09a7\u09a8\u09cd\u09af\u09ac\u09be\u09a6, OverPeak\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1000\u103b\u103d\u1014\u103a\u102f\u1015\u103a\u1010\u102d\u102f\u1037\u1021\u102c\u1038\u101c\u102f\u1036\u1038\u1000\u102d\u102f \u101b\u103e\u102c\u1016\u103d\u1031\u1015\u1031\u1038\u101e\u100a\u1037\u103a\u1021\u1010\u103d\u1000\u103a \u1000\u103b\u1031\u1038\u1007\u1030\u1038\u1010\u1004\u103a\u1015\u102b\u101e\u100a\u103a OverPeak\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Hvala \u0161to brine\u0161 za sve nas, OverPeak."
+  },
+  {
+   "Language": 23,
+   "Text": "\u0395\u03c5\u03c7\u03b1\u03c1\u03b9\u03c3\u03c4\u03bf\u03cd\u03bc\u03b5 \u03c0\u03bf\u03c5 \u03c0\u03c1\u03bf\u03c3\u03ad\u03c7\u03b5\u03c4\u03b5 \u03cc\u03bb\u03bf\u03c5\u03c2 \u03b5\u03bc\u03ac\u03c2, OverPeak."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d1e\u0d19\u0d4d\u0d19\u0d33\u0d46 \u0d0e\u0d32\u0d4d\u0d32\u0d3e\u0d35\u0d30\u0d47\u0d2f\u0d41\u0d02 \u0d28\u0d4b\u0d15\u0d4d\u0d15\u0d3f\u0d2f\u0d24\u0d3f\u0d28\u0d4d \u0d28\u0d28\u0d4d\u0d26\u0d3f, OverPeak."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0939\u093e\u092e\u0940 \u0938\u092c\u0948\u0932\u093e\u0908 \u0916\u094b\u091c\u094d\u0928\u0941 \u092d\u090f\u0915\u094b\u092e\u093e \u0927\u0928\u094d\u092f\u0935\u093e\u0926, OverPeak\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "V\u0103 mul\u021bumim c\u0103 a\u021bi avut grij\u0103 de noi to\u021bi, OverPeak."
+  },
+  {
+   "Language": 27,
+   "Text": "Salamat sa pagtingin sa aming lahat, OverPeak."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0414\u044f\u043a\u0443\u0454\u043c\u043e \u0437\u0430 \u0442\u0443\u0440\u0431\u043e\u0442\u0443 \u043f\u0440\u043e \u0432\u0441\u0456\u0445 \u043d\u0430\u0441, OverPeak."
+  }
+ ]
+}

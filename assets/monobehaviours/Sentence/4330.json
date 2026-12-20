@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "ESCAPE PURSUIT TO PROCEED",
+ "DefaultText": "<b>LOSE PURSUERS</b>",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "<b>\u8ff7\u5931\u8ffd\u51fb\u8005</b>"
+  },
+  {
+   "Language": 2,
+   "Text": "<b>PERSEGUIDORES</b>"
+  },
+  {
+   "Language": 3,
+   "Text": "<b>PERDER PERSEGUIDORES</b>"
+  },
+  {
+   "Language": 4,
+   "Text": "<b>\u041f\u041e\u0422\u0415\u0420\u042f\u0422\u042c\u0421\u042f \u041f\u0420\u0415\u0425\u041e\u0414\u0418\u0422\u0415\u041b\u0415\u0419</b>"
+  },
+  {
+   "Language": 5,
+   "Text": "<b>\u8ffd\u8de1\u8005\u3092\u5931\u3046</b>"
+  },
+  {
+   "Language": 6,
+   "Text": "<b>\ucd94\uaca9\uc790\ub97c \uc783\ub2e4</b>"
+  },
+  {
+   "Language": 7,
+   "Text": "<b>LOSE PURSUERS</b>"
+  },
+  {
+   "Language": 8,
+   "Text": "<b>PERDRE LES POURSUIVANTS</b>"
+  },
+  {
+   "Language": 9,
+   "Text": "<b>LOSE PENGEJAR</b>"
+  },
+  {
+   "Language": 10,
+   "Text": "<b>TAK\u0130P\u00c7\u0130LER\u0130 KAYBETMEK</b>"
+  },
+  {
+   "Language": 11,
+   "Text": "<b>\u0e2a\u0e39\u0e0d\u0e40\u0e2a\u0e35\u0e22\u0e1c\u0e39\u0e49\u0e44\u0e25\u0e48\u0e15\u0e32\u0e21</b>"
+  },
+  {
+   "Language": 12,
+   "Text": "<b>LOSE NG\u01af\u1edcI THEO \u0110U\u1ed4I</b>"
+  },
+  {
+   "Language": 13,
+   "Text": "<b>\u0627\u0644\u0645\u0644\u0627\u062d\u0642\u0648\u0646 \u0627\u0644\u0645\u0641\u0642\u0648\u062f\u0648\u0646</b>"
+  },
+  {
+   "Language": 14,
+   "Text": "<b>\u0932\u0942\u091c\u093c \u092a\u0940\u091b\u093e \u0915\u0930\u0928\u0947 \u0935\u093e\u0932\u0947</b>"
+  },
+  {
+   "Language": 15,
+   "Text": "<b>LOSE PURSUERS</b>"
+  },
+  {
+   "Language": 16,
+   "Text": "<b>LOSE PURSUERS</b>"
+  },
+  {
+   "Language": 17,
+   "Text": "<b>PERDUTI INSEGUERI</b>"
+  },
+  {
+   "Language": 18,
+   "Text": "<b>Zgub prze\u015bladowc\u00f3wS</b>"
+  },
+  {
+   "Language": 19,
+   "Text": "<b>LOSE PURSUERS</b>"
+  },
+  {
+   "Language": 20,
+   "Text": "<b>LOSE PURSUERS</b>"
+  },
+  {
+   "Language": 21,
+   "Text": "<b>LOSE PURSUERS</b>"
+  },
+  {
+   "Language": 22,
+   "Text": "<b> IZGUBITI PROGONITELJE</b>"
+  },
+  {
+   "Language": 23,
+   "Text": "<b>LOSE PURSUERS</b>"
+  },
+  {
+   "Language": 24,
+   "Text": "<b>LOSE PURSUERS</b>"
+  },
+  {
+   "Language": 25,
+   "Text": "<b>LOSE PURSUERS</b>"
+  },
+  {
+   "Language": 26,
+   "Text": "<b>PIERD\u0102R\u0102RITORI</b>"
+  },
+  {
+   "Language": 27,
+   "Text": "<b>LOSE PURSUERS</b>"
+  },
+  {
+   "Language": 28,
+   "Text": "<b>\u0412\u0422\u0420\u0410\u0422\u0418 \u041f\u0415\u0420\u0415\u0413\u041d\u0406\u0412\u0427\u0406\u0412</b>"
+  }
+ ]
+}

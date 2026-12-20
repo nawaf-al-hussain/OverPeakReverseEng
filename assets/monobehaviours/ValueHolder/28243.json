@@ -1,0 +1,70 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 6861881344
+ },
+ "m_Name": "CreditsLookup",
+ "entries": [
+  {
+   "Key": "Ripper_Defeat",
+   "Type": 1,
+   "Number": 1000.0,
+   "Text": "",
+   "Flag": 0,
+   "Group": "Sequence"
+  },
+  {
+   "Key": "PrismNews_Kid",
+   "Type": 1,
+   "Number": 1500.0,
+   "Text": "",
+   "Flag": 0,
+   "Group": "Sequence"
+  },
+  {
+   "Key": "Skelly_Defeat",
+   "Type": 1,
+   "Number": 2500.0,
+   "Text": "",
+   "Flag": 0,
+   "Group": "Sequence"
+  },
+  {
+   "Key": "Nullem_Defeat",
+   "Type": 1,
+   "Number": 3500.0,
+   "Text": "",
+   "Flag": 0,
+   "Group": "Sequence"
+  },
+  {
+   "Key": "Mira_Chase",
+   "Type": 1,
+   "Number": 4500.0,
+   "Text": "",
+   "Flag": 0,
+   "Group": "Sequence"
+  },
+  {
+   "Key": "Alien_Defeat",
+   "Type": 1,
+   "Number": 6000.0,
+   "Text": "",
+   "Flag": 0,
+   "Group": "Sequence"
+  },
+  {
+   "Key": "Lab_Peaky",
+   "Type": 1,
+   "Number": 8000.0,
+   "Text": "",
+   "Flag": 0,
+   "Group": "Sequence"
+  }
+ ]
+}

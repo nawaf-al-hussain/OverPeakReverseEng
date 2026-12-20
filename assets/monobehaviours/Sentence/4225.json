@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Race to the Ground (Title)",
+ "DefaultText": "Race to the Ground",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5730\u9762\u7ade\u8d5b"
+  },
+  {
+   "Language": 2,
+   "Text": "Carrera hacia el suelo"
+  },
+  {
+   "Language": 3,
+   "Text": "Corrida para o ch\u00e3o"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0413\u043e\u043d\u043a\u0430 \u043d\u0430 \u0437\u0435\u043c\u043b\u044e"
+  },
+  {
+   "Language": 5,
+   "Text": "\u5730\u4e0a\u3078\u306e\u7af6\u4e89"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc9c0\uc0c1\uc73c\ub85c\uc758 \uacbd\uc8fc"
+  },
+  {
+   "Language": 7,
+   "Text": "Rennen zu Boden"
+  },
+  {
+   "Language": 8,
+   "Text": "Course au sol"
+  },
+  {
+   "Language": 9,
+   "Text": "Berlomba ke Tanah"
+  },
+  {
+   "Language": 10,
+   "Text": "Yere Yar\u0131\u015f"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e41\u0e02\u0e48\u0e07\u0e25\u0e07\u0e1e\u0e37\u0e49\u0e19"
+  },
+  {
+   "Language": 12,
+   "Text": "Cu\u1ed9c \u0111ua xu\u1ed1ng m\u1eb7t \u0111\u1ea5t"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u0633\u0628\u0627\u0642 \u0625\u0644\u0649 \u0627\u0644\u0623\u0631\u0636"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092e\u0948\u0926\u093e\u0928 \u092a\u0930 \u0926\u094c\u0921\u093c"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba4\u0bb0\u0bc8\u0b95\u0bcd\u0b95\u0bc1 \u0baa\u0ba8\u0bcd\u0ba4\u0baf\u0bae\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05de\u05d9\u05e8\u05d5\u05e5 \u05dc\u05e7\u05e8\u05e7\u05e2"
+  },
+  {
+   "Language": 17,
+   "Text": "Corsa verso il suolo"
+  },
+  {
+   "Language": 18,
+   "Text": "Wy\u015bcig na ziemi\u0119"
+  },
+  {
+   "Language": 19,
+   "Text": "Berlumba ke Tanah"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0997\u09cd\u09b0\u09be\u0989\u09a8\u09cd\u09a1\u09c7 \u09b0\u09c7\u09b8"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1019\u103c\u1031\u1015\u103c\u1004\u103a\u101e\u102d\u102f\u1037 \u1015\u103c\u1031\u1038\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Utrka na zemlju"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0391\u03b3\u03ce\u03bd\u03b1\u03c2 \u03c3\u03c4\u03bf \u03ad\u03b4\u03b1\u03c6\u03bf\u03c2"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d17\u0d4d\u0d30\u0d57\u0d23\u0d4d\u0d1f\u0d3f\u0d32\u0d47\u0d15\u0d4d\u0d15\u0d41\u0d33\u0d4d\u0d33 \u0d13\u0d1f\u0d4d\u0d1f\u0d02"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092e\u0948\u0926\u093e\u0928\u092e\u093e \u0926\u094c\u0921"
+  },
+  {
+   "Language": 26,
+   "Text": "Cursa la sol"
+  },
+  {
+   "Language": 27,
+   "Text": "Race to the ground"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0413\u043e\u043d\u043a\u0430 \u0434\u043e \u0437\u0435\u043c\u043b\u0456"
+  }
+ ]
+}

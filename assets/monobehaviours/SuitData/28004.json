@@ -1,0 +1,36 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1627389952
+ },
+ "m_Name": "Default",
+ "Name": {
+  "m_FileID": 0,
+  "m_PathID": 27397
+ },
+ "Description": {
+  "m_FileID": 0,
+  "m_PathID": 26048
+ },
+ "Icon": {
+  "m_FileID": 0,
+  "m_PathID": 3050
+ },
+ "Template": {
+  "m_FileID": 0,
+  "m_PathID": 30979
+ },
+ "UnlockByDefault": 1,
+ "CustomUnlock": 0,
+ "UnlockMessage": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "Credits": 200,
+ "TryUsingAds": 0
+}

@@ -1,0 +1,23 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 14721
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20820525056
+ },
+ "m_Name": "",
+ "BoxShape": 0,
+ "Radius": {
+  "x": 50.0,
+  "y": 2500.0
+ },
+ "BoxSize": {
+  "x": 1.0,
+  "y": 1.0,
+  "z": 1.0
+ },
+ "PursuitPrevention": 1
+}

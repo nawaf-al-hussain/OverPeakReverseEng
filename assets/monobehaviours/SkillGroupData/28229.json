@@ -1,0 +1,34 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 8589934592
+ },
+ "m_Name": "Signature Abilities",
+ "GroupTitle": {
+  "m_FileID": 0,
+  "m_PathID": 29335
+ },
+ "Skills": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 28230
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28227
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28228
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28226
+  }
+ ]
+}

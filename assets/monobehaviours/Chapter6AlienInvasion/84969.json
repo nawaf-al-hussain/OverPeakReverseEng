@@ -1,0 +1,187 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 7
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 2197815296
+ },
+ "m_Name": "",
+ "ChapterName": "Chapter 6",
+ "ChapterIndex": 6,
+ "AutoStart": 1,
+ "UseSave": 1,
+ "UseProgression": 1,
+ "Progression": [
+  {
+   "QuestType": 3,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 0,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 5,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 4,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 2,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 3,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 1,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 0,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 1,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 5,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 0,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 4,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 0,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 3,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 2,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 5,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 4,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 2,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 3,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 0,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  }
+ ],
+ "ProgressionOnChapterStart": 0,
+ "AutoRequestQuests": 1,
+ "ProgressionDifficulty": {
+  "m_FileID": 2,
+  "m_PathID": 4280
+ },
+ "RequestDelay": 12.0,
+ "ShowProgressionOnHUD": 1,
+ "ProgressionIconUnrevealed": {
+  "m_FileID": 2,
+  "m_PathID": 680
+ },
+ "ProgressionIconRevealed": {
+  "m_FileID": 2,
+  "m_PathID": 701
+ },
+ "ActiveStep": 0,
+ "AlienInvStartKey": "Seq9A",
+ "AlienSpaceStartKey": "Seq9B",
+ "AlienSpaceEndKey": "Seq9C",
+ "InvasionRegion": {
+  "m_FileID": 0,
+  "m_PathID": 88891
+ },
+ "SpaceRegion": {
+  "m_FileID": 0,
+  "m_PathID": 88887
+ },
+ "SwarmBoss": {
+  "m_FileID": 0,
+  "m_PathID": 85235
+ },
+ "PlayerPosition": {
+  "m_FileID": 0,
+  "m_PathID": 22514
+ },
+ "crimes": {
+  "m_FileID": 2,
+  "m_PathID": 4301
+ },
+ "toPeace": {
+  "m_FileID": 2,
+  "m_PathID": 4309
+ },
+ "toSpace": {
+  "m_FileID": 2,
+  "m_PathID": 4314
+ },
+ "alienInvasion": {
+  "m_FileID": 2,
+  "m_PathID": 4296
+ },
+ "starbridgeHide": {
+  "m_FileID": 2,
+  "m_PathID": 4407
+ },
+ "beforeAlien": {
+  "m_FileID": 2,
+  "m_PathID": 4406
+ },
+ "afterAlien": {
+  "m_FileID": 2,
+  "m_PathID": 4405
+ },
+ "afterAlienBoss": {
+  "m_FileID": 2,
+  "m_PathID": 4384
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_03 (Praising) (0) (1)",
+ "DefaultText": "OverPeak!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6b27\u5f17\u76ae\u514b\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "OverPeak!"
+  },
+  {
+   "Language": 3,
+   "Text": "OverPeak!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041e\u0432\u0435\u0440\u043f\u0438\u043a!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30aa\u30fc\u30d0\u30fc\u30d4\u30fc\u30af!"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc624\ubc84\ud53c\ud06c!"
+  },
+  {
+   "Language": 7,
+   "Text": "OverPeak!"
+  },
+  {
+   "Language": 8,
+   "Text": "OverPeak!"
+  },
+  {
+   "Language": 9,
+   "Text": "OverPeak!"
+  },
+  {
+   "Language": 10,
+   "Text": "OverPeak!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e42\u0e2d\u0e40\u0e27\u0e2d\u0e23\u0e4c\u0e1e\u0e35\u0e01!"
+  },
+  {
+   "Language": 12,
+   "Text": "OverPeak!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0623\u0648\u0641\u0631 \u0628\u064a\u0643!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0913\u0935\u0930\u092a\u0940\u0915!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b93\u0bb5\u0bb0\u0bcd\u0baa\u0bc0\u0b95\u0bcd!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05d5\u05d1\u05e8\u05e4\u05d9\u05e7!"
+  },
+  {
+   "Language": 17,
+   "Text": "OverPeak!"
+  },
+  {
+   "Language": 18,
+   "Text": "OverPeak!"
+  },
+  {
+   "Language": 19,
+   "Text": "OverPeak!"
+  },
+  {
+   "Language": 20,
+   "Text": "OverPeak!"
+  },
+  {
+   "Language": 21,
+   "Text": "OverPeak"
+  },
+  {
+   "Language": 22,
+   "Text": "OverPeak!"
+  },
+  {
+   "Language": 23,
+   "Text": "OverPeak!"
+  },
+  {
+   "Language": 24,
+   "Text": "OverPeak!"
+  },
+  {
+   "Language": 25,
+   "Text": "OverPeak!"
+  },
+  {
+   "Language": 26,
+   "Text": "OverPeak!"
+  },
+  {
+   "Language": 27,
+   "Text": "OverPeak!"
+  },
+  {
+   "Language": 28,
+   "Text": "OverPeak!"
+  }
+ ]
+}

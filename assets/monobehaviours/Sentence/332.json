@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "CREDITS_Upper",
+ "DefaultText": "CREDITS",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5236\u4f5c\u4eba\u5458"
+  },
+  {
+   "Language": 2,
+   "Text": "CR\u00c9DITOS"
+  },
+  {
+   "Language": 3,
+   "Text": "EQUIPAMENTO"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041a\u0420\u0415\u0414\u0418\u0422\u042b"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30af\u30ec\u30b8\u30c3\u30c8"
+  },
+  {
+   "Language": 6,
+   "Text": "\ud06c\ub808\ub527"
+  },
+  {
+   "Language": 7,
+   "Text": "CREDITS"
+  },
+  {
+   "Language": 8,
+   "Text": "\u00c9QUIPEMENT"
+  },
+  {
+   "Language": 9,
+   "Text": "PERALATAN"
+  },
+  {
+   "Language": 10,
+   "Text": "KRED\u0130LER"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2d\u0e38\u0e1b\u0e01\u0e23\u0e13\u0e4c"
+  },
+  {
+   "Language": 12,
+   "Text": "THI\u1ebeT B\u1eca"
+  },
+  {
+   "Language": 13,
+   "Text": "\u062a\u062c\u0647\u064a\u0632"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0915\u094d\u0930\u0947\u0921\u093f\u091f"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b95\u0bbf\u0bb0\u0bc6\u0b9f\u0bbf\u0b9f\u0bcd\u0bb8\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e7\u05e8\u05d3\u05d9\u05d8\u05d9\u05dd"
+  },
+  {
+   "Language": 17,
+   "Text": "CREDITI"
+  },
+  {
+   "Language": 18,
+   "Text": "KREDYTY\nWYPOSA\u017bENIE"
+  },
+  {
+   "Language": 19,
+   "Text": "KREDIT"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0995\u09cd\u09b0\u09c7\u09a1\u09bf\u099f"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1001\u101b\u1000\u103a\u1012\u1005\u103a\u1019\u103b\u102c\u1038"
+  },
+  {
+   "Language": 22,
+   "Text": "KREDITI"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a0\u0399\u03a3\u03a4\u03a9\u03a3\u0395\u0399\u03a3"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d15\u0d4d\u0d30\u0d46\u0d21\u0d3f\u0d31\u0d4d\u0d31\u0d41\u0d15\u0d7e"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0915\u094d\u0930\u0947\u0921\u093f\u091f\u0939\u0930\u0942"
+  },
+  {
+   "Language": 26,
+   "Text": "CREDITE"
+  },
+  {
+   "Language": 27,
+   "Text": "CREDITS"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041a\u0420\u0415\u0414\u0418\u0422\u0418"
+  }
+ ]
+}

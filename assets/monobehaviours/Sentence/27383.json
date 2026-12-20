@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Mira_Start (1)",
+ "DefaultText": "You're pretty fast...",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4f60\u901f\u5ea6\u771f\u5feb\u2026\u2026"
+  },
+  {
+   "Language": 2,
+   "Text": "Eres bastante r\u00e1pido..."
+  },
+  {
+   "Language": 3,
+   "Text": "Voc\u00ea \u00e9 muito r\u00e1pido..."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0422\u044b \u0434\u043e\u0432\u043e\u043b\u044c\u043d\u043e \u0431\u044b\u0441\u0442\u0440\u044b\u0439..."
+  },
+  {
+   "Language": 5,
+   "Text": "\u304b\u306a\u308a\u901f\u3044\u3067\u3059\u306d..."
+  },
+  {
+   "Language": 6,
+   "Text": "\uaf64 \ube60\ub974\uc2dc\ub124\uc694..."
+  },
+  {
+   "Language": 7,
+   "Text": "Du bist ziemlich schnell..."
+  },
+  {
+   "Language": 8,
+   "Text": "Vous \u00eates plut\u00f4t rapide..."
+  },
+  {
+   "Language": 9,
+   "Text": "Anda cukup cepat..."
+  },
+  {
+   "Language": 10,
+   "Text": "Olduk\u00e7a h\u0131zl\u0131s\u0131n\u0131z..."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e04\u0e38\u0e13\u0e40\u0e23\u0e47\u0e27\u0e21\u0e32\u0e01..."
+  },
+  {
+   "Language": 12,
+   "Text": "B\u1ea1n kh\u00e1 nhanh..."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0623\u0646\u062a \u0633\u0631\u064a\u0639 \u062c\u062f\u064b\u0627..."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0906\u092a \u092c\u0939\u0941\u0924 \u0924\u0947\u091c\u093c \u0939\u0948\u0902..."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0bae\u0bbf\u0b95 \u0bb5\u0bc7\u0b95\u0bae\u0bbe\u0b95 \u0b87\u0bb0\u0bc1\u0b95\u0bcd\u0b95\u0bbf\u0bb1\u0bc0\u0bb0\u0bcd\u0b95\u0bb3\u0bcd..."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05ea\u05d4 \u05d3\u05d9 \u05de\u05d4\u05d9\u05e8..."
+  },
+  {
+   "Language": 17,
+   "Text": "Sei piuttosto veloce..."
+  },
+  {
+   "Language": 18,
+   "Text": "Jeste\u015b do\u015b\u0107 szybki..."
+  },
+  {
+   "Language": 19,
+   "Text": "Anda cukup pantas..."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09aa\u09a8\u09bf \u09ac\u09c7\u09b6 \u09a6\u09cd\u09b0\u09c1\u09a4..."
+  },
+  {
+   "Language": 21,
+   "Text": "\u1019\u1004\u103a\u1038\u1010\u1031\u102c\u103a\u1010\u1031\u102c\u103a\u1019\u103c\u1014\u103a\u1010\u101a\u103a..."
+  },
+  {
+   "Language": 22,
+   "Text": "Prili\u010dno si brz..."
+  },
+  {
+   "Language": 23,
+   "Text": "\u0395\u03af\u03c3\u03b1\u03b9 \u03b1\u03c1\u03ba\u03b5\u03c4\u03ac \u03b3\u03c1\u03ae\u03b3\u03bf\u03c1\u03bf\u03c2..."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d7e \u0d35\u0d33\u0d30\u0d46 \u0d35\u0d47\u0d17\u0d24\u0d2f\u0d41\u0d33\u0d4d\u0d33\u0d2f\u0d3e\u0d33\u0d3e\u0d23\u0d4d..."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u092a\u093e\u0908\u0902 \u0927\u0947\u0930\u0948 \u091b\u093f\u091f\u094b \u0939\u0941\u0928\u0941\u0939\u0941\u0928\u094d\u091b..."
+  },
+  {
+   "Language": 26,
+   "Text": "E\u0219ti destul de rapid..."
+  },
+  {
+   "Language": 27,
+   "Text": "Medyo mabilis ka..."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0422\u0438 \u0434\u043e\u0441\u0438\u0442\u044c \u0448\u0432\u0438\u0434\u043a\u0438\u0439..."
+  }
+ ]
+}

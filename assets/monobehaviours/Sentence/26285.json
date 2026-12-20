@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Mira_Start (2)",
+ "DefaultText": "But can you keep up?",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4f46\u4f60\u80fd\u8ddf\u4e0a\u5417\uff1f"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00bfPero podr\u00e1s seguir el ritmo?"
+  },
+  {
+   "Language": 3,
+   "Text": "Mas voc\u00ea consegue acompanhar?"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041d\u043e \u0441\u043c\u043e\u0436\u0435\u0448\u044c \u043b\u0438 \u0442\u044b \u0438\u0434\u0442\u0438 \u0432 \u043d\u043e\u0433\u0443 \u0441\u043e \u0432\u0440\u0435\u043c\u0435\u043d\u0435\u043c?"
+  },
+  {
+   "Language": 5,
+   "Text": "\u3067\u3082\u3001\u3064\u3044\u3066\u3044\u3051\u307e\u3059\u304b\uff1f"
+  },
+  {
+   "Language": 6,
+   "Text": "\ud558\uc9c0\ub9cc \ub530\ub77c\uc7a1\uc744 \uc218 \uc788\ub098\uc694?"
+  },
+  {
+   "Language": 7,
+   "Text": "Aber k\u00f6nnen Sie mithalten?"
+  },
+  {
+   "Language": 8,
+   "Text": "Mais pouvez-vous suivre le rythme\u00a0?"
+  },
+  {
+   "Language": 9,
+   "Text": "Tapi bisakah Anda mengikutinya?"
+  },
+  {
+   "Language": 10,
+   "Text": "Ama devam edebilir misin?"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e41\u0e15\u0e48\u0e15\u0e32\u0e21\u0e17\u0e31\u0e19\u0e44\u0e14\u0e49\u0e44\u0e2b\u0e21?"
+  },
+  {
+   "Language": 12,
+   "Text": "Nh\u01b0ng b\u1ea1n c\u00f3 th\u1ec3 theo k\u1ecbp \u0111\u01b0\u1ee3c kh\u00f4ng?"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0648\u0644\u0643\u0646 \u0647\u0644 \u064a\u0645\u0643\u0646\u0643 \u0627\u0644\u0645\u062a\u0627\u0628\u0639\u0629\u061f"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0932\u0947\u0915\u093f\u0928 \u0915\u094d\u092f\u093e \u0906\u092a \u092c\u0928\u0947 \u0930\u0939 \u0938\u0915\u0924\u0947 \u0939\u0948\u0902?"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b86\u0ba9\u0bbe\u0bb2\u0bcd \u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bbe\u0bb2\u0bcd \u0ba4\u0bca\u0b9f\u0bb0 \u0bae\u0bc1\u0b9f\u0bbf\u0baf\u0bc1\u0bae\u0bbe?"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05d1\u05dc \u05d4\u05d0\u05dd \u05d0\u05ea\u05d4 \u05d9\u05db\u05d5\u05dc \u05dc\u05e2\u05de\u05d5\u05d3 \u05d1\u05e7\u05e6\u05d1?"
+  },
+  {
+   "Language": 17,
+   "Text": "Ma riesci a tenere il passo?"
+  },
+  {
+   "Language": 18,
+   "Text": "Ale czy potrafisz dotrzyma\u0107 kroku?"
+  },
+  {
+   "Language": 19,
+   "Text": "Tetapi bolehkah anda bersaing?"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0995\u09bf\u09a8\u09cd\u09a4\u09c1 \u0986\u09aa\u09a8\u09bf \u0995\u09bf \u09b0\u09be\u0996\u09a4\u09c7 \u09aa\u09be\u09b0\u09ac\u09c7\u09a8?"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1012\u102b\u1015\u1031\u1019\u101a\u1037\u103a \u1019\u1004\u103a\u1038\u1006\u1000\u103a\u1014\u1031\u1014\u102d\u102f\u1004\u103a\u1019\u101c\u102c\u1038\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Ali mo\u017eete li pratiti?"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0391\u03bb\u03bb\u03ac \u03bc\u03c0\u03bf\u03c1\u03b5\u03af\u03c4\u03b5 \u03bd\u03b1 \u03c3\u03c5\u03bd\u03b5\u03c7\u03af\u03c3\u03b5\u03c4\u03b5;"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d0e\u0d28\u0d4d\u0d28\u0d3e\u0d7d \u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d7e\u0d15\u0d4d\u0d15\u0d4d \u0d24\u0d41\u0d1f\u0d30\u0d3e\u0d28\u0d3e\u0d15\u0d41\u0d2e\u0d4b?"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u0930 \u0915\u0947 \u0924\u092a\u093e\u0908\u0902 \u091c\u093e\u0930\u0940 \u0930\u093e\u0916\u094d\u0928 \u0938\u0915\u094d\u0928\u0941\u0939\u0941\u0928\u094d\u091b?"
+  },
+  {
+   "Language": 26,
+   "Text": "Dar po\u021bi s\u0103 \u021bii pasul?"
+  },
+  {
+   "Language": 27,
+   "Text": "Ngunit kaya mo bang makipagsabayan?"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0410\u043b\u0435 \u0447\u0438 \u043c\u043e\u0436\u0435\u0442\u0435 \u0432\u0438 \u0432\u0441\u0442\u0438\u0433\u0430\u0442\u0438?"
+  }
+ ]
+}

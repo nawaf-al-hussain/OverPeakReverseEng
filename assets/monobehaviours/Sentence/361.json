@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "LOGIN",
+ "DefaultText": "LOGIN",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u767b\u5f55"
+  },
+  {
+   "Language": 2,
+   "Text": "INICIAR SESI\u00d3N"
+  },
+  {
+   "Language": 3,
+   "Text": "CONECTE-SE"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0412\u0425\u041e\u0414"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30ed\u30b0\u30a4\u30f3"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub85c\uadf8\uc778"
+  },
+  {
+   "Language": 7,
+   "Text": "LOGIN"
+  },
+  {
+   "Language": 8,
+   "Text": "SE CONNECTER"
+  },
+  {
+   "Language": 9,
+   "Text": "MASUK"
+  },
+  {
+   "Language": 10,
+   "Text": "G\u0130R\u0130\u015e"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e02\u0e49\u0e32\u0e2a\u0e39\u0e48\u0e23\u0e30\u0e1a\u0e1a"
+  },
+  {
+   "Language": 12,
+   "Text": "\u0110\u0102NG NH\u1eacP"
+  },
+  {
+   "Language": 13,
+   "Text": "\u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062e\u0631\u0648\u062c"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0932\u0949\u0917\u093f\u0928"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b89\u0bb3\u0bcd\u0ba8\u0bc1\u0bb4\u0bc8\u0bb5\u0bc1"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05ea\u05d7\u05d1\u05e8\u05d5\u05ea"
+  },
+  {
+   "Language": 17,
+   "Text": "ACCEDI"
+  },
+  {
+   "Language": 18,
+   "Text": "LOGOWANIE"
+  },
+  {
+   "Language": 19,
+   "Text": "LOG MASUK"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b2\u0997\u0987\u09a8 \u0995\u09b0\u09c1\u09a8"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101c\u1031\u102c\u1037\u1002\u103a\u1021\u1004\u103a"
+  },
+  {
+   "Language": 22,
+   "Text": "PRIJAVA"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0395\u0399\u03a3\u039f\u0394\u039f\u03a3"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d32\u0d4b\u0d17\u0d3f\u0d7b"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0932\u0917\u0907\u0928"
+  },
+  {
+   "Language": 26,
+   "Text": "LOGIN"
+  },
+  {
+   "Language": 27,
+   "Text": "LOGIN"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u0425\u0406\u0414"
+  }
+ ]
+}

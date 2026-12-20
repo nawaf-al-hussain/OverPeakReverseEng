@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "CINEMATICS & ANIMATION",
+ "DefaultText": "CINEMATICS & ANIMATION",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u7535\u5f71\u4e0e\u52a8\u753b"
+  },
+  {
+   "Language": 2,
+   "Text": "CINEM\u00c1TICA Y ANIMACI\u00d3N"
+  },
+  {
+   "Language": 3,
+   "Text": "CINEM\u00c1TICA E ANIMA\u00c7\u00c3O"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041a\u0418\u041d\u041e \u0418 \u0410\u041d\u0418\u041c\u0410\u0426\u0418\u042f"
+  },
+  {
+   "Language": 5,
+   "Text": "\u6620\u753b\u3068\u30a2\u30cb\u30e1\u30fc\u30b7\u30e7\u30f3"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc601\ud654 \ubc0f \uc560\ub2c8\uba54\uc774\uc158"
+  },
+  {
+   "Language": 7,
+   "Text": "KINEMATIK & ANIMATION"
+  },
+  {
+   "Language": 8,
+   "Text": "CIN\u00c9MATIQUES ET ANIMATION"
+  },
+  {
+   "Language": 9,
+   "Text": "Sinematik & ANIMASI"
+  },
+  {
+   "Language": 10,
+   "Text": "S\u0130NEMAT\u0130K VE AN\u0130MASYON"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e20\u0e32\u0e1e\u0e22\u0e19\u0e15\u0e23\u0e4c\u0e41\u0e25\u0e30\u0e41\u0e2d\u0e19\u0e34\u0e40\u0e21\u0e0a\u0e31\u0e19"
+  },
+  {
+   "Language": 12,
+   "Text": "\u0110I\u1ec6N \u1ea2NH & HO\u1ea0T H\u00ccNH"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u0633\u064a\u0646\u0645\u0627 \u0648\u0627\u0644\u0631\u0633\u0648\u0645 \u0627\u0644\u0645\u062a\u062d\u0631\u0643\u0629"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0938\u093f\u0928\u0947\u092e\u0948\u091f\u093f\u0915\u094d\u0938 \u090f\u0935\u0902 \u090f\u0928\u093f\u092e\u0947\u0936\u0928"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b9a\u0bbf\u0ba9\u0bbf\u0bae\u0bbe & \u0b85\u0ba9\u0bbf\u0bae\u0bc7\u0bb7\u0ba9\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e7\u05d5\u05dc\u05e0\u05d5\u05e2 \u05d5\u05d0\u05e0\u05d9\u05de\u05e6\u05d9\u05d4"
+  },
+  {
+   "Language": 17,
+   "Text": "CINEMATICA E ANIMAZIONE"
+  },
+  {
+   "Language": 18,
+   "Text": "KINEMATYKA I ANIMACJA"
+  },
+  {
+   "Language": 19,
+   "Text": "SINEMATIK & ANIMASI"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b8\u09bf\u09a8\u09c7\u09ae\u09be\u099f\u09bf\u0995\u09cd\u09b8 \u098f\u09ac\u0982 \u0985\u09cd\u09af\u09be\u09a8\u09bf\u09ae\u09c7\u09b6\u09a8"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101b\u102f\u1015\u103a\u101b\u103e\u1004\u103a\u1014\u103e\u1004\u1037\u103a \u1021\u1014\u103a\u1014\u102e\u1019\u1031\u1038\u101b\u103e\u1004\u103a\u1038"
+  },
+  {
+   "Language": 22,
+   "Text": "KINEMATIKA I ANIMACIJA"
+  },
+  {
+   "Language": 23,
+   "Text": "CINEMATICS & ANIMATION"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d38\u0d3f\u0d28\u0d3f\u0d2e\u0d3e\u0d31\u0d4d\u0d31\u0d3f\u0d15\u0d4d\u200c\u0d38\u0d41\u0d02 \u0d06\u0d28\u0d3f\u0d2e\u0d47\u0d37\u0d28\u0d41\u0d02"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0938\u093f\u0928\u0947\u092e\u093e\u091f\u093f\u0915\u094d\u0938 \u0930 \u090f\u0928\u093f\u092e\u0947\u0938\u0928"
+  },
+  {
+   "Language": 26,
+   "Text": "CINEMATICE \u0218I ANIMA\u021aIE"
+  },
+  {
+   "Language": 27,
+   "Text": "CINEMATICS & ANIMATION"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041a\u0406\u041d\u0415\u041c\u0410\u0422\u0418\u041a\u0410 \u0422\u0410 \u0410\u041d\u0406\u041c\u0410\u0426\u0406\u042f"
+  }
+ ]
+}

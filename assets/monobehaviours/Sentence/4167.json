@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_02 (BumpReaction) (Fanatic) (2) (0)",
+ "DefaultText": "Open your damn eyes!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u7741\u5f00\u4f60\u7684\u773c\u775b\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1Abre tus malditos ojos!"
+  },
+  {
+   "Language": 3,
+   "Text": "Abra seus malditos olhos!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041e\u0442\u043a\u0440\u043e\u0439 \u0441\u0432\u043e\u0438 \u0447\u0435\u0440\u0442\u043e\u0432\u044b \u0433\u043b\u0430\u0437\u0430!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u76ee\u3092\u958b\u3051\u308d\uff01"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub208\uc744 \ub5a0\ub77c!"
+  },
+  {
+   "Language": 7,
+   "Text": "\u00d6ffne deine verdammten Augen!"
+  },
+  {
+   "Language": 8,
+   "Text": "Ouvrez vos foutus yeux\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "Buka matamu!"
+  },
+  {
+   "Language": 10,
+   "Text": "Lanet g\u00f6zlerini a\u00e7!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e1b\u0e34\u0e14\u0e15\u0e32\u0e02\u0e2d\u0e07\u0e04\u0e38\u0e13\u0e2a\u0e34!"
+  },
+  {
+   "Language": 12,
+   "Text": "M\u1edf m\u1eaft ra \u0111i!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0641\u062a\u062d \u0639\u064a\u0646\u064a\u0643 \u0627\u0644\u0644\u0639\u064a\u0646\u0629!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0905\u092a\u0928\u0940 \u0906\u0902\u0916\u0947\u0902 \u0916\u094b\u0932\u094b!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b95\u0ba3\u0bcd\u0b95\u0bb3\u0bc8\u0ba4\u0bcd \u0ba4\u0bbf\u0bb1!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e4\u05e7\u05d7 \u05d0\u05ea \u05d4\u05e2\u05d9\u05e0\u05d9\u05d9\u05dd \u05d4\u05d0\u05e8\u05d5\u05e8\u05d5\u05ea \u05e9\u05dc\u05da!"
+  },
+  {
+   "Language": 17,
+   "Text": "Apri i tuoi dannati occhi!"
+  },
+  {
+   "Language": 18,
+   "Text": "Otw\u00f3rz swoje cholerne oczy!"
+  },
+  {
+   "Language": 19,
+   "Text": "Buka mata sialan anda!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09aa\u09a8\u09be\u09b0 \u0985\u09ad\u09bf\u09b6\u09be\u09aa \u099a\u09cb\u0996 \u0996\u09c1\u09b2\u09c1\u09a8!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1019\u1004\u103a\u1038\u101b\u1032\u1037 \u1021\u1019\u102d\u102f\u1000\u103a\u1005\u102c\u1038 \u1019\u103b\u1000\u103a\u101c\u102f\u1036\u1038\u1010\u103d\u1031\u1000\u102d\u102f \u1016\u103d\u1004\u1037\u103a\u101c\u102d\u102f\u1000\u103a\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Otvori svoje proklete o\u010di!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0386\u03bd\u03bf\u03b9\u03be\u03b5 \u03c4\u03b1 \u03bc\u03ac\u03c4\u03b9\u03b1 \u03c3\u03bf\u03c5!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d33\u0d41\u0d1f\u0d46 \u0d28\u0d36\u0d3f\u0d1a\u0d4d\u0d1a \u0d15\u0d23\u0d4d\u0d23\u0d41\u0d15\u0d7e \u0d24\u0d41\u0d31\u0d15\u0d4d\u0d15\u0d42!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0906\u092b\u094d\u0928\u094b \u0932\u093e\u0928\u0924 \u0906\u0901\u0916\u093e \u0916\u094b\u0932\u094d\u0928\u0941\u0939\u094b\u0938\u094d!"
+  },
+  {
+   "Language": 26,
+   "Text": "Deschide ochii!"
+  },
+  {
+   "Language": 27,
+   "Text": "Buksan mo ang iyong mga mata!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u0456\u0434\u043a\u0440\u0438\u0439\u0442\u0435 \u0441\u0432\u043e\u0457 \u043a\u043b\u044f\u0442\u0456 \u043e\u0447\u0456!"
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Vivid",
+ "DefaultText": "Vivid",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u751f\u52a8"
+  },
+  {
+   "Language": 2,
+   "Text": "V\u00edvido"
+  },
+  {
+   "Language": 3,
+   "Text": "V\u00edvido"
+  },
+  {
+   "Language": 4,
+   "Text": "\u042f\u0440\u043a\u0438\u0439"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30d3\u30d3\u30c3\u30c9"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc0dd\uc0dd\ud55c"
+  },
+  {
+   "Language": 7,
+   "Text": "Lebendig"
+  },
+  {
+   "Language": 8,
+   "Text": "Vif"
+  },
+  {
+   "Language": 9,
+   "Text": "Jelas"
+  },
+  {
+   "Language": 10,
+   "Text": "Canl\u0131"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2a\u0e14\u0e43\u0e2a"
+  },
+  {
+   "Language": 12,
+   "Text": "S\u1ed1ng \u0110\u1ed9ng\nX\u00e1o tr\u1ed9n"
+  },
+  {
+   "Language": 13,
+   "Text": "\u062d\u064a\u0629"
+  },
+  {
+   "Language": 14,
+   "Text": "\u091c\u094d\u0935\u0932\u0902\u0924"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bb5\u0bbf\u0bb5\u0bbf\u0b9f\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "Vivid"
+  },
+  {
+   "Language": 17,
+   "Text": "Vivace"
+  },
+  {
+   "Language": 18,
+   "Text": "\u017bywy"
+  },
+  {
+   "Language": 19,
+   "Text": "Terang\nKocok"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09aa\u09cd\u09b0\u09be\u09a3\u09ac\u09a8\u09cd\u09a4"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1000\u103d\u1000\u103a\u1000\u103d\u1000\u103a\u1000\u103d\u1004\u103a\u1038\u1000\u103d\u1004\u103a\u1038"
+  },
+  {
+   "Language": 22,
+   "Text": "\u017divopisan"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0396\u03c9\u03bd\u03c4\u03b1\u03bd\u03cc"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d35\u0d3f\u0d35\u0d3f\u0d21\u0d4d"
+  },
+  {
+   "Language": 25,
+   "Text": "\u091c\u0940\u0935\u0928\u094d\u0924"
+  },
+  {
+   "Language": 26,
+   "Text": "Viu"
+  },
+  {
+   "Language": 27,
+   "Text": "Matingkad"
+  },
+  {
+   "Language": 28,
+   "Text": "\u042f\u0441\u043a\u0440\u0430\u0432\u0438\u0439"
+  }
+ ]
+}

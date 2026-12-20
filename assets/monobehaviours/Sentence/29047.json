@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_02 (BumpReaction) (Fanatic) (0) (0)",
+ "DefaultText": "APOLOGIZE",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u9053\u6b49"
+  },
+  {
+   "Language": 2,
+   "Text": "DISCULPATE"
+  },
+  {
+   "Language": 3,
+   "Text": "PE\u00c7A DESCULPAS"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0418\u0417\u0412\u0418\u041d\u0418\u0422\u0415\u0421\u042c"
+  },
+  {
+   "Language": 5,
+   "Text": "\u304a\u8a6b\u3073"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc0ac\uacfc\ud558\uc138\uc694"
+  },
+  {
+   "Language": 7,
+   "Text": "ENTschuldigung"
+  },
+  {
+   "Language": 8,
+   "Text": "EXCUSER"
+  },
+  {
+   "Language": 9,
+   "Text": "MAAF"
+  },
+  {
+   "Language": 10,
+   "Text": "\u00d6Z\u00dcR D\u0130LE\n\u015e\u0130MD\u0130"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e02\u0e2d\u0e42\u0e17\u0e29"
+  },
+  {
+   "Language": 12,
+   "Text": "XIN L\u1ed6I"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0623\u0639\u062a\u0630\u0631"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0915\u094d\u0937\u092e\u093e \u091a\u093e\u0939\u0924\u093e \u0939\u0942\u0901"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bae\u0ba9\u0bcd\u0ba9\u0bbf\u0baa\u0bcd\u0baa\u0bc1"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05ea\u05e0\u05e6\u05dc"
+  },
+  {
+   "Language": 17,
+   "Text": "CHIEDO SCUSA"
+  },
+  {
+   "Language": 18,
+   "Text": "PRZEPRASZAMY"
+  },
+  {
+   "Language": 19,
+   "Text": "MINTA MAAF"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0995\u09cd\u09b7\u09ae\u09be\u09aa\u09cd\u09b0\u09be\u09b0\u09cd\u09a5\u09c0"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1010\u1031\u102c\u1004\u103a\u1038\u1015\u1014\u103a\u101b\u1014\u103a"
+  },
+  {
+   "Language": 22,
+   "Text": "ISPRI\u010cAJTE SE"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0396\u0397\u03a4\u0397\u03a3\u03a4\u0395 \u03a3\u03a5\u0393\u0393\u039d\u03a9\u039c\u0397"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d15\u0d4d\u0d37\u0d2e\u0d3e\u0d2a\u0d23\u0d02"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092e\u093e\u092b\u0940 \u091a\u093e\u0939\u0928\u094d\u091b\u0941"
+  },
+  {
+   "Language": 26,
+   "Text": "CEZEAZ\u0102 scuze"
+  },
+  {
+   "Language": 27,
+   "Text": "HUMINGI NG PATAY"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041f\u0420\u041e\u0421\u0418\u0422\u042c \u0412\u0418\u0411\u0410\u0427\u0415\u041d\u041d\u042f"
+  }
+ ]
+}

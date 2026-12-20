@@ -1,0 +1,23 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 36758880256
+ },
+ "m_Name": "Default",
+ "defaultMaterials": {
+  "items": [
+   {
+    "m_FileID": 0,
+    "m_PathID": 2
+   }
+  ]
+ },
+ "fontMaterials": {
+  "items": []
+ }
+}

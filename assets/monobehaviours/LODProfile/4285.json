@@ -1,0 +1,24 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 12817793024
+ },
+ "m_Name": "Pedestrain",
+ "lodDistances": {
+  "x": 0.11999999731779099,
+  "y": 0.22999998927116394,
+  "z": 0.6000000238418579,
+  "w": 0.050000011920928955
+ },
+ "MaxDistance": 300.0,
+ "biasOffset": 0.0,
+ "Radius": {
+  "x": 2.0,
+  "y": 4.0
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6289
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 30819745792
+ },
+ "m_Name": "",
+ "LaserType": 3,
+ "Distance": 200.0,
+ "EyeVeinEffect": 1,
+ "BlurEffect": 1,
+ "BlurIntensity": 0.20000000298023224,
+ "BlurDuration": 0.4000000059604645,
+ "BrightEffect": 1,
+ "BrightIntensity": 0.30000001192092896,
+ "BrightDuration": 0.30000001192092896,
+ "Width": 0.4000000059604645,
+ "LerpSpeed": 15.0,
+ "LaserScorch": {
+  "m_FileID": 0,
+  "m_PathID": 30762
+ },
+ "LoopSFX": {
+  "m_FileID": 0,
+  "m_PathID": 21920
+ },
+ "StartSFX": {
+  "m_FileID": 0,
+  "m_PathID": 21988
+ },
+ "DefaultLaserHit": {
+  "prefab": {
+   "m_FileID": 0,
+   "m_PathID": 9738
+  },
+  "tag": "Default",
+  "scorch": 1
+ },
+ "LaserHits": [],
+ "Left": {
+  "m_FileID": 0,
+  "m_PathID": 22579
+ },
+ "LeftParticle": {
+  "m_FileID": 0,
+  "m_PathID": 23091
+ },
+ "Right": {
+  "m_FileID": 0,
+  "m_PathID": 22581
+ },
+ "RightParticle": {
+  "m_FileID": 0,
+  "m_PathID": 23512
+ },
+ "AdditionalParticles": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 23540
+  }
+ ],
+ "Laser": 0,
+ "LaserTarget": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ }
+}

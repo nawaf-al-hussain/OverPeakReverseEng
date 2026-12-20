@@ -1,0 +1,215 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 58
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 9227468800
+ },
+ "m_Name": "",
+ "CamAnimPlayer": {},
+ "LockInTarget": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "peak": {
+  "m_FileID": 0,
+  "m_PathID": 85607
+ },
+ "pitchClamp": {
+  "x": -75.0,
+  "y": 75.0
+ },
+ "sensitive": 1.0,
+ "autoAimWeight": 0.5,
+ "collision": {
+  "mask": {
+   "m_Bits": 193
+  },
+  "skinWidth": 0.05000000074505806,
+  "depenetrationPasses": 2,
+  "stopAtWaterLevel": 1,
+  "waterLevelOffset": 1.0,
+  "Colliding": 0
+ },
+ "currentProperties": {
+  "name": "",
+  "offset": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0
+  },
+  "smooth": 0.0,
+  "fov": 0.0,
+  "fov_velocity_multiplier": 0.0,
+  "additionalValues": []
+ },
+ "properties": [
+  {
+   "name": "Locomotion",
+   "offset": {
+    "x": 0.30000001192092896,
+    "y": 0.30000001192092896,
+    "z": 4.0
+   },
+   "smooth": 0.0,
+   "fov": 55.0,
+   "fov_velocity_multiplier": 5.0,
+   "additionalValues": [
+    0.029999999329447746,
+    4.0,
+    5.0,
+    7.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Hover",
+   "offset": {
+    "x": 0.5,
+    "y": 0.44999998807907104,
+    "z": 4.0
+   },
+   "smooth": 0.054999999701976776,
+   "fov": 60.0,
+   "fov_velocity_multiplier": 5.0,
+   "additionalValues": []
+  },
+  {
+   "name": "Flight",
+   "offset": {
+    "x": 0.0,
+    "y": 0.44999998807907104,
+    "z": 3.0
+   },
+   "smooth": 0.07999999821186066,
+   "fov": 60.0,
+   "fov_velocity_multiplier": 11.0,
+   "additionalValues": [
+    4.0,
+    5.0,
+    0.5,
+    0.44999998807907104,
+    2.0,
+    3.0
+   ]
+  },
+  {
+   "name": "LandBoost",
+   "offset": {
+    "x": 1.0,
+    "y": 0.0,
+    "z": 3.0
+   },
+   "smooth": 0.054999999701976776,
+   "fov": 40.0,
+   "fov_velocity_multiplier": 0.0,
+   "additionalValues": []
+  },
+  {
+   "name": "Inside Building",
+   "offset": {
+    "x": 0.0,
+    "y": 0.3499999940395355,
+    "z": 8.0
+   },
+   "smooth": 0.0,
+   "fov": 45.0,
+   "fov_velocity_multiplier": 1.0,
+   "additionalValues": [
+    4.0,
+    7.0,
+    0.5
+   ]
+  },
+  {
+   "name": "Laser",
+   "offset": {
+    "x": 0.75,
+    "y": 0.75,
+    "z": 2.5
+   },
+   "smooth": 0.0,
+   "fov": 30.0,
+   "fov_velocity_multiplier": 1.0,
+   "additionalValues": [
+    0.75,
+    1.0
+   ]
+  },
+  {
+   "name": "ChargeAttack",
+   "offset": {
+    "x": 0.6000000238418579,
+    "y": 0.6000000238418579,
+    "z": 1.399999976158142
+   },
+   "smooth": 0.0,
+   "fov": 55.0,
+   "fov_velocity_multiplier": 1.0,
+   "additionalValues": [
+    0.75,
+    1.0
+   ]
+  },
+  {
+   "name": "NulliteState",
+   "offset": {
+    "x": 0.49000000953674316,
+    "y": -0.6000000238418579,
+    "z": 4.199999809265137
+   },
+   "smooth": 0.0,
+   "fov": 35.790000915527344,
+   "fov_velocity_multiplier": 1.0,
+   "additionalValues": [
+    -121.66000366210938,
+    34.79999923706055
+   ]
+  }
+ ],
+ "combatOffset": 2.0,
+ "CameraShake": {
+  "m_FileID": 0,
+  "m_PathID": 85440
+ },
+ "CameraAnimator": {
+  "m_FileID": 0,
+  "m_PathID": 83609
+ },
+ "CameraActionShakeWeight": 0.0,
+ "fovModifier": {
+  "fovEvents": [],
+  "fovLoops": []
+ },
+ "vignetteModifier": {
+  "pulseEvents": [],
+  "lerpSpeed": 6.0,
+  "onValueChanged": {
+   "m_PersistentCalls": {
+    "m_Calls": []
+   }
+  }
+ },
+ "baseVignette": 0.10000000149011612,
+ "brightnessModifier": {
+  "pulseEvents": [],
+  "lerpSpeed": 6.0,
+  "onValueChanged": {
+   "m_PersistentCalls": {
+    "m_Calls": []
+   }
+  }
+ },
+ "distanceModifier": {
+  "pulseEvents": [],
+  "lerpSpeed": 6.0,
+  "onValueChanged": {
+   "m_PersistentCalls": {
+    "m_Calls": []
+   }
+  }
+ }
+}

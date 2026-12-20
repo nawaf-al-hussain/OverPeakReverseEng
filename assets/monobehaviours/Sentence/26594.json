@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_03 (BumpReaction) (Timid) (1) (1)",
+ "DefaultText": "jeez...",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5929\u54ea..."
+  },
+  {
+   "Language": 2,
+   "Text": "Dios..."
+  },
+  {
+   "Language": 3,
+   "Text": "caramba..."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0411\u043e\u0436\u0435..."
+  },
+  {
+   "Language": 5,
+   "Text": "\u3046\u308f\u3041..."
+  },
+  {
+   "Language": 6,
+   "Text": "\uc774\ub7f0..."
+  },
+  {
+   "Language": 7,
+   "Text": "Herrgott..."
+  },
+  {
+   "Language": 8,
+   "Text": "bon sang..."
+  },
+  {
+   "Language": 9,
+   "Text": "ya ampun..."
+  },
+  {
+   "Language": 10,
+   "Text": "Tanr\u0131m..."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e08\u0e4a..."
+  },
+  {
+   "Language": 12,
+   "Text": "ch\u00faa \u01a1i..."
+  },
+  {
+   "Language": 13,
+   "Text": "\u064a\u0627 \u0625\u0644\u0647\u064a..."
+  },
+  {
+   "Language": 14,
+   "Text": "\u092d\u0917\u0935\u093e\u0928..."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b9c\u0bc0\u0bb8\u0bcd..."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d1\u05d7\u05d9\u05d9..."
+  },
+  {
+   "Language": 17,
+   "Text": "cavolo..."
+  },
+  {
+   "Language": 18,
+   "Text": "Jezu..."
+  },
+  {
+   "Language": 19,
+   "Text": "ya..."
+  },
+  {
+   "Language": 20,
+   "Text": "\u099c\u09bf\u099c..."
+  },
+  {
+   "Language": 21,
+   "Text": "jeez..."
+  },
+  {
+   "Language": 22,
+   "Text": "Isuse..."
+  },
+  {
+   "Language": 23,
+   "Text": "\u03c4\u03b6\u03af..."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d1c\u0d40\u0d38\u0d4d..."
+  },
+  {
+   "Language": 25,
+   "Text": "jeez..."
+  },
+  {
+   "Language": 26,
+   "Text": "Doamne..."
+  },
+  {
+   "Language": 27,
+   "Text": "sige..."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0411\u043e\u0436\u0435..."
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5711
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 32698793984
+ },
+ "m_Name": "",
+ "QuestType": 0,
+ "AutoStart": 0,
+ "Difficulty": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "QuestMarker": {
+  "m_FileID": 0,
+  "m_PathID": 30852
+ },
+ "IntroSequence": {
+  "m_FileID": 0,
+  "m_PathID": 32097
+ },
+ "Victims": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 31197
+  }
+ ],
+ "ThugsSpawnPoint": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 15694
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 14185
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 19741
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 20608
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 13994
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 20095
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17575
+  }
+ ],
+ "NulliteStone": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 30970
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 30676
+  }
+ ],
+ "ThugCount": 0,
+ "Radius": 55.0,
+ "OutsideDuration": 10.0,
+ "Marker": {
+  "m_FileID": 0,
+  "m_PathID": 10439
+ },
+ "Preset": {
+  "SpawnCount": 0,
+  "NulliteCount": 0,
+  "ShieldRatio": 0.0,
+  "BlastShieldRadio": 0.0
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 41087401984
+ },
+ "m_Name": "NPCs",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": 27436
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 28981
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27356
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27738
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29420
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27159
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29955
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29950
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27526
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27134
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26367
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

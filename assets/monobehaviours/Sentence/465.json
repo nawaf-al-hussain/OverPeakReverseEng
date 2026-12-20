@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Depth of Field (Label)",
+ "DefaultText": "Depth of Field",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u666f\u6df1"
+  },
+  {
+   "Language": 2,
+   "Text": "Profundidad de campo"
+  },
+  {
+   "Language": 3,
+   "Text": "Profundidade de campo"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0413\u043b\u0443\u0431\u0438\u043d\u0430 \u0440\u0435\u0437\u043a\u043e\u0441\u0442\u0438"
+  },
+  {
+   "Language": 5,
+   "Text": "\u88ab\u5199\u754c\u6df1\u5ea6"
+  },
+  {
+   "Language": 6,
+   "Text": "\ud53c\uc0ac\uacc4 \uc2ec\ub3c4"
+  },
+  {
+   "Language": 7,
+   "Text": "Sch\u00e4rfentiefe"
+  },
+  {
+   "Language": 8,
+   "Text": "Profondeur de champ"
+  },
+  {
+   "Language": 9,
+   "Text": "Kedalaman Bidang"
+  },
+  {
+   "Language": 10,
+   "Text": "Alan Derinli\u011fi"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e04\u0e27\u0e32\u0e21\u0e0a\u0e31\u0e14\u0e25\u0e36\u0e01"
+  },
+  {
+   "Language": 12,
+   "Text": "\u0110\u1ed9 s\u00e2u tr\u01b0\u1eddng \u1ea3nh"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0639\u0645\u0642 \u0627\u0644\u0645\u062c\u0627\u0644"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0915\u094d\u0937\u0947\u0924\u094d\u0930 \u0915\u0940 \u0917\u0939\u0930\u093e\u0908"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0baa\u0bc1\u0bb2\u0ba4\u0bcd\u0ba4\u0bbf\u0ba9\u0bcd \u0b86\u0bb4\u0bae\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e2\u05d5\u05de\u05e7 \u05e9\u05d3\u05d4"
+  },
+  {
+   "Language": 17,
+   "Text": "Profondit\u00e0 di campo"
+  },
+  {
+   "Language": 18,
+   "Text": "G\u0142\u0119bia ostro\u015bci"
+  },
+  {
+   "Language": 19,
+   "Text": "Kedalaman Medan"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0995\u09cd\u09b7\u09c7\u09a4\u09cd\u09b0\u09c7\u09b0 \u0997\u09ad\u09c0\u09b0\u09a4\u09be"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u1000\u103d\u1000\u103a\u104f \u1021\u1010\u102d\u1019\u103a\u1021\u1014\u1000\u103a"
+  },
+  {
+   "Language": 22,
+   "Text": "Dubina polja"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0392\u03ac\u03b8\u03bf\u03c2 \u03c0\u03b5\u03b4\u03af\u03bf\u03c5"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2b\u0d40\u0d7d\u0d21\u0d3f\u0d7b\u0d4d\u0d31\u0d46 \u0d06\u0d34\u0d02"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092b\u093f\u0932\u094d\u0921\u0915\u094b \u0917\u0939\u093f\u0930\u093e\u0908"
+  },
+  {
+   "Language": 26,
+   "Text": "Ad\u00e2ncimea c\u00e2mpului"
+  },
+  {
+   "Language": 27,
+   "Text": "Lalim ng Field"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0413\u043b\u0438\u0431\u0438\u043d\u0430 \u0440\u0456\u0437\u043a\u043e\u0441\u0442\u0456"
+  }
+ ]
+}

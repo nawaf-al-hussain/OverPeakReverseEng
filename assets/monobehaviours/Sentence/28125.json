@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Late_Villain_01",
+ "DefaultText": "Your name came up last night. Somebody laughed.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4f60\u7684\u540d\u5b57\u6628\u665a\u51fa\u73b0\u4e86\u3002\u6709\u4eba\u7b11\u4e86\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Tu nombre apareci\u00f3 anoche. Alguien se ri\u00f3."
+  },
+  {
+   "Language": 3,
+   "Text": "Seu nome apareceu ontem \u00e0 noite. Algu\u00e9m riu."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0422\u0432\u043e\u0451 \u0438\u043c\u044f \u0432\u0441\u043f\u043b\u044b\u043b\u043e \u0432\u0447\u0435\u0440\u0430 \u0432\u0435\u0447\u0435\u0440\u043e\u043c. \u041a\u0442\u043e-\u0442\u043e \u0437\u0430\u0441\u043c\u0435\u044f\u043b\u0441\u044f."
+  },
+  {
+   "Language": 5,
+   "Text": "\u6628\u65e5\u306e\u591c\u3001\u3042\u306a\u305f\u306e\u540d\u524d\u304c\u51fa\u3066\u304d\u307e\u3057\u305f\u3002\u8ab0\u304b\u304c\u7b11\u3063\u305f\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc5b4\uc82f\ubc24\uc5d0 \ub2f9\uc2e0 \uc774\ub984\uc774 \ub098\uc654\ub124\uc694. \ub204\uad70\uac00 \uc6c3\uc5c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "Ihr Name ist gestern Abend aufgetaucht. Jemand lachte."
+  },
+  {
+   "Language": 8,
+   "Text": "Votre nom est apparu hier soir. Quelqu'un a ri."
+  },
+  {
+   "Language": 9,
+   "Text": "Nama Anda muncul tadi malam. Seseorang tertawa."
+  },
+  {
+   "Language": 10,
+   "Text": "D\u00fcn gece ad\u0131n\u0131z g\u00fcndeme geldi. Birisi g\u00fcld\u00fc."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e0a\u0e37\u0e48\u0e2d\u0e02\u0e2d\u0e07\u0e04\u0e38\u0e13\u0e02\u0e36\u0e49\u0e19\u0e21\u0e32\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e04\u0e37\u0e19\u0e19\u0e35\u0e49 \u0e21\u0e35\u0e04\u0e19\u0e2b\u0e31\u0e27\u0e40\u0e23\u0e32\u0e30"
+  },
+  {
+   "Language": 12,
+   "Text": "T\u00ean c\u1ee7a b\u1ea1n \u0111\u00e3 xu\u1ea5t hi\u1ec7n t\u1ed1i qua. Ai \u0111\u00f3 \u0111\u00e3 c\u01b0\u1eddi."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0644\u0642\u062f \u0638\u0647\u0631 \u0627\u0633\u0645\u0643 \u0627\u0644\u0644\u064a\u0644\u0629 \u0627\u0644\u0645\u0627\u0636\u064a\u0629. \u0636\u062d\u0643 \u0634\u062e\u0635 \u0645\u0627."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0906\u092a\u0915\u093e \u0928\u093e\u092e \u0915\u0932 \u0930\u093e\u0924 \u0938\u093e\u092e\u0928\u0947 \u0906\u092f\u093e\u0964 \u0915\u094b\u0908 \u0939\u0901\u0938\u093e."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0baa\u0bc6\u0baf\u0bb0\u0bcd \u0ba8\u0bc7\u0bb1\u0bcd\u0bb1\u0bc1 \u0b87\u0bb0\u0bb5\u0bc1 \u0bb5\u0ba8\u0bcd\u0ba4\u0ba4\u0bc1. \u0baf\u0bbe\u0bb0\u0bcb \u0b9a\u0bbf\u0bb0\u0bbf\u0ba4\u0bcd\u0ba4\u0bbe\u0bb0\u0bcd\u0b95\u0bb3\u0bcd."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e9\u05de\u05da \u05e2\u05dc\u05d4 \u05d0\u05ea\u05de\u05d5\u05dc \u05d1\u05dc\u05d9\u05dc\u05d4. \u05de\u05d9\u05e9\u05d4\u05d5 \u05e6\u05d7\u05e7."
+  },
+  {
+   "Language": 17,
+   "Text": "Il tuo nome \u00e8 saltato fuori ieri sera. Qualcuno rise."
+  },
+  {
+   "Language": 18,
+   "Text": "Twoje imi\u0119 i nazwisko pojawi\u0142o si\u0119 wczoraj wieczorem. Kto\u015b si\u0119 roze\u015bmia\u0142."
+  },
+  {
+   "Language": 19,
+   "Text": "Nama awak muncul malam tadi. Seseorang ketawa."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0997\u09a4 \u09b0\u09be\u09a4\u09c7 \u0986\u09aa\u09a8\u09be\u09b0 \u09a8\u09be\u09ae \u098f\u09b8\u09c7\u099b\u09c7\u0964 \u0995\u09c7\u0989 \u09b9\u09be\u09b8\u09b2\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1019\u1004\u103a\u1038\u1014\u102c\u1019\u100a\u103a\u1000 \u1019\u1014\u1031\u1037\u100a\u1000 \u1015\u1031\u102b\u103a\u101c\u102c\u1010\u101a\u103a\u104b \u1010\u1005\u103a\u1005\u102f\u1036\u1010\u1005\u103a\u101a\u1031\u102c\u1000\u103a\u1000 \u101b\u101a\u103a\u1019\u1031\u102c\u101c\u102d\u102f\u1000\u103a\u101e\u100a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Tvoje se ime pojavilo sino\u0107. Netko se nasmijao."
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a4\u03bf \u03cc\u03bd\u03bf\u03bc\u03ac \u03c3\u03b1\u03c2 \u03b5\u03bc\u03c6\u03b1\u03bd\u03af\u03c3\u03c4\u03b7\u03ba\u03b5 \u03c7\u03b8\u03b5\u03c2 \u03c4\u03bf \u03b2\u03c1\u03ac\u03b4\u03c5. \u039a\u03ac\u03c0\u03bf\u03b9\u03bf\u03c2 \u03b3\u03ad\u03bb\u03b1\u03c3\u03b5."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d07\u0d28\u0d4d\u0d28\u0d32\u0d46 \u0d30\u0d3e\u0d24\u0d4d\u0d30\u0d3f \u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d33\u0d41\u0d1f\u0d46 \u0d2a\u0d47\u0d30\u0d4d \u0d09\u0d2f\u0d7c\u0d28\u0d4d\u0d28\u0d41. \u0d06\u0d30\u0d4b \u0d1a\u0d3f\u0d30\u0d3f\u0d1a\u0d4d\u0d1a\u0d41."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u092a\u093e\u0908\u0915\u094b \u0928\u093e\u092e \u0939\u093f\u091c\u094b \u0930\u093e\u0924\u093f \u0906\u092f\u094b\u0964 \u0915\u094b\u0939\u0940 \u0939\u093e\u0901\u0938\u0947 \u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Numele t\u0103u a ap\u0103rut asear\u0103. Cineva a r\u00e2s."
+  },
+  {
+   "Language": 27,
+   "Text": "Ang pangalan mo ay lumabas kagabi. May tumawa."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u0430\u0448\u0435 \u0456\u043c'\u044f \u0437\u0433\u0430\u0434\u0443\u0432\u0430\u043b\u043e\u0441\u044f \u0432\u0447\u043e\u0440\u0430 \u0432\u0432\u0435\u0447\u0435\u0440\u0456. \u0425\u0442\u043e\u0441\u044c \u0437\u0430\u0441\u043c\u0456\u044f\u0432\u0441\u044f."
+  }
+ ]
+}

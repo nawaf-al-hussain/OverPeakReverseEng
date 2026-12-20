@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Long_Neutral_Title",
+ "DefaultText": "A week gone",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4e00\u5468\u8fc7\u53bb\u4e86"
+  },
+  {
+   "Language": 2,
+   "Text": "Ha pasado una semana"
+  },
+  {
+   "Language": 3,
+   "Text": "Uma semana se passou"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041f\u0440\u043e\u0448\u043b\u0430 \u043d\u0435\u0434\u0435\u043b\u044f"
+  },
+  {
+   "Language": 5,
+   "Text": "\u4e00\u9031\u9593\u304c\u7d4c\u3061\u307e\u3057\u305f"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc77c\uc8fc\uc77c\uc774 \uc9c0\ub0ac\uc2b5\ub2c8\ub2e4"
+  },
+  {
+   "Language": 7,
+   "Text": "Eine Woche ist vergangen"
+  },
+  {
+   "Language": 8,
+   "Text": "Une semaine pass\u00e9e"
+  },
+  {
+   "Language": 9,
+   "Text": "Seminggu berlalu"
+  },
+  {
+   "Language": 10,
+   "Text": "Bir hafta ge\u00e7ti"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e1c\u0e48\u0e32\u0e19\u0e44\u0e1b\u0e2b\u0e19\u0e36\u0e48\u0e07\u0e2a\u0e31\u0e1b\u0e14\u0e32\u0e2b\u0e4c"
+  },
+  {
+   "Language": 12,
+   "Text": "M\u1ed9t tu\u1ea7n tr\u00f4i qua"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0645\u0636\u0649 \u0623\u0633\u0628\u0648\u0639"
+  },
+  {
+   "Language": 14,
+   "Text": "\u090f\u0915 \u0938\u092a\u094d\u0924\u093e\u0939 \u092c\u0940\u0924 \u0917\u092f\u093e"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b92\u0bb0\u0bc1 \u0bb5\u0bbe\u0bb0\u0bae\u0bcd \u0b95\u0b9f\u0ba8\u0bcd\u0ba4\u0bc1\u0bb5\u0bbf\u0b9f\u0bcd\u0b9f\u0ba4\u0bc1"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e2\u05d1\u05e8 \u05e9\u05d1\u05d5\u05e2"
+  },
+  {
+   "Language": 17,
+   "Text": "Una settimana passata"
+  },
+  {
+   "Language": 18,
+   "Text": "Min\u0105\u0142 tydzie\u0144"
+  },
+  {
+   "Language": 19,
+   "Text": "Seminggu berlalu"
+  },
+  {
+   "Language": 20,
+   "Text": "\u098f\u0995 \u09b8\u09aa\u09cd\u09a4\u09be\u09b9 \u099a\u09b2\u09c7 \u0997\u09c7\u099b\u09c7"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1010\u1005\u103a\u1015\u1010\u103a\u101e\u103d\u102c\u1038\u1015\u103c\u102e"
+  },
+  {
+   "Language": 22,
+   "Text": "Pro\u0161ao je tjedan dana"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a0\u03ad\u03c1\u03b1\u03c3\u03b5 \u03bc\u03b9\u03b1 \u03b5\u03b2\u03b4\u03bf\u03bc\u03ac\u03b4\u03b1"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d12\u0d30\u0d3e\u0d34\u0d4d\u0d1a \u0d15\u0d34\u0d3f\u0d1e\u0d4d\u0d1e\u0d41"
+  },
+  {
+   "Language": 25,
+   "Text": "\u090f\u0915 \u0939\u092a\u094d\u0924\u093e \u0917\u092f\u094b"
+  },
+  {
+   "Language": 26,
+   "Text": "A trecut o s\u0103pt\u0103m\u00e2n\u0103"
+  },
+  {
+   "Language": 27,
+   "Text": "Isang linggo ang lumipas"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041c\u0438\u043d\u0443\u0432 \u0442\u0438\u0436\u0434\u0435\u043d\u044c"
+  }
+ ]
+}

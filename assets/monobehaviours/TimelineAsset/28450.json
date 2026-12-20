@@ -1,0 +1,65 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 37832622080
+ },
+ "m_Name": "SpaceEntry",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 26563
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27634
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28629
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27192
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28751
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29103
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 30263
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29987
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29229
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29779
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

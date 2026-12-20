@@ -1,0 +1,179 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "WhatWasTheSignal_Borah",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 2426
+ },
+ "subtitles": [
+  {
+   "_time": 0.10005921125411987,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29315
+   }
+  },
+  {
+   "_time": 0.125,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26385
+   }
+  },
+  {
+   "_time": 0.1635018289089203,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.23043477535247803,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29399
+   }
+  },
+  {
+   "_time": 0.27195030450820923,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.31094488501548767,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26721
+   }
+  },
+  {
+   "_time": 0.36304348707199097,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26038
+   }
+  },
+  {
+   "_time": 0.40553826093673706,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.43913042545318604,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 30102
+   }
+  },
+  {
+   "_time": 0.480434775352478,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.5,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29094
+   }
+  },
+  {
+   "_time": 0.54347825050354,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27236
+   }
+  },
+  {
+   "_time": 0.591304361820221,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29585
+   }
+  },
+  {
+   "_time": 0.6269770860671997,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26142
+   }
+  },
+  {
+   "_time": 0.6431023478507996,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.704047679901123,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27611
+   }
+  },
+  {
+   "_time": 0.7435340285301208,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.758695662021637,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26105
+   }
+  },
+  {
+   "_time": 0.7978261113166809,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29974
+   }
+  },
+  {
+   "_time": 0.82484370470047,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.843478262424469,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 28489
+   }
+  },
+  {
+   "_time": 0.9017054438591003,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.9717391133308411,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27623
+   }
+  }
+ ]
+}

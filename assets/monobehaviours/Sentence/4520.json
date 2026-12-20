@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Race to the Ground (Description)",
+ "DefaultText": "Catch Him Before He Hits the Ground",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5728\u4ed6\u843d\u5730\u4e4b\u524d\u6293\u4f4f\u4ed6"
+  },
+  {
+   "Language": 2,
+   "Text": "Atr\u00e1palo antes de que toque el suelo"
+  },
+  {
+   "Language": 3,
+   "Text": "Pegue-o antes que ele caia no ch\u00e3o"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041f\u043e\u0439\u043c\u0430\u0439 \u0435\u0433\u043e, \u043f\u0440\u0435\u0436\u0434\u0435 \u0447\u0435\u043c \u043e\u043d \u0443\u043f\u0430\u0434\u0435\u0442 \u043d\u0430 \u0437\u0435\u043c\u043b\u044e"
+  },
+  {
+   "Language": 5,
+   "Text": "\u5f7c\u304c\u5730\u9762\u306b\u843d\u3061\u308b\u524d\u306b\u6355\u307e\u3048\u3066\u304f\u3060\u3055\u3044"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub545\uc5d0 \ub5a8\uc5b4\uc9c0\uae30 \uc804\uc5d0 \uadf8\ub97c \uc7a1\uc544\ub77c"
+  },
+  {
+   "Language": 7,
+   "Text": "Fangen Sie ihn, bevor er den Boden ber\u00fchrt"
+  },
+  {
+   "Language": 8,
+   "Text": "Attrapez-le avant qu'il ne touche le sol"
+  },
+  {
+   "Language": 9,
+   "Text": "Tangkap Dia Sebelum Dia Jatuh ke Tanah"
+  },
+  {
+   "Language": 10,
+   "Text": "Yere D\u00fc\u015fmeden Yakalay\u0131n Onu"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e08\u0e31\u0e1a\u0e40\u0e02\u0e32\u0e01\u0e48\u0e2d\u0e19\u0e17\u0e35\u0e48\u0e40\u0e02\u0e32\u0e08\u0e30\u0e01\u0e23\u0e30\u0e41\u0e17\u0e01\u0e1e\u0e37\u0e49\u0e19"
+  },
+  {
+   "Language": 12,
+   "Text": "B\u1eaft anh ta tr\u01b0\u1edbc khi anh ta ch\u1ea1m \u0111\u1ea5t"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0623\u0645\u0633\u0643 \u0628\u0647 \u0642\u0628\u0644 \u0623\u0646 \u064a\u0635\u0644 \u0625\u0644\u0649 \u0627\u0644\u0623\u0631\u0636"
+  },
+  {
+   "Language": 14,
+   "Text": "\u091c\u092e\u0940\u0928 \u092a\u0930 \u0917\u093f\u0930\u0928\u0947 \u0938\u0947 \u092a\u0939\u0932\u0947 \u0909\u0938\u0947 \u092a\u0915\u0921\u093c \u0932\u0947\u0902"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba4\u0bb0\u0bc8\u0baf\u0bc8\u0ba4\u0bcd \u0ba4\u0bbe\u0b95\u0bcd\u0b95\u0bc1\u0bae\u0bcd \u0bae\u0bc1\u0ba9\u0bcd \u0b85\u0bb5\u0ba9\u0bc8\u0baa\u0bcd \u0baa\u0bbf\u0b9f\u0bbf\u0b95\u0bcd\u0b95\u0bb5\u0bc1\u0bae\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05ea\u05e4\u05d5\u05e1 \u05d0\u05d5\u05ea\u05d5 \u05dc\u05e4\u05e0\u05d9 \u05e9\u05d4\u05d5\u05d0 \u05de\u05d2\u05d9\u05e2 \u05dc\u05e7\u05e8\u05e7\u05e2"
+  },
+  {
+   "Language": 17,
+   "Text": "Prendilo prima che tocchi terra"
+  },
+  {
+   "Language": 18,
+   "Text": "Z\u0142ap go, zanim uderzy o ziemi\u0119"
+  },
+  {
+   "Language": 19,
+   "Text": "Tangkap Dia Sebelum Dia Mencecah Tanah"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09ae\u09be\u099f\u09bf\u09a4\u09c7 \u0986\u0998\u09be\u09a4 \u0995\u09b0\u09be\u09b0 \u0986\u0997\u09c7 \u09a4\u09be\u0995\u09c7 \u09a7\u09b0\u09c1\u09a8"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1019\u103c\u1031\u1015\u103c\u1004\u103a\u1019\u1011\u102d\u1019\u102e \u101e\u1030\u1037\u1000\u102d\u102f\u1016\u1019\u103a\u1038\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Uhvatite ga prije nego padne na tlo"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a0\u03b9\u03ac\u03c3\u03c4\u03b5 \u03c4\u03bf\u03bd \u03c0\u03c1\u03b9\u03bd \u03c7\u03c4\u03c5\u03c0\u03ae\u03c3\u03b5\u03b9 \u03c3\u03c4\u03bf \u03ad\u03b4\u03b1\u03c6\u03bf\u03c2"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d05\u0d35\u0d7b \u0d28\u0d3f\u0d32\u0d24\u0d4d\u0d24\u0d41 \u0d35\u0d40\u0d34\u0d41\u0d28\u0d4d\u0d28\u0d24\u0d3f\u0d28\u0d41\u0d2e\u0d41\u0d2e\u0d4d\u0d2a\u0d4d \u0d05\u0d35\u0d28\u0d46 \u0d2a\u0d3f\u0d1f\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d15"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0909\u0938\u0932\u093e\u0908 \u091c\u092e\u093f\u0928\u092e\u093e \u0939\u093f\u0930\u094d\u0915\u093e\u0909\u0928\u0941 \u0905\u0918\u093f \u0938\u092e\u093e\u0924\u094d\u0928\u0941\u0939\u094b\u0938\u094d"
+  },
+  {
+   "Language": 26,
+   "Text": "Prinde-l \u00eenainte de a ajunge la p\u0103m\u00e2nt"
+  },
+  {
+   "Language": 27,
+   "Text": "Hulihin Siya Bago Siya Tumama sa Lupa"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0421\u043f\u0456\u0439\u043c\u0430\u0442\u0438 \u0439\u043e\u0433\u043e, \u043f\u0435\u0440\u0448 \u043d\u0456\u0436 \u0432\u0456\u043d \u0432\u043f\u0430\u0434\u0435 \u043d\u0430 \u0437\u0435\u043c\u043b\u044e"
+  }
+ ]
+}

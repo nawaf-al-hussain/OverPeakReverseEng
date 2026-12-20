@@ -1,0 +1,16 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 655
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 40634417152
+ },
+ "m_Name": "",
+ "THREE_QUARTER_INTERVAL": 0.019999999552965164,
+ "CULL": 0,
+ "FORCE_RENDER_NOW": 0,
+ "ForceNotCullNearRadius": 1
+}

@@ -1,0 +1,20 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 19761
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 34644951040
+ },
+ "m_Name": "",
+ "FocusDistance": 20.0,
+ "Aperture": 20.0,
+ "FocalLength": 300.0,
+ "FadeOutDuration": 0.5,
+ "postProcessProfile": {
+  "m_FileID": 6,
+  "m_PathID": 321
+ }
+}

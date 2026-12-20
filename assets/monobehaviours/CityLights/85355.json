@@ -1,0 +1,36 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 369
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 15065939968
+ },
+ "m_Name": "",
+ "LightStatus": 0,
+ "LightPoleRenderer": {
+  "m_FileID": 0,
+  "m_PathID": 85170
+ },
+ "LightConeMaterial": {
+  "m_FileID": 3,
+  "m_PathID": 147
+ },
+ "MaxWindowEmission": 1.0,
+ "EmissionMaterial": {
+  "category": "PrismCity",
+  "id": "NightEmission"
+ },
+ "CustomLightObjects": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 10795
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4583
+  }
+ ]
+}

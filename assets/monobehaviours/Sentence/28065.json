@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "WORLD & ENVIRONMENT",
+ "DefaultText": "WORLD & ENVIRONMENT",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4e16\u754c\u4e0e\u73af\u5883"
+  },
+  {
+   "Language": 2,
+   "Text": "MUNDO Y MEDIO AMBIENTE"
+  },
+  {
+   "Language": 3,
+   "Text": "MUNDO E MEIO AMBIENTE"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041c\u0418\u0420 \u0418 \u041e\u041a\u0420\u0423\u0416\u0410\u042e\u0429\u0410\u042f \u0421\u0420\u0415\u0414\u0410"
+  },
+  {
+   "Language": 5,
+   "Text": "\u4e16\u754c\u3068\u74b0\u5883"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc138\uacc4\uc640 \ud658\uacbd"
+  },
+  {
+   "Language": 7,
+   "Text": "WELT & UMWELT"
+  },
+  {
+   "Language": 8,
+   "Text": "MONDE ET ENVIRONNEMENT"
+  },
+  {
+   "Language": 9,
+   "Text": "DUNIA & LINGKUNGAN"
+  },
+  {
+   "Language": 10,
+   "Text": "D\u00dcNYA VE \u00c7EVRE"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e42\u0e25\u0e01\u0e41\u0e25\u0e30\u0e2a\u0e34\u0e48\u0e07\u0e41\u0e27\u0e14\u0e25\u0e49\u0e2d\u0e21"
+  },
+  {
+   "Language": 12,
+   "Text": "TH\u1ebe GI\u1edaI & M\u00d4I TR\u01af\u1edcNG\nT\u00f2a nh\u00e0 Th\u1ebf gi\u1edbi"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u0639\u0627\u0644\u0645 \u0648\u0627\u0644\u0628\u064a\u0626\u0629"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0935\u093f\u0936\u094d\u0935 \u090f\u0935\u0902 \u092a\u0930\u094d\u092f\u093e\u0935\u0930\u0923"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b89\u0bb2\u0b95\u0bae\u0bcd & \u0b9a\u0bc1\u0bb1\u0bcd\u0bb1\u0bc1\u0b9a\u0bcd\u0b9a\u0bc2\u0bb4\u0bb2\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "WORLD & ENVIRONMENT"
+  },
+  {
+   "Language": 17,
+   "Text": "MONDO E AMBIENTE"
+  },
+  {
+   "Language": 18,
+   "Text": "\u015aWIAT I \u015aRODOWISKO"
+  },
+  {
+   "Language": 19,
+   "Text": "DUNIA & PERSEKITARAN"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09ac\u09bf\u09b6\u09cd\u09ac \u0993 \u09aa\u09b0\u09bf\u09ac\u09c7\u09b6"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1000\u1019\u1039\u1018\u102c\u1014\u103e\u1004\u1037\u103a \u1015\u1010\u103a\u101d\u1014\u103a\u1038\u1000\u103b\u1004\u103a"
+  },
+  {
+   "Language": 22,
+   "Text": "SVIJET I OKOLI\u0160"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039a\u039f\u03a3\u039c\u039f\u03a3 & \u03a0\u0395\u03a1\u0399\u0392\u0391\u039b\u039b\u039f\u039d"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d32\u0d4b\u0d15\u0d35\u0d41\u0d02 \u0d2a\u0d30\u0d3f\u0d38\u0d4d\u0d25\u0d3f\u0d24\u0d3f\u0d2f\u0d41\u0d02"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0935\u093f\u0936\u094d\u0935 \u0930 \u0935\u093e\u0924\u093e\u0935\u0930\u0923"
+  },
+  {
+   "Language": 26,
+   "Text": "LUME \u0218I MEDIU"
+  },
+  {
+   "Language": 27,
+   "Text": "MUNDO AT KAPALIGIRAN"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0421\u0412\u0406\u0422 \u0422\u0410 \u041d\u0410\u0412\u041a\u041e\u041b\u0418\u0428\u041d\u0404 \u0421\u0415\u0420\u0415\u0414\u041e\u0412\u0418\u0429\u0415"
+  }
+ ]
+}

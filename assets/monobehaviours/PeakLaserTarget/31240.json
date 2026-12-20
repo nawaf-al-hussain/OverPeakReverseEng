@@ -1,0 +1,21 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 11579
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 7600078848
+ },
+ "m_Name": "",
+ "IncludeChildColliders": 0,
+ "SyncWithPeakCombat": 1,
+ "PeakCombatHitSFX": 1,
+ "CooldownInterval": 0.20000000298023224,
+ "OnProjectileHit": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ }
+}

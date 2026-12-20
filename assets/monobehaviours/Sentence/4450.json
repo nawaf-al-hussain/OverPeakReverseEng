@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Seq7_BeforeNullum (1)",
+ "DefaultText": "Good.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u597d\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Bueno."
+  },
+  {
+   "Language": 3,
+   "Text": "Bom."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0425\u043e\u0440\u043e\u0448\u043e."
+  },
+  {
+   "Language": 5,
+   "Text": "\u3044\u3044\u3067\u3059\u306d\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc88b\uc2b5\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "Gut."
+  },
+  {
+   "Language": 8,
+   "Text": "Bon."
+  },
+  {
+   "Language": 9,
+   "Text": "Bagus."
+  },
+  {
+   "Language": 10,
+   "Text": "\u0130yi."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e14\u0e35"
+  },
+  {
+   "Language": 12,
+   "Text": "T\u1ed1t."
+  },
+  {
+   "Language": 13,
+   "Text": "\u062c\u064a\u062f."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0905\u091a\u094d\u091b\u093e\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bb2\u0bcd\u0bb2\u0ba4\u0bc1."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d8\u05d5\u05d1."
+  },
+  {
+   "Language": 17,
+   "Text": "Buono."
+  },
+  {
+   "Language": 18,
+   "Text": "Dobrze."
+  },
+  {
+   "Language": 19,
+   "Text": "Bagus."
+  },
+  {
+   "Language": 20,
+   "Text": "\u09ad\u09be\u09b2\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1000\u1031\u102c\u1004\u103a\u1038\u1015\u103c\u102e\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Dobro."
+  },
+  {
+   "Language": 23,
+   "Text": "\u039a\u03b1\u03bb\u03cc."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d32\u0d4d\u0d32\u0d24\u0d4d."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0930\u093e\u092e\u094d\u0930\u094b\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Bun."
+  },
+  {
+   "Language": 27,
+   "Text": "Maganda."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0414\u043e\u0431\u0440\u0435."
+  }
+ ]
+}

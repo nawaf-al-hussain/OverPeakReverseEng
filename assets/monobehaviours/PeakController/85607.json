@@ -1,0 +1,255 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 585
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 17666408448
+ },
+ "m_Name": "",
+ "state": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "CharacterController": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "MainCamera": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "MainCamera_T": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "CameraController": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "Head": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "UpperChest": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "RightHand": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "PeakAnimator": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "SFX": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "DeadCameraAnimation": {
+  "m_FileID": 2,
+  "m_PathID": 4249
+ },
+ "Animator": {
+  "m_FileID": 0,
+  "m_PathID": 83613
+ },
+ "MouthSync": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "ShapeKeyMediator": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "Input": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "Locomotion": {
+  "WalkSpeed": 3.0,
+  "RunSpeed": 12.0,
+  "CrashLandFriction": 65.0
+ },
+ "Flight": {
+  "FlightHitMask": {
+   "id": "Ground"
+  },
+  "HoverSpeed": 25.0,
+  "FlightSpeed": {
+   "x": 45.0,
+   "y": 65.0
+  },
+  "FlightAcceleration": 0.6000000238418579,
+  "FlightRotation": 2.0,
+  "FlightCheckDistanceRadius": {
+   "x": 2.0,
+   "y": 0.5
+  },
+  "FlightCheckMask": {
+   "id": "Flight Fwd Obstucle Check"
+  }
+ },
+ "Interaction": {
+  "FlightCheckMask": {
+   "id": "Flight Fwd Obstucle Check"
+  },
+  "FrontSurfaceCheckDistance": 2.0,
+  "FrontSurfaceCheckRadius": 0.5
+ },
+ "Lifting": {
+  "Lift_Radius": {
+   "x": 20.0,
+   "y": 400.0
+  },
+  "LiftAeroIndicator": {
+   "m_FileID": 0,
+   "m_PathID": 85499
+  },
+  "InterationIndicator": {
+   "m_FileID": 0,
+   "m_PathID": 85364
+  },
+  "CurrentLiftingVehicle": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "V_Lift_Curve": {
+   "m_Curve": [
+    {
+     "time": 0.0,
+     "value": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0,
+     "weightedMode": 0,
+     "inWeight": 0.0,
+     "outWeight": 0.0
+    },
+    {
+     "time": 1.0,
+     "value": 1.0,
+     "inSlope": 2.0,
+     "outSlope": 2.0,
+     "weightedMode": 0,
+     "inWeight": 0.0,
+     "outWeight": 0.0
+    }
+   ],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  },
+  "CurrentLiftingPed": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "p_Carry": {
+   "m_FileID": 2,
+   "m_PathID": 4246
+  },
+  "p_NeckGrab": {
+   "m_FileID": 2,
+   "m_PathID": 4248
+  },
+  "p_FlyGrab": {
+   "m_FileID": 2,
+   "m_PathID": 4247
+  },
+  "Interaction_Radius": {
+   "x": 8.0,
+   "y": 64.0
+  }
+ },
+ "Laser": {
+  "VFX": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "ActiveProjectile": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "_LayerMask": {
+   "id": "Laser"
+  },
+  "LaserShake": {
+   "m_FileID": 2,
+   "m_PathID": 4252
+  },
+  "LaserStartTime": 0.5,
+  "CutsceneLaserTarget": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "CustomLaserMode": 0,
+  "CustomLaserTarget": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  }
+ },
+ "Combat": {
+  "TrailEffect": {
+   "m_FileID": 0,
+   "m_PathID": 83788
+  },
+  "m_LayerMask": {
+   "m_Bits": 4294967295
+  },
+  "SnapRadius": 20.0,
+  "HitBox": {
+   "m_FileID": 0,
+   "m_PathID": 85070
+  }
+ },
+ "LookIK": {
+  "enabled": 1,
+  "smooth": 3.0,
+  "maxYaw": 60.0,
+  "maxPitch": 40.0,
+  "neckRatio": 0.30000001192092896,
+  "headRatio": 0.699999988079071
+ },
+ "GroundCheck": {
+  "transform": {
+   "m_FileID": 0,
+   "m_PathID": 22525
+  },
+  "offset": 0.0,
+  "radius": 0.30000001192092896,
+  "distance": 100.0,
+  "layers": {
+   "m_Bits": 67108929
+  },
+  "height": 0.0,
+  "_hitPoint": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0
+  },
+  "_hitNormal": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0
+  },
+  "_groundAngle": 0.0,
+  "_hitTransform": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "_hitCollider": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  }
+ },
+ "GroundCheckHeight": 1.5,
+ "FaceToFaceAngle": 145.0,
+ "FaceToFaceHoldTime": 1.0,
+ "_force": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ }
+}

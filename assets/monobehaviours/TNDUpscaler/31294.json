@@ -1,0 +1,49 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 11701
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23085449216
+ },
+ "m_Name": "",
+ "upscalerChain": [
+  "TND.Upscaling.SGSR1.SGSR1UpscalerPlugin"
+ ],
+ "qualityMode": -1,
+ "enableSharpening": 0,
+ "sharpness": 0.5,
+ "injectionPoint": 0,
+ "upscalerSettings": [
+  {
+   "identifier": "TND.Upscaling.SGSR2.SGSR2UpscalerPlugin",
+   "settings": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "identifier": "TND.Upscaling.SGSR1.SGSR1UpscalerPlugin",
+   "settings": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  }
+ ],
+ "autoGenerateReactiveMask": 0,
+ "autoReactiveSettings": {
+  "scale": 0.8999999761581421,
+  "cutoffThreshold": 0.05000000074505806,
+  "binaryValue": 0.5,
+  "flags": 13
+ },
+ "enableCustomReactiveMask": 0,
+ "customReactiveMaskLayer": {
+  "m_Bits": 0
+ },
+ "autoTextureUpdate": 1,
+ "updateInterval": 2.0,
+ "additionalBias": 1.0
+}

@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Doctor1_TalkEnd (2)",
+ "DefaultText": "No.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4e0d\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "No."
+  },
+  {
+   "Language": 3,
+   "Text": "N\u00e3o."
+  },
+  {
+   "Language": 4,
+   "Text": "\u041d\u0435\u0442."
+  },
+  {
+   "Language": 5,
+   "Text": "\u3044\u3044\u3048\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc544\ub2c8\uc694."
+  },
+  {
+   "Language": 7,
+   "Text": "NEIN."
+  },
+  {
+   "Language": 8,
+   "Text": "Non."
+  },
+  {
+   "Language": 9,
+   "Text": "TIDAK."
+  },
+  {
+   "Language": 10,
+   "Text": "HAYIR."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e25\u0e02\u0e17\u0e35\u0e48"
+  },
+  {
+   "Language": 12,
+   "Text": "KH\u00d4NG."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0644\u0627."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0928\u0939\u0940\u0902\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b87\u0bb2\u0bcd\u0bb2\u0bc8."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05dc\u05b9\u05d0."
+  },
+  {
+   "Language": 17,
+   "Text": "NO."
+  },
+  {
+   "Language": 18,
+   "Text": "NIE."
+  },
+  {
+   "Language": 19,
+   "Text": "Tidak."
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a8\u09be\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1019\u101f\u102f\u1010\u103a\u1018\u1030\u1038\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Ne."
+  },
+  {
+   "Language": 23,
+   "Text": "\u039f\u03c7\u03b9."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d07\u0d32\u0d4d\u0d32."
+  },
+  {
+   "Language": 25,
+   "Text": "\u091b\u0948\u0928\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Nu."
+  },
+  {
+   "Language": 27,
+   "Text": "Hindi."
+  },
+  {
+   "Language": 28,
+   "Text": "\u041d\u0456."
+  }
+ ]
+}

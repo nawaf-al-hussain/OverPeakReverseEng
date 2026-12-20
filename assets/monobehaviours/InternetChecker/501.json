@@ -1,0 +1,38 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 17
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 39309017088
+ },
+ "m_Name": "",
+ "checkInterval": 15.0,
+ "isConnected": 0,
+ "_noInternet": {
+  "m_FileID": 0,
+  "m_PathID": 150
+ },
+ "_loading": {
+  "m_FileID": 0,
+  "m_PathID": 189
+ },
+ "_debug": {
+  "m_FileID": 0,
+  "m_PathID": 540
+ },
+ "_retryButton": {
+  "m_FileID": 0,
+  "m_PathID": 545
+ },
+ "_offlineMessage": {
+  "m_FileID": 2,
+  "m_PathID": 168
+ },
+ "_checkFailedMessage": {
+  "m_FileID": 2,
+  "m_PathID": 166
+ }
+}

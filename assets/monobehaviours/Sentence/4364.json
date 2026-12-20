@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "TimeOfDay_Auto",
+ "DefaultText": "Time of Day: <color=red>Auto</color>",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4e00\u5929\u4e2d\u7684\u65f6\u95f4\uff1a<color=red>Auto</color>"
+  },
+  {
+   "Language": 2,
+   "Text": "Hora del d\u00eda: <color=red>Auto</color>"
+  },
+  {
+   "Language": 3,
+   "Text": "Hora do dia: <color=red>Auto</color>"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0412\u0440\u0435\u043c\u044f \u0441\u0443\u0442\u043e\u043a: <color=red>Auto</color>"
+  },
+  {
+   "Language": 5,
+   "Text": "\u6642\u523b: <color=red>Auto</color>"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc2dc\uac04: <color=red>Auto</color>"
+  },
+  {
+   "Language": 7,
+   "Text": "Tageszeit: <color=red>Auto</color>"
+  },
+  {
+   "Language": 8,
+   "Text": "Heure : <color=red>Auto</color>"
+  },
+  {
+   "Language": 9,
+   "Text": "Waktu: <color=red>Auto</color>"
+  },
+  {
+   "Language": 10,
+   "Text": "G\u00fcn\u00fcn Saati: <color=red>Auto</color>"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e27\u0e25\u0e32\u0e02\u0e2d\u0e07\u0e27\u0e31\u0e19: <color=red>Auto</color>"
+  },
+  {
+   "Language": 12,
+   "Text": "Th\u1eddi gian trong ng\u00e0y: <color=red>Auto</color>"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u0648\u0642\u062a \u0645\u0646 \u0627\u0644\u064a\u0648\u0645: <color=red>Auto</color>"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0926\u093f\u0928 \u0915\u093e \u0938\u092e\u092f: <color=red>Auto</color>"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bbe\u0bb3\u0bbf\u0ba9\u0bcd \u0ba8\u0bc7\u0bb0\u0bae\u0bcd: <color=red>Auto</color>"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e9\u05e2\u05d4 \u05d1\u05d9\u05d5\u05dd: <color=red>Auto</color>"
+  },
+  {
+   "Language": 17,
+   "Text": "Ora del giorno: <color=red>Auto</color>"
+  },
+  {
+   "Language": 18,
+   "Text": "Pora dnia: <color=red>Auto</color>"
+  },
+  {
+   "Language": 19,
+   "Text": "Masa Hari: <color=red>Aauto</color>"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a6\u09bf\u09a8\u09c7\u09b0 \u09b8\u09ae\u09af\u09bc: <color=red>Auto</color>"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1014\u1031\u1037\u1021\u1001\u103b\u102d\u1014\u103a- <color=red>Auto</color>"
+  },
+  {
+   "Language": 22,
+   "Text": "Doba dana: <color=red>Auto</color>"
+  },
+  {
+   "Language": 23,
+   "Text": "\u038f\u03c1\u03b1 \u03c4\u03b7\u03c2 \u03b7\u03bc\u03ad\u03c1\u03b1\u03c2: <color=red>Auto</color>"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d26\u0d3f\u0d35\u0d38\u0d24\u0d4d\u0d24\u0d46 \u0d38\u0d2e\u0d2f\u0d02: <color=red>Auto</color>"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0926\u093f\u0928\u0915\u094b \u0938\u092e\u092f: <color=red>Auto</color>"
+  },
+  {
+   "Language": 26,
+   "Text": "Ora: <color=red>Auto</color>"
+  },
+  {
+   "Language": 27,
+   "Text": "Oras ng Araw: <color=red>Aauto</color>"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0427\u0430\u0441 \u0434\u043e\u0431\u0438: <color=red>Auto</color>"
+  }
+ ]
+}

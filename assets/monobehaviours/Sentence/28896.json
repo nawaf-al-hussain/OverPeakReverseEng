@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "SWAT (Cursing) (3) (0)",
+ "DefaultText": "STAY TOGETHER!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5728\u4e00\u8d77\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1MANT\u00c9NGASE JUNTOS!"
+  },
+  {
+   "Language": 3,
+   "Text": "FIQUEM JUNTOS!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041e\u0421\u0422\u0410\u0412\u0410\u0419\u0422\u0415\u0421\u042c \u0412\u041c\u0415\u0421\u0422\u0415!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u4e00\u7dd2\u306b\u3044\u3066\u306d\uff01"
+  },
+  {
+   "Language": 6,
+   "Text": "\ud568\uaed8\ud574\uc694!"
+  },
+  {
+   "Language": 7,
+   "Text": "BLEIBEN SIE ZUSAMMEN!"
+  },
+  {
+   "Language": 8,
+   "Text": "RESTEZ ENSEMBLE\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "TINGGAL BERSAMA!"
+  },
+  {
+   "Language": 10,
+   "Text": "B\u0130RL\u0130KTE KALIN!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2d\u0e22\u0e39\u0e48\u0e14\u0e49\u0e27\u0e22\u0e01\u0e31\u0e19!"
+  },
+  {
+   "Language": 12,
+   "Text": "C\u00d9NG NHAU!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0628\u0642\u0648\u0627 \u0645\u0639\u064b\u0627!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u090f\u0915 \u0938\u093e\u0925 \u0930\u0939\u0947\u0902!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b92\u0ba9\u0bcd\u0bb1\u0bbe\u0b95 \u0b87\u0bb0\u0bc1\u0b99\u0bcd\u0b95\u0bb3\u0bcd!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05d9\u05e9\u05d0\u05e8\u05d5 \u05d1\u05d9\u05d7\u05d3!"
+  },
+  {
+   "Language": 17,
+   "Text": "STIAMO INSIEME!"
+  },
+  {
+   "Language": 18,
+   "Text": "B\u0104D\u0179CIE RAZEM!"
+  },
+  {
+   "Language": 19,
+   "Text": "KEKAL BERSAMA!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u098f\u0995\u09b8\u09be\u09a5\u09c7 \u09a5\u09be\u0995\u09c1\u09a8!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u1010\u1030\u1014\u1031\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "OSTANIMO ZAJEDNO!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039c\u0395\u0399\u039d\u0395\u03a4\u0395 \u039c\u0391\u0396\u0399!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d12\u0d30\u0d41\u0d2e\u0d3f\u0d1a\u0d4d\u0d1a\u0d4d \u0d28\u0d3f\u0d7d\u0d15\u0d4d\u0d15\u0d42!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0938\u0901\u0917\u0948 \u0930\u0939\u0928\u0941\u0939\u094b\u0938\u094d!"
+  },
+  {
+   "Language": 26,
+   "Text": "R\u0102M\u0102\u021aI \u00ceMPREUN\u0102!"
+  },
+  {
+   "Language": 27,
+   "Text": "MAGKASAMA!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0411\u0423\u0414\u0410\u0419\u0422\u0415 \u0420\u0410\u0417\u041e\u041c!"
+  }
+ ]
+}

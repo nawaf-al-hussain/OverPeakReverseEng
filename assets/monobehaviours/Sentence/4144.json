@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Defeat the Nullum Golem (Title)",
+ "DefaultText": "Defeat the Nullum",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u51fb\u8d25\u96f6\u70b9"
+  },
+  {
+   "Language": 2,
+   "Text": "Derrota al Nullum"
+  },
+  {
+   "Language": 3,
+   "Text": "Derrote o Nullum"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041f\u043e\u0431\u0435\u0434\u0438\u0442\u044c \u041d\u0443\u043b\u043b\u0443\u043c\u0430"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30cc\u30e9\u30e0\u3092\u5012\u3059"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub110\ub7fc\uc744 \ubb3c\ub9ac\uce58\uc138\uc694"
+  },
+  {
+   "Language": 7,
+   "Text": "Besiege das Nullum"
+  },
+  {
+   "Language": 8,
+   "Text": "Vaincre le Nullum"
+  },
+  {
+   "Language": 9,
+   "Text": "Kalahkan Nullum"
+  },
+  {
+   "Language": 10,
+   "Text": "Nullum'u Yenin"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e2d\u0e32\u0e0a\u0e19\u0e30 Nullum"
+  },
+  {
+   "Language": 12,
+   "Text": "\u0110\u00e1nh b\u1ea1i Nullum"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0647\u0632\u0645 Nullum"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0928\u0932\u094d\u0932\u092e \u0915\u094b \u0939\u0930\u093e\u090f\u0902"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bc1\u0bb2\u0bcd\u0bb2\u0ba4\u0bcd\u0ba4\u0bc8 \u0ba4\u0bcb\u0bb1\u0bcd\u0b95\u0b9f\u0bbf\u0b95\u0bcd\u0b95\u0bb5\u0bc1\u0bae\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05d1\u05e1 \u05d0\u05ea Nullum"
+  },
+  {
+   "Language": 17,
+   "Text": "Sconfiggi il Nullum"
+  },
+  {
+   "Language": 18,
+   "Text": "Pokonaj Nullum"
+  },
+  {
+   "Language": 19,
+   "Text": "Kalahkan Nullum"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a8\u09b2\u09c1\u09ae\u0995\u09c7 \u09aa\u09b0\u09be\u099c\u09bf\u09a4 \u0995\u09b0\u09c1\u09a8"
+  },
+  {
+   "Language": 21,
+   "Text": "Nullum \u1000\u102d\u102f\u1021\u1014\u102d\u102f\u1004\u103a\u101a\u1030\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Porazite Nulluma"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039d\u03b9\u03ba\u03ae\u03c3\u03c4\u03b5 \u03c4\u03bf Nullum"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d41\u0d32\u0d4d\u0d32\u0d24\u0d4d\u0d24\u0d46 \u0d2a\u0d30\u0d3e\u0d1c\u0d2f\u0d2a\u0d4d\u0d2a\u0d46\u0d1f\u0d41\u0d24\u0d4d\u0d24\u0d41\u0d15"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0928\u0932\u092e\u0932\u093e\u0908 \u092a\u0930\u093e\u091c\u093f\u0924 \u0917\u0930\u094d\u0928\u0941\u0939\u094b\u0938\u094d"
+  },
+  {
+   "Language": 26,
+   "Text": "\u00cenvinge Nullum"
+  },
+  {
+   "Language": 27,
+   "Text": "Talunin ang Nullum"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041f\u0435\u0440\u0435\u043c\u043e\u0433\u0442\u0438 Nullum"
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_03 (BumpReaction) (Fanatic) (1) (0)",
+ "DefaultText": "Oh, come on!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u54e6\uff0c\u6765\u5427\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1Oh, vamos!"
+  },
+  {
+   "Language": 3,
+   "Text": "Ah, vamos l\u00e1!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041e\u0439, \u0434\u0430 \u043b\u0430\u0434\u043d\u043e!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u3042\u3042\u3001\u3055\u3042\uff01"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc544, \uc5b4\uc11c!"
+  },
+  {
+   "Language": 7,
+   "Text": "Oh, komm schon!"
+  },
+  {
+   "Language": 8,
+   "Text": "Oh, allez\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "Oh, ayolah!"
+  },
+  {
+   "Language": 10,
+   "Text": "Ah, hadi!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e2d\u0e32\u0e19\u0e48\u0e32!"
+  },
+  {
+   "Language": 12,
+   "Text": "\u1ed2, th\u00f4i n\u00e0o!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0623\u0648\u0647\u060c \u0647\u064a\u0627!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0913\u0939, \u091a\u0932\u094b!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b93, \u0bb5\u0bbe\u0bb0\u0bc1\u0b99\u0bcd\u0b95\u0bb3\u0bcd!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05d5, \u05e7\u05d3\u05d9\u05de\u05d4!"
+  },
+  {
+   "Language": 17,
+   "Text": "Oh, andiamo!"
+  },
+  {
+   "Language": 18,
+   "Text": "Och, daj spok\u00f3j!"
+  },
+  {
+   "Language": 19,
+   "Text": "Oh, ayuh!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0993\u09b9, \u0986\u09b8\u09c1\u09a8!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u102d\u102f\u1038\u104a \u101c\u102c\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Ma daj!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a9, \u03ad\u03bb\u03b1!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d13, \u0d35\u0d30\u0d42!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0913\u0939, \u0906\u0909\u0928\u0941\u0939\u094b\u0938\u094d!"
+  },
+  {
+   "Language": 26,
+   "Text": "O, haide!"
+  },
+  {
+   "Language": 27,
+   "Text": "Oh, halika!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041d\u0443 \u0434\u0430\u0432\u0430\u0439!"
+  }
+ ]
+}

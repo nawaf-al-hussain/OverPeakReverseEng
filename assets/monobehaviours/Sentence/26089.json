@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Mira_End (2)",
+ "DefaultText": "Anyway...",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u65e0\u8bba\u5982\u4f55......"
+  },
+  {
+   "Language": 2,
+   "Text": "De todos modos..."
+  },
+  {
+   "Language": 3,
+   "Text": "Enfim..."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0412 \u043b\u044e\u0431\u043e\u043c \u0441\u043b\u0443\u0447\u0430\u0435..."
+  },
+  {
+   "Language": 5,
+   "Text": "\u3068\u306b\u304b\u304f..."
+  },
+  {
+   "Language": 6,
+   "Text": "\uc544\ubb34\ud2bc..."
+  },
+  {
+   "Language": 7,
+   "Text": "Wie auch immer..."
+  },
+  {
+   "Language": 8,
+   "Text": "Quoi qu'il en soit..."
+  },
+  {
+   "Language": 9,
+   "Text": "Pokoknya..."
+  },
+  {
+   "Language": 10,
+   "Text": "Neyse..."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e2d\u0e32\u0e25\u0e48\u0e30..."
+  },
+  {
+   "Language": 12,
+   "Text": "D\u00f9 sao th\u00ec..."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0639\u0644\u0649 \u0623\u064a\u0629 \u062d\u0627\u0644..."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0935\u0948\u0938\u0947 \u092d\u0940..."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b8e\u0baa\u0bcd\u0baa\u0b9f\u0bbf\u0baf\u0bc1\u0bae\u0bcd..."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d1\u05db\u05dc \u05de\u05e7\u05e8\u05d4..."
+  },
+  {
+   "Language": 17,
+   "Text": "Comunque..."
+  },
+  {
+   "Language": 18,
+   "Text": "Tak czy inaczej..."
+  },
+  {
+   "Language": 19,
+   "Text": "Bagaimanapun..."
+  },
+  {
+   "Language": 20,
+   "Text": "\u09af\u09be\u0987\u09b9\u09cb\u0995..."
+  },
+  {
+   "Language": 21,
+   "Text": "\u1018\u102c\u1015\u1032\u1016\u103c\u1005\u103a\u1016\u103c\u1005\u103a..."
+  },
+  {
+   "Language": 22,
+   "Text": "U svakom slu\u010daju..."
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a4\u03ad\u03bb\u03bf\u03c2 \u03c0\u03ac\u03bd\u03c4\u03c9\u03bd..."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d0e\u0d28\u0d4d\u0d24\u0d3e\u0d2f\u0d3e\u0d32\u0d41\u0d02..."
+  },
+  {
+   "Language": 25,
+   "Text": "\u091c\u0947 \u092d\u090f \u092a\u0928\u093f..."
+  },
+  {
+   "Language": 26,
+   "Text": "Oricum..."
+  },
+  {
+   "Language": 27,
+   "Text": "Anyway..."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u0441\u0435 \u043e\u0434\u043d\u043e..."
+  }
+ ]
+}

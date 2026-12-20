@@ -1,0 +1,38 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1272
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 48419045376
+ },
+ "m_Name": "",
+ "Health": 100.0,
+ "IncomingDamageMultiplier": 1.0,
+ "Priority": 0,
+ "IncludeChildColliders": 0,
+ "InvokeOnHit_WhenDead": 1,
+ "DontSnap": 0,
+ "SnapClosestPoint": 0,
+ "SnapRadiusOffset": {
+  "x": 2.609999895095825,
+  "y": 1.1299999952316284
+ },
+ "HitImpact": {
+  "category": "Hit Impact",
+  "id": "Metal",
+  "index": 0
+ },
+ "OnHit": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "OnDead": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ }
+}

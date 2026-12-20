@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_01 (BumpReaction) (Bold) (1) (0)",
+ "DefaultText": "Yeah, yeah, you're scary.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u662f\u554a\u662f\u554a\uff0c\u4f60\u5f88\u53ef\u6015\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "S\u00ed, s\u00ed, das miedo."
+  },
+  {
+   "Language": 3,
+   "Text": "Sim, sim, voc\u00ea \u00e9 assustador."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0414\u0430, \u0434\u0430, \u0442\u044b \u0441\u0442\u0440\u0430\u0448\u043d\u044b\u0439."
+  },
+  {
+   "Language": 5,
+   "Text": "\u3046\u3093\u3001\u3046\u3093\u3001\u6016\u3044\u3088\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc751, \uc751, \ub108 \ubb34\uc11c\uc6b4 \ub188\uc774\uad6c\ub098."
+  },
+  {
+   "Language": 7,
+   "Text": "Ja, ja, du bist gruselig."
+  },
+  {
+   "Language": 8,
+   "Text": "Ouais, ouais, tu fais peur."
+  },
+  {
+   "Language": 9,
+   "Text": "Ya, ya, kamu menakutkan."
+  },
+  {
+   "Language": 10,
+   "Text": "Evet, evet, \u00e7ok korkutucusun."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e43\u0e0a\u0e48 \u0e43\u0e0a\u0e48 \u0e04\u0e38\u0e13\u0e19\u0e48\u0e32\u0e01\u0e25\u0e31\u0e27\u0e21\u0e32\u0e01"
+  },
+  {
+   "Language": 12,
+   "Text": "V\u00e2ng, v\u00e2ng, b\u1ea1n th\u1eadt \u0111\u00e1ng s\u1ee3."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0646\u0639\u0645\u060c \u0646\u0639\u0645\u060c \u0623\u0646\u062a \u0645\u062e\u064a\u0641."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0939\u093e\u0901, \u0939\u093e\u0901, \u0924\u0941\u092e \u0921\u0930\u093e\u0935\u0928\u0947 \u0939\u094b\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b86\u0bae\u0bbe\u0bae\u0bcd, \u0b86\u0bae\u0bbe\u0bae\u0bcd, \u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0baa\u0baf\u0bae\u0bbe\u0b95 \u0b87\u0bb0\u0bc1\u0b95\u0bcd\u0b95\u0bbf\u0bb1\u0bc0\u0bb0\u0bcd\u0b95\u0bb3\u0bcd."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05db\u05df, \u05db\u05df, \u05d0\u05ea\u05d4 \u05de\u05e4\u05d7\u05d9\u05d3."
+  },
+  {
+   "Language": 17,
+   "Text": "S\u00ec, s\u00ec, sei spaventoso."
+  },
+  {
+   "Language": 18,
+   "Text": "Tak, tak, jeste\u015b straszny."
+  },
+  {
+   "Language": 19,
+   "Text": "Ya, ya, kamu menakutkan."
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b9\u09cd\u09af\u09be\u0981, \u09b9\u09cd\u09af\u09be\u0981, \u0986\u09aa\u09a8\u09bf \u09ad\u09af\u09bc\u09be\u09a8\u0995\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101f\u102f\u1010\u103a\u1010\u101a\u103a\u104a \u1019\u1004\u103a\u1038\u1000\u103c\u1031\u102c\u1000\u103a\u1005\u101b\u102c\u1000\u1031\u102c\u1004\u103a\u1038\u1010\u101a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Da, da, stra\u0161ljiv si."
+  },
+  {
+   "Language": 23,
+   "Text": "\u039d\u03b1\u03b9, \u03bd\u03b1\u03b9, \u03b5\u03af\u03c3\u03b1\u03b9 \u03c4\u03c1\u03bf\u03bc\u03b1\u03ba\u03c4\u03b9\u03ba\u03cc\u03c2."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d05\u0d24\u0d46, \u0d05\u0d24\u0d46, \u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d7e \u0d2d\u0d2f\u0d19\u0d4d\u0d15\u0d30\u0d28\u0d3e\u0d23\u0d4d."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0939\u094b, \u0939\u094b, \u0924\u092a\u093e\u0908\u0902 \u0921\u0930\u0932\u093e\u0917\u094d\u0926\u094b \u0939\u0941\u0928\u0941\u0939\u0941\u0928\u094d\u091b\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Da, da, e\u0219ti \u00eenfrico\u0219\u0103tor."
+  },
+  {
+   "Language": 27,
+   "Text": "Oo, oo, nakakatakot ka."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0422\u0430\u043a, \u0442\u0430\u043a, \u0442\u0438 \u0441\u0442\u0440\u0430\u0448\u043d\u0430."
+  }
+ ]
+}

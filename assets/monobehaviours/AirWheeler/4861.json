@@ -1,0 +1,80 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 885
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 29595009024
+ },
+ "m_Name": "",
+ "ColorPalette": {
+  "m_FileID": 4,
+  "m_PathID": 27964
+ },
+ "VehicleLight": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "FreezeMultiplier": 1.0,
+ "VehicleBodyForFire": {
+  "m_FileID": 0,
+  "m_PathID": 3327
+ },
+ "FireScale": 2.0,
+ "EngineExplodeSpeed": 1.0,
+ "LiftOffset": 0.0,
+ "LiftCameraDistance": 2.0,
+ "NPC_RagdollOnCollide": 1,
+ "CanPark": 1,
+ "PursuitVehicle": 0,
+ "SteerValue": 0.0,
+ "Health": 100.0,
+ "ManualBreak": 0,
+ "isGrounded": 0,
+ "PanicMode": 0,
+ "LOD0": {
+  "m_FileID": 0,
+  "m_PathID": 1758
+ },
+ "LOD1": {
+  "m_FileID": 0,
+  "m_PathID": 1161
+ },
+ "CrashBuildingOnCollide": 0,
+ "AutoSetupMaterialProperty": 0,
+ "UseRandomMaterial": 1,
+ "RandomMaterials": [
+  {
+   "m_FileID": 4,
+   "m_PathID": 276
+  },
+  {
+   "m_FileID": 4,
+   "m_PathID": 277
+  },
+  {
+   "m_FileID": 4,
+   "m_PathID": 278
+  },
+  {
+   "m_FileID": 4,
+   "m_PathID": 279
+  },
+  {
+   "m_FileID": 4,
+   "m_PathID": 279
+  }
+ ],
+ "Propeller": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "PropellerRotation": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "ConfirmCrash": 0
+}

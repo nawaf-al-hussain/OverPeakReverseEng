@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Game Settings",
+ "DefaultText": "Game",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6e38\u620f"
+  },
+  {
+   "Language": 2,
+   "Text": "Juego"
+  },
+  {
+   "Language": 3,
+   "Text": "Jogo"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0418\u0433\u0440\u0430"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30b2\u30fc\u30e0"
+  },
+  {
+   "Language": 6,
+   "Text": "\uac8c\uc784"
+  },
+  {
+   "Language": 7,
+   "Text": "Spiel"
+  },
+  {
+   "Language": 8,
+   "Text": "Jeu"
+  },
+  {
+   "Language": 9,
+   "Text": "Permainan"
+  },
+  {
+   "Language": 10,
+   "Text": "Oyunu"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e01\u0e21"
+  },
+  {
+   "Language": 12,
+   "Text": "Tr\u00f2 ch\u01a1i"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0644\u0639\u0628\u0629"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0917\u0947\u092e"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b95\u0bc7\u0bae\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05de\u05b4\u05e9\u05c2\u05b0\u05d7\u05b8\u05e7"
+  },
+  {
+   "Language": 17,
+   "Text": "Gioco"
+  },
+  {
+   "Language": 18,
+   "Text": "Gra"
+  },
+  {
+   "Language": 19,
+   "Text": "Permainan"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0997\u09c7\u09ae"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1002\u102d\u1019\u103a\u1038"
+  },
+  {
+   "Language": 22,
+   "Text": "Igra"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a0\u03b1\u03b9\u03c7\u03bd\u03af\u03b4\u03b9"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d17\u0d46\u0d2f\u0d3f\u0d02"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0916\u0947\u0932"
+  },
+  {
+   "Language": 26,
+   "Text": "Joc"
+  },
+  {
+   "Language": 27,
+   "Text": "Laro"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0413\u0440\u0430"
+  }
+ ]
+}

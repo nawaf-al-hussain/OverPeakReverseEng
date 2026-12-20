@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_02 (BumpReaction) (Timid) (2) (0)",
+ "DefaultText": "Whoa..",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u54c7.."
+  },
+  {
+   "Language": 2,
+   "Text": "Vaya.."
+  },
+  {
+   "Language": 3,
+   "Text": "Uau.."
+  },
+  {
+   "Language": 4,
+   "Text": "\u041e\u0433\u043e.."
+  },
+  {
+   "Language": 5,
+   "Text": "\u304a\u3063\u3068.."
+  },
+  {
+   "Language": 6,
+   "Text": "\uc6b0\uc640.."
+  },
+  {
+   "Language": 7,
+   "Text": "Whoa.."
+  },
+  {
+   "Language": 8,
+   "Text": "Whoa.."
+  },
+  {
+   "Language": 9,
+   "Text": "Wah.."
+  },
+  {
+   "Language": 10,
+   "Text": "Vay.."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2d\u0e49\u0e32\u0e27.."
+  },
+  {
+   "Language": 12,
+   "Text": "\u00d4i.."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0648\u0627\u0648.."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0935\u093e\u0939.."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b90\u0baf\u0bcb.."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d5\u05d5\u05d0\u05d5.."
+  },
+  {
+   "Language": 17,
+   "Text": "Whoa.."
+  },
+  {
+   "Language": 18,
+   "Text": "Ojej.."
+  },
+  {
+   "Language": 19,
+   "Text": "Wah.."
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b9\u09c1.."
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u102d\u102f\u1038.."
+  },
+  {
+   "Language": 22,
+   "Text": "Vau.."
+  },
+  {
+   "Language": 23,
+   "Text": "\u039f\u03c5\u03ac.."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d39\u0d42.."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0935\u093e\u0939.."
+  },
+  {
+   "Language": 26,
+   "Text": "Vai..."
+  },
+  {
+   "Language": 27,
+   "Text": "Aba.."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u0430\u0443.."
+  }
+ ]
+}

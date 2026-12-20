@@ -1,0 +1,33 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 15837691904
+ },
+ "m_Name": "DepthOfField",
+ "active": 0,
+ "enabled": {
+  "overrideState": 1,
+  "value": 1
+ },
+ "focusDistance": {
+  "overrideState": 1,
+  "value": 20.0
+ },
+ "aperture": {
+  "overrideState": 1,
+  "value": 20.0
+ },
+ "focalLength": {
+  "overrideState": 1,
+  "value": 1.0
+ },
+ "kernelSize": {
+  "overrideState": 1,
+  "value": 1
+ }
+}

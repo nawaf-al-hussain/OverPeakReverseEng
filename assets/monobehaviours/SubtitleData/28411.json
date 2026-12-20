@@ -1,0 +1,46 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "Crime2",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 2888
+ },
+ "subtitles": [
+  {
+   "_time": 0.06983239948749542,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26626
+   }
+  },
+  {
+   "_time": 0.22067038714885712,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26457
+   }
+  },
+  {
+   "_time": 0.4748603403568268,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27727
+   }
+  },
+  {
+   "_time": 0.7709497213363647,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 28697
+   }
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "ReactToNPC_Bad1 (0)",
+ "DefaultText": "What happened?",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u53d1\u751f\u4e86\u4ec0\u4e48\uff1f"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00bfQu\u00e9 pas\u00f3?"
+  },
+  {
+   "Language": 3,
+   "Text": "O que aconteceu?"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0427\u0442\u043e \u0441\u043b\u0443\u0447\u0438\u043b\u043e\u0441\u044c?"
+  },
+  {
+   "Language": 5,
+   "Text": "\u4f55\u304c\u8d77\u3053\u3063\u305f\u306e\u3067\u3059\u304b?"
+  },
+  {
+   "Language": 6,
+   "Text": "\ubb34\uc2a8 \uc77c\uc774 \uc77c\uc5b4\ub0ac\ub098\uc694?"
+  },
+  {
+   "Language": 7,
+   "Text": "Was ist passiert?"
+  },
+  {
+   "Language": 8,
+   "Text": "Que s\u2019est-il pass\u00e9\u00a0?"
+  },
+  {
+   "Language": 9,
+   "Text": "Apa yang terjadi?"
+  },
+  {
+   "Language": 10,
+   "Text": "Ne oldu?"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e01\u0e34\u0e14\u0e2d\u0e30\u0e44\u0e23\u0e02\u0e36\u0e49\u0e19?"
+  },
+  {
+   "Language": 12,
+   "Text": "Chuy\u1ec7n g\u00ec \u0111\u00e3 x\u1ea3y ra v\u1eady?"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0645\u0627\u0630\u0627 \u062d\u062f\u062b\u061f"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0915\u094d\u092f\u093e \u0939\u0941\u0906?"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b8e\u0ba9\u0bcd\u0ba9 \u0ba8\u0b9f\u0ba8\u0bcd\u0ba4\u0ba4\u0bc1?"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05de\u05d4 \u05e7\u05e8\u05d4?"
+  },
+  {
+   "Language": 17,
+   "Text": "Cosa \u00e8 successo?"
+  },
+  {
+   "Language": 18,
+   "Text": "Co si\u0119 sta\u0142o?"
+  },
+  {
+   "Language": 19,
+   "Text": "Apa yang berlaku?"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0995\u09bf \u09b9\u09af\u09bc\u09c7\u099b\u09c7?"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1018\u102c\u1016\u103c\u1005\u103a\u101e\u103d\u102c\u1038\u1010\u102c\u101c\u1032\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "\u0160to se dogodilo?"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a4\u03b9 \u03c3\u03c5\u03bd\u03ad\u03b2\u03b7;"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d0e\u0d28\u0d4d\u0d24\u0d3e\u0d23\u0d4d \u0d38\u0d02\u0d2d\u0d35\u0d3f\u0d1a\u0d4d\u0d1a\u0d24\u0d4d?"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0915\u0947 \u092d\u092f\u094b?"
+  },
+  {
+   "Language": 26,
+   "Text": "Ce s-a \u00eent\u00e2mplat?"
+  },
+  {
+   "Language": 27,
+   "Text": "Ano ang nangyari?"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0429\u043e \u0441\u0442\u0430\u043b\u043e\u0441\u044f?"
+  }
+ ]
+}

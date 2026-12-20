@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_01 (Struggle) (1) (3)",
+ "DefaultText": "I swear...",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6211\u53d1\u8a93..."
+  },
+  {
+   "Language": 2,
+   "Text": "Lo juro..."
+  },
+  {
+   "Language": 3,
+   "Text": "eu juro..."
+  },
+  {
+   "Language": 4,
+   "Text": "\u041a\u043b\u044f\u043d\u0443\u0441\u044c..."
+  },
+  {
+   "Language": 5,
+   "Text": "\u8a93\u3044\u307e\u3059..."
+  },
+  {
+   "Language": 6,
+   "Text": "\ub9f9\uc138\ud574\uc694..."
+  },
+  {
+   "Language": 7,
+   "Text": "Ich schw\u00f6re..."
+  },
+  {
+   "Language": 8,
+   "Text": "Je le jure..."
+  },
+  {
+   "Language": 9,
+   "Text": "Sumpah..."
+  },
+  {
+   "Language": 10,
+   "Text": "Yemin ederim..."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e09\u0e31\u0e19\u0e2a\u0e32\u0e1a\u0e32\u0e19..."
+  },
+  {
+   "Language": 12,
+   "Text": "T\u00f4i th\u1ec1..."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0623\u0642\u0633\u0645..."
+  },
+  {
+   "Language": 14,
+   "Text": "\u092e\u0948\u0902 \u0915\u0938\u092e \u0916\u093e\u0924\u093e \u0939\u0942\u0901..."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bbe\u0ba9\u0bcd \u0b9a\u0ba4\u0bcd\u0ba4\u0bbf\u0baf\u0bae\u0bcd \u0b9a\u0bc6\u0baf\u0bcd\u0b95\u0bbf\u0bb1\u0bc7\u0ba9\u0bcd..."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05e0\u05d9 \u05e0\u05e9\u05d1\u05e2..."
+  },
+  {
+   "Language": 17,
+   "Text": "Lo giuro..."
+  },
+  {
+   "Language": 18,
+   "Text": "Przysi\u0119gam..."
+  },
+  {
+   "Language": 19,
+   "Text": "Saya bersumpah..."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09ae\u09bf \u09b6\u09aa\u09a5 \u0995\u09b0\u099b\u09bf..."
+  },
+  {
+   "Language": 21,
+   "Text": "\u1004\u102b\u1000\u1010\u1031\u102c\u1037..."
+  },
+  {
+   "Language": 22,
+   "Text": "Kunem se..."
+  },
+  {
+   "Language": 23,
+   "Text": "\u039f\u03c1\u03ba\u03af\u03b6\u03bf\u03bc\u03b1\u03b9..."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d1e\u0d3e\u0d7b \u0d38\u0d24\u0d4d\u0d2f\u0d02 \u0d1a\u0d46\u0d2f\u0d4d\u0d2f\u0d41\u0d28\u0d4d\u0d28\u0d41..."
+  },
+  {
+   "Language": 25,
+   "Text": "\u092e \u0915\u0938\u092e \u0916\u093e\u0928\u094d\u091b\u0941..."
+  },
+  {
+   "Language": 26,
+   "Text": "Jur..."
+  },
+  {
+   "Language": 27,
+   "Text": "Sumusumpa ako..."
+  },
+  {
+   "Language": 28,
+   "Text": "\u041a\u043b\u044f\u043d\u0443\u0441\u044c..."
+  }
+ ]
+}

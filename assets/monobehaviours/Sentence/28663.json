@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_03 (BumpReaction) (Fanatic) (0) (0)",
+ "DefaultText": "Dude!!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u8001\u5144\uff01\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "Amigo!!"
+  },
+  {
+   "Language": 3,
+   "Text": "Cara!!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0427\u0443\u0432\u0430\u043a!!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u304a\u3044!!"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc57c!!"
+  },
+  {
+   "Language": 7,
+   "Text": "Alter!!"
+  },
+  {
+   "Language": 8,
+   "Text": "mec !!"
+  },
+  {
+   "Language": 9,
+   "Text": "Bung!!"
+  },
+  {
+   "Language": 10,
+   "Text": "Dostum!!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e44\u0e2d\u0e49\u0e2b\u0e19\u0e39!!"
+  },
+  {
+   "Language": 12,
+   "Text": "Anh b\u1ea1n!!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u064a\u0627 \u0635\u0627\u062d!!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092f\u093e\u0930!!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0ba3\u0bcd\u0baa\u0bb0\u0bc7!!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05d7\u05d9!!"
+  },
+  {
+   "Language": 17,
+   "Text": "Amico!!"
+  },
+  {
+   "Language": 18,
+   "Text": "Stary!!"
+  },
+  {
+   "Language": 19,
+   "Text": "Kawan!!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09ac\u09a8\u09cd\u09a7\u09c1!!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101e\u1030\u1004\u101a\u103a\u1001\u103b\u1004\u103a\u1038!!"
+  },
+  {
+   "Language": 22,
+   "Text": "\u010covje\u010de!!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03c6\u03af\u03bb\u03b5!!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d38\u0d41\u0d39\u0d43\u0d24\u0d4d\u0d24\u0d47!!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092f\u093e\u0930!!"
+  },
+  {
+   "Language": 26,
+   "Text": "Omule!!"
+  },
+  {
+   "Language": 27,
+   "Text": "Pare!!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0427\u0443\u0432\u0430\u043a!!"
+  }
+ ]
+}

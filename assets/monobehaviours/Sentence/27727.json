@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Crime2 (2)",
+ "DefaultText": "GET DOWN!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4e0b\u6765\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1BAJATE!"
+  },
+  {
+   "Language": 3,
+   "Text": "DES\u00c7A!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041b\u041e\u0416\u042c\u0421\u042f!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u964d\u308a\u3066\u304f\u3060\u3055\u3044\uff01"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub0b4\ub824\uc640!\n\uc9c0\uae08"
+  },
+  {
+   "Language": 7,
+   "Text": "Runter!"
+  },
+  {
+   "Language": 8,
+   "Text": "DESCENDEZ\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "TURUN!"
+  },
+  {
+   "Language": 10,
+   "Text": "\u0130N\u0130N \u0130N\u0130N!\n\u015e\u0130MD\u0130"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e25\u0e07\u0e44\u0e1b!"
+  },
+  {
+   "Language": 12,
+   "Text": "XU\u1ed0NG!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0646\u0632\u0644!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0928\u0940\u091a\u0947 \u0909\u0924\u0930\u094b!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b95\u0bc0\u0bb4\u0bc7 \u0b87\u0bb1\u0b99\u0bcd\u0b95\u0bc1\u0b99\u0bcd\u0b95\u0bb3\u0bcd!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e8\u05d3\u05d5 \u05dc\u05de\u05d8\u05d4!"
+  },
+  {
+   "Language": 17,
+   "Text": "SCENDI!"
+  },
+  {
+   "Language": 18,
+   "Text": "SPADAJ!"
+  },
+  {
+   "Language": 19,
+   "Text": "TURUN!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a8\u09bf\u099a\u09c7 \u09a8\u09be\u09ae\u09c1\u09a8!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1006\u1004\u103a\u1038\u101c\u102d\u102f\u1000\u103a\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "DOLJE!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039a\u0391\u03a4\u0395\u0392\u0391\u03a4\u0395!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d07\u0d31\u0d19\u0d4d\u0d19\u0d41\u0d15!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u0932 \u091c\u093e\u0928\u0941\u0939\u094b\u0938\u094d!"
+  },
+  {
+   "Language": 26,
+   "Text": "COBOR\u0102!"
+  },
+  {
+   "Language": 27,
+   "Text": "BUMABA!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0417\u041b\u0410\u0416\u0410\u0419\u0422\u0415 \u0412\u041d\u0418\u0417!"
+  }
+ ]
+}

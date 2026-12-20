@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "ReactToNPC_Bad1 (1)",
+ "DefaultText": "Nothing to say now?",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u73b0\u5728\u65e0\u8bdd\u53ef\u8bf4\uff1f"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00bfNada que decir ahora?"
+  },
+  {
+   "Language": 3,
+   "Text": "Nada a dizer agora?"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0421\u0435\u0439\u0447\u0430\u0441 \u043d\u0435\u0447\u0435\u0433\u043e \u0441\u043a\u0430\u0437\u0430\u0442\u044c?"
+  },
+  {
+   "Language": 5,
+   "Text": "\u3082\u3046\u8a00\u3046\u3053\u3068\u306f\u3042\u308a\u307e\u305b\u3093\u304b?"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc9c0\uae08\uc740 \ud560 \ub9d0\uc774 \uc5c6\ub098\uc694?"
+  },
+  {
+   "Language": 7,
+   "Text": "Jetzt gibt es nichts zu sagen?"
+  },
+  {
+   "Language": 8,
+   "Text": "Rien \u00e0 dire maintenant ?"
+  },
+  {
+   "Language": 9,
+   "Text": "Tidak ada yang perlu dikatakan sekarang?"
+  },
+  {
+   "Language": 10,
+   "Text": "\u015eimdi s\u00f6yleyecek bir \u015feyiniz yok mu?"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e44\u0e21\u0e48\u0e21\u0e35\u0e2d\u0e30\u0e44\u0e23\u0e08\u0e30\u0e1e\u0e39\u0e14\u0e15\u0e2d\u0e19\u0e19\u0e35\u0e49\u0e40\u0e2b\u0e23\u0e2d?"
+  },
+  {
+   "Language": 12,
+   "Text": "Kh\u00f4ng c\u00f2n g\u00ec \u0111\u1ec3 n\u00f3i b\u00e2y gi\u1edd?"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0644\u0627 \u0634\u064a\u0621 \u0623\u0642\u0648\u0644\u0647 \u0627\u0644\u0622\u0646\u061f"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0905\u092c \u0915\u0939\u0928\u0947 \u0915\u094b \u0915\u0941\u091b \u0928\u0939\u0940\u0902?"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b87\u0baa\u0bcd\u0baa\u0bcb\u0ba4\u0bc1 \u0b8e\u0ba4\u0bc1\u0bb5\u0bc1\u0bae\u0bcd \u0b9a\u0bca\u0bb2\u0bcd\u0bb2\u0bb5\u0bbf\u0bb2\u0bcd\u0bb2\u0bc8\u0baf\u0bbe?"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05d9\u05df \u05de\u05d4 \u05dc\u05d4\u05d2\u05d9\u05d3 \u05e2\u05db\u05e9\u05d9\u05d5?"
+  },
+  {
+   "Language": 17,
+   "Text": "Niente da dire adesso?"
+  },
+  {
+   "Language": 18,
+   "Text": "Nie masz teraz nic do powiedzenia?"
+  },
+  {
+   "Language": 19,
+   "Text": "Tiada apa-apa untuk dikatakan sekarang?"
+  },
+  {
+   "Language": 20,
+   "Text": "\u098f\u0996\u09a8 \u0995\u09bf\u099b\u09c1 \u09ac\u09b2\u09be\u09b0 \u09a8\u09c7\u0987?"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u1001\u102f\u1015\u103c\u1031\u102c\u1005\u101b\u102c\u1019\u101b\u103e\u102d\u1018\u1030\u1038\u101c\u102c\u1038\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Sada ni\u0161ta za re\u0107i?"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0394\u03b5\u03bd \u03ad\u03c7\u03b5\u03c4\u03b5 \u03c4\u03af\u03c0\u03bf\u03c4\u03b1 \u03bd\u03b1 \u03c0\u03b5\u03af\u03c4\u03b5 \u03c4\u03ce\u03c1\u03b1;"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d07\u0d2a\u0d4d\u0d2a\u0d4b\u0d7e \u0d12\u0d28\u0d4d\u0d28\u0d41\u0d02 \u0d2a\u0d31\u0d2f\u0d3e\u0d28\u0d3f\u0d32\u0d4d\u0d32\u0d47?"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0905\u092c \u092d\u0928\u094d\u0928\u0941 \u0915\u0947\u0939\u0940 \u091b\u0948\u0928?"
+  },
+  {
+   "Language": 26,
+   "Text": "Nimic de spus acum?"
+  },
+  {
+   "Language": 27,
+   "Text": "Walang masasabi ngayon?"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0417\u0430\u0440\u0430\u0437 \u043d\u0456\u0447\u043e\u0433\u043e \u0441\u043a\u0430\u0437\u0430\u0442\u0438?"
+  }
+ ]
+}

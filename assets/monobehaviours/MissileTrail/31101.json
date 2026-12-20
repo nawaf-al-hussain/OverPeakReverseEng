@@ -1,0 +1,34 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 10271
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 19260243968
+ },
+ "m_Name": "",
+ "Target": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_LayerMask": {
+  "id": "Camera Collision"
+ },
+ "Speed": 20.0,
+ "AngularSpeed": 50.0,
+ "Timeout": 10.0,
+ "DamageLookup": "",
+ "Offset": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "Distance": 2.0,
+ "destroyParticle": {
+  "category": "Effects",
+  "id": "Explosion",
+  "index": 3
+ }
+}

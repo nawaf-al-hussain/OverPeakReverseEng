@@ -1,0 +1,96 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 31826378752
+ },
+ "m_Name": "PrefabHolder[Interface]",
+ "containers": [
+  {
+   "ID": "HealthBar",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 6782
+    }
+   ]
+  },
+  {
+   "ID": "QTE",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 7211
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 3383
+    }
+   ]
+  },
+  {
+   "ID": "Traversal",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 11624
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 4944
+    }
+   ]
+  },
+  {
+   "ID": "GameOptions",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 6820
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 7109
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 11740
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 11519
+    },
+    {
+     "m_FileID": 2,
+     "m_PathID": 125
+    }
+   ]
+  },
+  {
+   "ID": "OutfitMenu",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 7239
+    }
+   ]
+  },
+  {
+   "ID": "SkillMenu",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 12080
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 11621
+    }
+   ]
+  }
+ ]
+}

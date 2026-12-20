@@ -1,0 +1,69 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 37832622080
+ },
+ "m_Name": "AlienSpaceEntry",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 27622
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 30225
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28518
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26491
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27081
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27759
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28631
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26674
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29126
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28575
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26672
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

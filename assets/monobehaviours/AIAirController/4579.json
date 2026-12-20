@@ -1,0 +1,34 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1272
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 7918845952
+ },
+ "m_Name": "",
+ "COM": {
+  "x": 0.0,
+  "y": 6.0,
+  "z": 0.0
+ },
+ "path": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "arrivalDistance": 80.0,
+ "smoothCornerRadius": 200.0,
+ "forwardForce": 50.0,
+ "maxSpeed": 50.0,
+ "turnSpeed": 1.0,
+ "avoidanceDetectionRadius": 50.0,
+ "minimumSeparation": 15.0,
+ "avoidanceLookAhead": 3.0,
+ "avoidanceStrength": 1.5,
+ "followingThrustMultiplier": 0.25,
+ "maxBankAngle": 60.0,
+ "uprightForce": 2.0,
+ "angularDamping": 3.0
+}

@@ -1,0 +1,67 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "Seq10_AfterAlienBoss",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 629
+ },
+ "subtitles": [
+  {
+   "_time": 0.02945508062839508,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4205
+   }
+  },
+  {
+   "_time": 0.11340206116437912,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4163
+   }
+  },
+  {
+   "_time": 0.28491684794425964,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.35640648007392883,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4228
+   }
+  },
+  {
+   "_time": 0.5154638886451721,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4447
+   }
+  },
+  {
+   "_time": 0.7919074892997742,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.8541973233222961,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4218
+   }
+  }
+ ]
+}

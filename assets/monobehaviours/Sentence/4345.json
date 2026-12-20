@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "YOU'RE NOT DEAD",
+ "DefaultText": "YOU'RE NOT DEAD",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4f60\u8fd8\u6ca1\u6b7b"
+  },
+  {
+   "Language": 2,
+   "Text": "NO EST\u00c1S MUERTO"
+  },
+  {
+   "Language": 3,
+   "Text": "VOC\u00ca N\u00c3O EST\u00c1 MORTO\n\u00c1udio"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0422\u042b \u041d\u0415 \u0423\u041c\u0415\u0420"
+  },
+  {
+   "Language": 5,
+   "Text": "\u3042\u306a\u305f\u306f\u6b7b\u3093\u3067\u306f\u3044\u307e\u305b\u3093"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub2f9\uc2e0\uc740 \uc8fd\uc9c0 \uc54a\uc558\uc2b5\ub2c8\ub2e4"
+  },
+  {
+   "Language": 7,
+   "Text": "DU BIST NICHT TOT"
+  },
+  {
+   "Language": 8,
+   "Text": "VOUS N'\u00caTES PAS MORT"
+  },
+  {
+   "Language": 9,
+   "Text": "KAMU TIDAK MATI"
+  },
+  {
+   "Language": 10,
+   "Text": "\u00d6LMEM\u0130\u015eT\u0130N\u0130Z"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e04\u0e38\u0e13\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e15\u0e32\u0e22"
+  },
+  {
+   "Language": 12,
+   "Text": "B\u1ea0N CH\u01afA CH\u1ebeT\n\u00c2m thanh"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0623\u0646\u062a \u0644\u0645 \u062a\u0645\u062a"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0906\u092a \u092e\u0930\u0947 \u0928\u0939\u0940\u0902 \u0939\u0948\u0902"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b87\u0bb1\u0b95\u0bcd\u0b95\u0bb5\u0bbf\u0bb2\u0bcd\u0bb2\u0bc8"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05ea\u05d4 \u05dc\u05d0 \u05de\u05ea"
+  },
+  {
+   "Language": 17,
+   "Text": "NON SEI MORTO"
+  },
+  {
+   "Language": 18,
+   "Text": "NIE JESTE\u015a MARTWY"
+  },
+  {
+   "Language": 19,
+   "Text": "ANDA BELUM MATI\nAudio"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09aa\u09a8\u09bf \u09ae\u09c3\u09a4 \u09a8\u09a8"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1019\u1004\u103a\u1038\u1019\u101e\u1031\u101e\u1031\u1038\u1018\u1030\u1038\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "NISI MRTAV"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0394\u0395\u039d \u0395\u0399\u03a3\u0391\u0399 \u03a0\u0395\u0398\u0391\u039d\u039f\u03a3"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d7e \u0d2e\u0d30\u0d3f\u0d1a\u0d4d\u0d1a\u0d3f\u0d1f\u0d4d\u0d1f\u0d3f\u0d32\u0d4d\u0d32"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u093f\u092e\u0940 \u092e\u0930\u0947\u0915\u094b \u091b\u0948\u0928\u094c"
+  },
+  {
+   "Language": 26,
+   "Text": "NU ESTI MORT"
+  },
+  {
+   "Language": 27,
+   "Text": "HINDI KA PATAY"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0422\u0418 \u041d\u0415 \u041c\u0415\u0420\u0422\u0412\u0418\u0419"
+  }
+ ]
+}

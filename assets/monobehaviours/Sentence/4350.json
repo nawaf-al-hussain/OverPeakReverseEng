@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "JOIN",
+ "DefaultText": "JOIN",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u52a0\u5165"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00daNETE"
+  },
+  {
+   "Language": 3,
+   "Text": "JUNTE-SE"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041f\u0420\u0418\u0421\u041e\u0415\u0414\u0418\u041d\u042f\u0419\u0422\u0415\u0421\u042c"
+  },
+  {
+   "Language": 5,
+   "Text": "\u53c2\u52a0\u3059\u308b"
+  },
+  {
+   "Language": 6,
+   "Text": "\uac00\uc785"
+  },
+  {
+   "Language": 7,
+   "Text": "BEITRETEN"
+  },
+  {
+   "Language": 8,
+   "Text": "REJOINDRE"
+  },
+  {
+   "Language": 9,
+   "Text": "BERGABUNG"
+  },
+  {
+   "Language": 10,
+   "Text": "KATILIN"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e02\u0e49\u0e32\u0e23\u0e48\u0e27\u0e21"
+  },
+  {
+   "Language": 12,
+   "Text": "THAM GIA"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0646\u0636\u0645\n\u0641\u062a\u062d"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0936\u093e\u092e\u093f\u0932 \u0939\u094b\u0902"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b9a\u0bc7\u0bb0\u0bb5\u0bc1\u0bae\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "JOIN"
+  },
+  {
+   "Language": 17,
+   "Text": "ISCRIVITI"
+  },
+  {
+   "Language": 18,
+   "Text": "DO\u0141\u0104CZ"
+  },
+  {
+   "Language": 19,
+   "Text": "SERTAI"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09af\u09cb\u0997 \u09a6\u09bf\u09a8"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u1016\u103d\u1032\u1037\u101d\u1004\u103a\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "PRIDRU\u017dI SE"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0395\u0393\u0393\u03a1\u0391\u03a6\u0395\u0399\u03a4\u0395"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d1a\u0d47\u0d30\u0d41\u0d15"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0938\u093e\u092e\u0947\u0932 \u0939\u0941\u0928\u0941\u0939\u094b\u0938\u094d"
+  },
+  {
+   "Language": 26,
+   "Text": "\u00ceNSCRIE\u021aI-V\u0102"
+  },
+  {
+   "Language": 27,
+   "Text": "SUMALI"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041f\u0420\u0418\u0404\u0414\u041d\u0423\u0419\u0422\u0415\u0421\u042f"
+  }
+ ]
+}

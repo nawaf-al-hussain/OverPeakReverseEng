@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_03 (WhileDriving) (2) (1)",
+ "DefaultText": "DUDE!!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u8001\u5144\uff01\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "TIPO!!"
+  },
+  {
+   "Language": 3,
+   "Text": "CARA!!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0427\u0423\u0412\u0410\u041a!!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u304a\u3044!!"
+  },
+  {
+   "Language": 6,
+   "Text": "\uce5c\uad6c!!"
+  },
+  {
+   "Language": 7,
+   "Text": "KUGEL!!"
+  },
+  {
+   "Language": 8,
+   "Text": "MEC !!"
+  },
+  {
+   "Language": 9,
+   "Text": "Bung!!"
+  },
+  {
+   "Language": 10,
+   "Text": "DOSTUM!!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e44\u0e2d\u0e49\u0e40\u0e2b\u0e35\u0e49\u0e22!!"
+  },
+  {
+   "Language": 12,
+   "Text": "NH\u00c2N VI\u00caN!!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u064a\u0627 \u0635\u0627\u062d!!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0926\u094b\u0938\u094d\u0924!!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0ba3\u0bcd\u0baa\u0bb0\u0bc7!!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05d7\u05d9!!"
+  },
+  {
+   "Language": 17,
+   "Text": "RAGAZZO!!"
+  },
+  {
+   "Language": 18,
+   "Text": "KOLE\u015a!!"
+  },
+  {
+   "Language": 19,
+   "Text": "DUDE!!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09ac\u09a8\u09cd\u09a7\u09c1!!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101e\u1030\u1004\u101a\u103a\u1001\u103b\u1004\u103a\u1038!!"
+  },
+  {
+   "Language": 22,
+   "Text": "\u010cOVJE\u010cE!!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a6\u0399\u039b\u0395!!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d38\u0d41\u0d39\u0d43\u0d24\u0d4d\u0d24\u0d47!!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092f\u093e\u0930!!"
+  },
+  {
+   "Language": 26,
+   "Text": "DUDE!!"
+  },
+  {
+   "Language": 27,
+   "Text": "DUDE!!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0427\u0423\u0412\u0410\u041a!!"
+  }
+ ]
+}

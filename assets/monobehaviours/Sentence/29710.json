@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Doctor3_TalkEnd (13)",
+ "DefaultText": "There was someone with you once, wasn't there?",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u66fe\u7ecf\u6709\u4eba\u548c\u4f60\u5728\u4e00\u8d77\uff0c\u4e0d\u662f\u5417\uff1f"
+  },
+  {
+   "Language": 2,
+   "Text": "Hubo alguien contigo una vez, \u00bfno?"
+  },
+  {
+   "Language": 3,
+   "Text": "Houve algu\u00e9m com voc\u00ea uma vez, n\u00e3o houve?"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041e\u0434\u043d\u0430\u0436\u0434\u044b \u0441 \u0442\u043e\u0431\u043e\u0439 \u043a\u0442\u043e-\u0442\u043e \u0431\u044b\u043b, \u043d\u0435 \u0442\u0430\u043a \u043b\u0438?"
+  },
+  {
+   "Language": 5,
+   "Text": "\u6614\u4e00\u7dd2\u306b\u3044\u305f\u4eba\u304c\u3044\u307e\u3057\u305f\u3088\u306d\uff1f"
+  },
+  {
+   "Language": 6,
+   "Text": "\ud55c\ub54c \ub2f9\uc2e0\uacfc \ud568\uaed8 \uc788\ub358 \uc0ac\ub78c\uc774 \uc788\uc5c8\uc8e0?"
+  },
+  {
+   "Language": 7,
+   "Text": "Es war einmal jemand bei dir, nicht wahr?"
+  },
+  {
+   "Language": 8,
+   "Text": "Il y avait quelqu'un avec vous une fois, n'est-ce pas ?"
+  },
+  {
+   "Language": 9,
+   "Text": "Pernah ada seseorang yang bersamamu, bukan?"
+  },
+  {
+   "Language": 10,
+   "Text": "Bir zamanlar yan\u0131n\u0131zda biri vard\u0131, de\u011fil mi?"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e04\u0e22\u0e21\u0e35\u0e04\u0e19\u0e44\u0e1b\u0e14\u0e49\u0e27\u0e22\u0e44\u0e21\u0e48\u0e43\u0e0a\u0e48\u0e40\u0e2b\u0e23\u0e2d?"
+  },
+  {
+   "Language": 12,
+   "Text": "\u0110\u00e3 t\u1eebng c\u00f3 ng\u01b0\u1eddi \u1edf b\u00ean b\u1ea1n ph\u1ea3i kh\u00f4ng?"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0643\u0627\u0646 \u0647\u0646\u0627\u0643 \u0634\u062e\u0635 \u0645\u0639\u0643 \u0630\u0627\u062a \u0645\u0631\u0629\u060c \u0623\u0644\u064a\u0633 \u0643\u0630\u0644\u0643\u061f"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0906\u092a\u0915\u0947 \u0938\u093e\u0925 \u090f\u0915 \u092c\u093e\u0930 \u0915\u094b\u0908 \u0925\u093e, \u0939\u0948 \u0928\u093e?"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bc1\u0b9f\u0ba9\u0bcd \u0b92\u0bb0\u0bc1\u0bae\u0bc1\u0bb1\u0bc8 \u0b92\u0bb0\u0bc1\u0bb5\u0bb0\u0bcd \u0b87\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bbe\u0bb0\u0bcd, \u0b87\u0bb2\u0bcd\u0bb2\u0bc8\u0baf\u0bbe?"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05d9\u05d4 \u05de\u05d9\u05e9\u05d4\u05d5 \u05d0\u05d9\u05ea\u05da \u05e4\u05e2\u05dd, \u05dc\u05d0 \u05d4\u05d9\u05d4 \u05e9\u05dd?"
+  },
+  {
+   "Language": 17,
+   "Text": "C'era qualcuno con te una volta, vero?"
+  },
+  {
+   "Language": 18,
+   "Text": "Kto\u015b by\u0142 kiedy\u015b z tob\u0105, prawda?"
+  },
+  {
+   "Language": 19,
+   "Text": "Pernah ada seseorang bersama anda, bukan?"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09aa\u09a8\u09be\u09b0 \u09b8\u09be\u09a5\u09c7 \u098f\u0995\u09ac\u09be\u09b0 \u0995\u09c7\u0989 \u099b\u09bf\u09b2, \u099b\u09bf\u09b2 \u09a8\u09be?"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1010\u1005\u103a\u1001\u103b\u102d\u1014\u103a\u1000 \u1019\u1004\u103a\u1038\u1014\u1032\u1037\u1021\u1010\u1030 \u1010\u1005\u103a\u101a\u1031\u102c\u1000\u103a\u101a\u1031\u102c\u1000\u103a\u101b\u103e\u102d\u1001\u1032\u1037\u1010\u101a\u103a \u1019\u101f\u102f\u1010\u103a\u101c\u102c\u1038?"
+  },
+  {
+   "Language": 22,
+   "Text": "Jednom je netko bio s tobom, zar ne?"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0389\u03c4\u03b1\u03bd \u03ba\u03ac\u03c0\u03bf\u03b9\u03bf\u03c2 \u03bc\u03b1\u03b6\u03af \u03c3\u03bf\u03c5 \u03ba\u03ac\u03c0\u03bf\u03c4\u03b5, \u03ad\u03c4\u03c3\u03b9 \u03b4\u03b5\u03bd \u03b5\u03af\u03bd\u03b1\u03b9;"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d12\u0d30\u0d3f\u0d15\u0d4d\u0d15\u0d7d \u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d33\u0d41\u0d1f\u0d46 \u0d15\u0d42\u0d1f\u0d46 \u0d12\u0d30\u0d3e\u0d7e \u0d09\u0d23\u0d4d\u0d1f\u0d3e\u0d2f\u0d3f\u0d30\u0d41\u0d28\u0d4d\u0d28\u0d41, \u0d05\u0d32\u0d4d\u0d32\u0d47?"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u092a\u093e\u0908\u0938\u0901\u0917 \u090f\u0915 \u092a\u091f\u0915 \u0915\u094b\u0939\u0940 \u0925\u093f\u092f\u094b, \u0924\u094d\u092f\u0939\u093e\u0901 \u0925\u093f\u090f\u0928?"
+  },
+  {
+   "Language": 26,
+   "Text": "A fost cineva cu tine odat\u0103, nu-i a\u0219a?"
+  },
+  {
+   "Language": 27,
+   "Text": "May kasama ka minsan, di ba?"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0417 \u0432\u0430\u043c\u0438 \u043a\u043e\u043b\u0438\u0441\u044c \u0445\u0442\u043e\u0441\u044c \u0431\u0443\u0432, \u0447\u0438 \u043d\u0435 \u0442\u0430\u043a?"
+  }
+ ]
+}

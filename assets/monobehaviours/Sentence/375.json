@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "INTERFACE LANGUAGE",
+ "DefaultText": "INTERFACE LANGUAGE",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u754c\u9762\u8bed\u8a00"
+  },
+  {
+   "Language": 2,
+   "Text": "IDIOMA DE LA INTERFAZ"
+  },
+  {
+   "Language": 3,
+   "Text": "LINGUAGEM DA INTERFACE"
+  },
+  {
+   "Language": 4,
+   "Text": "\u042f\u0417\u042b\u041a \u0418\u041d\u0422\u0415\u0420\u0424\u0415\u0419\u0421\u0410"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30a4\u30f3\u30bf\u30fc\u30d5\u30a7\u30fc\u30b9\u8a00\u8a9e"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc778\ud130\ud398\uc774\uc2a4 \uc5b8\uc5b4"
+  },
+  {
+   "Language": 7,
+   "Text": "SCHNITTSTELLENSPRACHE"
+  },
+  {
+   "Language": 8,
+   "Text": "LANGUE DE L'INTERFACE"
+  },
+  {
+   "Language": 9,
+   "Text": "BAHASA ANTARMUKA"
+  },
+  {
+   "Language": 10,
+   "Text": "ARAY\u00dcZ D\u0130L\u0130"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e20\u0e32\u0e29\u0e32\u0e2d\u0e34\u0e19\u0e40\u0e17\u0e2d\u0e23\u0e4c\u0e40\u0e1f\u0e0b"
+  },
+  {
+   "Language": 12,
+   "Text": "NG\u00d4N NG\u1eee GIAO DI\u1ec6N"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0644\u063a\u0629 \u0627\u0644\u0648\u0627\u062c\u0647\u0629"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0907\u0902\u091f\u0930\u092b\u093c\u0947\u0938 \u092d\u093e\u0937\u093e"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b87\u0b9f\u0bc8\u0bae\u0bc1\u0b95 \u0bae\u0bca\u0bb4\u0bbf"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e9\u05e4\u05ea \u05de\u05de\u05e9\u05e7"
+  },
+  {
+   "Language": 17,
+   "Text": "LINGUA INTERFACCIA"
+  },
+  {
+   "Language": 18,
+   "Text": "J\u0118ZYK INTERFEJSU"
+  },
+  {
+   "Language": 19,
+   "Text": "BAHASA ANTARA MUKA"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0987\u09a8\u09cd\u099f\u09be\u09b0\u09ab\u09c7\u09b8 \u09ad\u09be\u09b7\u09be"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1006\u1000\u103a\u101e\u103d\u101a\u103a\u1019\u103e\u102f\u1018\u102c\u101e\u102c\u1005\u1000\u102c\u1038"
+  },
+  {
+   "Language": 22,
+   "Text": "JEZIK SU\u010cELJA"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0393\u039b\u03a9\u03a3\u03a3\u0391 \u0394\u0399\u0391\u03a3\u0395\u03a0\u0395\u03a5\u03a3\u0397\u03a3"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d07\u0d7b\u0d4d\u0d31\u0d7c\u0d2b\u0d47\u0d38\u0d4d \u0d2d\u0d3e\u0d37"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0907\u0928\u094d\u091f\u0930\u092b\u0947\u0938 \u092d\u093e\u0937\u093e"
+  },
+  {
+   "Language": 26,
+   "Text": "LIMBAJUL INTERFE\u021aEI"
+  },
+  {
+   "Language": 27,
+   "Text": "INTERFACE NA WIKA"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041c\u041e\u0412\u0410 \u0406\u041d\u0422\u0415\u0420\u0424\u0415\u0419\u0421\u0423"
+  }
+ ]
+}

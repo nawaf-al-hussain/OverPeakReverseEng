@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Local Save",
+ "DefaultText": "Local Save",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u672c\u5730\u4fdd\u5b58"
+  },
+  {
+   "Language": 2,
+   "Text": "Guardado local"
+  },
+  {
+   "Language": 3,
+   "Text": "Salvamento local"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041b\u043e\u043a\u0430\u043b\u044c\u043d\u043e\u0435 \u0441\u043e\u0445\u0440\u0430\u043d\u0435\u043d\u0438\u0435"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30ed\u30fc\u30ab\u30eb\u4fdd\u5b58"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub85c\uceec \uc800\uc7a5"
+  },
+  {
+   "Language": 7,
+   "Text": "Lokales Speichern"
+  },
+  {
+   "Language": 8,
+   "Text": "Sauvegarde locale"
+  },
+  {
+   "Language": 9,
+   "Text": "Penyimpanan Lokal"
+  },
+  {
+   "Language": 10,
+   "Text": "Yerel Kaydetme"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e1a\u0e31\u0e19\u0e17\u0e36\u0e01\u0e43\u0e19\u0e40\u0e04\u0e23\u0e37\u0e48\u0e2d\u0e07"
+  },
+  {
+   "Language": 12,
+   "Text": "L\u01b0u c\u1ee5c b\u1ed9"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u062d\u0641\u0638 \u0627\u0644\u0645\u062d\u0644\u064a"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0938\u094d\u0925\u093e\u0928\u0940\u092f \u0938\u0939\u0947\u091c\u0947\u0902"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b89\u0bb3\u0bcd\u0bb3\u0bc2\u0bb0\u0bcd \u0b9a\u0bc7\u0bae\u0bbf\u0baa\u0bcd\u0baa\u0bc1"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e9\u05de\u05d9\u05e8\u05d4 \u05de\u05e7\u05d5\u05de\u05d9\u05ea"
+  },
+  {
+   "Language": 17,
+   "Text": "Salvataggio locale"
+  },
+  {
+   "Language": 18,
+   "Text": "Zapis lokalny"
+  },
+  {
+   "Language": 19,
+   "Text": "Simpanan Tempatan"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b8\u09cd\u09a5\u09be\u09a8\u09c0\u09af\u09bc \u09b8\u0982\u09b0\u0995\u09cd\u09b7\u09a3"
+  },
+  {
+   "Language": 21,
+   "Text": "Local Save"
+  },
+  {
+   "Language": 22,
+   "Text": "Lokalno spremanje"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a4\u03bf\u03c0\u03b9\u03ba\u03ae \u03b1\u03c0\u03bf\u03b8\u03ae\u03ba\u03b5\u03c5\u03c3\u03b7"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d32\u0d4b\u0d15\u0d4d\u0d15\u0d7d \u0d38\u0d47\u0d35\u0d4d"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0938\u094d\u0925\u093e\u0928\u0940\u092f \u092c\u091a\u0924"
+  },
+  {
+   "Language": 26,
+   "Text": "Salvare local\u0103"
+  },
+  {
+   "Language": 27,
+   "Text": "Lokal na I-save"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041b\u043e\u043a\u0430\u043b\u044c\u043d\u0435 \u0437\u0431\u0435\u0440\u0435\u0436\u0435\u043d\u043d\u044f"
+  }
+ ]
+}

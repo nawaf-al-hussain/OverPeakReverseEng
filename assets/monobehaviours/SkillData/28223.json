@@ -1,0 +1,35 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 13438550016
+ },
+ "m_Name": "DapHug",
+ "unique_id": "_dap_hug",
+ "Title": {
+  "m_FileID": 0,
+  "m_PathID": 27478
+ },
+ "Icon": {
+  "m_FileID": 0,
+  "m_PathID": 2985
+ },
+ "PreviewVideo": {
+  "m_FileID": 0,
+  "m_PathID": 3086
+ },
+ "Levels": [
+  {
+   "Description": {
+    "m_FileID": 0,
+    "m_PathID": 27565
+   },
+   "Tail": "",
+   "Cost": 900
+  }
+ ]
+}

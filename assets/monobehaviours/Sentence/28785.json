@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Doctor4_TalkEnd (6)",
+ "DefaultText": "Created specifically for you.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4e13\u95e8\u4e3a\u60a8\u521b\u5efa\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Creado espec\u00edficamente para usted."
+  },
+  {
+   "Language": 3,
+   "Text": "Criado especificamente para voc\u00ea."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0421\u043e\u0437\u0434\u0430\u043d\u043e \u0441\u043f\u0435\u0446\u0438\u0430\u043b\u044c\u043d\u043e \u0434\u043b\u044f \u0432\u0430\u0441."
+  },
+  {
+   "Language": 5,
+   "Text": "\u3042\u306a\u305f\u306e\u305f\u3081\u306b\u7279\u5225\u306b\u4f5c\u6210\u3055\u308c\u307e\u3057\u305f\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uadc0\ud558\ub97c \uc704\ud574 \ud2b9\ubcc4\ud788 \uc81c\uc791\ub418\uc5c8\uc2b5\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "Speziell f\u00fcr Sie erstellt."
+  },
+  {
+   "Language": 8,
+   "Text": "Cr\u00e9\u00e9 sp\u00e9cialement pour vous."
+  },
+  {
+   "Language": 9,
+   "Text": "Dibuat khusus untuk Anda."
+  },
+  {
+   "Language": 10,
+   "Text": "Sizin i\u00e7in \u00f6zel olarak tasarland\u0131."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2a\u0e23\u0e49\u0e32\u0e07\u0e2a\u0e23\u0e23\u0e04\u0e4c\u0e21\u0e32\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e04\u0e38\u0e13\u0e42\u0e14\u0e22\u0e40\u0e09\u0e1e\u0e32\u0e30"
+  },
+  {
+   "Language": 12,
+   "Text": "\u0110\u01b0\u1ee3c t\u1ea1o ri\u00eang cho b\u1ea1n."
+  },
+  {
+   "Language": 13,
+   "Text": "\u062a\u0645 \u0625\u0646\u0634\u0627\u0624\u0647 \u062e\u0635\u064a\u0635\u064b\u0627 \u0644\u0643."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0935\u093f\u0936\u0947\u0937 \u0930\u0942\u092a \u0938\u0947 \u0906\u092a\u0915\u0947 \u0932\u093f\u090f \u092c\u0928\u093e\u092f\u093e \u0917\u092f\u093e \u0939\u0948\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bc1\u0b95\u0bcd\u0b95\u0bbe\u0b95 \u0baa\u0bbf\u0bb0\u0ba4\u0bcd\u0baf\u0bc7\u0b95\u0bae\u0bbe\u0b95 \u0b89\u0bb0\u0bc1\u0bb5\u0bbe\u0b95\u0bcd\u0b95\u0baa\u0bcd\u0baa\u0b9f\u0bcd\u0b9f\u0ba4\u0bc1."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e0\u05d5\u05e6\u05e8 \u05d1\u05de\u05d9\u05d5\u05d7\u05d3 \u05d1\u05e9\u05d1\u05d9\u05dc\u05da."
+  },
+  {
+   "Language": 17,
+   "Text": "Creato appositamente per te."
+  },
+  {
+   "Language": 18,
+   "Text": "Stworzony specjalnie dla Ciebie."
+  },
+  {
+   "Language": 19,
+   "Text": "Dicipta khas untuk anda."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09aa\u09a8\u09be\u09b0 \u099c\u09a8\u09cd\u09af \u09ac\u09bf\u09b6\u09c7\u09b7\u09ad\u09be\u09ac\u09c7 \u09a4\u09c8\u09b0\u09bf \u0995\u09b0\u09be \u09b9\u09af\u09bc\u09c7\u099b\u09c7\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101e\u1004\u1037\u103a\u1021\u1010\u103d\u1000\u103a \u1021\u1011\u1030\u1038\u1016\u1014\u103a\u1010\u102e\u1038\u1011\u102c\u1038\u101e\u100a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Stvoren posebno za vas."
+  },
+  {
+   "Language": 23,
+   "Text": "\u0394\u03b7\u03bc\u03b9\u03bf\u03c5\u03c1\u03b3\u03ae\u03b8\u03b7\u03ba\u03b5 \u03b5\u03b9\u03b4\u03b9\u03ba\u03ac \u03b3\u03b9\u03b1 \u03b5\u03c3\u03ac\u03c2."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d7e\u0d15\u0d4d\u0d15\u0d3e\u0d2f\u0d3f \u0d2a\u0d4d\u0d30\u0d24\u0d4d\u0d2f\u0d47\u0d15\u0d02 \u0d38\u0d43\u0d37\u0d4d\u200c\u0d1f\u0d3f\u0d1a\u0d4d\u0d1a\u0d24\u0d4d."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u092a\u093e\u0908\u0902\u0915\u094b \u0932\u093e\u0917\u093f \u0935\u093f\u0936\u0947\u0937 \u0930\u0942\u092a\u092e\u093e \u0938\u093f\u0930\u094d\u091c\u0928\u093e \u0917\u0930\u093f\u092f\u094b\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Creat special pentru tine."
+  },
+  {
+   "Language": 27,
+   "Text": "Partikular na nilikha para sa iyo."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0421\u0442\u0432\u043e\u0440\u0435\u043d\u043e \u0441\u043f\u0435\u0446\u0456\u0430\u043b\u044c\u043d\u043e \u0434\u043b\u044f \u0432\u0430\u0441."
+  }
+ ]
+}

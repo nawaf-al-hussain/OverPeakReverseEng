@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_02 (Struggle) (1) (1)",
+ "DefaultText": "Get your hands off me!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u628a\u4f60\u7684\u624b\u62ff\u5f00\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1Qu\u00edtame las manos de encima!"
+  },
+  {
+   "Language": 3,
+   "Text": "Tire suas m\u00e3os de mim!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0423\u0431\u0435\u0440\u0438 \u043e\u0442 \u043c\u0435\u043d\u044f \u0440\u0443\u043a\u0438!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u624b\u3092\u96e2\u3057\u3066\uff01"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub098\ud55c\ud14c\uc11c \uc190 \ub5bc\uc138\uc694!"
+  },
+  {
+   "Language": 7,
+   "Text": "Finger weg von mir!"
+  },
+  {
+   "Language": 8,
+   "Text": "Ne me touchez pas !"
+  },
+  {
+   "Language": 9,
+   "Text": "Lepaskan aku!"
+  },
+  {
+   "Language": 10,
+   "Text": "Ellerini \u00fczerimden \u00e7ek!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e2d\u0e32\u0e21\u0e37\u0e2d\u0e2d\u0e2d\u0e01\u0e44\u0e1b\u0e08\u0e32\u0e01\u0e09\u0e31\u0e19!"
+  },
+  {
+   "Language": 12,
+   "Text": "B\u1ecf tay ra kh\u1ecfi t\u00f4i!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0631\u0641\u0639 \u064a\u062f\u064a\u0643 \u0639\u0646\u064a!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0905\u092a\u0928\u093e \u0939\u093e\u0925 \u092e\u0941\u091d\u0938\u0947 \u0926\u0942\u0930 \u0915\u0930\u094b!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b95\u0bc8\u0b95\u0bb3\u0bc8 \u0b8e\u0ba9\u0bcd\u0ba9\u0bbf\u0b9f\u0bae\u0bbf\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bc1 \u0bb5\u0bbf\u0b9f\u0bc1\u0b99\u0bcd\u0b95\u0bb3\u0bcd!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05ea\u05d5\u05e8\u05d9\u05d3 \u05d0\u05ea \u05d4\u05d9\u05d3\u05d9\u05d9\u05dd \u05e9\u05dc\u05da \u05de\u05de\u05e0\u05d9!"
+  },
+  {
+   "Language": 17,
+   "Text": "Toglimi le mani di dosso!"
+  },
+  {
+   "Language": 18,
+   "Text": "Zabieraj r\u0119ce ode mnie!"
+  },
+  {
+   "Language": 19,
+   "Text": "Lepaskan tangan anda!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09ae\u09be\u09b0 \u09b9\u09be\u09a4 \u09a5\u09c7\u0995\u09c7 \u09b9\u09be\u09a4 \u09a8\u09be\u0993!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1004\u102b\u1037\u101c\u1000\u103a\u1000\u102d\u102f \u1016\u101a\u103a\u101c\u102d\u102f\u1000\u103a\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Mi\u010di ruke s mene!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a0\u03ac\u03c1\u03b5 \u03c4\u03b1 \u03c7\u03ad\u03c1\u03b9\u03b1 \u03c3\u03bf\u03c5 \u03b1\u03c0\u03cc \u03c0\u03ac\u03bd\u03c9 \u03bc\u03bf\u03c5!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d33\u0d41\u0d1f\u0d46 \u0d15\u0d48\u0d15\u0d7e \u0d0e\u0d28\u0d4d\u0d28\u0d46 \u0d12\u0d34\u0d3f\u0d35\u0d3e\u0d15\u0d4d\u0d15\u0d42!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092e\u092c\u093e\u091f \u0906\u092b\u094d\u0928\u094b \u0939\u093e\u0924 \u0939\u091f\u093e\u0909\u0928\u0941\u0939\u094b\u0938\u094d!"
+  },
+  {
+   "Language": 26,
+   "Text": "Ia-\u021bi m\u00e2inile de pe mine!"
+  },
+  {
+   "Language": 27,
+   "Text": "Tanggalin mo ako!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0413\u0435\u0442\u044c \u0440\u0443\u043a\u0438 \u0433\u0435\u0442\u044c \u0432\u0456\u0434 \u043c\u0435\u043d\u0435!"
+  }
+ ]
+}

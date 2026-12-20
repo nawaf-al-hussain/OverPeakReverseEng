@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "DAILY LOGIN REWARD",
+ "DefaultText": "DAILY LOGIN REWARD",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6bcf\u65e5\u767b\u5f55\u5956\u52b1"
+  },
+  {
+   "Language": 2,
+   "Text": "RECOMPENSA DE INICIO DE SESI\u00d3N DIARIO"
+  },
+  {
+   "Language": 3,
+   "Text": "RECOMPENSA DE LOGIN DI\u00c1RIO"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041d\u0410\u0413\u0420\u0410\u0414\u0410 \u0417\u0410 \u0415\u0416\u0415\u0414\u041d\u0415\u0412\u041d\u042b\u0419 \u0412\u0425\u041e\u0414"
+  },
+  {
+   "Language": 5,
+   "Text": "\u6bce\u65e5\u306e\u30ed\u30b0\u30a4\u30f3\u5831\u916c"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc77c\uc77c \ub85c\uadf8\uc778 \ubcf4\uc0c1"
+  },
+  {
+   "Language": 7,
+   "Text": "T\u00c4GLICHE LOGIN-BELOHNUNG"
+  },
+  {
+   "Language": 8,
+   "Text": "R\u00c9COMPENSE DE CONNEXION QUOTIDIENNE"
+  },
+  {
+   "Language": 9,
+   "Text": "HADIAH LOGIN HARIAN"
+  },
+  {
+   "Language": 10,
+   "Text": "G\u00dcNL\u00dcK G\u0130R\u0130\u015e \u00d6D\u00dcL\u00dc"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e23\u0e32\u0e07\u0e27\u0e31\u0e25\u0e01\u0e32\u0e23\u0e40\u0e02\u0e49\u0e32\u0e2a\u0e39\u0e48\u0e23\u0e30\u0e1a\u0e1a\u0e23\u0e32\u0e22\u0e27\u0e31\u0e19"
+  },
+  {
+   "Language": 12,
+   "Text": "TH\u01af\u1edeNG \u0110\u0102NG NH\u1eacP H\u00c0NG NG\u00c0Y"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0645\u0643\u0627\u0641\u0623\u0629 \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644 \u0627\u0644\u064a\u0648\u0645\u064a\u0629"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0926\u0948\u0928\u093f\u0915 \u0932\u0949\u0917\u093f\u0928 \u092a\u0941\u0930\u0938\u094d\u0915\u093e\u0930"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba4\u0bbf\u0ba9\u0b9a\u0bb0\u0bbf \u0b89\u0bb3\u0bcd\u0ba8\u0bc1\u0bb4\u0bc8\u0bb5\u0bc1 \u0bb5\u0bc6\u0b95\u0bc1\u0bae\u0ba4\u0bbf"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05ea\u05d2\u05de\u05d5\u05dc \u05d9\u05d5\u05de\u05d9 \u05dc\u05d4\u05ea\u05d7\u05d1\u05e8\u05d5\u05ea"
+  },
+  {
+   "Language": 17,
+   "Text": "RICOMPENSA ACCESSO GIORNALIERO"
+  },
+  {
+   "Language": 18,
+   "Text": "NAGRODA ZA CODZIENNE LOGOWANIE"
+  },
+  {
+   "Language": 19,
+   "Text": "GANJARAN LOGIN HARIAN"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a6\u09c8\u09a8\u09bf\u0995 \u09b2\u0997\u0987\u09a8 \u09aa\u09c1\u09b0\u09b8\u09cd\u0995\u09be\u09b0"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1014\u1031\u1037\u1005\u1025\u103a\u101d\u1004\u103a\u101b\u1031\u102c\u1000\u103a\u1001\u103c\u1004\u103a\u1038\u1006\u102f\u101c\u102c\u1018\u103a"
+  },
+  {
+   "Language": 22,
+   "Text": "NAGRADA ZA SVAKODNEVNU PRIJAVU"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0391\u039c\u039f\u0399\u0392\u0397 \u039a\u0391\u0398\u0397\u039c\u0395\u03a1\u0399\u039d\u0397\u03a3 \u03a3\u03a5\u039d\u0394\u0395\u03a3\u0397\u03a3"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2a\u0d4d\u0d30\u0d24\u0d3f\u0d26\u0d3f\u0d28 \u0d32\u0d4b\u0d17\u0d3f\u0d7b \u0d31\u0d3f\u0d35\u0d3e\u0d7c\u0d21\u0d4d"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0926\u0948\u0928\u093f\u0915 \u0932\u0917\u0907\u0928 \u0907\u0928\u093e\u092e"
+  },
+  {
+   "Language": 26,
+   "Text": "RECOMPENSA DE Autentificare ZILNIC\u0102"
+  },
+  {
+   "Language": 27,
+   "Text": "DAILY LOGIN REWARD"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u0418\u041d\u0410\u0413\u041e\u0420\u041e\u0414\u0410 \u0417\u0410 \u0429\u041e\u0414\u0415\u041d\u041d\u0418\u0419 \u0412\u0425\u0406\u0414"
+  }
+ ]
+}

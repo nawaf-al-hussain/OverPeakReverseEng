@@ -1,0 +1,19 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 432
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 385875968
+ },
+ "m_Name": "",
+ "Intensity": 1.0,
+ "Threshold": 0.8024888038635254,
+ "FadeOutDuration": 1.0,
+ "postProcessProfile": {
+  "m_FileID": 3,
+  "m_PathID": 321
+ }
+}

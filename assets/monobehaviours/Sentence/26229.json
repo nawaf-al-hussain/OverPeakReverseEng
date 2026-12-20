@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_02 (BumpReaction) (Bold) (2) (0)",
+ "DefaultText": "A \"sorry\" would be nice.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4e00\u4e2a\u201c\u5bf9\u4e0d\u8d77\u201d\u5c31\u597d\u4e86\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Un \"lo siento\" estar\u00eda bien."
+  },
+  {
+   "Language": 3,
+   "Text": "Um \"desculpe\" seria bom."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0411\u044b\u043b\u043e \u0431\u044b \u043d\u0435\u043f\u043b\u043e\u0445\u043e \u0441\u043a\u0430\u0437\u0430\u0442\u044c \u00ab\u0438\u0437\u0432\u0438\u043d\u0438\u0442\u0435\u00bb."
+  },
+  {
+   "Language": 5,
+   "Text": "\u300c\u3054\u3081\u3093\u306a\u3055\u3044\u300d\u304c\u3044\u3044\u3067\u3059\u306d\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\"\uc8c4\uc1a1\ud569\ub2c8\ub2e4\"\ub77c\uace0 \ub9d0\ud558\uba74 \uc88b\uc744 \uac83 \uac19\uc2b5\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "Ein \u201eEntschuldigung\u201c w\u00e4re sch\u00f6n."
+  },
+  {
+   "Language": 8,
+   "Text": "Un \u00ab\u00a0d\u00e9sol\u00e9\u00a0\u00bb serait bien."
+  },
+  {
+   "Language": 9,
+   "Text": "Kata \"maaf\" akan menyenangkan."
+  },
+  {
+   "Language": 10,
+   "Text": "Bir \"\u00f6z\u00fcr dilerim\" g\u00fczel olurdu."
+  },
+  {
+   "Language": 11,
+   "Text": "\"\u0e02\u0e2d\u0e42\u0e17\u0e29\" \u0e04\u0e07\u0e08\u0e30\u0e14\u0e35"
+  },
+  {
+   "Language": 12,
+   "Text": "M\u1ed9t l\u1eddi \"xin l\u1ed7i\" s\u1ebd t\u1ed1t h\u01a1n."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0643\u0644\u0645\u0629 \"\u0622\u0633\u0641\" \u0633\u062a\u0643\u0648\u0646 \u0644\u0637\u064a\u0641\u0629."
+  },
+  {
+   "Language": 14,
+   "Text": "\u090f\u0915 \"\u0915\u094d\u0937\u092e\u093e \u0915\u0930\u0947\u0902\" \u0905\u091a\u094d\u091b\u093e \u0930\u0939\u0947\u0917\u093e\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b92\u0bb0\u0bc1 \"\u0bae\u0ba9\u0bcd\u0ba9\u0bbf\u0b95\u0bcd\u0b95\u0bb5\u0bc1\u0bae\u0bcd\" \u0ba8\u0ba9\u0bcd\u0bb1\u0bbe\u0b95 \u0b87\u0bb0\u0bc1\u0b95\u0bcd\u0b95\u0bc1\u0bae\u0bcd."
+  },
+  {
+   "Language": 16,
+   "Text": "\"\u05e1\u05dc\u05d9\u05d7\u05d4\" \u05d9\u05d4\u05d9\u05d4 \u05e0\u05d7\u05de\u05d3."
+  },
+  {
+   "Language": 17,
+   "Text": "Un \"scusa\" sarebbe carino."
+  },
+  {
+   "Language": 18,
+   "Text": "\u201ePrzepraszam\u201d by\u0142oby mi\u0142o."
+  },
+  {
+   "Language": 19,
+   "Text": "\"maaf\" adalah bagus."
+  },
+  {
+   "Language": 20,
+   "Text": "\u098f\u0995\u099f\u09bf \"\u09a6\u09c1\u0983\u0996\u09bf\u09a4\" \u099a\u09ae\u09ce\u0995\u09be\u09b0 \u09b9\u09ac\u09c7\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\"\u1010\u1031\u102c\u1004\u103a\u1038\u1015\u1014\u103a\u1015\u102b\u1010\u101a\u103a\" \u1000\u1031\u102c\u1004\u103a\u1038\u1019\u101a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "\"Oprosti\" bi bilo lijepo."
+  },
+  {
+   "Language": 23,
+   "Text": "\u0388\u03bd\u03b1 \"\u03c3\u03c5\u03b3\u03b3\u03bd\u03ce\u03bc\u03b7\" \u03b8\u03b1 \u03ae\u03c4\u03b1\u03bd \u03c9\u03c1\u03b1\u03af\u03bf."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d12\u0d30\u0d41 \"\u0d15\u0d4d\u0d37\u0d2e\u0d3f\u0d15\u0d4d\u0d15\u0d23\u0d02\" \u0d28\u0d28\u0d4d\u0d28\u0d3e\u0d2f\u0d3f\u0d30\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d02."
+  },
+  {
+   "Language": 25,
+   "Text": "A \"\u092e\u093e\u092b \u0917\u0930\u094d\u0928\u0941\u0939\u094b\u0938\u094d\" \u0930\u093e\u092e\u094d\u0930\u094b \u0939\u0941\u0928\u0947\u091b\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Un \u201escuze\u201d ar fi bine."
+  },
+  {
+   "Language": 27,
+   "Text": "Ang isang \"sorry\" ay magiging maganda."
+  },
+  {
+   "Language": 28,
+   "Text": "\"\u0412\u0438\u0431\u0430\u0447\u0442\u0435\" \u0431\u0443\u043b\u043e \u0431 \u0434\u043e\u0431\u0440\u0435."
+  }
+ ]
+}

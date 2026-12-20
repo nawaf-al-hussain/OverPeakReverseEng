@@ -1,0 +1,38 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 570425344
+ },
+ "m_Name": "AnimationPlayableAsset",
+ "m_Clip": {
+  "m_FileID": 0,
+  "m_PathID": 1931
+ },
+ "m_Position": {
+  "x": 1.6653261184692383,
+  "y": -0.8156411647796631,
+  "z": 0.361238956451416
+ },
+ "m_EulerAngles": {
+  "x": 0.24699999392032623,
+  "y": -113.21900177001953,
+  "z": 5.985000133514404
+ },
+ "m_UseTrackMatchFields": 1,
+ "m_MatchTargetFields": 63,
+ "m_RemoveStartOffset": 0,
+ "m_ApplyFootIK": 0,
+ "m_Loop": 0,
+ "m_Version": 1,
+ "m_Rotation": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0,
+  "w": 1.0
+ }
+}

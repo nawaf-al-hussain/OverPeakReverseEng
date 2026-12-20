@@ -1,0 +1,36 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1627389952
+ },
+ "m_Name": "Outlander",
+ "Name": {
+  "m_FileID": 0,
+  "m_PathID": 28854
+ },
+ "Description": {
+  "m_FileID": 0,
+  "m_PathID": 29628
+ },
+ "Icon": {
+  "m_FileID": 0,
+  "m_PathID": 3036
+ },
+ "Template": {
+  "m_FileID": 0,
+  "m_PathID": 30978
+ },
+ "UnlockByDefault": 0,
+ "CustomUnlock": 0,
+ "UnlockMessage": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "Credits": 8000,
+ "TryUsingAds": 1
+}

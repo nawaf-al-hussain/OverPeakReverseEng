@@ -1,0 +1,97 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 37832622080
+ },
+ "m_Name": "ThugsCrime3",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 28908
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26669
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27146
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 30140
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26400
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27206
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29421
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28553
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27647
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 30144
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29559
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27822
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29225
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29070
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26615
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29149
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27784
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29304
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

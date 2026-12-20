@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "DAILY LOGIN REWARD SUB",
+ "DefaultText": "COME BACK TO THE GAME <color=#FFAE00>EVERYDAY</color> AND COLLECT YOUR <color=#FFAE00>REWARDS!</color>",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u8fd4\u56de\u6e38\u620f <color=#FFAE00>EVERYDAY</color> \u5e76\u9886\u53d6\u60a8\u7684 <color=#FFAE00> \u5956\u52b1\uff01</color>"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1VUELVE AL JUEGO <color=#FFAE00>EVERYDAY</color> Y RECOGE TUS RECOMPENSAS <color=#FFAE00>!</color>"
+  },
+  {
+   "Language": 3,
+   "Text": "VOLTE AO JOGO <color=#FFAE00>EVERYDAY</color> E COLETE SUAS RECOMPENSAS <color=#FFAE00>!</color>"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0412\u041e\u0417\u0412\u0420\u0410\u0429\u0410\u0419\u0422\u0415\u0421\u042c \u0412 \u0418\u0413\u0420\u0423 <color=#FFAE00>EVERYDAY</color> \u0418 \u0421\u041e\u0411\u0415\u0420\u0418\u0422\u0415 \u0421\u0412\u041e\u0418 <color=#FFAE00>\u041d\u0410\u0413\u0420\u0410\u0414\u042b! </color>"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30b2\u30fc\u30e0 <color=#FFAE00>EVERYDAY</color> \u306b\u623b\u3063\u3066\u3001<color=#FFAE00>R \u5831\u916c\u3092\u96c6\u3081\u307e\u3057\u3087\u3046!</color>"
+  },
+  {
+   "Language": 6,
+   "Text": "\uac8c\uc784 <color=#FFAE00>EVERYDAY</color>\ub85c \ub3cc\uc544\uc640\uc11c <color=#FFAE00>\ubcf4\uc0c1\uc744 \ubc1b\uc73c\uc138\uc694!</color>"
+  },
+  {
+   "Language": 7,
+   "Text": "KOMMEN SIE ZUM SPIEL ZUR\u00dcCK <color=#FFAE00>JEDEN TAG</color> UND SAMMELN SIE IHRE <color=#FFAE00>REWARDS!</color>"
+  },
+  {
+   "Language": 8,
+   "Text": "REVENEZ AU JEU <color=#FFAE00>EVERYDAY</color> ET R\u00c9CUP\u00c9REZ VOS <color=#FFAE00>REWARDS !</color>"
+  },
+  {
+   "Language": 9,
+   "Text": "KEMBALI KE GAME <color=#FFAE00>SETIAP HARI</color> DAN KUMPULKAN <color=#FFAE00>REWARDSMU!</color>"
+  },
+  {
+   "Language": 10,
+   "Text": "OYUNA GER\u0130 D\u00d6N\u00dcN <color=#FFAE00>EVERYDAY</color> VE <color=#FFAE00>\u00d6D\u00dcLLER\u0130N\u0130Z\u0130 TOPLAYIN!</color>"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e01\u0e25\u0e31\u0e1a\u0e21\u0e32\u0e17\u0e35\u0e48\u0e40\u0e01\u0e21\u0e2d\u0e35\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07 <color=#FFAE00>EVERYDAY</color> \u0e41\u0e25\u0e30\u0e2a\u0e30\u0e2a\u0e21\u0e23\u0e32\u0e07\u0e27\u0e31\u0e25 <color=#FFAE00> \u0e02\u0e2d\u0e07\u0e04\u0e38\u0e13! </color>"
+  },
+  {
+   "Language": 12,
+   "Text": "TR\u1ede L\u1ea0I TR\u00d2 CH\u01a0I <color=#FFAE00>EVERYDAY</color> V\u00c0 THU TH\u1eacP PH\u1ea6N TH\u01af\u1edeNG <color=#FFAE00> C\u1ee6A B\u1ea0N!</color>"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0639\u062f \u0625\u0644\u0649 \u0627\u0644\u0644\u0639\u0628\u0629 <color=#FFAE00>EVERYDAY</color> \u0648\u0627\u062c\u0645\u0639 \u0645\u0643\u0627\u0641\u0622\u062a <color=#FFAE00> \u0627\u0644\u062e\u0627\u0635\u0629 \u0628\u0643!</color>\n\u064a\u0648\u0645"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0917\u0947\u092e <color=#FFAE00>EVERYDAY</color> \u092a\u0930 \u0935\u093e\u092a\u0938 \u0906\u090f\u0902 \u0914\u0930 \u0905\u092a\u0928\u093e <color=#FFAE00> \u092a\u0941\u0930\u0938\u094d\u0915\u093e\u0930 \u092a\u094d\u0930\u093e\u092a\u094d\u0924 \u0915\u0930\u0947\u0902!</color>"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bb5\u0bbf\u0bb3\u0bc8\u0baf\u0bbe\u0b9f\u0bcd\u0b9f\u0bc1\u0b95\u0bcd\u0b95\u0bc1\u0ba4\u0bcd \u0ba4\u0bbf\u0bb0\u0bc1\u0bae\u0bcd\u0baa\u0bc1<color=#FFAE00>\u0ba4\u0bbf\u0ba9\u0bae\u0bc1\u0bae\u0bcd</color>\u0bae\u0bb1\u0bcd\u0bb1\u0bc1\u0bae\u0bcd \u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b9a\u0bc7\u0b95\u0bb0\u0bbf\u0b95\u0bcd\u0b95<color=#FFAE00>\u0bb5\u0bc6\u0b95\u0bc1\u0bae\u0ba4\u0bbf\u0b95\u0bb3\u0bcd!</color>"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d7\u05d6\u05d5\u05e8 \u05dc\u05de\u05e9\u05d7\u05e7 <color=#FFAE00>EVERYDAY</color> \u05d5\u05d0\u05e1\u05d5\u05e3 \u05d0\u05ea \u05d4-<color=#FFAE00>REWARDs \u05e9\u05dc\u05da!</color>"
+  },
+  {
+   "Language": 17,
+   "Text": "TORNA AL GIOCO <color=#FFAE00>OGNI GIORNO</color> E RACCOGLI I TUOI <color=#FFAE00>REWARDS!</color>"
+  },
+  {
+   "Language": 18,
+   "Text": "WR\u00d3\u0106 DO GRY <color=#FFAE00>EVERYDAY</color> I ODBIERZ SWOJE NAGRODY <color=#FFAE00>!</color>"
+  },
+  {
+   "Language": 19,
+   "Text": "KEMBALI KE PERMAINAN <color=#FFAE00>EVERYDAY</color> DAN KUMPULKAN <color=#FFAE00>REWARDS ANDA!</color>"
+  },
+  {
+   "Language": 20,
+   "Text": "<color=#FFAE00>EVERYDAY</color> \u0997\u09c7\u09ae\u09c7 \u09ab\u09bf\u09b0\u09c7 \u0986\u09b8\u09c1\u09a8 \u098f\u09ac\u0982 \u0986\u09aa\u09a8\u09be\u09b0 <color=#FFAE00>REWARDS \u09b8\u0982\u0997\u09cd\u09b0\u09b9 \u0995\u09b0\u09c1\u09a8!</color>"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1002\u102d\u1019\u103a\u1038\u101e\u102d\u102f\u1037\u1015\u103c\u1014\u103a\u101c\u102c\u1015\u102b <color=#FFAE00>EVERY</color> \u1015\u103c\u102e\u1038\u101c\u103b\u103e\u1004\u103a \u101e\u1004\u103a\u104f <color=#FFAE00>REWARDS!</color>"
+  },
+  {
+   "Language": 22,
+   "Text": "VRATITE SE U IGRICU <color=#FFAE00>EVERYDAY</color> I PREUZMITE SVOJE <color=#FFAE00> NAGRADE!</color>"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0395\u03a0\u0399\u03a3\u03a4\u03a1\u0395\u03a8\u03a4\u0395 \u03a3\u03a4\u039f \u03a0\u0391\u0399\u03a7\u039d\u0399\u0394\u0399 <color=#FFAE00>EVERYDAY</color> \u039a\u0391\u0399 \u03a3\u03a5\u039b\u039b\u039f\u0393\u0395 \u03a4\u0399\u03a3 <color=#FFAE00>REWARDS \u03a3\u0391\u03a3!</color>"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d17\u0d46\u0d2f\u0d3f\u0d2e\u0d3f\u0d32\u0d47\u0d15\u0d4d\u0d15\u0d4d \u0d2e\u0d1f\u0d19\u0d4d\u0d19\u0d41\u0d15<color=#FFAE00>\u0d0e\u0d32\u0d4d\u0d32\u0d3e \u0d26\u0d3f\u0d35\u0d38\u0d35\u0d41\u0d02</color><color=#FFAE00>\u0d31\u0d3f\u0d35\u0d3e\u0d7c\u0d21\u0d41\u0d15\u0d7e!</color>"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0916\u0947\u0932 <color=#FFAE00>EVERYDAY</color> \u092e\u093e \u092b\u0930\u094d\u0915\u0928\u0941\u0939\u094b\u0938\u094d \u0930 \u0906\u092b\u094d\u0928\u094b <color=#FFAE00>REWARDS \u0938\u0919\u094d\u0915\u0932\u0928 \u0917\u0930\u094d\u0928\u0941\u0939\u094b\u0938\u094d! </color>"
+  },
+  {
+   "Language": 26,
+   "Text": "REVENI\u021aI LA JOC <color=#FFAE00>EVERYDAY</color> \u0218I COLECTA\u021aI-V\u0102 <color=#FFAE00>RECOMPENSE!</color>"
+  },
+  {
+   "Language": 27,
+   "Text": "BUMALIK SA LARO <color=#FFAE00>EVERYDAY</color> AT KOLEKTA ANG IYONG <color=#FFAE00>REWARDS!</color>"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041f\u041e\u0412\u0415\u0420\u041d\u0406\u0422\u042c\u0421\u042f \u0414\u041e \u0413\u0420\u0418 <color=#FFAE00>EVERYDAY</color> \u0422\u0410 \u0417\u0411\u0415\u0420\u0406\u0422\u042c \u0421\u0412\u041e\u0407 <color=#FFAE00>\u041d\u0410\u0413\u041e\u0420\u041e\u0414\u0418!</color>"
+  }
+ ]
+}

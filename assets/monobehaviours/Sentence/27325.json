@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Whyalive_MC (5)",
+ "DefaultText": "Same face. Same voice...",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u540c\u4e00\u5f20\u8138\u3002\u4e00\u6837\u7684\u58f0\u97f3..."
+  },
+  {
+   "Language": 2,
+   "Text": "Misma cara. La misma voz..."
+  },
+  {
+   "Language": 3,
+   "Text": "Mesma face. A mesma voz..."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0422\u043e \u0436\u0435 \u043b\u0438\u0446\u043e. \u0422\u043e\u0442 \u0436\u0435 \u0433\u043e\u043b\u043e\u0441..."
+  },
+  {
+   "Language": 5,
+   "Text": "\u540c\u3058\u9854\u3002\u540c\u3058\u58f0\u2026"
+  },
+  {
+   "Language": 6,
+   "Text": "\uac19\uc740 \uc5bc\uad74. \uac19\uc740 \ubaa9\uc18c\ub9ac..."
+  },
+  {
+   "Language": 7,
+   "Text": "Gleiches Gesicht. Dieselbe Stimme..."
+  },
+  {
+   "Language": 8,
+   "Text": "M\u00eame visage. M\u00eame voix..."
+  },
+  {
+   "Language": 9,
+   "Text": "Wajah yang sama. Suara yang sama..."
+  },
+  {
+   "Language": 10,
+   "Text": "Ayn\u0131 y\u00fcz. Ayn\u0131 ses..."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2b\u0e19\u0e49\u0e32\u0e40\u0e14\u0e34\u0e21\u0e46. \u0e40\u0e2a\u0e35\u0e22\u0e07\u0e40\u0e14\u0e35\u0e22\u0e27\u0e01\u0e31\u0e19..."
+  },
+  {
+   "Language": 12,
+   "Text": "C\u00f9ng m\u1ed9t khu\u00f4n m\u1eb7t. C\u00f9ng m\u1ed9t gi\u1ecdng n\u00f3i..."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0646\u0641\u0633 \u0627\u0644\u0648\u062c\u0647. \u0646\u0641\u0633 \u0627\u0644\u0635\u0648\u062a..."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0935\u0939\u0940 \u091a\u0947\u0939\u0930\u093e. \u0935\u0939\u0940 \u0906\u0935\u093e\u091c..."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b85\u0ba4\u0bc7 \u0bae\u0bc1\u0b95\u0bae\u0bcd. \u0b85\u0ba4\u0bc7 \u0b95\u0bc1\u0bb0\u0bb2\u0bcd..."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05d5\u05ea\u05d5 \u05e4\u05e0\u05d9\u05dd. \u05d0\u05d5\u05ea\u05d5 \u05e7\u05d5\u05dc..."
+  },
+  {
+   "Language": 17,
+   "Text": "Stessa faccia. Stessa voce..."
+  },
+  {
+   "Language": 18,
+   "Text": "Ta sama twarz. Ten sam g\u0142os..."
+  },
+  {
+   "Language": 19,
+   "Text": "Muka yang sama. Suara yang sama..."
+  },
+  {
+   "Language": 20,
+   "Text": "\u098f\u0995\u0987 \u09ae\u09c1\u0996\u0964 \u098f\u0995\u0987 \u0995\u09a3\u09cd\u09a0\u09b8\u09cd\u09ac\u09b0..."
+  },
+  {
+   "Language": 21,
+   "Text": "\u1010\u1030\u100a\u102e\u101e\u1031\u102c\u1019\u103b\u1000\u103a\u1014\u103e\u102c\u104b \u1021\u101e\u1036\u1010\u1030..."
+  },
+  {
+   "Language": 22,
+   "Text": "Isto lice. Isti glas..."
+  },
+  {
+   "Language": 23,
+   "Text": "\u038a\u03b4\u03b9\u03bf \u03c0\u03c1\u03cc\u03c3\u03c9\u03c0\u03bf. \u038a\u03b4\u03b9\u03b1 \u03c6\u03c9\u03bd\u03ae..."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d12\u0d30\u0d47 \u0d2e\u0d41\u0d16\u0d02. \u0d05\u0d24\u0d47 \u0d36\u0d2c\u0d4d\u0d26\u0d02..."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0909\u0939\u0940 \u0905\u0928\u0941\u0939\u093e\u0930\u0964 \u090f\u0909\u091f\u0948 \u0906\u0935\u093e\u091c..."
+  },
+  {
+   "Language": 26,
+   "Text": "Aceea\u0219i fa\u021b\u0103. Aceea\u0219i voce..."
+  },
+  {
+   "Language": 27,
+   "Text": "Parehong mukha. Parehong boses..."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0422\u0435 \u0441\u0430\u043c\u0435 \u043e\u0431\u043b\u0438\u0447\u0447\u044f. Same voice..."
+  }
+ ]
+}

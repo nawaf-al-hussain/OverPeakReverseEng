@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Feature Locked (Title)",
+ "DefaultText": "Feature Locked",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u529f\u80fd\u5df2\u9501\u5b9a"
+  },
+  {
+   "Language": 2,
+   "Text": "Funci\u00f3n bloqueada"
+  },
+  {
+   "Language": 3,
+   "Text": "bloqueado"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0424\u0443\u043d\u043a\u0446\u0438\u044f \u0437\u0430\u0431\u043b\u043e\u043a\u0438\u0440\u043e\u0432\u0430\u043d\u0430"
+  },
+  {
+   "Language": 5,
+   "Text": "\u6a5f\u80fd\u304c\u30ed\u30c3\u30af\u3055\u308c\u307e\u3057\u305f"
+  },
+  {
+   "Language": 6,
+   "Text": "\uae30\ub2a5 \uc7a0\uae40"
+  },
+  {
+   "Language": 7,
+   "Text": "Funktion gesperrt"
+  },
+  {
+   "Language": 8,
+   "Text": "verrouill\u00e9e"
+  },
+  {
+   "Language": 9,
+   "Text": "Terkunci"
+  },
+  {
+   "Language": 10,
+   "Text": "\u00d6zellik Kilitli"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e04\u0e38\u0e13\u0e2a\u0e21\u0e1a\u0e31\u0e15\u0e34\u0e16\u0e39\u0e01\u0e25\u0e47\u0e2d\u0e04"
+  },
+  {
+   "Language": 12,
+   "Text": "\u0111\u00e3 b\u1ecb kh\u00f3a"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0645\u0642\u0641\u0644\u0629"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092b\u093c\u0940\u091a\u0930 \u0932\u0949\u0915"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b85\u0bae\u0bcd\u0b9a\u0bae\u0bcd \u0baa\u0bc2\u0b9f\u0bcd\u0b9f\u0baa\u0bcd\u0baa\u0b9f\u0bcd\u0b9f\u0ba4\u0bc1"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05ea\u05db\u05d5\u05e0\u05d4 \u05e0\u05e2\u05d5\u05dc\u05d4"
+  },
+  {
+   "Language": 17,
+   "Text": "Funzione bloccata"
+  },
+  {
+   "Language": 18,
+   "Text": "Funkcja zablokowana"
+  },
+  {
+   "Language": 19,
+   "Text": "Dikunci"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09ac\u09c8\u09b6\u09bf\u09b7\u09cd\u099f\u09cd\u09af \u09b2\u0995 \u0995\u09b0\u09be \u09b9\u09af\u09bc\u09c7\u099b\u09c7\u09f7"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u1004\u103a\u1039\u1002\u102b\u101b\u1015\u103a\u1000\u102d\u102f \u101c\u1031\u102c\u1037\u1001\u103a\u1001\u103b\u1011\u102c\u1038\u101e\u100a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Zna\u010dajka zaklju\u010dana"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03b5\u03af\u03bd\u03b1\u03b9 \u03ba\u03bb\u03b5\u03b9\u03b4\u03c9\u03bc\u03ad\u03bd\u03b7"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2b\u0d40\u0d1a\u0d4d\u0d1a\u0d7c \u0d32\u0d4b\u0d15\u0d4d\u0d15\u0d4d \u0d1a\u0d46\u0d2f\u0d4d\u0d24\u0d41"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0938\u0941\u0935\u093f\u0927\u093e \u0932\u0915 \u0917\u0930\u093f\u092f\u094b"
+  },
+  {
+   "Language": 26,
+   "Text": "Func\u021bie blocat\u0103"
+  },
+  {
+   "Language": 27,
+   "Text": "Na-lock ang Feature"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0424\u0443\u043d\u043a\u0446\u0456\u044e \u0437\u0430\u0431\u043b\u043e\u043a\u043e\u0432\u0430\u043d\u043e"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 346
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 21743271936
+ },
+ "m_Name": "",
+ "checkInterval": 0.20000000298023224,
+ "NulliteMaterial": {
+  "m_FileID": 3,
+  "m_PathID": 50
+ },
+ "nightAlphaPingPongSpeed": 1.0,
+ "isPlayerInAnyStone": 0,
+ "currentStones": [],
+ "allStones": []
+}

@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_02 (Panicing) (2) (1)",
+ "DefaultText": "GET AWAY FROM HIM!!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u79bb\u4ed6\u8fdc\u70b9\uff01\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1\u00a1ALEJATE DE \u00c9L!!"
+  },
+  {
+   "Language": 3,
+   "Text": "AFASTE-SE DELE!!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0423\u0419\u0414\u0418\u0422\u0415 \u041e\u0422 \u041d\u0415\u0413\u041e!!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u5f7c\u304b\u3089\u96e2\u308c\u3066\u304f\u3060\u3055\u3044!!"
+  },
+  {
+   "Language": 6,
+   "Text": "\uadf8\uc5d0\uac8c\uc11c \ub5a8\uc5b4\uc838!!"
+  },
+  {
+   "Language": 7,
+   "Text": "Geh weg von ihm!!"
+  },
+  {
+   "Language": 8,
+   "Text": "\u00c9LOIGNEZ-VOUS DE LUI !!"
+  },
+  {
+   "Language": 9,
+   "Text": "JAUH DARI DIA!!"
+  },
+  {
+   "Language": 10,
+   "Text": "ONDAN UZAK DUR!!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e44\u0e1b\u0e08\u0e32\u0e01\u0e40\u0e02\u0e32\u0e0b\u0e30!!"
+  },
+  {
+   "Language": 12,
+   "Text": "TR\u00c1NH XA H\u00c3Y!!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0628\u062a\u0639\u062f \u0639\u0646\u0647!!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0909\u0938\u0938\u0947 \u0926\u0942\u0930 \u0939\u094b \u091c\u093e\u0913!!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b85\u0bb5\u0bb0\u0bc8 \u0bb5\u0bbf\u0b9f\u0bcd\u0b9f\u0bc1 \u0bb5\u0bbf\u0bb2\u0b95\u0bbf \u0bb5\u0bbf\u0b9f\u0bc1\u0b99\u0bcd\u0b95\u0bb3\u0bcd!!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05ea\u05ea\u05e8\u05d7\u05e7\u05d9 \u05de\u05de\u05e0\u05d5!!"
+  },
+  {
+   "Language": 17,
+   "Text": "ALLONTANA DA LUI!!"
+  },
+  {
+   "Language": 18,
+   "Text": "Odejd\u017a od niego!!"
+  },
+  {
+   "Language": 19,
+   "Text": "JAUH DARI DIA!!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a4\u09be\u09b0 \u0995\u09be\u099b \u09a5\u09c7\u0995\u09c7 \u09a6\u09c2\u09b0\u09c7 \u09af\u09be\u09a8!!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101e\u1030\u1037\u1006\u102e\u1000\u1014\u1031 \u1011\u103d\u1000\u103a\u101e\u103d\u102c\u1038\u1015\u102b"
+  },
+  {
+   "Language": 22,
+   "Text": "BJE\u017dI OD NJEGA!!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a6\u03a5\u0393\u0395 \u039c\u0391\u039a\u03a1\u0399\u0391 \u03a4\u039f\u03a5!!"
+  },
+  {
+   "Language": 24,
+   "Text": "GET AWAY FROM HIM!!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0909\u0939\u093e\u0901\u092c\u093e\u091f \u091f\u093e\u0922\u093e \u091c\u093e\u0928\u0941\u0939\u094b\u0938\u094d !!"
+  },
+  {
+   "Language": 26,
+   "Text": "LUGA\u021aI DE EL!!"
+  },
+  {
+   "Language": 27,
+   "Text": "LUMAYO KA SA KANYA!!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u0406\u0414\u0406\u0416\u0406\u0422\u042c \u0412\u0406\u0414 \u041d\u042c\u041e\u0413\u041e!!"
+  }
+ ]
+}

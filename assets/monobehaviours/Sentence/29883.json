@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_01 (Cursing) (0) (1)",
+ "DefaultText": "You're nothing but trouble.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4f60\u5c31\u662f\u4e2a\u9ebb\u70e6\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "No eres m\u00e1s que problemas."
+  },
+  {
+   "Language": 3,
+   "Text": "Voc\u00ea n\u00e3o passa de problemas."
+  },
+  {
+   "Language": 4,
+   "Text": "\u041e\u0442 \u0442\u0435\u0431\u044f \u043e\u0434\u043d\u0438 \u043d\u0435\u043f\u0440\u0438\u044f\u0442\u043d\u043e\u0441\u0442\u0438."
+  },
+  {
+   "Language": 5,
+   "Text": "\u304a\u524d\u306f\u8ff7\u60d1\u4ee5\u5916\u306e\u4f55\u8005\u3067\u3082\u306a\u3044\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub2f9\uc2e0\uc740 \ubb38\uc81c\uc5d0 \uc9c0\ub098\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "Du bist nichts als \u00c4rger."
+  },
+  {
+   "Language": 8,
+   "Text": "Vous n'\u00eates que des ennuis."
+  },
+  {
+   "Language": 9,
+   "Text": "Kamu hanyalah masalah."
+  },
+  {
+   "Language": 10,
+   "Text": "Siz beladan ba\u015fka bir \u015fey de\u011filsiniz."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e04\u0e38\u0e13\u0e44\u0e21\u0e48\u0e43\u0e0a\u0e48\u0e43\u0e04\u0e23\u0e2d\u0e37\u0e48\u0e19\u0e19\u0e2d\u0e01\u0e08\u0e32\u0e01\u0e15\u0e31\u0e27\u0e1b\u0e31\u0e0d\u0e2b\u0e32"
+  },
+  {
+   "Language": 12,
+   "Text": "B\u1ea1n ch\u1eb3ng l\u00e0 g\u00ec ngo\u00e0i r\u1eafc r\u1ed1i."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0623\u0646\u062a \u0644\u0633\u062a \u0633\u0648\u0649 \u0645\u0634\u0643\u0644\u0629."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0906\u092a \u092a\u0930\u0947\u0936\u093e\u0928\u0940 \u0915\u0947 \u0905\u0932\u093e\u0935\u093e \u0915\u0941\u091b \u0928\u0939\u0940\u0902 \u0939\u0948\u0902\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b92\u0ba9\u0bcd\u0bb1\u0bc1\u0bae\u0bcd \u0baa\u0bbf\u0bb0\u0b9a\u0bcd\u0b9a\u0ba9\u0bc8 \u0b87\u0bb2\u0bcd\u0bb2\u0bc8."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05ea\u05d4 \u05e8\u05e7 \u05e6\u05e8\u05d5\u05ea."
+  },
+  {
+   "Language": 17,
+   "Text": "Non sei altro che guai."
+  },
+  {
+   "Language": 18,
+   "Text": "Sprawiasz same k\u0142opoty."
+  },
+  {
+   "Language": 19,
+   "Text": "Anda hanyalah masalah."
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a4\u09c1\u09ae\u09bf \u0995\u09b7\u09cd\u099f \u099b\u09be\u09a1\u09bc\u09be \u0986\u09b0 \u0995\u09bf\u099b\u09c1\u0987 \u09a8\u0993\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1019\u1004\u103a\u1038\u1000 \u1012\u102f\u1000\u1039\u1001\u1019\u103e\u1010\u1015\u102b\u1038\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Ti si samo nevolja."
+  },
+  {
+   "Language": 23,
+   "Text": "\u0394\u03b5\u03bd \u03b5\u03af\u03c3\u03b1\u03b9 \u03c0\u03b1\u03c1\u03ac \u03c0\u03c1\u03cc\u03b2\u03bb\u03b7\u03bc\u03b1."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d7e \u0d15\u0d41\u0d34\u0d2a\u0d4d\u0d2a\u0d2e\u0d32\u0d4d\u0d32\u0d3e\u0d24\u0d46 \u0d2e\u0d31\u0d4d\u0d31\u0d4a\u0d28\u0d4d\u0d28\u0d41\u0d2e\u0d32\u0d4d\u0d32."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u092a\u093e\u0908\u0902 \u0938\u092e\u0938\u094d\u092f\u093e \u092c\u093e\u0939\u0947\u0915 \u0915\u0947\u0939\u0940 \u0939\u0941\u0928\u0941\u0939\u0941\u0928\u094d\u0928\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Nu e\u0219ti dec\u00e2t necazuri."
+  },
+  {
+   "Language": 27,
+   "Text": "Wala kang iba kundi ang problema."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0422\u0438 \u043b\u0438\u0448\u0435 \u0431\u0456\u0434\u0430."
+  }
+ ]
+}

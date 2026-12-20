@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_02 (Struggle) (2) (2)",
+ "DefaultText": "stop...!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u505c\u6b62...\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1para...!"
+  },
+  {
+   "Language": 3,
+   "Text": "pare...!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0441\u0442\u043e\u043f...!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u3084\u3081\u3066\u2026\uff01"
+  },
+  {
+   "Language": 6,
+   "Text": "\uadf8\ub9cc\ud574...!"
+  },
+  {
+   "Language": 7,
+   "Text": "Stopp...!"
+  },
+  {
+   "Language": 8,
+   "Text": "arr\u00eatez...!"
+  },
+  {
+   "Language": 9,
+   "Text": "berhenti...!"
+  },
+  {
+   "Language": 10,
+   "Text": "dur...!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2b\u0e22\u0e38\u0e14...!"
+  },
+  {
+   "Language": 12,
+   "Text": "d\u1eebng l\u1ea1i...!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u062a\u0648\u0642\u0641...!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0930\u0941\u0915\u0947\u0902...!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bbf\u0bb1\u0bc1\u0ba4\u0bcd\u0ba4\u0bc1...!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e2\u05e6\u05d5\u05e8...!"
+  },
+  {
+   "Language": 17,
+   "Text": "fermati...!"
+  },
+  {
+   "Language": 18,
+   "Text": "przesta\u0144...!"
+  },
+  {
+   "Language": 19,
+   "Text": "berhenti...!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b8\u09cd\u099f\u09aa...!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101b\u1015\u103a\u101c\u102d\u102f\u1000\u103a\u1015\u102b...!"
+  },
+  {
+   "Language": 22,
+   "Text": "stani...!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03c3\u03c4\u03ac\u03c3\u03b7...!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d3f\u0d7c\u0d24\u0d4d\u0d24\u0d41\u0d15...!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0930\u094b\u0915\u094d\u0928\u0941\u0939\u094b\u0938\u094d!"
+  },
+  {
+   "Language": 26,
+   "Text": "opri\u021bi...!"
+  },
+  {
+   "Language": 27,
+   "Text": "huminto...!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0441\u0442\u043e\u043f...!"
+  }
+ ]
+}

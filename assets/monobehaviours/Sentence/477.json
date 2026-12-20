@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "SubtitlesSize (Label)",
+ "DefaultText": "Subtitles Size",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5b57\u5e55\u5927\u5c0f"
+  },
+  {
+   "Language": 2,
+   "Text": "Tama\u00f1o de los subt\u00edtulos"
+  },
+  {
+   "Language": 3,
+   "Text": "Tamanho das legendas"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0420\u0430\u0437\u043c\u0435\u0440 \u0441\u0443\u0431\u0442\u0438\u0442\u0440\u043e\u0432"
+  },
+  {
+   "Language": 5,
+   "Text": "\u5b57\u5e55\u30b5\u30a4\u30ba"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc790\ub9c9 \ud06c\uae30"
+  },
+  {
+   "Language": 7,
+   "Text": "Untertitelgr\u00f6\u00dfe"
+  },
+  {
+   "Language": 8,
+   "Text": "Taille des sous-titres"
+  },
+  {
+   "Language": 9,
+   "Text": "Ukuran Subtitle"
+  },
+  {
+   "Language": 10,
+   "Text": "Altyaz\u0131 Boyutu"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e02\u0e19\u0e32\u0e14\u0e04\u0e33\u0e1a\u0e23\u0e23\u0e22\u0e32\u0e22"
+  },
+  {
+   "Language": 12,
+   "Text": "K\u00edch th\u01b0\u1edbc ph\u1ee5 \u0111\u1ec1"
+  },
+  {
+   "Language": 13,
+   "Text": "\u062d\u062c\u0645 \u0627\u0644\u062a\u0631\u062c\u0645\u0629"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0909\u092a\u0936\u0940\u0930\u094d\u0937\u0915 \u0906\u0915\u093e\u0930"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bb5\u0b9a\u0ba9\u0b99\u0bcd\u0b95\u0bb3\u0bbf\u0ba9\u0bcd \u0b85\u0bb3\u0bb5\u0bc1"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d2\u05d5\u05d3\u05dc \u05db\u05ea\u05d5\u05d1\u05d9\u05d5\u05ea"
+  },
+  {
+   "Language": 17,
+   "Text": "Dimensioni sottotitoli"
+  },
+  {
+   "Language": 18,
+   "Text": "Rozmiar napis\u00f3w"
+  },
+  {
+   "Language": 19,
+   "Text": "Saiz Sarikata"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b8\u09be\u09ac\u099f\u09be\u0987\u099f\u09c7\u09b2 \u09b8\u09be\u0987\u099c"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1005\u102c\u1010\u1014\u103a\u1038\u1019\u103b\u102c\u1038 \u1021\u101b\u103d\u101a\u103a\u1021\u1005\u102c\u1038"
+  },
+  {
+   "Language": 22,
+   "Text": "Veli\u010dina titlova"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039c\u03ad\u03b3\u03b5\u03b8\u03bf\u03c2 \u03c5\u03c0\u03cc\u03c4\u03b9\u03c4\u03bb\u03c9\u03bd"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d38\u0d2c\u0d4d\u200c\u0d1f\u0d48\u0d31\u0d4d\u0d31\u0d3f\u0d32\u0d41\u0d15\u0d33\u0d41\u0d1f\u0d46 \u0d35\u0d32\u0d41\u0d2a\u0d4d\u0d2a\u0d02"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0909\u092a\u0936\u0940\u0930\u094d\u0937\u0915 \u0906\u0915\u093e\u0930"
+  },
+  {
+   "Language": 26,
+   "Text": "Dimensiunea subtitrarilor"
+  },
+  {
+   "Language": 27,
+   "Text": "Laki ng Subtitle"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0420\u043e\u0437\u043c\u0456\u0440 \u0441\u0443\u0431\u0442\u0438\u0442\u0440\u0456\u0432"
+  }
+ ]
+}

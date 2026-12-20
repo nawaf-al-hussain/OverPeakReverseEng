@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_03 (BumpReaction) (Timid) (1) (1)",
+ "DefaultText": "O-Oh my...",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u54e6\u5929\u54ea..."
+  },
+  {
+   "Language": 2,
+   "Text": "O-Oh, Dios m\u00edo..."
+  },
+  {
+   "Language": 3,
+   "Text": "O-Oh meu..."
+  },
+  {
+   "Language": 4,
+   "Text": "\u041e-\u043e \u0431\u043e\u0436\u0435..."
+  },
+  {
+   "Language": 5,
+   "Text": "\u3042\u3042\u3001\u306a\u3093\u3068..."
+  },
+  {
+   "Language": 6,
+   "Text": "\uc544, \uc774\ub7f0..."
+  },
+  {
+   "Language": 7,
+   "Text": "Oh mein Gott..."
+  },
+  {
+   "Language": 8,
+   "Text": "O-Oh mon..."
+  },
+  {
+   "Language": 9,
+   "Text": "O-Ya ampun..."
+  },
+  {
+   "Language": 10,
+   "Text": "O-Aman tanr\u0131m..."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e42\u0e2d\u0e49\u0e1e\u0e23\u0e30\u0e40\u0e08\u0e49\u0e32..."
+  },
+  {
+   "Language": 12,
+   "Text": "\u00d4i tr\u1eddi..."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0623\u0648\u0647 \u064a\u0627..."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0913-\u0913\u0939 \u092e\u093e\u092f..."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b93-\u0b93..."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05d5-\u05d0\u05d5\u05d9..."
+  },
+  {
+   "Language": 17,
+   "Text": "O-oh mio..."
+  },
+  {
+   "Language": 18,
+   "Text": "O-O m\u00f3j..."
+  },
+  {
+   "Language": 19,
+   "Text": "O-Ya ampun..."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0993\u09b9 \u0986\u09ae\u09be\u09b0..."
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u102d\u102f-\u1021\u102d\u102f..."
+  },
+  {
+   "Language": 22,
+   "Text": "O-o moj..."
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a9\u03c7 \u03bc\u03bf\u03c5..."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d13-\u0d13..."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0913-\u0939\u0947 \u092e\u0947\u0930\u094b..."
+  },
+  {
+   "Language": 26,
+   "Text": "O-O, al meu..."
+  },
+  {
+   "Language": 27,
+   "Text": "O-Naku..."
+  },
+  {
+   "Language": 28,
+   "Text": "\u041e-\u043e \u0431\u043e\u0436\u0435..."
+  }
+ ]
+}

@@ -1,0 +1,406 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 4882169856
+ },
+ "m_Name": "Initial Daily Reward",
+ "Rewards": [
+  {
+   "Type": 0,
+   "Coins": 150,
+   "Suit": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "DuplicateCoins": 0,
+   "ShowGlow": 0
+  },
+  {
+   "Type": 0,
+   "Coins": 200,
+   "Suit": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "DuplicateCoins": 0,
+   "ShowGlow": 0
+  },
+  {
+   "Type": 0,
+   "Coins": 250,
+   "Suit": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "DuplicateCoins": 0,
+   "ShowGlow": 0
+  },
+  {
+   "Type": 0,
+   "Coins": 300,
+   "Suit": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "DuplicateCoins": 0,
+   "ShowGlow": 0
+  },
+  {
+   "Type": 0,
+   "Coins": 350,
+   "Suit": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "DuplicateCoins": 0,
+   "ShowGlow": 0
+  },
+  {
+   "Type": 0,
+   "Coins": 400,
+   "Suit": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "DuplicateCoins": 0,
+   "ShowGlow": 0
+  },
+  {
+   "Type": 0,
+   "Coins": 1000,
+   "Suit": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "DuplicateCoins": 0,
+   "ShowGlow": 1
+  },
+  {
+   "Type": 0,
+   "Coins": 250,
+   "Suit": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "DuplicateCoins": 0,
+   "ShowGlow": 0
+  },
+  {
+   "Type": 0,
+   "Coins": 300,
+   "Suit": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "DuplicateCoins": 0,
+   "ShowGlow": 0
+  },
+  {
+   "Type": 0,
+   "Coins": 350,
+   "Suit": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "DuplicateCoins": 0,
+   "ShowGlow": 0
+  },
+  {
+   "Type": 0,
+   "Coins": 400,
+   "Suit": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "DuplicateCoins": 0,
+   "ShowGlow": 0
+  },
+  {
+   "Type": 0,
+   "Coins": 450,
+   "Suit": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "DuplicateCoins": 0,
+   "ShowGlow": 0
+  },
+  {
+   "Type": 0,
+   "Coins": 500,
+   "Suit": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "DuplicateCoins": 0,
+   "ShowGlow": 0
+  },
+  {
+   "Type": 0,
+   "Coins": 1500,
+   "Suit": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "DuplicateCoins": 0,
+   "ShowGlow": 1
+  },
+  {
+   "Type": 0,
+   "Coins": 350,
+   "Suit": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "DuplicateCoins": 0,
+   "ShowGlow": 0
+  },
+  {
+   "Type": 0,
+   "Coins": 400,
+   "Suit": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "DuplicateCoins": 0,
+   "ShowGlow": 0
+  },
+  {
+   "Type": 0,
+   "Coins": 450,
+   "Suit": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "DuplicateCoins": 0,
+   "ShowGlow": 0
+  },
+  {
+   "Type": 0,
+   "Coins": 500,
+   "Suit": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "DuplicateCoins": 0,
+   "ShowGlow": 0
+  },
+  {
+   "Type": 0,
+   "Coins": 550,
+   "Suit": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "DuplicateCoins": 0,
+   "ShowGlow": 0
+  },
+  {
+   "Type": 0,
+   "Coins": 600,
+   "Suit": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "DuplicateCoins": 0,
+   "ShowGlow": 0
+  },
+  {
+   "Type": 0,
+   "Coins": 2000,
+   "Suit": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "DuplicateCoins": 0,
+   "ShowGlow": 1
+  },
+  {
+   "Type": 0,
+   "Coins": 450,
+   "Suit": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "DuplicateCoins": 0,
+   "ShowGlow": 0
+  },
+  {
+   "Type": 0,
+   "Coins": 500,
+   "Suit": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "DuplicateCoins": 0,
+   "ShowGlow": 0
+  },
+  {
+   "Type": 0,
+   "Coins": 550,
+   "Suit": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "DuplicateCoins": 0,
+   "ShowGlow": 0
+  },
+  {
+   "Type": 0,
+   "Coins": 600,
+   "Suit": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "DuplicateCoins": 0,
+   "ShowGlow": 0
+  },
+  {
+   "Type": 0,
+   "Coins": 650,
+   "Suit": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "DuplicateCoins": 0,
+   "ShowGlow": 0
+  },
+  {
+   "Type": 0,
+   "Coins": 700,
+   "Suit": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "DuplicateCoins": 0,
+   "ShowGlow": 0
+  },
+  {
+   "Type": 1,
+   "Coins": 0,
+   "Suit": {
+    "m_FileID": 4,
+    "m_PathID": 28011
+   },
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "DuplicateCoins": 2500,
+   "ShowGlow": 1
+  }
+ ]
+}

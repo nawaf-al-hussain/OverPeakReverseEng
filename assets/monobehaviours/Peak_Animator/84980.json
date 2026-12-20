@@ -1,0 +1,34 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2286
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 13153337344
+ },
+ "m_Name": "",
+ "FaceMesh": {
+  "m_FileID": 0,
+  "m_PathID": 83753
+ },
+ "TeethGrin": 0.0,
+ "LaserInfluence": 0.0,
+ "TeethGrinKey": 26,
+ "CheekBlowKey": 22,
+ "EyeBlinkKey": 2,
+ "RootYOffsetModifier": {
+  "pulseEvents": [],
+  "lerpSpeed": 3.0,
+  "onValueChanged": {
+   "m_PersistentCalls": {
+    "m_Calls": []
+   }
+  }
+ },
+ "cape": {
+  "m_FileID": 0,
+  "m_PathID": 92821
+ }
+}

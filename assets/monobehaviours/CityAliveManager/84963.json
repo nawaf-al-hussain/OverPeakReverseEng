@@ -1,0 +1,248 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 18
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 27313307648
+ },
+ "m_Name": "",
+ "HeatZone": {
+  "m_FileID": 0,
+  "m_PathID": 85363
+ },
+ "HeatVehicles": [],
+ "HeatNPCs": [],
+ "MechNPCs": [],
+ "HeatLevel": 0,
+ "ThugsNPCs": [],
+ "PedestrianSpawner": {
+  "MaxSpawn": 20,
+  "LODProfile": {
+   "m_FileID": 2,
+   "m_PathID": 4285
+  },
+  "DontSpawnRadius": 50.0,
+  "CheckRadius": 3.0,
+  "UseCheckCollision": 1,
+  "CollisionCheckMask": {
+   "m_Bits": 4294967295
+  },
+  "AreaMask": 8,
+  "DontSpawnOnCorner": 0,
+  "CheckOtherSpawnOverlap": 0,
+  "AlsoCheckPointSpawnOverlap": 0,
+  "OverlapRadius": 2.0,
+  "UseNearFilter": 1,
+  "NearestCenterDistance": 25.0,
+  "FilterNearestListCount": 5,
+  "UpdateInterval": 0.10000000149011612,
+  "CleanupUpdateInterval": 0.10000000149011612,
+  "ChecksPerFrame": 1,
+  "ChunkHistorySize": 3
+ },
+ "Pedestrain_Controller": {
+  "m_FileID": 2,
+  "m_PathID": 4773
+ },
+ "PedestrainZones": {
+  "m_FileID": 0,
+  "m_PathID": 88136
+ },
+ "DecorPedAnimController": {
+  "m_FileID": 2,
+  "m_PathID": 663
+ },
+ "PedestrainAlertRadius": {
+  "x": 35.0,
+  "y": 1225.0
+ },
+ "FemaleOnly": {
+  "m_FileID": 0,
+  "m_PathID": 85392
+ },
+ "MaleOnly": {
+  "m_FileID": 0,
+  "m_PathID": 85371
+ },
+ "SwatPreset": {
+  "m_FileID": 0,
+  "m_PathID": 85284
+ },
+ "ThugsPreset": {
+  "m_FileID": 0,
+  "m_PathID": 85576
+ },
+ "ResearchersPreset": {
+  "m_FileID": 0,
+  "m_PathID": 85231
+ },
+ "DoctorBPreset": {
+  "m_FileID": 0,
+  "m_PathID": 85296
+ },
+ "TrafficSpawner": {
+  "MaxSpawn": 20,
+  "LODProfile": {
+   "m_FileID": 2,
+   "m_PathID": 4288
+  },
+  "DontSpawnRadius": 100.0,
+  "CheckRadius": 7.5,
+  "UseCheckCollision": 1,
+  "CollisionCheckMask": {
+   "m_Bits": 4294967295
+  },
+  "AreaMask": 0,
+  "DontSpawnOnCorner": 1,
+  "CheckOtherSpawnOverlap": 1,
+  "AlsoCheckPointSpawnOverlap": 0,
+  "OverlapRadius": 10.0,
+  "UseNearFilter": 1,
+  "NearestCenterDistance": 25.0,
+  "FilterNearestListCount": 0,
+  "UpdateInterval": 1.0,
+  "CleanupUpdateInterval": 0.10000000149011612,
+  "ChecksPerFrame": 1,
+  "ChunkHistorySize": 10
+ },
+ "VehicleZones": {
+  "m_FileID": 0,
+  "m_PathID": 92312
+ },
+ "GenericVehicleCollideSFX": {
+  "m_FileID": 3,
+  "m_PathID": 27962
+ },
+ "AirTrafficSpawner": {
+  "MaxSpawn": 5,
+  "LODProfile": {
+   "m_FileID": 3,
+   "m_PathID": 27983
+  },
+  "DontSpawnRadius": 200.0,
+  "CheckRadius": 80.0,
+  "UseCheckCollision": 1,
+  "CollisionCheckMask": {
+   "m_Bits": 193
+  },
+  "AreaMask": 0,
+  "DontSpawnOnCorner": 0,
+  "CheckOtherSpawnOverlap": 1,
+  "AlsoCheckPointSpawnOverlap": 0,
+  "OverlapRadius": 300.0,
+  "UseNearFilter": 0,
+  "NearestCenterDistance": 25.0,
+  "FilterNearestListCount": 0,
+  "UpdateInterval": 10.0,
+  "CleanupUpdateInterval": 0.20000000298023224,
+  "ChecksPerFrame": 1,
+  "ChunkHistorySize": 3
+ },
+ "AirVehicleZones": {
+  "m_FileID": 0,
+  "m_PathID": 92652
+ },
+ "AirPlanePreset": {
+  "m_FileID": 0,
+  "m_PathID": 85911
+ },
+ "SwatCopterPreset": {
+  "m_FileID": 0,
+  "m_PathID": 86994
+ },
+ "WaterTrafficSpawner": {
+  "MaxSpawn": 5,
+  "LODProfile": {
+   "m_FileID": 2,
+   "m_PathID": 4289
+  },
+  "DontSpawnRadius": 50.0,
+  "CheckRadius": 200.0,
+  "UseCheckCollision": 1,
+  "CollisionCheckMask": {
+   "m_Bits": 129
+  },
+  "AreaMask": 0,
+  "DontSpawnOnCorner": 0,
+  "CheckOtherSpawnOverlap": 1,
+  "AlsoCheckPointSpawnOverlap": 0,
+  "OverlapRadius": 200.0,
+  "UseNearFilter": 0,
+  "NearestCenterDistance": 25.0,
+  "FilterNearestListCount": 0,
+  "UpdateInterval": 10.0,
+  "CleanupUpdateInterval": 0.10000000149011612,
+  "ChecksPerFrame": 1,
+  "ChunkHistorySize": 3
+ },
+ "WaterVehicleZones": {
+  "m_FileID": 0,
+  "m_PathID": 88732
+ },
+ "SpaceTrafficSpawner": {
+  "MaxSpawn": 10,
+  "LODProfile": {
+   "m_FileID": 2,
+   "m_PathID": 4286
+  },
+  "DontSpawnRadius": 100.0,
+  "CheckRadius": 3.0,
+  "UseCheckCollision": 0,
+  "CollisionCheckMask": {
+   "m_Bits": 0
+  },
+  "AreaMask": 0,
+  "DontSpawnOnCorner": 0,
+  "CheckOtherSpawnOverlap": 1,
+  "AlsoCheckPointSpawnOverlap": 0,
+  "OverlapRadius": 150.0,
+  "UseNearFilter": 0,
+  "NearestCenterDistance": 25.0,
+  "FilterNearestListCount": 0,
+  "UpdateInterval": 0.20000000298023224,
+  "CleanupUpdateInterval": 0.10000000149011612,
+  "ChecksPerFrame": 1,
+  "ChunkHistorySize": 3
+ },
+ "SpaceTrafficZones": {
+  "m_FileID": 0,
+  "m_PathID": 85195
+ },
+ "AeroplaneRunwayTemplate": {
+  "m_FileID": 0,
+  "m_PathID": 11839
+ },
+ "RunwayPlaneSpawnInterval": 22.0,
+ "BirdsSpawner": {
+  "MaxSpawn": 6,
+  "LODProfile": {
+   "m_FileID": 2,
+   "m_PathID": 4284
+  },
+  "DontSpawnRadius": 50.0,
+  "CheckRadius": 3.0,
+  "UseCheckCollision": 0,
+  "CollisionCheckMask": {
+   "m_Bits": 0
+  },
+  "AreaMask": 0,
+  "DontSpawnOnCorner": 0,
+  "CheckOtherSpawnOverlap": 1,
+  "AlsoCheckPointSpawnOverlap": 1,
+  "OverlapRadius": 100.0,
+  "UseNearFilter": 0,
+  "NearestCenterDistance": 25.0,
+  "FilterNearestListCount": 0,
+  "UpdateInterval": 0.5,
+  "CleanupUpdateInterval": 0.10000000149011612,
+  "ChecksPerFrame": 1,
+  "ChunkHistorySize": 3
+ },
+ "BirdsZones": {
+  "m_FileID": 0,
+  "m_PathID": 84979
+ }
+}

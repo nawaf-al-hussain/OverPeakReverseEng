@@ -1,0 +1,61 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1289
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 36674994176
+ },
+ "m_Name": "",
+ "FlockType": 0,
+ "Radius": 5.0,
+ "PerInstanceRadius": 0.30000001192092896,
+ "RandomInstance": {
+  "x": 2,
+  "y": 5
+ },
+ "InstancePrefab": {
+  "m_FileID": 0,
+  "m_PathID": 753
+ },
+ "CreateOnStart": 0,
+ "IdleMaterial": {
+  "m_FileID": 4,
+  "m_PathID": 74
+ },
+ "FlyMaterial": {
+  "m_FileID": 4,
+  "m_PathID": 73
+ },
+ "Feathers": {
+  "category": "Effects",
+  "id": "Miscs",
+  "index": 1
+ },
+ "FeatherColor": {
+  "r": 0.3803921639919281,
+  "g": 0.43921568989753723,
+  "b": 0.5098039507865906,
+  "a": 1.0
+ },
+ "GroundMask": {
+  "id": "Ground"
+ },
+ "GroundOffset": 0.0,
+ "PlacementInterval": 0.10000000149011612,
+ "PlacementAttemptsPerBird": 8,
+ "Waypoint": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "FlightSpeed": 5.0,
+ "TurnSpeed": 4.0,
+ "WaypointArrivalDistance": 1.0,
+ "ScareDistance": 10.0,
+ "ScareSpeed": 8.0,
+ "ScareDuration": 5.0,
+ "ScaleDownDuration": 1.0,
+ "CreatedInstances": []
+}

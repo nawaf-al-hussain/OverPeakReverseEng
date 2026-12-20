@@ -1,0 +1,95 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 8541
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 26340229120
+ },
+ "m_Name": "",
+ "autoBinds": [
+  {
+   "bindLayer": 0,
+   "bindType": 1,
+   "pedestrianSpawner": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "bindLayer": 1,
+   "bindType": 0,
+   "pedestrianSpawner": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "bindLayer": 5,
+   "bindType": 2,
+   "pedestrianSpawner": {
+    "m_FileID": 0,
+    "m_PathID": 32332
+   }
+  },
+  {
+   "bindLayer": 4,
+   "bindType": 2,
+   "pedestrianSpawner": {
+    "m_FileID": 0,
+    "m_PathID": 31529
+   }
+  },
+  {
+   "bindLayer": 10,
+   "bindType": 2,
+   "pedestrianSpawner": {
+    "m_FileID": 0,
+    "m_PathID": 31529
+   }
+  }
+ ],
+ "SourceKey": "",
+ "AutoPlay": 0,
+ "AutoDestroy": 1,
+ "isInsideParent": 1,
+ "LetterboxStart": 1,
+ "LetterboxEnd": 0,
+ "StartLightingPreset": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "EndLighting": 0,
+ "EndTimeOfDay": 6.0,
+ "EndLightingPreset": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_onStart": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "_onEnd": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "usePlayerEndAnimationTransition": 1,
+ "PlayerEndAnimationTransition": 2.0,
+ "CameraEndTransition": 0.0,
+ "CapeVelocityFadeTime": 0.0,
+ "EndAnimationType": 2,
+ "UseEndFade": 1,
+ "EndFadeTime": 1.0,
+ "HoldWithoutExit": 0,
+ "PlayConnectedSequence": 0,
+ "ConnectedSequenceKey": "",
+ "ConnectedSequenceFade": 1,
+ "DisableAdaptiveExposure": 0,
+ "AdaptiveExposureFadeTime": 2.0,
+ "SyncGPUCull": 1,
+ "SyncGPUCullTrack": 0
+}

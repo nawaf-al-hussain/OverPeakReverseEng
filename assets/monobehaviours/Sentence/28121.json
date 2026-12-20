@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Late_Neutral_02",
+ "DefaultText": "The suit has dust on it now. Nobody has touched it.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5957\u88c5\u4e0a\u73b0\u5728\u6709\u7070\u5c18\u3002\u6ca1\u6709\u4eba\u78b0\u8fc7\u5b83\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "El traje ahora tiene polvo. Nadie lo ha tocado."
+  },
+  {
+   "Language": 3,
+   "Text": "O traje est\u00e1 com poeira agora. Ningu\u00e9m tocou nisso."
+  },
+  {
+   "Language": 4,
+   "Text": "\u041d\u0430 \u043a\u043e\u0441\u0442\u044e\u043c\u0435 \u0442\u0435\u043f\u0435\u0440\u044c \u043f\u044b\u043b\u044c. \u041d\u0438\u043a\u0442\u043e \u0435\u0433\u043e \u043d\u0435 \u0442\u0440\u043e\u0433\u0430\u043b."
+  },
+  {
+   "Language": 5,
+   "Text": "\u30b9\u30fc\u30c4\u306b\u57c3\u304c\u4ed8\u7740\u3057\u3066\u3044\u307e\u3059\u3002\u8ab0\u3082\u305d\u308c\u306b\u89e6\u308c\u3066\u3044\u307e\u305b\u3093\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc774\uc81c \uc288\ud2b8\uc5d0 \uba3c\uc9c0\uac00 \ubb3b\uc5b4\uc788\uc2b5\ub2c8\ub2e4. \uc544\ubb34\ub3c4 \uadf8\uac83\uc744 \uac74\ub4dc\ub9ac\uc9c0 \uc54a\uc558\uc2b5\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "Der Anzug ist jetzt verstaubt. Niemand hat es ber\u00fchrt."
+  },
+  {
+   "Language": 8,
+   "Text": "La combinaison est maintenant recouverte de poussi\u00e8re. Personne n'y a touch\u00e9."
+  },
+  {
+   "Language": 9,
+   "Text": "Setelannya sekarang berdebu. Tidak ada yang menyentuhnya."
+  },
+  {
+   "Language": 10,
+   "Text": "Elbisenin \u00fczerinde art\u0131k toz var. Kimse ona dokunmad\u0131."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e15\u0e2d\u0e19\u0e19\u0e35\u0e49\u0e0a\u0e38\u0e14\u0e21\u0e35\u0e1d\u0e38\u0e48\u0e19\u0e2d\u0e22\u0e39\u0e48\u0e04\u0e23\u0e31\u0e1a \u0e44\u0e21\u0e48\u0e21\u0e35\u0e43\u0e04\u0e23\u0e44\u0e14\u0e49\u0e2a\u0e31\u0e21\u0e1c\u0e31\u0e2a\u0e21\u0e31\u0e19"
+  },
+  {
+   "Language": 12,
+   "Text": "B\u1ed9 \u0111\u1ed3 hi\u1ec7n c\u00f3 b\u1ee5i tr\u00ean \u0111\u00f3. Ch\u01b0a c\u00f3 ai ch\u1ea1m v\u00e0o n\u00f3."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u0628\u062f\u0644\u0629 \u0639\u0644\u064a\u0647\u0627 \u063a\u0628\u0627\u0631 \u0627\u0644\u0622\u0646. \u0644\u0645 \u064a\u0645\u0633\u0647\u0627 \u0623\u062d\u062f."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0938\u0942\u091f \u092a\u0930 \u0905\u092c \u0927\u0942\u0932 \u0939\u0948\u0964 \u0907\u0938\u0947 \u0915\u093f\u0938\u0940 \u0928\u0947 \u0928\u0939\u0940\u0902 \u091b\u0941\u0906 \u0939\u0948."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b89\u0b9f\u0bc8\u0baf\u0bbf\u0bb2\u0bcd \u0b87\u0baa\u0bcd\u0baa\u0bcb\u0ba4\u0bc1 \u0ba4\u0bc2\u0b9a\u0bbf \u0b89\u0bb3\u0bcd\u0bb3\u0ba4\u0bc1. \u0b85\u0ba4\u0bc8 \u0baf\u0bbe\u0bb0\u0bc1\u0bae\u0bcd \u0ba4\u0bca\u0b9f\u0bb5\u0bbf\u0bb2\u0bcd\u0bb2\u0bc8."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e2\u05dc \u05d4\u05d7\u05dc\u05d9\u05e4\u05d4 \u05d9\u05e9 \u05d0\u05d1\u05e7 \u05e2\u05db\u05e9\u05d9\u05d5. \u05d0\u05e3 \u05d0\u05d7\u05d3 \u05dc\u05d0 \u05e0\u05d2\u05e2 \u05d1\u05d6\u05d4."
+  },
+  {
+   "Language": 17,
+   "Text": "Adesso la tuta \u00e8 ricoperta di polvere. Nessuno lo ha toccato."
+  },
+  {
+   "Language": 18,
+   "Text": "Kombinezon jest teraz pokryty kurzem. Nikt tego nie dotkn\u0105\u0142."
+  },
+  {
+   "Language": 19,
+   "Text": "Sut itu mempunyai habuk sekarang. Tiada siapa yang menyentuhnya."
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b8\u09cd\u09af\u09c1\u099f\u099f\u09bf\u09a4\u09c7 \u098f\u0996\u09a8 \u09a7\u09c1\u09b2\u09cb \u09b2\u09c7\u0997\u09c7\u099b\u09c7\u0964 \u0995\u09c7\u0989 \u09b8\u09cd\u09aa\u09b0\u09cd\u09b6 \u0995\u09b0\u09c7\u09a8\u09bf\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101d\u1010\u103a\u1005\u102f\u1036\u101e\u100a\u103a \u101a\u1001\u102f\u1021\u1001\u102b \u1016\u102f\u1014\u103a\u1019\u103e\u102f\u1014\u1037\u103a\u1019\u103b\u102c\u1038 \u101b\u103e\u102d\u1014\u1031\u101e\u100a\u103a\u104b \u1018\u101a\u103a\u101e\u1030\u1019\u103e \u1019\u1011\u102d\u1018\u1030\u1038\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Na odijelu sada ima pra\u0161ine. Nitko to nije dirao."
+  },
+  {
+   "Language": 23,
+   "Text": "\u0397 \u03c3\u03c4\u03bf\u03bb\u03ae \u03ad\u03c7\u03b5\u03b9 \u03c3\u03ba\u03cc\u03bd\u03b7 \u03c4\u03ce\u03c1\u03b1. \u039a\u03b1\u03bd\u03b5\u03af\u03c2 \u03b4\u03b5\u03bd \u03c4\u03bf \u03ad\u03c7\u03b5\u03b9 \u03b1\u03b3\u03b3\u03af\u03be\u03b5\u03b9."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d38\u0d4d\u0d2f\u0d42\u0d1f\u0d4d\u0d1f\u0d3f\u0d7d \u0d07\u0d2a\u0d4d\u0d2a\u0d4b\u0d7e \u0d2a\u0d4a\u0d1f\u0d3f\u0d2f\u0d41\u0d23\u0d4d\u0d1f\u0d4d. \u0d06\u0d30\u0d41\u0d02 \u0d24\u0d4a\u0d1f\u0d4d\u0d1f\u0d3f\u0d1f\u0d4d\u0d1f\u0d3f\u0d32\u0d4d\u0d32."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0938\u0942\u091f\u092e\u093e \u0905\u0939\u093f\u0932\u0947 \u0927\u0941\u0932\u094b \u091b\u0964 \u0915\u0938\u0948\u0932\u0947 \u091b\u094b\u090f\u0915\u094b \u091b\u0948\u0928 \u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Costumul are praf acum. Nimeni nu a atins-o."
+  },
+  {
+   "Language": 27,
+   "Text": "Ang suit ay may alikabok na ngayon. Walang nakahawak nito."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0417\u0430\u0440\u0430\u0437 \u043d\u0430 \u043a\u043e\u0441\u0442\u044e\u043c\u0456 \u043f\u0438\u043b. \u041d\u0456\u0445\u0442\u043e \u043d\u0435 \u0442\u043e\u0440\u043a\u0430\u0432\u0441\u044f."
+  }
+ ]
+}

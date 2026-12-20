@@ -1,0 +1,46 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "Seq8_Start",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 598
+ },
+ "subtitles": [
+  {
+   "_time": 0.07216494530439377,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4222
+   }
+  },
+  {
+   "_time": 0.46298012137413025,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4210
+   }
+  },
+  {
+   "_time": 0.6128643751144409,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.6892489194869995,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4511
+   }
+  }
+ ]
+}

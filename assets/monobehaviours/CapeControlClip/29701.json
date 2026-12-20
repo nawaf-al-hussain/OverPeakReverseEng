@@ -1,0 +1,21 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 29276241920
+ },
+ "m_Name": "CapeControlClip",
+ "template": {
+  "Main": 20.0,
+  "AngleX": 55.0,
+  "AngleY": 45.0,
+  "Turbulence": 3.0,
+  "CapeVelocity": 1.0,
+  "ResetOnStart": 0,
+  "HideCape": 0
+ }
+}

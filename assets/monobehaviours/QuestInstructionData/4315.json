@@ -1,0 +1,24 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 48553263104
+ },
+ "m_Name": "Starbridge Trail",
+ "Title": {
+  "m_FileID": 0,
+  "m_PathID": 4514
+ },
+ "Description": {
+  "m_FileID": 0,
+  "m_PathID": 4224
+ },
+ "Icon": {
+  "m_FileID": 0,
+  "m_PathID": 688
+ }
+}

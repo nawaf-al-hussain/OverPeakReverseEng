@@ -1,0 +1,52 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 47143976960
+ },
+ "m_Name": "Default",
+ "data": {
+  "fogColorStart": {
+   "r": 0.6871504783630371,
+   "g": 0.7922031879425049,
+   "b": 0.837761640548706,
+   "a": 1.0
+  },
+  "fogColorEnd": {
+   "r": 0.686274528503418,
+   "g": 0.772549033164978,
+   "b": 0.8392156958580017,
+   "a": 1.0
+  },
+  "fogDistanceStart": 0.0,
+  "fogDistanceEnd": 2500.0,
+  "fogDistanceFalloff": 2.0,
+  "fogColorDuo": 0.0,
+  "enableDirectionalFog": 0,
+  "directionalColor": {
+   "r": 0.5754716992378235,
+   "g": 0.4316037893295288,
+   "b": 0.4316037893295288,
+   "a": 1.0
+  },
+  "directionalIntensity": 1.0,
+  "directionalFalloff": 10.0,
+  "fogHeightStart": -75.0,
+  "fogHeightEnd": 500.0,
+  "fogHeightFalloff": 1.0,
+  "fogHeightFadeOffset": 500.0,
+  "fogLayersMode": 0.0,
+  "enableSkyboxFog": 1,
+  "skyboxFogOffset": 0.0,
+  "skyboxFogHeight": 0.15000000596046448,
+  "skyboxFogFalloff": 2.0,
+  "skyboxFogBottom": 1.0,
+  "skyboxFogFill": 0.0,
+  "skyboxFogIntensity": 1.0,
+  "skyboxFogBlendWeight": 0.0
+ }
+}

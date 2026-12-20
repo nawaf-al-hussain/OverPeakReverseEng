@@ -1,0 +1,203 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 383
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20266876928
+ },
+ "m_Name": "",
+ "ChapterName": "Chapter 7",
+ "ChapterIndex": 7,
+ "AutoStart": 1,
+ "UseSave": 1,
+ "UseProgression": 1,
+ "Progression": [
+  {
+   "QuestType": 0,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 3,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 1,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 0,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 1,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 3,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 5,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 2,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 4,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 5,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 0,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 4,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 0,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 3,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 2,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 5,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 4,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 2,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 3,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 0,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 2,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 1,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 3,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 5,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 3,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  }
+ ],
+ "ProgressionOnChapterStart": 0,
+ "AutoRequestQuests": 1,
+ "ProgressionDifficulty": {
+  "m_FileID": 2,
+  "m_PathID": 4281
+ },
+ "RequestDelay": 12.0,
+ "ShowProgressionOnHUD": 1,
+ "ProgressionIconUnrevealed": {
+  "m_FileID": 2,
+  "m_PathID": 679
+ },
+ "ProgressionIconRevealed": {
+  "m_FileID": 2,
+  "m_PathID": 673
+ },
+ "ActiveStep": 0,
+ "LabLandKey": "Seq10A",
+ "PeakyScaredKey": "Seq10B",
+ "LabRegion": {
+  "m_FileID": 0,
+  "m_PathID": 88896
+ },
+ "LabLighting": {
+  "m_FileID": 3,
+  "m_PathID": 28427
+ },
+ "LabFightParent": {
+  "m_FileID": 0,
+  "m_PathID": 85
+ },
+ "LastRoom": {
+  "m_FileID": 0,
+  "m_PathID": 89266
+ },
+ "LabEndRegion": {
+  "m_FileID": 0,
+  "m_PathID": 88895
+ },
+ "crimes": {
+  "m_FileID": 2,
+  "m_PathID": 4301
+ },
+ "toBunker": {
+  "m_FileID": 2,
+  "m_PathID": 4315
+ },
+ "killFacility": {
+  "m_FileID": 2,
+  "m_PathID": 4300
+ },
+ "labClues": {
+  "m_FileID": 2,
+  "m_PathID": 4385
+ },
+ "labStart": {
+  "m_FileID": 2,
+  "m_PathID": 4383
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3511
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 17045651456
+ },
+ "m_Name": "",
+ "Radius": 0.6000000238418579,
+ "Cost": 250,
+ "RestoreHealth": 100.0,
+ "Visual": {
+  "m_FileID": 0,
+  "m_PathID": 21159
+ },
+ "OfferMessage": {
+  "category": "General",
+  "id": "General Messages",
+  "index": 3
+ },
+ "NotEnoughCreditsMessage": {
+  "category": "General",
+  "id": "General Messages",
+  "index": 1
+ }
+}

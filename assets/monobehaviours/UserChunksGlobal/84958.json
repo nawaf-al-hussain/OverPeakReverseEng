@@ -1,0 +1,21 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 33
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 45281705984
+ },
+ "m_Name": "",
+ "Camera": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "GroundLevel": 0.0,
+ "LOD0": 2,
+ "LOD1": 3,
+ "CULL": 15,
+ "MAX_LEVEL": 5
+}

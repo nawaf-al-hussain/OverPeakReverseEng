@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Researcher_1 (6)",
+ "DefaultText": "Subject OP is alive!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5bf9\u8c61 OP \u8fd8\u6d3b\u7740\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1El sujeto OP est\u00e1 vivo!"
+  },
+  {
+   "Language": 3,
+   "Text": "Assunto OP est\u00e1 vivo!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0421\u0443\u0431\u044a\u0435\u043a\u0442 \u041e\u041f \u0436\u0438\u0432!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u4e3b\u984cOP\u306f\u751f\u304d\u3066\u3044\u307e\u3059\uff01"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc8fc\uc81c OP\uac00 \uc0b4\uc544\uc788\uc2b5\ub2c8\ub2e4!"
+  },
+  {
+   "Language": 7,
+   "Text": "Betreff OP lebt!"
+  },
+  {
+   "Language": 8,
+   "Text": "Le sujet OP est vivant\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "Subjek OP masih hidup!"
+  },
+  {
+   "Language": 10,
+   "Text": "Konu OP ya\u015f\u0131yor!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2b\u0e31\u0e27\u0e40\u0e23\u0e37\u0e48\u0e2d\u0e07 OP \u0e22\u0e31\u0e07\u0e21\u0e35\u0e0a\u0e35\u0e27\u0e34\u0e15\u0e2d\u0e22\u0e39\u0e48!"
+  },
+  {
+   "Language": 12,
+   "Text": "Ch\u1ee7 \u0111\u1ec1 OP v\u1eabn c\u00f2n s\u1ed1ng!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u0645\u0648\u0636\u0648\u0639 OP \u062d\u064a!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0935\u093f\u0937\u092f \u0913\u092a\u0940 \u091c\u0940\u0935\u093f\u0924 \u0939\u0948!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b9a\u0baa\u0bcd\u0b9c\u0bc6\u0b95\u0bcd\u0b9f\u0bcd OP \u0b89\u0baf\u0bbf\u0bb0\u0bc1\u0b9f\u0ba9\u0bcd \u0b89\u0bb3\u0bcd\u0bb3\u0ba4\u0bc1!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e0\u05d5\u05e9\u05d0 OP \u05d7\u05d9!"
+  },
+  {
+   "Language": 17,
+   "Text": "Il soggetto OP \u00e8 vivo!"
+  },
+  {
+   "Language": 18,
+   "Text": "Temat OP \u017cyje!"
+  },
+  {
+   "Language": 19,
+   "Text": "Subjek OP masih hidup!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09ac\u09bf\u09b7\u09af\u09bc OP \u099c\u09c0\u09ac\u09bf\u09a4!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1018\u102c\u101e\u102c\u101b\u1015\u103a OP \u101e\u100a\u103a \u1021\u101e\u1000\u103a\u101b\u103e\u1004\u103a\u1014\u1031\u1015\u102b\u101e\u100a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Subjekt OP je \u017eiv!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a4\u03bf \u03b8\u03ad\u03bc\u03b1 OP \u03b5\u03af\u03bd\u03b1\u03b9 \u03b6\u03c9\u03bd\u03c4\u03b1\u03bd\u03cc!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d38\u0d2c\u0d4d\u0d1c\u0d15\u0d4d\u0d31\u0d4d\u0d31\u0d4d OP \u0d38\u0d1c\u0d40\u0d35\u0d2e\u0d3e\u0d23\u0d4d!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0935\u093f\u0937\u092f OP \u091c\u0940\u0935\u093f\u0924 \u091b!"
+  },
+  {
+   "Language": 26,
+   "Text": "Subiectul OP este \u00een via\u021b\u0103!"
+  },
+  {
+   "Language": 27,
+   "Text": "Subject OP ay buhay!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0422\u0435\u043c\u0430 OP \u0436\u0438\u0432\u0430!"
+  }
+ ]
+}

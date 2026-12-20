@@ -1,0 +1,39 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "Crime3",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 2402
+ },
+ "subtitles": [
+  {
+   "_time": 0.06549118459224701,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26629
+   }
+  },
+  {
+   "_time": 0.16749075055122375,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26460
+   }
+  },
+  {
+   "_time": 0.48362720012664795,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27729
+   }
+  }
+ ]
+}

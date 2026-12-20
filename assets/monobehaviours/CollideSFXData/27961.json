@@ -1,0 +1,35 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 5469372416
+ },
+ "m_Name": "Umbrella",
+ "Volume": 0.800000011920929,
+ "Impacts": [
+  {
+   "Impact": {
+    "category": "Hit Impact",
+    "id": "Miscs",
+    "index": 0
+   },
+   "MinVelocity": {
+    "x": 4.0,
+    "y": 16.0
+   }
+  }
+ ],
+ "Pitch": {
+  "x": 0.8999999761581421,
+  "y": 1.0
+ },
+ "SpacialDistance": {
+  "x": 1.0,
+  "y": 50.0
+ },
+ "Cooldown": 0.10000000149011612
+}

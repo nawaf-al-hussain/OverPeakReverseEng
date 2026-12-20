@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Shadow Distance (Label)",
+ "DefaultText": "Shadow Distance",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u9634\u5f71\u8ddd\u79bb"
+  },
+  {
+   "Language": 2,
+   "Text": "Distancia de sombra"
+  },
+  {
+   "Language": 3,
+   "Text": "Dist\u00e2ncia de sombra"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0420\u0430\u0441\u0441\u0442\u043e\u044f\u043d\u0438\u0435 \u0442\u0435\u043d\u0438"
+  },
+  {
+   "Language": 5,
+   "Text": "\u5f71\u306e\u8ddd\u96e2"
+  },
+  {
+   "Language": 6,
+   "Text": "\uadf8\ub9bc\uc790 \uac70\ub9ac"
+  },
+  {
+   "Language": 7,
+   "Text": "Schattenabstand"
+  },
+  {
+   "Language": 8,
+   "Text": "Distance de l'ombre"
+  },
+  {
+   "Language": 9,
+   "Text": "Jarak Bayangan"
+  },
+  {
+   "Language": 10,
+   "Text": "G\u00f6lge Mesafesi"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e23\u0e30\u0e22\u0e30\u0e40\u0e07\u0e32"
+  },
+  {
+   "Language": 12,
+   "Text": "Kho\u1ea3ng c\u00e1ch b\u00f3ng"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0645\u0633\u0627\u0641\u0629 \u0627\u0644\u0638\u0644"
+  },
+  {
+   "Language": 14,
+   "Text": "\u091b\u093e\u092f\u093e \u0926\u0942\u0930\u0940"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bbf\u0bb4\u0bb2\u0bcd \u0ba4\u0bc2\u0bb0\u0bae\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05de\u05e8\u05d7\u05e7 \u05e6\u05dc"
+  },
+  {
+   "Language": 17,
+   "Text": "Distanza ombra"
+  },
+  {
+   "Language": 18,
+   "Text": "Odleg\u0142o\u015b\u0107 cienia"
+  },
+  {
+   "Language": 19,
+   "Text": "Jarak Bayangan"
+  },
+  {
+   "Language": 20,
+   "Text": "\u099b\u09be\u09af\u09bc\u09be \u09a6\u09c2\u09b0\u09a4\u09cd\u09ac"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u101b\u102d\u1015\u103a\u1021\u1000\u103d\u102c\u1021\u101d\u1031\u1038"
+  },
+  {
+   "Language": 22,
+   "Text": "Udaljenost sjene"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0391\u03c0\u03cc\u03c3\u03c4\u03b1\u03c3\u03b7 \u03c3\u03ba\u03b9\u03ac\u03c2"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d37\u0d3e\u0d21\u0d4b \u0d26\u0d42\u0d30\u0d02"
+  },
+  {
+   "Language": 25,
+   "Text": "\u091b\u093e\u092f\u093e \u0926\u0942\u0930\u0940"
+  },
+  {
+   "Language": 26,
+   "Text": "Distan\u021ba de umbr\u0103"
+  },
+  {
+   "Language": 27,
+   "Text": "Anino Distansya"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u0456\u0434\u0441\u0442\u0430\u043d\u044c \u0442\u0456\u043d\u0456"
+  }
+ ]
+}

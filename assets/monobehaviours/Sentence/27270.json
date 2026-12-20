@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "WhereStarBridgeHiding_Borah (2)",
+ "DefaultText": "Do whatever you want.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u968f\u5fc3\u6240\u6b32\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Haz lo que quieras."
+  },
+  {
+   "Language": 3,
+   "Text": "Fa\u00e7a o que quiser."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0414\u0435\u043b\u0430\u0439, \u0447\u0442\u043e \u0445\u043e\u0447\u0435\u0448\u044c."
+  },
+  {
+   "Language": 5,
+   "Text": "\u3084\u308a\u305f\u3044\u3053\u3068\u306f\u4f55\u3067\u3082\u3084\u3063\u3066\u304f\u3060\u3055\u3044\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc6d0\ud558\ub294 \ub300\ub85c \ud558\uc138\uc694."
+  },
+  {
+   "Language": 7,
+   "Text": "Machen Sie, was Sie wollen."
+  },
+  {
+   "Language": 8,
+   "Text": "Faites ce que vous voulez."
+  },
+  {
+   "Language": 9,
+   "Text": "Lakukan apapun yang Anda inginkan."
+  },
+  {
+   "Language": 10,
+   "Text": "Ne istersen onu yap."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e17\u0e33\u0e17\u0e38\u0e01\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e17\u0e35\u0e48\u0e04\u0e38\u0e13\u0e15\u0e49\u0e2d\u0e07\u0e01\u0e32\u0e23"
+  },
+  {
+   "Language": 12,
+   "Text": "H\u00e3y l\u00e0m b\u1ea5t c\u1ee9 \u0111i\u1ec1u g\u00ec b\u1ea1n mu\u1ed1n."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0641\u0639\u0644 \u0645\u0627 \u062a\u0631\u064a\u062f."
+  },
+  {
+   "Language": 14,
+   "Text": "\u091c\u094b \u091a\u093e\u0939\u094b \u0915\u0930\u094b\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b8e\u0ba9\u0bcd\u0ba9 \u0bb5\u0bc7\u0ba3\u0bcd\u0b9f\u0bc1\u0bae\u0bbe\u0ba9\u0bbe\u0bb2\u0bc1\u0bae\u0bcd \u0b9a\u0bc6\u0baf\u0bcd\u0baf\u0bc1\u0b99\u0bcd\u0b95\u0bb3\u0bcd."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e2\u05e9\u05d4 \u05de\u05d4 \u05e9\u05d0\u05ea\u05d4 \u05e8\u05d5\u05e6\u05d4."
+  },
+  {
+   "Language": 17,
+   "Text": "Fai quello che vuoi."
+  },
+  {
+   "Language": 18,
+   "Text": "R\u00f3b, co chcesz."
+  },
+  {
+   "Language": 19,
+   "Text": "Lakukan apa sahaja yang anda mahu."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09aa\u09a8\u09bf \u09af\u09be \u099a\u09be\u09a8 \u09a4\u09be\u0987 \u0995\u09b0\u09c1\u09a8\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101e\u1004\u103a\u101c\u102d\u102f\u1001\u103b\u1004\u103a\u101e\u1019\u103b\u103e\u1000\u102d\u102f\u101c\u102f\u1015\u103a\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Radite \u0161to god \u017eelite."
+  },
+  {
+   "Language": 23,
+   "Text": "\u039a\u03ac\u03bd\u03b5 \u03cc,\u03c4\u03b9 \u03b8\u03ad\u03bb\u03b5\u03b9\u03c2."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d7e \u0d06\u0d17\u0d4d\u0d30\u0d39\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d28\u0d4d\u0d28\u0d24\u0d46\u0d28\u0d4d\u0d24\u0d41\u0d02 \u0d1a\u0d46\u0d2f\u0d4d\u0d2f\u0d41\u0d15."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u092a\u093e\u0908 \u091c\u0947 \u091a\u093e\u0939\u093e\u0928\u0941\u0939\u0941\u0928\u094d\u091b \u0917\u0930\u094d\u0928\u0941\u0939\u094b\u0938\u094d\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Face\u021bi ce dori\u021bi."
+  },
+  {
+   "Language": 27,
+   "Text": "Gawin ang anumang gusto mo."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0420\u043e\u0431\u0438 \u0432\u0441\u0435, \u0449\u043e \u0445\u043e\u0447\u0435\u0448."
+  }
+ ]
+}

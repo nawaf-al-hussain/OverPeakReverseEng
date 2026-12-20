@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "MAXED",
+ "DefaultText": "MAXED",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6700\u5927"
+  },
+  {
+   "Language": 2,
+   "Text": "M\u00c1XIMO"
+  },
+  {
+   "Language": 3,
+   "Text": "M\u00c1XIMO"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041c\u0410\u041a\u0421\u0418\u041c\u0410\u041b\u042c\u041d\u041e"
+  },
+  {
+   "Language": 5,
+   "Text": "\u6700\u5927\u5316"
+  },
+  {
+   "Language": 6,
+   "Text": "\ucd5c\ub300"
+  },
+  {
+   "Language": 7,
+   "Text": "MAXIERT"
+  },
+  {
+   "Language": 8,
+   "Text": "MAXI"
+  },
+  {
+   "Language": 9,
+   "Text": "MAKSIMAL"
+  },
+  {
+   "Language": 10,
+   "Text": "MAXED"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2a\u0e39\u0e07\u0e2a\u0e38\u0e14\u0e41\u0e25\u0e49\u0e27"
+  },
+  {
+   "Language": 12,
+   "Text": "T\u1ed0I \u0110A"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u062d\u062f \u0627\u0644\u0623\u0642\u0635\u0649"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0905\u0927\u093f\u0915\u0924\u092e"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b85\u0ba4\u0bbf\u0b95\u0baa\u0b9f\u0bcd\u0b9a\u0bae\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "MAXED"
+  },
+  {
+   "Language": 17,
+   "Text": "MASSIMO"
+  },
+  {
+   "Language": 18,
+   "Text": "MAKSYMALNY"
+  },
+  {
+   "Language": 19,
+   "Text": "MAKSUD"
+  },
+  {
+   "Language": 20,
+   "Text": "MAXED"
+  },
+  {
+   "Language": 21,
+   "Text": "MAXED"
+  },
+  {
+   "Language": 22,
+   "Text": "MAKS"
+  },
+  {
+   "Language": 23,
+   "Text": "MAXED"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2a\u0d30\u0d2e\u0d3e\u0d35\u0d27\u0d3f"
+  },
+  {
+   "Language": 25,
+   "Text": "MAXED"
+  },
+  {
+   "Language": 26,
+   "Text": "MAXED"
+  },
+  {
+   "Language": 27,
+   "Text": "MAXED"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041c\u0410\u041a\u0421"
+  }
+ ]
+}

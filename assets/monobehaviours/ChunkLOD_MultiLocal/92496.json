@@ -1,0 +1,25 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 17366
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10250878976
+ },
+ "m_Name": "",
+ "activeLevel": 4,
+ "lod0": {
+  "m_FileID": 0,
+  "m_PathID": 16560
+ },
+ "lod1": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "lod2": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

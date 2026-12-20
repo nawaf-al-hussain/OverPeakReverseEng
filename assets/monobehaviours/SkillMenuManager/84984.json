@@ -1,0 +1,76 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 23
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 3925868544
+ },
+ "m_Name": "",
+ "characterRenderer": {
+  "m_FileID": 0,
+  "m_PathID": 85286
+ },
+ "Container": {
+  "m_FileID": 0,
+  "m_PathID": 84727
+ },
+ "SubContainer_Template": {
+  "category": "Interface",
+  "id": "SkillMenu",
+  "index": 0
+ },
+ "Skill_Template": {
+  "category": "Interface",
+  "id": "SkillMenu",
+  "index": 1
+ },
+ "preview": {
+  "m_FileID": 0,
+  "m_PathID": 85656
+ },
+ "preview_title": {
+  "m_FileID": 0,
+  "m_PathID": 85280
+ },
+ "preview_description": {
+  "m_FileID": 0,
+  "m_PathID": 85502
+ },
+ "credits": {
+  "m_FileID": 0,
+  "m_PathID": 85403
+ },
+ "preview_level": {
+  "m_FileID": 0,
+  "m_PathID": 85480
+ },
+ "UnlockButton": {
+  "m_FileID": 0,
+  "m_PathID": 84998
+ },
+ "MaxedButton": {
+  "m_FileID": 0,
+  "m_PathID": 85542
+ },
+ "PurchaseAudio": {
+  "category": "Interface",
+  "id": "OutfitSkill",
+  "index": 2
+ },
+ "MenuRoot": {
+  "m_FileID": 0,
+  "m_PathID": 84565
+ },
+ "ScrollArea": {
+  "m_FileID": 0,
+  "m_PathID": 85581
+ },
+ "OnSkillUpdate": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "DAY",
+ "DefaultText": "DAY",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5929"
+  },
+  {
+   "Language": 2,
+   "Text": "D\u00cdA"
+  },
+  {
+   "Language": 3,
+   "Text": "DIA"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0414\u0415\u041d\u042c"
+  },
+  {
+   "Language": 5,
+   "Text": "\u65e5"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub370\uc774"
+  },
+  {
+   "Language": 7,
+   "Text": "TAG"
+  },
+  {
+   "Language": 8,
+   "Text": "JOUR"
+  },
+  {
+   "Language": 9,
+   "Text": "HARI"
+  },
+  {
+   "Language": 10,
+   "Text": "G\u00dcN"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e27\u0e31\u0e19"
+  },
+  {
+   "Language": 12,
+   "Text": "NG\u00c0Y"
+  },
+  {
+   "Language": 13,
+   "Text": "\u064a\u0648\u0645"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0926\u093f\u0928"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bbe\u0bb3\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d9\u05d5\u05dd"
+  },
+  {
+   "Language": 17,
+   "Text": "GIORNO"
+  },
+  {
+   "Language": 18,
+   "Text": "DZIE\u0143"
+  },
+  {
+   "Language": 19,
+   "Text": "HARI"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a6\u09bf\u09a8"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1014\u1031\u1037"
+  },
+  {
+   "Language": 22,
+   "Text": "DAN"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0397\u039c\u0395\u03a1\u0391"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d26\u0d3f\u0d35\u0d38\u0d02"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0926\u093f\u0928"
+  },
+  {
+   "Language": 26,
+   "Text": "ZI"
+  },
+  {
+   "Language": 27,
+   "Text": "DAY"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0414\u0415\u041d\u042c"
+  }
+ ]
+}

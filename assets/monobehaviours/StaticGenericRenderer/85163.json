@@ -1,0 +1,71 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 188
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 11945377792
+ },
+ "m_Name": "",
+ "useFrustum": 0,
+ "lODType": 1,
+ "layer": 0,
+ "ditherFade": 1,
+ "additionalMaxDistance": 0.0,
+ "biasOffset": 0.0,
+ "ColliderFilterType": 3,
+ "colliderPrefab": {
+  "m_FileID": 0,
+  "m_PathID": 2078
+ },
+ "useColliderLODFallback": 0,
+ "useOnColliderBind": 0,
+ "LOD0_Distance": 25.080907821655273,
+ "LOD1_Distance": 94.98381805419922,
+ "LOD2_Distance": 94.98381805419922,
+ "mesh_0": {
+  "m_FileID": 2,
+  "m_PathID": 144
+ },
+ "material_0": {
+  "m_FileID": 3,
+  "m_PathID": 179
+ },
+ "material_0_sub": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "shadowCasting_0": 1,
+ "shadowReceiving_0": 1,
+ "mesh_1": {
+  "m_FileID": 2,
+  "m_PathID": 125
+ },
+ "material_1": {
+  "m_FileID": 3,
+  "m_PathID": 186
+ },
+ "material_1_sub": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "shadowCasting_1": 1,
+ "shadowReceiving_1": 1,
+ "mesh_2": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "material_2": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "shadowCasting_2": 0,
+ "shadowReceiving_2": 0,
+ "useColorPalette": 0,
+ "ColorPalette": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Seq8_MiraStart (0)",
+ "DefaultText": "So this is the girl I\u2019ve been hearing about...",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u8fd9\u5c31\u662f\u6211\u4e00\u76f4\u542c\u8bf4\u7684\u5973\u5b69......"
+  },
+  {
+   "Language": 2,
+   "Text": "Entonces esta es la chica de la que he estado escuchando..."
+  },
+  {
+   "Language": 3,
+   "Text": "Ent\u00e3o esta \u00e9 a garota de quem tenho ouvido falar..."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0418\u0442\u0430\u043a, \u044d\u0442\u043e \u0434\u0435\u0432\u0443\u0448\u043a\u0430, \u043e \u043a\u043e\u0442\u043e\u0440\u043e\u0439 \u044f \u0441\u043b\u044b\u0448\u0430\u043b..."
+  },
+  {
+   "Language": 5,
+   "Text": "\u3053\u308c\u304c\u79c1\u304c\u5642\u306b\u805e\u3044\u3066\u3044\u305f\u5973\u306e\u5b50\u3067\u3059..."
+  },
+  {
+   "Language": 6,
+   "Text": "\uadf8\ub7fc \uc81c\uac00 \ub4e3\ub358 \uadf8 \uc5ec\uc790\uac00 \ubc14\ub85c \uc774 \uc0ac\ub78c\uc774\uad70\uc694..."
+  },
+  {
+   "Language": 7,
+   "Text": "Das ist also das M\u00e4dchen, von dem ich geh\u00f6rt habe ..."
+  },
+  {
+   "Language": 8,
+   "Text": "C'est donc la fille dont j'ai entendu parler..."
+  },
+  {
+   "Language": 9,
+   "Text": "Jadi ini adalah gadis yang pernah saya dengar..."
+  },
+  {
+   "Language": 10,
+   "Text": "Demek ad\u0131n\u0131 duydu\u011fum k\u0131z bu..."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e19\u0e35\u0e48\u0e04\u0e37\u0e2d\u0e1c\u0e39\u0e49\u0e2b\u0e0d\u0e34\u0e07\u0e17\u0e35\u0e48\u0e09\u0e31\u0e19\u0e44\u0e14\u0e49\u0e22\u0e34\u0e19\u0e21\u0e32..."
+  },
+  {
+   "Language": 12,
+   "Text": "V\u1eady \u0111\u00e2y ch\u00ednh l\u00e0 c\u00f4 g\u00e1i m\u00e0 t\u00f4i \u0111\u00e3 nghe n\u00f3i \u0111\u1ebfn..."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0647\u0630\u0647 \u0647\u064a \u0627\u0644\u0641\u062a\u0627\u0629 \u0627\u0644\u062a\u064a \u0633\u0645\u0639\u062a \u0639\u0646\u0647\u0627...\n\u0642\u062f \u064a\u0644\u0639\u0628"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0924\u094b \u092f\u0939 \u0935\u0939 \u0932\u0921\u093c\u0915\u0940 \u0939\u0948 \u091c\u093f\u0938\u0915\u0947 \u092c\u093e\u0930\u0947 \u092e\u0947\u0902 \u092e\u0948\u0902 \u0938\u0941\u0928 \u0930\u0939\u093e \u0939\u0942\u0902..."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bbe\u0ba9\u0bcd \u0b95\u0bc7\u0bb3\u0bcd\u0bb5\u0bbf\u0baa\u0bcd\u0baa\u0b9f\u0bcd\u0b9f \u0baa\u0bc6\u0ba3\u0bcd \u0b87\u0ba4\u0bc1..."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05d6 \u05d6\u05d5 \u05d4\u05d1\u05d7\u05d5\u05e8\u05d4 \u05e9\u05e9\u05de\u05e2\u05ea\u05d9 \u05e2\u05dc\u05d9\u05d4..."
+  },
+  {
+   "Language": 17,
+   "Text": "Quindi questa \u00e8 la ragazza di cui ho sentito parlare..."
+  },
+  {
+   "Language": 18,
+   "Text": "Wi\u0119c to jest dziewczyna, o kt\u00f3rej s\u0142ysza\u0142em...\nR\u00f3wnie dobrze mo\u017ce pasowa\u0107"
+  },
+  {
+   "Language": 19,
+   "Text": "Jadi ini adalah gadis yang saya pernah dengar tentang..."
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a4\u09be\u0987 \u098f\u0987 \u09b8\u09c7\u0987 \u09ae\u09c7\u09af\u09bc\u09c7\u099f\u09bf\u09b0 \u0995\u09a5\u09be \u0986\u09ae\u09bf \u09b6\u09c1\u09a8\u09c7\u099b\u09bf..."
+  },
+  {
+   "Language": 21,
+   "Text": "\u1012\u102b\u1006\u102d\u102f \u1012\u102e\u1000\u1031\u102c\u1004\u103a\u1019\u101c\u1031\u1038\u1000 \u1004\u102b\u1000\u103c\u102c\u1038\u1016\u1030\u1038\u1010\u101a\u103a..."
+  },
+  {
+   "Language": 22,
+   "Text": "Dakle, ovo je djevojka o kojoj sam slu\u0161ao..."
+  },
+  {
+   "Language": 23,
+   "Text": "\u039b\u03bf\u03b9\u03c0\u03cc\u03bd \u03b1\u03c5\u03c4\u03cc \u03b5\u03af\u03bd\u03b1\u03b9 \u03c4\u03bf \u03ba\u03bf\u03c1\u03af\u03c4\u03c3\u03b9 \u03b3\u03b9\u03b1 \u03c4\u03bf \u03bf\u03c0\u03bf\u03af\u03bf \u03ac\u03ba\u03bf\u03c5\u03c3\u03b1...\n\u03a4\u03bf"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d05\u0d2a\u0d4d\u0d2a\u0d4b\u0d7e \u0d1e\u0d3e\u0d7b \u0d15\u0d47\u0d1f\u0d4d\u0d1f\u0d41\u0d15\u0d4a\u0d23\u0d4d\u0d1f\u0d3f\u0d30\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d28\u0d4d\u0d28 \u0d2a\u0d46\u0d7a\u0d15\u0d41\u0d1f\u0d4d\u0d1f\u0d3f \u0d07\u0d24\u0d3e\u0d23\u0d4d..."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u094d\u092f\u0938\u094b\u092d\u090f \u092f\u094b \u0915\u0947\u091f\u0940 \u0939\u094b \u091c\u0941\u0928 \u092e\u0948\u0932\u0947 \u0938\u0941\u0928\u0947\u0915\u094b \u091b\u0941..."
+  },
+  {
+   "Language": 26,
+   "Text": "Deci, aceasta este fata despre care am auzit..."
+  },
+  {
+   "Language": 27,
+   "Text": "Kaya ito ang babaeng naririnig ko tungkol sa...\nAng"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041e\u0441\u044c \u0442\u0430 \u0434\u0456\u0432\u0447\u0438\u043d\u0430, \u043f\u0440\u043e \u044f\u043a\u0443 \u044f \u0447\u0443\u0432..."
+  }
+ ]
+}

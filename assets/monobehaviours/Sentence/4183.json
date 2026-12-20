@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Seq7_BeforeNullumBoss (0)",
+ "DefaultText": "A whole damn golem made of Nullite... ",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4e00\u4e2a\u7531 \u7eb3\u83b1\u7279 \u5236\u6210\u7684\u8be5\u6b7b\u7684\u5080\u5121......"
+  },
+  {
+   "Language": 2,
+   "Text": "Todo un maldito golem hecho de Nullite..."
+  },
+  {
+   "Language": 3,
+   "Text": "Um maldito golem feito de Nullite..."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0426\u0435\u043b\u044b\u0439 \u0447\u0435\u0440\u0442\u043e\u0432 \u0433\u043e\u043b\u0435\u043c, \u0441\u0434\u0435\u043b\u0430\u043d\u043d\u044b\u0439 \u0438\u0437 \u041d\u0430\u043b\u043b\u0430\u0439\u0442..."
+  },
+  {
+   "Language": 5,
+   "Text": "\u30ca\u30e9\u30a4\u30c8 \u3067\u4f5c\u3089\u308c\u305f\u3044\u307e\u3044\u307e\u3057\u3044\u30b4\u30fc\u30ec\u30e0\u5168\u4f53..."
+  },
+  {
+   "Language": 6,
+   "Text": "\ub110\ub77c\uc774\ud2b8\ub85c \ub9cc\ub4e0 \ub9dd\ud560 \uace8\ub818..."
+  },
+  {
+   "Language": 7,
+   "Text": "Ein ganzer verdammter Golem aus Nullite..."
+  },
+  {
+   "Language": 8,
+   "Text": "Un foutu golem entier fait de Nullite..."
+  },
+  {
+   "Language": 9,
+   "Text": "Golem sialan yang terbuat dari Nullite..."
+  },
+  {
+   "Language": 10,
+   "Text": "Nullite'den yap\u0131lm\u0131\u015f kahrolas\u0131 bir golem..."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e42\u0e01\u0e40\u0e25\u0e21\u0e40\u0e27\u0e23\u0e17\u0e35\u0e48\u0e2a\u0e23\u0e49\u0e32\u0e07\u0e02\u0e36\u0e49\u0e19\u0e08\u0e32\u0e01 \u0e19\u0e31\u0e25\u0e44\u0e25\u0e15\u0e4c..."
+  },
+  {
+   "Language": 12,
+   "Text": "M\u1ed9t con golem ch\u1ebft ti\u1ec7t \u0111\u01b0\u1ee3c l\u00e0m t\u1eeb Nullite..."
+  },
+  {
+   "Language": 13,
+   "Text": "\u063a\u0648\u0644\u0645 \u0644\u0639\u064a\u0646 \u0628\u0627\u0644\u0643\u0627\u0645\u0644 \u0645\u0635\u0646\u0648\u0639 \u0645\u0646 \u0646\u0627\u0644\u064a\u062a..."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0928\u0932\u093e\u0907\u091f \u0938\u0947 \u092c\u0928\u093e \u090f\u0915 \u0938\u0902\u092a\u0942\u0930\u094d\u0923 \u0917\u094b\u0932\u0947\u092e..."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bb2\u0bcd\u0bb2\u0bc8\u0b9f\u0bcd \u0b86\u0bb2\u0bcd \u0b9a\u0bc6\u0baf\u0bcd\u0baf\u0baa\u0bcd\u0baa\u0b9f\u0bcd\u0b9f \u0b92\u0bb0\u0bc1 \u0bae\u0bc1\u0bb4\u0bc1\u0bae\u0bc8\u0baf\u0bbe\u0ba9 \u0b95\u0bcb\u0bb2\u0bae\u0bcd..."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d2\u05d5\u05dc\u05dd \u05d0\u05e8\u05d5\u05e8 \u05e9\u05dc\u05dd \u05e2\u05e9\u05d5\u05d9 \u05e0\u05d0\u05dc\u05d9\u05d9\u05d8..."
+  },
+  {
+   "Language": 17,
+   "Text": "Un dannato golem fatto di Nullite..."
+  },
+  {
+   "Language": 18,
+   "Text": "Ca\u0142y cholerny golem wykonany z Nullite..."
+  },
+  {
+   "Language": 19,
+   "Text": "Golem sialan yang diperbuat daripada Nullite..."
+  },
+  {
+   "Language": 20,
+   "Text": "Nullite \u09a6\u09bf\u09af\u09bc\u09c7 \u09a4\u09c8\u09b0\u09bf \u098f\u0995\u099f\u09bf \u09b8\u09ae\u09cd\u09aa\u09c2\u09b0\u09cd\u09a3 \u0985\u09ad\u09bf\u09b6\u09be\u09aa \u0997\u09cb\u09b2\u09c7\u09ae..."
+  },
+  {
+   "Language": 21,
+   "Text": "Nullite \u1016\u103c\u1004\u1037\u103a\u1015\u103c\u102f\u101c\u102f\u1015\u103a\u1011\u102c\u1038\u101e\u100a\u1037\u103a \u1019\u102d\u102f\u1000\u103a\u1019\u1032\u101e\u1031\u102c golem \u1010\u1005\u103a\u1001\u102f\u101c\u102f\u1036\u1038..."
+  },
+  {
+   "Language": 22,
+   "Text": "Cijeli prokleti golem napravljen od Nullite..."
+  },
+  {
+   "Language": 23,
+   "Text": "\u0388\u03bd\u03b1 \u03bf\u03bb\u03cc\u03ba\u03bb\u03b7\u03c1\u03bf \u03ba\u03b1\u03c4\u03b1\u03c1\u03b1\u03bc\u03ad\u03bd\u03bf golem \u03b1\u03c0\u03cc Nullite..."
+  },
+  {
+   "Language": 24,
+   "Text": "Nullite \u0d15\u0d4a\u0d23\u0d4d\u0d1f\u0d4d \u0d28\u0d3f\u0d7c\u0d2e\u0d4d\u0d2e\u0d3f\u0d1a\u0d4d\u0d1a \u0d12\u0d30\u0d41 \u0d2e\u0d41\u0d34\u0d41\u0d24\u0d4d\u0d24 \u0d17\u0d4b\u0d32\u0d46\u0d02..."
+  },
+  {
+   "Language": 25,
+   "Text": "Nullite \u092c\u093e\u091f \u092c\u0928\u0947\u0915\u094b \u0938\u092e\u094d\u092a\u0942\u0930\u094d\u0923 \u0927\u093f\u0915\u094d\u0915\u093e\u0930 \u0917\u094b\u0932\u0947\u092e..."
+  },
+  {
+   "Language": 26,
+   "Text": "Un nenorocit de golem f\u0103cut din Nullite..."
+  },
+  {
+   "Language": 27,
+   "Text": "Isang buong damn golem na gawa sa Nullite..."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0426\u0456\u043b\u0438\u0439 \u043a\u043b\u044f\u0442\u0438\u0439 \u0433\u043e\u043b\u0435\u043c \u0456\u0437 Nullite..."
+  }
+ ]
+}

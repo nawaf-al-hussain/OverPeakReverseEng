@@ -1,0 +1,91 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 385
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 47462744064
+ },
+ "m_Name": "",
+ "BloodPoolPrefab": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 1014
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1306
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 776
+  }
+ ],
+ "BloodSmallPoolPrefab": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 1460
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 948
+  }
+ ],
+ "DirectionalPoolPrefab": {
+  "m_FileID": 2,
+  "m_PathID": 1279
+ },
+ "GorePrefab": {
+  "m_FileID": 2,
+  "m_PathID": 890
+ },
+ "GoreParticlePrefab": {
+  "m_FileID": 2,
+  "m_PathID": 858
+ },
+ "ImpactSmoke": {
+  "m_FileID": 2,
+  "m_PathID": 3895
+ },
+ "GoreParticleChunkPrefab": {
+  "m_FileID": 2,
+  "m_PathID": 1957
+ },
+ "BloodSplash": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 1162
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 973
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1480
+  }
+ ],
+ "BloodTrail": {
+  "m_FileID": 2,
+  "m_PathID": 4713
+ },
+ "BloodTrial_GroundScratch": {
+  "m_FileID": 2,
+  "m_PathID": 1757
+ },
+ "LegsGoneMeat": {
+  "m_FileID": 2,
+  "m_PathID": 1864
+ },
+ "BurntFire": {
+  "category": "Effects",
+  "id": "Fire",
+  "index": 1
+ },
+ "HeadGore": {
+  "m_FileID": 2,
+  "m_PathID": 1896
+ }
+}

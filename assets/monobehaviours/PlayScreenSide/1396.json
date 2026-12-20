@@ -1,0 +1,45 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 31
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 34946940928
+ },
+ "m_Name": "",
+ "Owner": {
+  "m_FileID": 0,
+  "m_PathID": 1406
+ },
+ "Mode": 1,
+ "BottomBar": {
+  "m_FileID": 0,
+  "m_PathID": 1108
+ },
+ "SelectButton": {
+  "m_FileID": 0,
+  "m_PathID": 1694
+ },
+ "ExtraButton": {
+  "m_FileID": 0,
+  "m_PathID": 1683
+ },
+ "LockedPanel": {
+  "m_FileID": 0,
+  "m_PathID": 50
+ },
+ "IncidentsLabel": {
+  "m_FileID": 0,
+  "m_PathID": 1604
+ },
+ "IncidentsOnSentence": {
+  "m_FileID": 3,
+  "m_PathID": 377
+ },
+ "IncidentsOffSentence": {
+  "m_FileID": 3,
+  "m_PathID": 376
+ }
+}

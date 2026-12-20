@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Tip9",
+ "DefaultText": "Complete Story Mode to unlock Story Mode Plus.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5b8c\u6210\u6545\u4e8b\u6a21\u5f0f\u4ee5\u89e3\u9501\u6545\u4e8b\u6a21\u5f0fPlus\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Completa el modo Historia para desbloquear el Modo Historia Plus."
+  },
+  {
+   "Language": 3,
+   "Text": "Complete o Story Mode para desbloquear o Story Mode Plus."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0417\u0430\u0432\u0435\u0440\u0448\u0438\u0442\u0435 \u0441\u044e\u0436\u0435\u0442\u043d\u044b\u0439 \u0440\u0435\u0436\u0438\u043c, \u0447\u0442\u043e\u0431\u044b \u0440\u0430\u0437\u0431\u043b\u043e\u043a\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u0441\u044e\u0436\u0435\u0442\u043d\u044b\u0439 \u0440\u0435\u0436\u0438\u043c \u043f\u043b\u044e\u0441."
+  },
+  {
+   "Language": 5,
+   "Text": "\u30b9\u30c8\u30fc\u30ea\u30fc \u30e2\u30fc\u30c9\u3092\u5b8c\u4e86\u3059\u308b\u3068\u3001\u30b9\u30c8\u30fc\u30ea\u30fc \u30e2\u30fc\u30c9 \u30d7\u30e9\u30b9\u306e\u30ed\u30c3\u30af\u304c\u89e3\u9664\u3055\u308c\u307e\u3059\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc2a4\ud1a0\ub9ac \ubaa8\ub4dc\ub97c \uc644\ub8cc\ud558\uc5ec \uc2a4\ud1a0\ub9ac \ubaa8\ub4dc \ud50c\ub7ec\uc2a4\ub97c \uc7a0\uae08 \ud574\uc81c\ud558\uc138\uc694."
+  },
+  {
+   "Language": 7,
+   "Text": "Schlie\u00dfe den Story-Modus ab, um den Story-Modus Plus freizuschalten."
+  },
+  {
+   "Language": 8,
+   "Text": "Terminez le mode Histoire pour d\u00e9bloquer le mode Histoire Plus."
+  },
+  {
+   "Language": 9,
+   "Text": "Selesaikan Story Mode untuk membuka Story Mode Plus."
+  },
+  {
+   "Language": 10,
+   "Text": "Story Mode Plus'\u0131n kilidini a\u00e7mak i\u00e7in Story Mode'u tamamlay\u0131n."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e08\u0e1a\u0e42\u0e2b\u0e21\u0e14\u0e40\u0e19\u0e37\u0e49\u0e2d\u0e40\u0e23\u0e37\u0e48\u0e2d\u0e07\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e1b\u0e25\u0e14\u0e25\u0e47\u0e2d\u0e04 Story Mode Plus"
+  },
+  {
+   "Language": 12,
+   "Text": "Ch\u1ebf \u0111\u1ed9 c\u00e2u chuy\u1ec7n ho\u00e0n ch\u1ec9nh \u0111\u1ec3 m\u1edf kh\u00f3a Story Mode Plus."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0623\u0643\u0645\u0644 \u0648\u0636\u0639 \u0627\u0644\u0642\u0635\u0629 \u0644\u0641\u062a\u062d Story Mode Plus."
+  },
+  {
+   "Language": 14,
+   "Text": "\u092a\u0942\u0930\u094d\u0923 \u0938\u094d\u091f\u094b\u0930\u0940 \u092e\u094b\u0921\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bb8\u0bcd\u0b9f\u0bcb\u0bb0\u0bbf \u0bae\u0bcb\u0b9f\u0bcd \u0baa\u0bbf\u0bb3\u0bb8\u0bc8\u0ba4\u0bcd \u0ba4\u0bbf\u0bb1\u0b95\u0bcd\u0b95 \u0bae\u0bc1\u0bb4\u0bc1\u0bae\u0bc8\u0baf\u0bbe\u0ba9 \u0bb8\u0bcd\u0b9f\u0bcb\u0bb0\u0bbf \u0baa\u0baf\u0ba9\u0bcd\u0bae\u0bc1\u0bb1\u0bc8."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05de\u05e6\u05d1 \u05e1\u05d9\u05e4\u05d5\u05e8 \u05de\u05dc\u05d0 \u05db\u05d3\u05d9 \u05dc\u05e4\u05ea\u05d5\u05d7 \u05d0\u05ea \u05de\u05e6\u05d1 \u05e1\u05d9\u05e4\u05d5\u05e8 \u05e4\u05dc\u05d5\u05e1."
+  },
+  {
+   "Language": 17,
+   "Text": "Completa la modalit\u00e0 Storia per sbloccare la modalit\u00e0 Storia Plus."
+  },
+  {
+   "Language": 18,
+   "Text": "Uko\u0144cz tryb fabularny, aby odblokowa\u0107 tryb fabularny Plus."
+  },
+  {
+   "Language": 19,
+   "Text": "Mod Cerita Lengkap untuk membuka kunci Mod Cerita Plus."
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b8\u09cd\u099f\u09cb\u09b0\u09bf \u09ae\u09cb\u09a1 \u09aa\u09cd\u09b2\u09be\u09b8 \u0986\u09a8\u09b2\u0995 \u0995\u09b0\u09a4\u09c7 \u09b8\u09ae\u09cd\u09aa\u09c2\u09b0\u09cd\u09a3 \u09b8\u09cd\u099f\u09cb\u09b0\u09bf \u09ae\u09cb\u09a1\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "Story Mode Plus \u1021\u102c\u1038 \u101c\u1031\u102c\u1037\u1001\u103a\u1016\u103d\u1004\u1037\u103a\u101b\u1014\u103a \u1007\u1010\u103a\u101c\u1019\u103a\u1038\u1019\u102f\u1012\u103a\u1000\u102d\u102f \u1021\u1015\u103c\u102e\u1038\u101e\u1010\u103a\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Dovr\u0161ite Story Mode da otklju\u010date Story Mode Plus."
+  },
+  {
+   "Language": 23,
+   "Text": "\u039f\u03bb\u03bf\u03ba\u03bb\u03b7\u03c1\u03ce\u03c3\u03c4\u03b5 \u03c4\u03b7 \u03bb\u03b5\u03b9\u03c4\u03bf\u03c5\u03c1\u03b3\u03af\u03b1 \u03b9\u03c3\u03c4\u03bf\u03c1\u03af\u03b1\u03c2 \u03b3\u03b9\u03b1 \u03bd\u03b1 \u03be\u03b5\u03ba\u03bb\u03b5\u03b9\u03b4\u03ce\u03c3\u03b5\u03c4\u03b5 \u03c4\u03bf Story Mode Plus."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2a\u0d42\u0d7c\u0d23\u0d4d\u0d23 \u0d38\u0d4d\u0d31\u0d4d\u0d31\u0d4b\u0d31\u0d3f \u0d2e\u0d4b\u0d21\u0d4d."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0938\u094d\u091f\u094b\u0930\u0940 \u092e\u094b\u0921 \u092a\u094d\u0932\u0938 \u0905\u0928\u0932\u0915 \u0917\u0930\u094d\u0928 \u092a\u0942\u0930\u093e \u0938\u094d\u091f\u094b\u0930\u0940 \u092e\u094b\u0921\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Completa\u021bi modul Povestea pentru a debloca Modul Povestea Plus."
+  },
+  {
+   "Language": 27,
+   "Text": "Kumpletuhin ang Story Mode para i-unlock ang Story Mode Plus."
+  },
+  {
+   "Language": 28,
+   "Text": "\u041f\u0440\u043e\u0439\u0434\u0456\u0442\u044c Story Mode, \u0449\u043e\u0431 \u0440\u043e\u0437\u0431\u043b\u043e\u043a\u0443\u0432\u0430\u0442\u0438 Story Mode Plus."
+  }
+ ]
+}

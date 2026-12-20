@@ -1,0 +1,65 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 17431527424
+ },
+ "m_Name": "AudioHolder[Vehicle]",
+ "containers": [
+  {
+   "ID": "Horn",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 26032
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 26033
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 26035
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 26034
+    }
+   ]
+  },
+  {
+   "ID": "Crash",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 26030
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 26029
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 26031
+    }
+   ]
+  },
+  {
+   "ID": "Unique Horn",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 2600
+    }
+   ]
+  },
+  {
+   "ID": "Miscs",
+   "Assets": []
+  }
+ ]
+}

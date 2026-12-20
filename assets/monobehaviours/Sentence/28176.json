@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Large",
+ "DefaultText": "Large",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5927\u53f7"
+  },
+  {
+   "Language": 2,
+   "Text": "Grande"
+  },
+  {
+   "Language": 3,
+   "Text": "Grande"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0411\u043e\u043b\u044c\u0448\u043e\u0439"
+  },
+  {
+   "Language": 5,
+   "Text": "\u5927"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub300\ud615"
+  },
+  {
+   "Language": 7,
+   "Text": "Gro\u00df"
+  },
+  {
+   "Language": 8,
+   "Text": "Grand"
+  },
+  {
+   "Language": 9,
+   "Text": "Besar"
+  },
+  {
+   "Language": 10,
+   "Text": "B\u00fcy\u00fck"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e43\u0e2b\u0e0d\u0e48"
+  },
+  {
+   "Language": 12,
+   "Text": "L\u1edbn"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0643\u0628\u064a\u0631"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092c\u0921\u093c\u093e"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0baa\u0bc6\u0bb0\u0bbf\u0baf\u0ba4\u0bc1"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d2\u05d3\u05d5\u05dc"
+  },
+  {
+   "Language": 17,
+   "Text": "Grande"
+  },
+  {
+   "Language": 18,
+   "Text": "Du\u017cy"
+  },
+  {
+   "Language": 19,
+   "Text": "Besar"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09ac\u09a1\u09bc"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u1000\u103c\u102e\u1038"
+  },
+  {
+   "Language": 22,
+   "Text": "Velika"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039c\u03b5\u03b3\u03ac\u03bb\u03bf"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d35\u0d32\u0d41\u0d24\u0d4d"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0920\u0942\u0932\u094b"
+  },
+  {
+   "Language": 26,
+   "Text": "Mare"
+  },
+  {
+   "Language": 27,
+   "Text": "Malaki"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u0435\u043b\u0438\u043a\u0438\u0439"
+  }
+ ]
+}

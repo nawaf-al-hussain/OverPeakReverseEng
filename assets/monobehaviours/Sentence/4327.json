@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "CHAPTER COMPLETED",
+ "DefaultText": "<b>CHAPTER COMPLETED</b>",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "<b>\u7ae0\u8282\u5df2\u5b8c\u6210</b>"
+  },
+  {
+   "Language": 2,
+   "Text": "<b>CAP\u00cdTULO COMPLETADO</b>"
+  },
+  {
+   "Language": 3,
+   "Text": "<b>CAP\u00cdTULO CONCLU\u00cdDO</b>"
+  },
+  {
+   "Language": 4,
+   "Text": "<b>\u0413\u041b\u0410\u0412\u0410 \u0417\u0410\u0412\u0415\u0420\u0428\u0415\u041d\u0410</b>"
+  },
+  {
+   "Language": 5,
+   "Text": "<b>\u7ae0\u5b8c\u4e86</b>"
+  },
+  {
+   "Language": 6,
+   "Text": "<b>\ucc55\ud130 \uc644\ub8cc</b>"
+  },
+  {
+   "Language": 7,
+   "Text": "<b>KAPITEL ABGESCHLOSSEN</b>"
+  },
+  {
+   "Language": 8,
+   "Text": "<b>CHAPITRE TERMIN\u00c9</b>"
+  },
+  {
+   "Language": 9,
+   "Text": "<b>BAB SELESAI</b>"
+  },
+  {
+   "Language": 10,
+   "Text": "<b>B\u00d6L\u00dcM TAMAMLANDI</b>"
+  },
+  {
+   "Language": 11,
+   "Text": "<b>\u0e1a\u0e17\u0e17\u0e35\u0e48\u0e40\u0e2a\u0e23\u0e47\u0e08\u0e2a\u0e21\u0e1a\u0e39\u0e23\u0e13\u0e4c</b>"
+  },
+  {
+   "Language": 12,
+   "Text": "<b>CH\u01af\u01a0NG HO\u00c0N TH\u00c0NH</b>"
+  },
+  {
+   "Language": 13,
+   "Text": "<b> \u0627\u0643\u062a\u0645\u0644 \u0627\u0644\u0641\u0635\u0644</b>"
+  },
+  {
+   "Language": 14,
+   "Text": "<b>\u0905\u0927\u094d\u092f\u093e\u092f \u092a\u0942\u0930\u093e \u0939\u0941\u0906</b>"
+  },
+  {
+   "Language": 15,
+   "Text": "<b> \u0b85\u0ba4\u0bcd\u0ba4\u0bbf\u0baf\u0bbe\u0baf\u0bae\u0bcd \u0bae\u0bc1\u0b9f\u0bbf\u0ba8\u0bcd\u0ba4\u0ba4\u0bc1</b>"
+  },
+  {
+   "Language": 16,
+   "Text": "<b>CHAPTER COMPLETED</b>"
+  },
+  {
+   "Language": 17,
+   "Text": "<b> CAPITOLO COMPLETATO</b>"
+  },
+  {
+   "Language": 18,
+   "Text": "<b>ROZDZIA\u0141 UKO\u0143CZONY</b>"
+  },
+  {
+   "Language": 19,
+   "Text": "<b>BAB SELESAI</b>"
+  },
+  {
+   "Language": 20,
+   "Text": "<b>\u099a\u09cd\u09af\u09be\u09aa\u09cd\u099f\u09be\u09b0 \u09b8\u09ae\u09cd\u09aa\u09c2\u09b0\u09cd\u09a3 </b>"
+  },
+  {
+   "Language": 21,
+   "Text": "<b>CHAPTER \u1021\u1015\u103c\u102e\u1038\u101e\u1010\u103a</b>"
+  },
+  {
+   "Language": 22,
+   "Text": "<b> POGLAVLJE DOVR\u0160ENO</b>"
+  },
+  {
+   "Language": 23,
+   "Text": "<b>\u039a\u0395\u03a6\u0391\u039b\u0391\u0399\u039f \u039f\u039b\u039f\u039a\u039b\u0397\u03a1\u03a9\u039c\u0395\u039d\u039f</b>"
+  },
+  {
+   "Language": 24,
+   "Text": "<b>\u0d05\u0d27\u0d4d\u0d2f\u0d3e\u0d2f\u0d02 \u0d2a\u0d42\u0d7c\u0d24\u0d4d\u0d24\u0d3f\u0d2f\u0d3e\u0d2f\u0d3f</b>"
+  },
+  {
+   "Language": 25,
+   "Text": "<b>CHAPTER COMPLETED</b>"
+  },
+  {
+   "Language": 26,
+   "Text": "<b>CAPITOLUL TERMINAT</b>"
+  },
+  {
+   "Language": 27,
+   "Text": "<b>CHAPTER COMPLETED</b>"
+  },
+  {
+   "Language": 28,
+   "Text": "<b>\u0413\u041b\u0410\u0412\u0410 \u0417\u0410\u0412\u0415\u0420\u0428\u0415\u041d\u0410</b>"
+  }
+ ]
+}

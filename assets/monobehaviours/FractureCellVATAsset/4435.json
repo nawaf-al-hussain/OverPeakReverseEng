@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20434649088
+ },
+ "m_Name": "AlienLarva_VAT",
+ "mesh": {
+  "m_FileID": 0,
+  "m_PathID": 339
+ },
+ "material": {
+  "m_FileID": 4,
+  "m_PathID": 82
+ },
+ "animationTexture": {
+  "m_FileID": 4,
+  "m_PathID": 717
+ },
+ "legacyAnimationClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "cellCount": 785,
+ "frameCount": 11,
+ "fps": 10.0,
+ "duration": 1.0
+}

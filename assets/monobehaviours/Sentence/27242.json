@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_03 (BumpReaction) (Fanatic) (0) (1)",
+ "DefaultText": "Use your fucking eyes!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u7528\u4f60\u4ed6\u5988\u7684\u773c\u775b\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1Usa tus malditos ojos!"
+  },
+  {
+   "Language": 3,
+   "Text": "Use a porra dos seus olhos!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0418\u0441\u043f\u043e\u043b\u044c\u0437\u0443\u0439 \u0441\u0432\u043e\u0438 \u0447\u0435\u0440\u0442\u043e\u0432\u044b \u0433\u043b\u0430\u0437\u0430!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u76ee\u3092\u4f7f\u3048\uff01"
+  },
+  {
+   "Language": 6,
+   "Text": "\ube4c\uc5b4\uba39\uc744 \ub208\uc744 \uc368\ub77c!"
+  },
+  {
+   "Language": 7,
+   "Text": "Benutze deine verdammten Augen!"
+  },
+  {
+   "Language": 8,
+   "Text": "Utilise tes putains d'yeux\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "Gunakan matamu!"
+  },
+  {
+   "Language": 10,
+   "Text": "Lanet g\u00f6zlerini kullan!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e43\u0e0a\u0e49\u0e2a\u0e32\u0e22\u0e15\u0e32\u0e40\u0e08\u0e49\u0e32\u0e40\u0e25\u0e48\u0e2b\u0e4c!"
+  },
+  {
+   "Language": 12,
+   "Text": "S\u1eed d\u1ee5ng \u0111\u00f4i m\u1eaft ch\u1ebft ti\u1ec7t c\u1ee7a b\u1ea1n \u0111i!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0633\u062a\u062e\u062f\u0645 \u0639\u064a\u0646\u064a\u0643 \u0627\u0644\u0644\u0639\u064a\u0646\u0629!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0905\u092a\u0928\u0940 \u092c\u0915\u0935\u093e\u0938 \u0906\u0901\u0916\u094b\u0902 \u0915\u093e \u092a\u094d\u0930\u092f\u094b\u0917 \u0915\u0930\u0947\u0902!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b95\u0ba3\u0bcd\u0b95\u0bb3\u0bc8\u0baa\u0bcd \u0baa\u0baf\u0ba9\u0bcd\u0baa\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4\u0bc1\u0b99\u0bcd\u0b95\u0bb3\u0bcd!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05e9\u05ea\u05de\u05e9 \u05d1\u05e2\u05d9\u05e0\u05d9\u05d9\u05dd \u05d4\u05de\u05d6\u05d5\u05d9\u05e0\u05d5\u05ea \u05e9\u05dc\u05da!"
+  },
+  {
+   "Language": 17,
+   "Text": "Usa i tuoi maledetti occhi!"
+  },
+  {
+   "Language": 18,
+   "Text": "U\u017cyj swoich pieprzonych oczu!"
+  },
+  {
+   "Language": 19,
+   "Text": "Gunakan mata sialan anda!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09aa\u09a8\u09be\u09b0 \u09af\u09cc\u09a8\u09b8\u0999\u09cd\u0997\u09ae \u099a\u09cb\u0996 \u09ac\u09cd\u09af\u09ac\u09b9\u09be\u09b0 \u0995\u09b0\u09c1\u09a8!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1019\u1004\u103a\u1038\u101b\u1032\u1037 \u1021\u1019\u102d\u102f\u1000\u103a\u1005\u102c\u1038\u1019\u103b\u1000\u103a\u101c\u102f\u1036\u1038\u1010\u103d\u1031\u1000\u102d\u102f \u101e\u102f\u1036\u1038\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Koristi svoje jebene o\u010di!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a7\u03c1\u03b7\u03c3\u03b9\u03bc\u03bf\u03c0\u03bf\u03b9\u03ae\u03c3\u03c4\u03b5 \u03c4\u03b1 \u03b3\u03b1\u03bc\u03b7\u03bc\u03ad\u03bd\u03b1 \u03c3\u03b1\u03c2 \u03bc\u03ac\u03c4\u03b9\u03b1!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d33\u0d41\u0d1f\u0d46 \u0d15\u0d23\u0d4d\u0d23\u0d41\u0d15\u0d7e \u0d09\u0d2a\u0d2f\u0d4b\u0d17\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d15!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0906\u092b\u094d\u0928\u094b \u0915\u092e\u094d\u092e\u0930 \u0906\u0901\u0916\u093e \u092a\u094d\u0930\u092f\u094b\u0917 \u0917\u0930\u094d\u0928\u0941\u0939\u094b\u0938\u094d!"
+  },
+  {
+   "Language": 26,
+   "Text": "Folose\u0219te-\u021bi ochii!"
+  },
+  {
+   "Language": 27,
+   "Text": "Gamitin ang iyong mga mata!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u0438\u043a\u043e\u0440\u0438\u0441\u0442\u043e\u0432\u0443\u0439\u0442\u0435 \u0441\u0432\u043e\u0457 \u0434\u043e\u0432\u0431\u0430\u043d\u0456 \u043e\u0447\u0456!"
+  }
+ ]
+}

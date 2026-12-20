@@ -1,0 +1,87 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 482
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 17884512256
+ },
+ "m_Name": "",
+ "cull": 0,
+ "seed": 8899,
+ "sky": {
+  "m_FileID": 0,
+  "m_PathID": 87071
+ },
+ "MinimumHeight": 300.0,
+ "MaximumHeight": 1500.0,
+ "BottomBlend": {
+  "x": 300.0,
+  "y": 1500.0
+ },
+ "TopBlend": {
+  "x": 1500.0,
+  "y": 2000.0
+ },
+ "presets": [
+  {
+   "PresetName": "3D",
+   "Mesh": {
+    "m_FileID": 6,
+    "m_PathID": 85
+   },
+   "Material": {
+    "m_FileID": 3,
+    "m_PathID": 451
+   }
+  },
+  {
+   "PresetName": "Quad",
+   "Mesh": {
+    "m_FileID": 2,
+    "m_PathID": 226
+   },
+   "Material": {
+    "m_FileID": 3,
+    "m_PathID": 452
+   }
+  }
+ ],
+ "currentPresetIndex": 0,
+ "cloudCount": 300,
+ "areaSize": {
+  "x": 2000.0,
+  "y": 2000.0,
+  "z": 2000.0
+ },
+ "opacity": 1.0,
+ "minScale": {
+  "x": 6000.0,
+  "y": 6000.0,
+  "z": 6000.0
+ },
+ "maxScale": {
+  "x": 8000.0,
+  "y": 6000.0,
+  "z": 8000.0
+ },
+ "CloudControl": {
+  "m_FileID": 0,
+  "m_PathID": 85283
+ },
+ "LightningFlashStrength": 1.0,
+ "LightningColor": {
+  "r": 1.0,
+  "g": 1.0,
+  "b": 1.0,
+  "a": 1.0
+ },
+ "scaleStartDistance": 0.0,
+ "scaleEndDistance": 1000.0,
+ "startSizeMultiplier": 2.0,
+ "endSizeMultiplier": 6.0,
+ "forwardOffset": 500.0,
+ "cullBehindDistance": 100.0
+}

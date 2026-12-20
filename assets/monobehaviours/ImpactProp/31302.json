@@ -1,0 +1,24 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4597
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 34007416832
+ },
+ "m_Name": "",
+ "threshold": 10.0,
+ "timeOut": 10.0,
+ "trailParticle": {
+  "category": "Effects",
+  "id": "Smoke",
+  "index": 0
+ },
+ "destroyParticle": {
+  "category": "Destruction",
+  "id": "AirVehicle",
+  "index": 0
+ }
+}

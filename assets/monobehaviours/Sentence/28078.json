@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "DOCTORB",
+ "DefaultText": "DOCTOR B",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "B\u533b\u751f"
+  },
+  {
+   "Language": 2,
+   "Text": "DOCTOR B"
+  },
+  {
+   "Language": 3,
+   "Text": "DOUTOR B"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0414\u041e\u041a\u0422\u041e\u0420 \u0411"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30c9\u30af\u30bf\u30fcB"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub2e5\ud130 B"
+  },
+  {
+   "Language": 7,
+   "Text": "DOKTOR B"
+  },
+  {
+   "Language": 8,
+   "Text": "DOCTEUR B"
+  },
+  {
+   "Language": 9,
+   "Text": "DOKTER B"
+  },
+  {
+   "Language": 10,
+   "Text": "DOKTOR B"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2b\u0e21\u0e2d\u0e1a\u0e35"
+  },
+  {
+   "Language": 12,
+   "Text": "B\u00c1C S\u0128 B"
+  },
+  {
+   "Language": 13,
+   "Text": "\u062f\u0643\u062a\u0648\u0631 \u0628"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0921\u0949\u0915\u094d\u091f\u0930 \u092c\u0940"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b9f\u0bbe\u0b95\u0bcd\u0b9f\u0bb0\u0bcd \u0baa\u0bbf"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d3\u05d5\u05e7\u05d8\u05d5\u05e8 \u05d1'"
+  },
+  {
+   "Language": 17,
+   "Text": "DOTTORE B"
+  },
+  {
+   "Language": 18,
+   "Text": "DOKTOR B"
+  },
+  {
+   "Language": 19,
+   "Text": "DOKTOR B"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a1\u09be\u0995\u09cd\u09a4\u09be\u09b0 \u09ac\u09bf"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1006\u101b\u102c\u101d\u1014\u103a \u1018\u102e"
+  },
+  {
+   "Language": 22,
+   "Text": "LIJE\u010cNIK B"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0393\u0399\u0391\u03a4\u03a1\u039f\u03a3 \u0392"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d21\u0d4b\u0d15\u0d4d\u0d1f\u0d7c \u0d2c\u0d3f"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0921\u093e\u0915\u094d\u091f\u0930 \u092c\u0940"
+  },
+  {
+   "Language": 26,
+   "Text": "DOCTORUL B."
+  },
+  {
+   "Language": 27,
+   "Text": "DOKTOR B"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0414\u041e\u041a\u0422\u041e\u0420 \u0411"
+  }
+ ]
+}

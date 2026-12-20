@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Police",
+ "DefaultText": "Police",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u8b66\u5bdf"
+  },
+  {
+   "Language": 2,
+   "Text": "Polic\u00eda"
+  },
+  {
+   "Language": 3,
+   "Text": "Pol\u00edcia"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041f\u043e\u043b\u0438\u0446\u0438\u044f"
+  },
+  {
+   "Language": 5,
+   "Text": "\u8b66\u5bdf"
+  },
+  {
+   "Language": 6,
+   "Text": "\uacbd\ucc30"
+  },
+  {
+   "Language": 7,
+   "Text": "Polizei"
+  },
+  {
+   "Language": 8,
+   "Text": "Police"
+  },
+  {
+   "Language": 9,
+   "Text": "POLISI"
+  },
+  {
+   "Language": 10,
+   "Text": "Polis"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e15\u0e33\u0e23\u0e27\u0e08"
+  },
+  {
+   "Language": 12,
+   "Text": "C\u1ea3nh s\u00e1t"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u0634\u0631\u0637\u0629"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092a\u0941\u0932\u093f\u0938"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0baa\u0bcb\u0bb2\u0bc0\u0bb8\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05de\u05b4\u05e9\u05c1\u05d8\u05b8\u05e8\u05b8\u05d4"
+  },
+  {
+   "Language": 17,
+   "Text": "Polizia"
+  },
+  {
+   "Language": 18,
+   "Text": "Policja"
+  },
+  {
+   "Language": 19,
+   "Text": "Polis"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09aa\u09c1\u09b2\u09bf\u09b6"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101b\u1032"
+  },
+  {
+   "Language": 22,
+   "Text": "Policija"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0391\u03c3\u03c4\u03c5\u03bd\u03bf\u03bc\u03af\u03b1"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2a\u0d4b\u0d32\u0d40\u0d38\u0d4d"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092a\u0941\u0932\u093f\u0938"
+  },
+  {
+   "Language": 26,
+   "Text": "Poli\u021bia"
+  },
+  {
+   "Language": 27,
+   "Text": "Pulis"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041f\u043e\u043b\u0456\u0446\u0456\u044f"
+  }
+ ]
+}

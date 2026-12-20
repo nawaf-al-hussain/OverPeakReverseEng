@@ -1,0 +1,47 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 24847056896
+ },
+ "m_Name": "ShapeKeyClip(Clone)",
+ "template": {
+  "ResetAllKeysOnStart": 0,
+  "Weight00": 0.0,
+  "Weight01": 0.0,
+  "Weight02": 0.0,
+  "Weight03": 0.0,
+  "Weight04": 0.0,
+  "Weight05": 0.0,
+  "Weight06": 0.0,
+  "Weight07": 0.0,
+  "Weight08": 0.0,
+  "Weight09": 0.0,
+  "Weight10": 0.0,
+  "Weight11": 0.0,
+  "Weight12": 0.0,
+  "Weight13": 0.0,
+  "Weight14": 0.0,
+  "Weight15": 0.0,
+  "Weight16": 0.0,
+  "Weight17": 0.0,
+  "Weight18": 0.0,
+  "Weight19": 0.0,
+  "Weight20": 0.0,
+  "Weight21": 0.0,
+  "Weight22": 0.0,
+  "Weight23": 0.0,
+  "Weight24": 0.0,
+  "Weight25": 0.0,
+  "Weight26": 0.0,
+  "Weight27": 0.0,
+  "Weight28": 0.0,
+  "Weight29": 0.0,
+  "Weight30": 0.0,
+  "Weight31": 0.0
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "Female_03 (Praising) (1)",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 2347
+ },
+ "subtitles": [
+  {
+   "_time": 0.08775731176137924,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26968
+   }
+  }
+ ]
+}

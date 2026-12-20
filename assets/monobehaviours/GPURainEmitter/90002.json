@@ -1,0 +1,53 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 9221
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 40718303232
+ },
+ "m_Name": "",
+ "emit": 0,
+ "rainMaterial": {
+  "m_FileID": 3,
+  "m_PathID": 447
+ },
+ "quadMesh": {
+  "m_FileID": 4,
+  "m_PathID": 10210
+ },
+ "followTransform": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "unscaledTime": 1,
+ "particleCount": 800,
+ "emitterSize": {
+  "x": 30.0,
+  "y": 20.0,
+  "z": 30.0
+ },
+ "clampToCloudHeight": 1,
+ "cloudHeight": 200.0,
+ "windVelocity": {
+  "x": 2.0,
+  "y": -15.0,
+  "z": 1.0
+ },
+ "speedVariance": {
+  "x": 0.800000011920929,
+  "y": 1.2000000476837158
+ },
+ "sizeRange": {
+  "x": 0.019999999552965164,
+  "y": 0.05000000074505806
+ },
+ "characterController": {
+  "m_FileID": 0,
+  "m_PathID": 83765
+ },
+ "velocityPercentage": 0.4000000059604645,
+ "downwardVelocity": -20.0
+}

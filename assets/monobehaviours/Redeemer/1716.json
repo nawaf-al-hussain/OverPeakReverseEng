@@ -1,0 +1,234 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 197
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 6845104128
+ },
+ "m_Name": "",
+ "IsMenuScreen": 1,
+ "Window": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "OpenButton": {
+  "m_FileID": 0,
+  "m_PathID": 1559
+ },
+ "CloseButton": {
+  "m_FileID": 0,
+  "m_PathID": 1879
+ },
+ "FadeSpeed": 8.0,
+ "CloseOnSuccess": 1,
+ "CodeInput": {
+  "m_FileID": 0,
+  "m_PathID": 1956
+ },
+ "SubmitButton": {
+  "m_FileID": 0,
+  "m_PathID": 1919
+ },
+ "MinimumLength": 8,
+ "RewardPopup": {
+  "m_FileID": 3,
+  "m_PathID": 201
+ },
+ "RedeemedSentence": {
+  "m_FileID": 3,
+  "m_PathID": 356
+ },
+ "CreditsSentence": {
+  "m_FileID": 3,
+  "m_PathID": 332
+ },
+ "CreditsIcon": {
+  "m_FileID": 3,
+  "m_PathID": 165
+ },
+ "RewardParent": {
+  "m_FileID": 0,
+  "m_PathID": 996
+ },
+ "CustomRewards": [
+  {
+   "Id": -1,
+   "Suit": {
+    "m_FileID": 2,
+    "m_PathID": 28002
+   },
+   "UnlockKey": "",
+   "RewardName": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "RewardIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "Id": -2,
+   "Suit": {
+    "m_FileID": 2,
+    "m_PathID": 28007
+   },
+   "UnlockKey": "",
+   "RewardName": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "RewardIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "Id": -3,
+   "Suit": {
+    "m_FileID": 2,
+    "m_PathID": 28005
+   },
+   "UnlockKey": "",
+   "RewardName": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "RewardIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "Id": -4,
+   "Suit": {
+    "m_FileID": 2,
+    "m_PathID": 28003
+   },
+   "UnlockKey": "",
+   "RewardName": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "RewardIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "Id": -5,
+   "Suit": {
+    "m_FileID": 2,
+    "m_PathID": 28009
+   },
+   "UnlockKey": "",
+   "RewardName": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "RewardIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "Id": -6,
+   "Suit": {
+    "m_FileID": 2,
+    "m_PathID": 28008
+   },
+   "UnlockKey": "",
+   "RewardName": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "RewardIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "Id": -7,
+   "Suit": {
+    "m_FileID": 2,
+    "m_PathID": 28001
+   },
+   "UnlockKey": "",
+   "RewardName": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "RewardIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "Id": -8,
+   "Suit": {
+    "m_FileID": 2,
+    "m_PathID": 28010
+   },
+   "UnlockKey": "",
+   "RewardName": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "RewardIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "Id": -9,
+   "Suit": {
+    "m_FileID": 2,
+    "m_PathID": 28006
+   },
+   "UnlockKey": "",
+   "RewardName": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "RewardIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "Id": -10,
+   "Suit": {
+    "m_FileID": 2,
+    "m_PathID": 28011
+   },
+   "UnlockKey": "",
+   "RewardName": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "RewardIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  }
+ ],
+ "InvalidCode": {
+  "m_FileID": 3,
+  "m_PathID": 319
+ },
+ "AlreadyUsed": {
+  "m_FileID": 3,
+  "m_PathID": 317
+ },
+ "ConnectionError": {
+  "m_FileID": 3,
+  "m_PathID": 318
+ },
+ "ServerError": {
+  "m_FileID": 3,
+  "m_PathID": 320
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_03 (Praising) (1) (0)",
+ "DefaultText": "You're seriously the BEST!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4f60\u771f\u7684\u662f\u6700\u68d2\u7684\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1Realmente eres el MEJOR!"
+  },
+  {
+   "Language": 3,
+   "Text": "Voc\u00ea \u00e9 realmente o MELHOR!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0422\u044b \u0434\u0435\u0439\u0441\u0442\u0432\u0438\u0442\u0435\u043b\u044c\u043d\u043e \u041b\u0423\u0427\u0428\u0418\u0419!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u3042\u306a\u305f\u306f\u672c\u5f53\u306b\u6700\u9ad8\u3067\u3059!"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub2f9\uc2e0\uc740 \uc815\ub9d0 \ucd5c\uace0\uc785\ub2c8\ub2e4!"
+  },
+  {
+   "Language": 7,
+   "Text": "Du bist wirklich der BESTE!"
+  },
+  {
+   "Language": 8,
+   "Text": "Vous \u00eates vraiment le MEILLEUR\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "Kamu benar-benar yang TERBAIK!"
+  },
+  {
+   "Language": 10,
+   "Text": "Sen cidden EN \u0130Y\u0130S\u0130N!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e04\u0e38\u0e13\u0e04\u0e37\u0e2d\u0e17\u0e35\u0e48\u0e2a\u0e38\u0e14\u0e08\u0e23\u0e34\u0e07\u0e46!"
+  },
+  {
+   "Language": 12,
+   "Text": "B\u1ea1n th\u1ef1c s\u1ef1 l\u00e0 T\u1ed0T NH\u1ea4T!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0623\u0646\u062a \u0627\u0644\u0623\u0641\u0636\u0644 \u0639\u0644\u0649 \u0645\u062d\u0645\u0644 \u0627\u0644\u062c\u062f!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0906\u092a \u0938\u091a\u092e\u0941\u091a \u0938\u0930\u094d\u0935\u0936\u094d\u0930\u0947\u0937\u094d\u0920 \u0939\u0948\u0902!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0bae\u0bbf\u0b95\u0bb5\u0bc1\u0bae\u0bcd \u0b9a\u0bbf\u0bb1\u0ba8\u0bcd\u0ba4\u0bb5\u0bb0\u0bcd!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05ea\u05d4 \u05d1\u05d0\u05de\u05ea \u05d4\u05d8\u05d5\u05d1 \u05d1\u05d9\u05d5\u05ea\u05e8!"
+  },
+  {
+   "Language": 17,
+   "Text": "Sei davvero il MIGLIORE!"
+  },
+  {
+   "Language": 18,
+   "Text": "Jeste\u015b naprawd\u0119 NAJLEPSZY!"
+  },
+  {
+   "Language": 19,
+   "Text": "Anda sememangnya TERBAIK!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09aa\u09a8\u09bf \u0997\u09c1\u09b0\u09c1\u09a4\u09b0\u09ad\u09be\u09ac\u09c7 \u09b8\u09c7\u09b0\u09be!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101e\u1004\u103a\u101e\u100a\u103a \u1021\u101c\u1031\u1038\u1021\u1014\u1000\u103a\u1011\u102c\u1038\u104d \u1021\u1000\u1031\u102c\u1004\u103a\u1038\u1006\u102f\u1036\u1038\u1016\u103c\u1005\u103a\u101e\u100a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Ozbiljno si NAJBOLJI!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0395\u03af\u03c3\u03b1\u03b9 \u03c3\u03bf\u03b2\u03b1\u03c1\u03ac \u03bf \u039a\u0391\u039b\u03a5\u03a4\u0395\u03a1\u039f\u03a3!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d33\u0d3e\u0d23\u0d4d \u0d0f\u0d31\u0d4d\u0d31\u0d35\u0d41\u0d02 \u0d2e\u0d3f\u0d15\u0d1a\u0d4d\u0d1a\u0d24\u0d4d!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u092a\u093e\u0908\u0902 \u0917\u092e\u094d\u092d\u0940\u0930 \u0930\u0942\u092a\u092e\u093e \u0909\u0924\u094d\u0915\u0943\u0937\u094d\u091f \u0939\u0941\u0928\u0941\u0939\u0941\u0928\u094d\u091b!"
+  },
+  {
+   "Language": 26,
+   "Text": "Sunte\u021bi \u00een mod serios cel mai BUN!"
+  },
+  {
+   "Language": 27,
+   "Text": "Seryoso ikaw ang BEST!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0422\u0438 \u0434\u0456\u0439\u0441\u043d\u043e \u041d\u0410\u0419\u041a\u0420\u0410\u0429\u0418\u0419!"
+  }
+ ]
+}

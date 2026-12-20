@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Researcher_1 (4)",
+ "DefaultText": "spiked back online...",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u91cd\u65b0\u4e0a\u7ebf..."
+  },
+  {
+   "Language": 2,
+   "Text": "volvi\u00f3 a subir en l\u00ednea..."
+  },
+  {
+   "Language": 3,
+   "Text": "voltou a ficar on-line..."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0441\u043d\u043e\u0432\u0430 \u0432 \u0441\u0435\u0442\u0438..."
+  },
+  {
+   "Language": 5,
+   "Text": "\u304c\u30aa\u30f3\u30e9\u30a4\u30f3\u306b\u6025\u4e0a\u6607\u3057\u307e\u3057\u305f..."
+  },
+  {
+   "Language": 6,
+   "Text": "\uac00 \ub2e4\uc2dc \uc628\ub77c\uc778\uc73c\ub85c \uae09\uc99d\ud588\uc2b5\ub2c8\ub2e4..."
+  },
+  {
+   "Language": 7,
+   "Text": "ist wieder online..."
+  },
+  {
+   "Language": 8,
+   "Text": "est revenu en ligne..."
+  },
+  {
+   "Language": 9,
+   "Text": "kembali online..."
+  },
+  {
+   "Language": 10,
+   "Text": "tekrar \u00e7evrimi\u00e7i oldu..."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e01\u0e25\u0e31\u0e1a\u0e21\u0e32\u0e2d\u0e2d\u0e19\u0e44\u0e25\u0e19\u0e4c\u0e41\u0e25\u0e49\u0e27..."
+  },
+  {
+   "Language": 12,
+   "Text": "\u0111\u00e3 tr\u1ef1c tuy\u1ebfn tr\u1edf l\u1ea1i..."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0625\u0644\u0649 \u0627\u0644\u0627\u062a\u0635\u0627\u0644 \u0628\u0627\u0644\u0625\u0646\u062a\u0631\u0646\u062a \u0645\u0631\u0629 \u0623\u062e\u0631\u0649..."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0935\u093e\u092a\u0938 \u0911\u0928\u0932\u093e\u0907\u0928 \u0939\u094b \u0917\u092f\u093e..."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bae\u0bc0\u0ba3\u0bcd\u0b9f\u0bc1\u0bae\u0bcd \u0b86\u0ba9\u0bcd\u0bb2\u0bc8\u0ba9\u0bbf\u0bb2\u0bcd \u0b85\u0ba4\u0bbf\u0b95\u0bb0\u0bbf\u0ba4\u0bcd\u0ba4\u0ba4\u0bc1..."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d7\u05d6\u05e8 \u05dc\u05e8\u05e9\u05ea..."
+  },
+  {
+   "Language": 17,
+   "Text": "\u00e8 tornato online..."
+  },
+  {
+   "Language": 18,
+   "Text": "wr\u00f3ci\u0142 do sieci..."
+  },
+  {
+   "Language": 19,
+   "Text": "kembali meningkat dalam talian..."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0985\u09a8\u09b2\u09be\u0987\u09a8\u09c7 \u09ab\u09bf\u09b0\u09c7 \u098f\u09b8\u09c7\u099b\u09c7..."
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u103d\u1014\u103a\u101c\u102d\u102f\u1004\u103a\u1038\u1015\u103c\u1014\u103a\u1010\u1000\u103a\u101c\u102c\u101e\u100a\u103a..."
+  },
+  {
+   "Language": 22,
+   "Text": "ponovno na mre\u017ei..."
+  },
+  {
+   "Language": 23,
+   "Text": "\u03b5\u03c0\u03b1\u03bd\u03ae\u03bb\u03b8\u03b5 \u03c3\u03c4\u03bf \u03b4\u03b9\u03b1\u03b4\u03af\u03ba\u03c4\u03c5\u03bf..."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d35\u0d40\u0d23\u0d4d\u0d1f\u0d41\u0d02 \u0d13\u0d7a\u0d32\u0d48\u0d28\u0d3e\u0d2f\u0d3f..."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0905\u0928\u0932\u093e\u0907\u0928 \u092b\u093f\u0930\u094d\u0924\u093e \u092c\u0922\u094d\u092f\u094b..."
+  },
+  {
+   "Language": 26,
+   "Text": "a revenit online..."
+  },
+  {
+   "Language": 27,
+   "Text": "ay bumalik sa online..."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0437\u043d\u043e\u0432\u0443 \u0432 \u043c\u0435\u0440\u0435\u0436\u0456..."
+  }
+ ]
+}

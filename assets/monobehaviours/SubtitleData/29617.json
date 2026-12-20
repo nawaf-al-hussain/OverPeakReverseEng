@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "Male_03 (BumpReaction) (Fanatic) (2)",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 2684
+ },
+ "subtitles": [
+  {
+   "_time": 0.09140969067811966,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29369
+   }
+  },
+  {
+   "_time": 0.3337004482746124,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27406
+   }
+  }
+ ]
+}

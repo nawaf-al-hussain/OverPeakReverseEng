@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_01 (Panicing) (1) (1)",
+ "DefaultText": "He's gone fucking insane!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4ed6\u4ed6\u5988\u7684\u75af\u4e86\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1Se ha vuelto jodidamente loco!"
+  },
+  {
+   "Language": 3,
+   "Text": "Ele enlouqueceu!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041e\u043d \u0441\u043e\u0448\u0435\u043b \u0441 \u0443\u043c\u0430!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u5f7c\u306f\u6b63\u6c17\u306e\u6c99\u6c70\u3067\u306f\u306a\u304f\u306a\u3063\u305f!"
+  },
+  {
+   "Language": 6,
+   "Text": "\uadf8 \uc0ac\ub78c \uc644\uc804 \ubbf8\ucce4\uc5b4!"
+  },
+  {
+   "Language": 7,
+   "Text": "Er ist verdammt verr\u00fcckt geworden!"
+  },
+  {
+   "Language": 8,
+   "Text": "Il est devenu fou !"
+  },
+  {
+   "Language": 9,
+   "Text": "Dia jadi gila!"
+  },
+  {
+   "Language": 10,
+   "Text": "Delirmi\u015f!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e02\u0e32\u0e1a\u0e49\u0e32\u0e44\u0e1b\u0e41\u0e25\u0e49\u0e27!"
+  },
+  {
+   "Language": 12,
+   "Text": "Anh \u1ea5y \u0111i\u00ean r\u1ed3i!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0644\u0642\u062f \u0623\u0635\u064a\u0628 \u0628\u0627\u0644\u062c\u0646\u0648\u0646!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0935\u0939 \u092a\u093e\u0917\u0932 \u0939\u094b \u0917\u092f\u093e \u0939\u0948!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b85\u0bb5\u0bb0\u0bcd \u0baa\u0bc8\u0ba4\u0bcd\u0ba4\u0bbf\u0baf\u0bae\u0bbe\u0b95\u0bbf\u0bb5\u0bbf\u0b9f\u0bcd\u0b9f\u0bbe\u0bb0\u0bcd!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05d5\u05d0 \u05d4\u05e9\u05ea\u05d2\u05e2!"
+  },
+  {
+   "Language": 17,
+   "Text": "\u00c8 impazzito, cazzo!"
+  },
+  {
+   "Language": 18,
+   "Text": "On oszala\u0142!"
+  },
+  {
+   "Language": 19,
+   "Text": "Dia sudah gila!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b8\u09c7 \u09aa\u09be\u0997\u09b2 \u09b9\u09af\u09bc\u09c7 \u0997\u09c7\u099b\u09c7!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101e\u1030\u101b\u1030\u1038\u101e\u103d\u102c\u1038\u1015\u103c\u102e\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Jebeno je poludio!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a4\u03c1\u03b5\u03bb\u03ac\u03b8\u03b7\u03ba\u03b5!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d05\u0d35\u0d7b \u0d2d\u0d4d\u0d30\u0d3e\u0d28\u0d4d\u0d24\u0d28\u0d3e\u0d2f\u0d3f\u0d2a\u0d4d\u0d2a\u0d4b\u0d2f\u0d3f!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u090a \u092a\u093e\u0917\u0932 \u092d\u0907\u0938\u0915\u0947\u0915\u094b \u091b!"
+  },
+  {
+   "Language": 26,
+   "Text": "A \u00eennebunit!"
+  },
+  {
+   "Language": 27,
+   "Text": "Nabaliw na siya!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u0456\u043d \u0437\u0431\u043e\u0436\u0435\u0432\u043e\u043b\u0456\u0432!"
+  }
+ ]
+}

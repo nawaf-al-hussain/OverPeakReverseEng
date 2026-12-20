@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "WhereStarBridgeHiding_Borah (3)",
+ "DefaultText": "You're going to kill me either way.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4e0d\u7ba1\u600e\u6837\u4f60\u90fd\u4f1a\u6740\u4e86\u6211\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Me vas a matar de cualquier manera."
+  },
+  {
+   "Language": 3,
+   "Text": "Voc\u00ea vai me matar de qualquer maneira."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0412 \u043b\u044e\u0431\u043e\u043c \u0441\u043b\u0443\u0447\u0430\u0435 \u0442\u044b \u043c\u0435\u043d\u044f \u0443\u0431\u044c\u0435\u0448\u044c."
+  },
+  {
+   "Language": 5,
+   "Text": "\u3069\u3061\u3089\u306b\u3057\u3066\u3082\u3042\u306a\u305f\u306f\u79c1\u3092\u6bba\u3059\u3064\u3082\u308a\u3067\u3059\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc5b4\ub290 \ucabd\uc774\ub4e0 \ub2f9\uc2e0\uc740 \ub098\ub97c \uc8fd\uc77c \uac83\uc785\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "Du wirst mich so oder so umbringen."
+  },
+  {
+   "Language": 8,
+   "Text": "Vous allez me tuer de toute fa\u00e7on."
+  },
+  {
+   "Language": 9,
+   "Text": "Bagaimanapun juga kau akan membunuhku."
+  },
+  {
+   "Language": 10,
+   "Text": "Her iki durumda da beni \u00f6ld\u00fcreceksin."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e04\u0e38\u0e13\u0e08\u0e30\u0e06\u0e48\u0e32\u0e09\u0e31\u0e19\u0e14\u0e49\u0e27\u0e22\u0e27\u0e34\u0e18\u0e35\u0e43\u0e14\u0e27\u0e34\u0e18\u0e35\u0e2b\u0e19\u0e36\u0e48\u0e07"
+  },
+  {
+   "Language": 12,
+   "Text": "D\u00f9 th\u1ebf n\u00e0o th\u00ec b\u1ea1n c\u0169ng s\u1ebd gi\u1ebft t\u00f4i."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0633\u0648\u0641 \u062a\u0642\u062a\u0644\u0646\u064a \u0641\u064a \u0643\u0644\u062a\u0627 \u0627\u0644\u062d\u0627\u0644\u062a\u064a\u0646."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0924\u0941\u092e \u092e\u0941\u091d\u0947 \u0915\u093f\u0938\u0940 \u092d\u0940 \u0924\u0930\u0939 \u0938\u0947 \u092e\u093e\u0930 \u0921\u093e\u0932\u094b\u0917\u0947\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b8e\u0ba9\u0bcd\u0ba9\u0bc8 \u0b8e\u0baa\u0bcd\u0baa\u0b9f\u0bbf\u0baf\u0bbe\u0bb5\u0ba4\u0bc1 \u0b95\u0bca\u0bb2\u0bcd\u0bb2\u0baa\u0bcd \u0baa\u0bcb\u0b95\u0bbf\u0bb1\u0bc0\u0bb0\u0bcd\u0b95\u0bb3\u0bcd."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05ea\u05d4 \u05d4\u05d5\u05dc\u05da \u05dc\u05d4\u05e8\u05d5\u05d2 \u05d0\u05d5\u05ea\u05d9 \u05d1\u05db\u05dc \u05de\u05e7\u05e8\u05d4."
+  },
+  {
+   "Language": 17,
+   "Text": "Mi ucciderai in ogni caso."
+  },
+  {
+   "Language": 18,
+   "Text": "Tak czy inaczej mnie zabijesz."
+  },
+  {
+   "Language": 19,
+   "Text": "Awak akan bunuh saya sama ada."
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a4\u09c1\u09ae\u09bf \u09af\u09c7\u0995\u09cb\u09a8 \u09ad\u09be\u09ac\u09c7\u0987 \u0986\u09ae\u09be\u0995\u09c7 \u09ae\u09c7\u09b0\u09c7 \u09ab\u09c7\u09b2\u09ac\u09c7\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1019\u1004\u103a\u1038\u1000 \u1004\u102b\u1037\u1000\u102d\u102f \u1018\u101a\u103a\u1014\u100a\u103a\u1038\u1014\u1032\u1037 \u101e\u1010\u103a\u1019\u103e\u102c\u101c\u1032\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Ubit \u0107e\u0161 me u svakom slu\u010daju."
+  },
+  {
+   "Language": 23,
+   "Text": "\u0398\u03b1 \u03bc\u03b5 \u03c3\u03ba\u03bf\u03c4\u03ce\u03c3\u03b5\u03b9\u03c2 \u03bf\u03cd\u03c4\u03c9\u03c2 \u03ae \u03ac\u03bb\u03bb\u03c9\u03c2."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d12\u0d28\u0d4d\u0d28\u0d41\u0d15\u0d3f\u0d7d \u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d7e \u0d0e\u0d28\u0d4d\u0d28\u0d46 \u0d15\u0d4a\u0d32\u0d4d\u0d32\u0d3e\u0d7b \u0d2a\u0d4b\u0d15\u0d41\u0d28\u0d4d\u0d28\u0d41."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u092a\u093e\u0908\u0902 \u092e\u0932\u093e\u0908 \u0915\u0941\u0928\u0948 \u092a\u0928\u093f \u0924\u0930\u093f\u0915\u093e\u0932\u0947 \u092e\u093e\u0930\u094d\u0928 \u091c\u093e\u0901\u0926\u0948 \u0939\u0941\u0928\u0941\u0939\u0941\u0928\u094d\u091b\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "O s\u0103 m\u0103 omori oricum."
+  },
+  {
+   "Language": 27,
+   "Text": "Papatayin mo ako sa alinmang paraan."
+  },
+  {
+   "Language": 28,
+   "Text": "You're going to kill me either way."
+  }
+ ]
+}

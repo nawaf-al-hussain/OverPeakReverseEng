@@ -1,0 +1,44 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 201
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 7381975040
+ },
+ "m_Name": "",
+ "Icon": {
+  "m_FileID": 0,
+  "m_PathID": 497
+ },
+ "Headline": {
+  "m_FileID": 0,
+  "m_PathID": 483
+ },
+ "Reward": {
+  "m_FileID": 0,
+  "m_PathID": 503
+ },
+ "CloseButton": {
+  "m_FileID": 0,
+  "m_PathID": 493
+ },
+ "AutoClose": 0.0,
+ "Group": {
+  "m_FileID": 0,
+  "m_PathID": 238
+ },
+ "Confetti": {
+  "m_FileID": 0,
+  "m_PathID": 496
+ },
+ "Sound": {
+  "m_FileID": 0,
+  "m_PathID": 207
+ },
+ "PopInScale": 1.149999976158142,
+ "FadeIn": 0.20000000298023224,
+ "FadeOut": 0.15000000596046448
+}

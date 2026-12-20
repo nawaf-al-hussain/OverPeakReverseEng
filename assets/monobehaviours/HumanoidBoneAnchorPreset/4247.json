@@ -1,0 +1,55 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 22380806144
+ },
+ "m_Name": "FlyGrab",
+ "followerBoneType": 0,
+ "targetBoneType": 54,
+ "positionOffset": {
+  "x": -0.18000000715255737,
+  "y": 0.019999999552965164,
+  "z": 0.3400000035762787
+ },
+ "rotationOffset": {
+  "x": 135.0,
+  "y": 0.0,
+  "z": 180.0
+ },
+ "height": 0.5,
+ "speed": 1.25,
+ "curve": {
+  "m_Curve": [
+   {
+    "time": 0.3020833134651184,
+    "value": 0.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 1.0,
+    "value": 1.0,
+    "inSlope": 0.12190466374158859,
+    "outSlope": 0.12190466374158859,
+    "weightedMode": 0,
+    "inWeight": 0.11194038391113281,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "shake": {
+  "m_FileID": 4,
+  "m_PathID": 27922
+ }
+}

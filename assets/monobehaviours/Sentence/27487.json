@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Cosmic (Name)",
+ "DefaultText": "COSMIC",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5b87\u5b99"
+  },
+  {
+   "Language": 2,
+   "Text": "C\u00d3SMICO"
+  },
+  {
+   "Language": 3,
+   "Text": "C\u00d3SMICO"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041a\u041e\u0421\u041c\u0418\u0427\u0415\u0421\u041a\u0418\u0419"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30b3\u30ba\u30df\u30c3\u30af"
+  },
+  {
+   "Language": 6,
+   "Text": "\ucf54\uc2a4\ubbf9"
+  },
+  {
+   "Language": 7,
+   "Text": "KOSMISCH"
+  },
+  {
+   "Language": 8,
+   "Text": "COSMIQUE"
+  },
+  {
+   "Language": 9,
+   "Text": "KOSMIK"
+  },
+  {
+   "Language": 10,
+   "Text": "KOZM\u0130K"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e04\u0e2d\u0e2a\u0e21\u0e34\u0e04"
+  },
+  {
+   "Language": 12,
+   "Text": "V\u0168 TR\u1ee4"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u0643\u0648\u0646\u064a\u0629"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0915\u0949\u0938\u094d\u092e\u093f\u0915"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b95\u0bbe\u0bb8\u0bcd\u0bae\u0bbf\u0b95\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "COSMIC"
+  },
+  {
+   "Language": 17,
+   "Text": "COSMICO"
+  },
+  {
+   "Language": 18,
+   "Text": "KOSMICZNY"
+  },
+  {
+   "Language": 19,
+   "Text": "COSMIC"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0995\u09b8\u09ae\u09bf\u0995"
+  },
+  {
+   "Language": 21,
+   "Text": "COSMIC"
+  },
+  {
+   "Language": 22,
+   "Text": "COSMIC"
+  },
+  {
+   "Language": 23,
+   "Text": "COSMIC"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d15\u0d4b\u0d38\u0d4d\u0d2e\u0d3f\u0d15\u0d4d"
+  },
+  {
+   "Language": 25,
+   "Text": "COSMIC"
+  },
+  {
+   "Language": 26,
+   "Text": "COSMIC"
+  },
+  {
+   "Language": 27,
+   "Text": "COSMIC"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041a\u041e\u0421\u041c\u0406\u041a"
+  }
+ ]
+}

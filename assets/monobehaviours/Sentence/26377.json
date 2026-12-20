@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Doctor3_TalkEnd (14)",
+ "DefaultText": "A girl.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4e00\u4e2a\u5973\u5b69\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Una ni\u00f1a."
+  },
+  {
+   "Language": 3,
+   "Text": "Uma garota."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0414\u0435\u0432\u0443\u0448\u043a\u0430."
+  },
+  {
+   "Language": 5,
+   "Text": "\u5973\u306e\u5b50\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc5ec\uc790\uc544\uc774."
+  },
+  {
+   "Language": 7,
+   "Text": "Ein M\u00e4dchen."
+  },
+  {
+   "Language": 8,
+   "Text": "Une fille."
+  },
+  {
+   "Language": 9,
+   "Text": "Seorang gadis."
+  },
+  {
+   "Language": 10,
+   "Text": "Bir k\u0131z."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e14\u0e47\u0e01\u0e1c\u0e39\u0e49\u0e2b\u0e0d\u0e34\u0e07"
+  },
+  {
+   "Language": 12,
+   "Text": "M\u1ed9t c\u00f4 g\u00e1i."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0641\u062a\u0627\u0629."
+  },
+  {
+   "Language": 14,
+   "Text": "\u090f\u0915 \u0932\u0921\u093c\u0915\u0940."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b92\u0bb0\u0bc1 \u0baa\u0bc6\u0ba3\u0bcd."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d9\u05dc\u05d3\u05d4."
+  },
+  {
+   "Language": 17,
+   "Text": "Una ragazza."
+  },
+  {
+   "Language": 18,
+   "Text": "Dziewczyna."
+  },
+  {
+   "Language": 19,
+   "Text": "Seorang perempuan."
+  },
+  {
+   "Language": 20,
+   "Text": "\u098f\u0995\u099f\u09bf \u09ae\u09c7\u09af\u09bc\u09c7\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1019\u102d\u1014\u103a\u1038\u1000\u101c\u1031\u1038\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Djevoj\u010dica."
+  },
+  {
+   "Language": 23,
+   "Text": "\u0388\u03bd\u03b1 \u03ba\u03bf\u03c1\u03af\u03c4\u03c3\u03b9."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d12\u0d30\u0d41 \u0d2a\u0d46\u0d7a\u0d15\u0d41\u0d1f\u0d4d\u0d1f\u0d3f."
+  },
+  {
+   "Language": 25,
+   "Text": "\u090f\u0909\u091f\u0940 \u0915\u0947\u091f\u0940\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "O fat\u0103."
+  },
+  {
+   "Language": 27,
+   "Text": "Isang babae."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0414\u0456\u0432\u0447\u0438\u043d\u043a\u0430."
+  }
+ ]
+}

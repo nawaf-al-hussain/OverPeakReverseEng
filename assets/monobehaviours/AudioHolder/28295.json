@@ -1,0 +1,65 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 17431527424
+ },
+ "m_Name": "AudioHolder[Enemy]",
+ "containers": [
+  {
+   "ID": "Mutant",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 2772
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 25974
+    }
+   ]
+  },
+  {
+   "ID": "Nullem",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 2913
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 25991
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2809
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2358
+    }
+   ]
+  },
+  {
+   "ID": "AlienLarva",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 25989
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 25990
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 25988
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 227
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 42379247616
+ },
+ "m_Name": "",
+ "Presets": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 1346
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1234
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1946
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1594
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1744
+  }
+ ],
+ "PresetIndices": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ]
+}

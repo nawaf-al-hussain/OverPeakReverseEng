@@ -1,0 +1,50 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 4177526784
+ },
+ "m_Name": "HighFive",
+ "AnimationName": "HiFi_G1",
+ "AnimationHash": -571990041,
+ "CameraAnimation": {
+  "m_FileID": 0,
+  "m_PathID": 27907
+ },
+ "BoneAnchorPreset": {
+  "m_FileID": 0,
+  "m_PathID": 27893
+ },
+ "GroundCrack": 0,
+ "UseGore": 0,
+ "GoreType": 0,
+ "GoreTime": 0.0,
+ "GoreShake": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "UseLaser": 0,
+ "LaserTime": 0.0,
+ "Name": {
+  "m_FileID": 0,
+  "m_PathID": 27479
+ },
+ "Description": {
+  "m_FileID": 0,
+  "m_PathID": 27853
+ },
+ "Preview": {
+  "m_FileID": 0,
+  "m_PathID": 3092
+ },
+ "Icon": {
+  "m_FileID": 0,
+  "m_PathID": 2987
+ },
+ "SkillID": "_high_five",
+ "UnlockByDefault": 0
+}

@@ -1,0 +1,25 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "ReactToNPC_Bad5",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 554
+ },
+ "subtitles": [
+  {
+   "_time": 0.34366926550865173,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4179
+   }
+  }
+ ]
+}

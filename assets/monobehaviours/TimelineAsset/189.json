@@ -1,0 +1,53 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 37832622080
+ },
+ "m_Name": "SplashScreen",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 199
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 164
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 160
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 207
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 203
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 197
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 204
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

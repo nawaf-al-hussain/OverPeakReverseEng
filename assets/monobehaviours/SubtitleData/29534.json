@@ -1,0 +1,39 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "Thugs (Struggle) (4)",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 2309
+ },
+ "subtitles": [
+  {
+   "_time": 0.24963071942329407,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26868
+   }
+  },
+  {
+   "_time": 0.522895097732544,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29032
+   }
+  },
+  {
+   "_time": 0.6410635113716125,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27265
+   }
+  }
+ ]
+}

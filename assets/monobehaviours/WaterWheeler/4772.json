@@ -1,0 +1,54 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1118
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10519314432
+ },
+ "m_Name": "",
+ "ColorPalette": {
+  "m_FileID": 4,
+  "m_PathID": 27964
+ },
+ "VehicleLight": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "FreezeMultiplier": 0.30000001192092896,
+ "VehicleBodyForFire": {
+  "m_FileID": 0,
+  "m_PathID": 3231
+ },
+ "FireScale": 3.0,
+ "EngineExplodeSpeed": 1.0,
+ "LiftOffset": 0.0,
+ "LiftCameraDistance": 2.0,
+ "NPC_RagdollOnCollide": 0,
+ "CanPark": 1,
+ "PursuitVehicle": 0,
+ "SteerValue": 0.0,
+ "Health": 100.0,
+ "ManualBreak": 0,
+ "isGrounded": 0,
+ "PanicMode": 0,
+ "LOD0": {
+  "m_FileID": 0,
+  "m_PathID": 1842
+ },
+ "LOD1": {
+  "m_FileID": 0,
+  "m_PathID": 1405
+ },
+ "NoController": 0,
+ "WaterWake": {
+  "m_FileID": 0,
+  "m_PathID": 3142
+ },
+ "PedPoint": {
+  "m_FileID": 0,
+  "m_PathID": 3114
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_02 (BumpReaction) (Timid) (1) (1)",
+ "DefaultText": " God... ",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u795e..."
+  },
+  {
+   "Language": 2,
+   "Text": "Dios..."
+  },
+  {
+   "Language": 3,
+   "Text": "Deus..."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0411\u043e\u0436\u0435..."
+  },
+  {
+   "Language": 5,
+   "Text": "\u795e..."
+  },
+  {
+   "Language": 6,
+   "Text": "\ub9d9\uc18c\uc0ac..."
+  },
+  {
+   "Language": 7,
+   "Text": "Gott..."
+  },
+  {
+   "Language": 8,
+   "Text": "Dieu..."
+  },
+  {
+   "Language": 9,
+   "Text": "Tuhan..."
+  },
+  {
+   "Language": 10,
+   "Text": "Tanr\u0131..."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e1e\u0e23\u0e30\u0e40\u0e08\u0e49\u0e32..."
+  },
+  {
+   "Language": 12,
+   "Text": "Ch\u00faa \u01a1i..."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u0644\u0647..."
+  },
+  {
+   "Language": 14,
+   "Text": "\u092d\u0917\u0935\u093e\u0928..."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b95\u0b9f\u0bb5\u0bc1\u0bb3\u0bcd..."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05dc\u05d5\u05d4\u05d9\u05dd..."
+  },
+  {
+   "Language": 17,
+   "Text": "Dio..."
+  },
+  {
+   "Language": 18,
+   "Text": "Bo\u017ce..."
+  },
+  {
+   "Language": 19,
+   "Text": "Tuhan..."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0988\u09b6\u09cd\u09ac\u09b0..."
+  },
+  {
+   "Language": 21,
+   "Text": "\u1018\u102f\u101b\u102c\u1038\u101e\u1001\u1004\u103a..."
+  },
+  {
+   "Language": 22,
+   "Text": "Bo\u017ee..."
+  },
+  {
+   "Language": 23,
+   "Text": "\u0398\u03b5\u03ad \u03bc\u03bf\u03c5..."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d26\u0d48\u0d35\u0d02..."
+  },
+  {
+   "Language": 25,
+   "Text": "\u092d\u0917\u0935\u093e\u0928..."
+  },
+  {
+   "Language": 26,
+   "Text": "Doamne..."
+  },
+  {
+   "Language": 27,
+   "Text": "Diyos..."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0411\u043e\u0436\u0435..."
+  }
+ ]
+}

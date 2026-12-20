@@ -1,0 +1,31 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 13824425984
+ },
+ "m_Name": "CloudSave_Saved",
+ "Title": {
+  "m_FileID": 0,
+  "m_PathID": 241
+ },
+ "Content": {
+  "m_FileID": 0,
+  "m_PathID": 246
+ },
+ "OnlyOkayButton": 1,
+ "OkayButton": {
+  "m_FileID": 4,
+  "m_PathID": 28074
+ },
+ "CancleButton": {
+  "m_FileID": 4,
+  "m_PathID": 28073
+ },
+ "ClickOkayForURL": 0,
+ "URL": ""
+}

@@ -1,0 +1,35 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 13438550016
+ },
+ "m_Name": "HeadSlice",
+ "unique_id": "_head_slice",
+ "Title": {
+  "m_FileID": 0,
+  "m_PathID": 26799
+ },
+ "Icon": {
+  "m_FileID": 0,
+  "m_PathID": 3057
+ },
+ "PreviewVideo": {
+  "m_FileID": 0,
+  "m_PathID": 3106
+ },
+ "Levels": [
+  {
+   "Description": {
+    "m_FileID": 0,
+    "m_PathID": 28603
+   },
+   "Tail": "",
+   "Cost": 1700
+  }
+ ]
+}

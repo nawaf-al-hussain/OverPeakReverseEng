@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Mira_End (4)",
+ "DefaultText": "Ta-ta!!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5854\u5854\uff01\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1\u00a1Ta-ta!!"
+  },
+  {
+   "Language": 3,
+   "Text": "Ta-ta!!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0422\u0430-\u0442\u0430!!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30bf\u30bf\u30bf!!"
+  },
+  {
+   "Language": 6,
+   "Text": "\ud0c0\ud0c0!!"
+  },
+  {
+   "Language": 7,
+   "Text": "Ta-ta!!"
+  },
+  {
+   "Language": 8,
+   "Text": "Ta-ta!!"
+  },
+  {
+   "Language": 9,
+   "Text": "Ta-ta!!"
+  },
+  {
+   "Language": 10,
+   "Text": "Ta-ta!!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e17\u0e32\u0e17\u0e32!!"
+  },
+  {
+   "Language": 12,
+   "Text": "Ta-ta!!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u062a\u0627 \u062a\u0627!!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u091f\u093e-\u091f\u093e!!"
+  },
+  {
+   "Language": 15,
+   "Text": "Ta-ta!!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d8\u05d0-\u05d8\u05d4!!"
+  },
+  {
+   "Language": 17,
+   "Text": "Ta-ta!!"
+  },
+  {
+   "Language": 18,
+   "Text": "Ta-ta!!"
+  },
+  {
+   "Language": 19,
+   "Text": "Ta-ta!!"
+  },
+  {
+   "Language": 20,
+   "Text": "Ta-ta!!"
+  },
+  {
+   "Language": 21,
+   "Text": "Ta-ta!!"
+  },
+  {
+   "Language": 22,
+   "Text": "Ta-ta!!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a4\u03b1-\u03c4\u03b1!!"
+  },
+  {
+   "Language": 24,
+   "Text": "Ta-ta!!"
+  },
+  {
+   "Language": 25,
+   "Text": "Ta-ta!!"
+  },
+  {
+   "Language": 26,
+   "Text": "Ta-ta!!"
+  },
+  {
+   "Language": 27,
+   "Text": "Ta-ta!!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0422\u0430-\u0442\u0430!!"
+  }
+ ]
+}

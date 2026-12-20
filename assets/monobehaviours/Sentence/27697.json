@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Doctor1_TalkEnd (0)",
+ "DefaultText": "Hello, Subject O.P",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u60a8\u597d\uff0c\u4e3b\u9898 OP"
+  },
+  {
+   "Language": 2,
+   "Text": "Hola, Asunto OP"
+  },
+  {
+   "Language": 3,
+   "Text": "Ol\u00e1, OP (autor da publica\u00e7\u00e3o original)"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0417\u0434\u0440\u0430\u0432\u0441\u0442\u0432\u0443\u0439\u0442\u0435, \u0422\u0435\u043c\u0430 OP"
+  },
+  {
+   "Language": 5,
+   "Text": "\u3053\u3093\u306b\u3061\u306f\u3001\u4ef6\u540dOP"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc548\ub155\ud558\uc138\uc694, \uc9c8\ubb38\uc790\ub2d8."
+  },
+  {
+   "Language": 7,
+   "Text": "Hallo, Betreff OP"
+  },
+  {
+   "Language": 8,
+   "Text": "Bonjour, Sujet OP"
+  },
+  {
+   "Language": 9,
+   "Text": "Halo, Subjek OP"
+  },
+  {
+   "Language": 10,
+   "Text": "Merhaba, Konu Sahibi"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2a\u0e27\u0e31\u0e2a\u0e14\u0e35 \u0e2b\u0e31\u0e27\u0e02\u0e49\u0e2d OP"
+  },
+  {
+   "Language": 12,
+   "Text": "Ch\u00e0o b\u1ea1n, ng\u01b0\u1eddi \u0111\u0103ng b\u00e0i."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0645\u0631\u062d\u0628\u0627\u064b\u060c \u0635\u0627\u062d\u0628 \u0627\u0644\u0645\u0648\u0636\u0648\u0639"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0928\u092e\u0938\u094d\u0915\u093e\u0930, \u0935\u093f\u0937\u092f \u0915\u0947 \u092e\u0942\u0932 \u0938\u0902\u092a\u093e\u0926\u0915"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bb5\u0ba3\u0b95\u0bcd\u0b95\u0bae\u0bcd, \u0baa\u0bca\u0bb0\u0bc1\u0bb3\u0bcd OP"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e9\u05dc\u05d5\u05dd, \u05e0\u05d5\u05e9\u05d0 \u05d4\u05e4\u05d5\u05ea\u05d7"
+  },
+  {
+   "Language": 17,
+   "Text": "Ciao, Oggetto OP"
+  },
+  {
+   "Language": 18,
+   "Text": "Witaj, Temat OP"
+  },
+  {
+   "Language": 19,
+   "Text": "Salam, Subjek OP"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b9\u09cd\u09af\u09be\u09b2\u09cb, \u09b8\u09be\u09ac\u099c\u09c7\u0995\u09cd\u099f \u0993\u09aa\u09bf"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1019\u1004\u103a\u1039\u1002\u101c\u102c\u1015\u102b\u104a \u1018\u102c\u101e\u102c\u101b\u1015\u103a OP"
+  },
+  {
+   "Language": 22,
+   "Text": "Pozdrav, Subject OP"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0393\u03b5\u03b9\u03b1 \u03c3\u03b1\u03c2, \u0398\u03ad\u03bc\u03b1 OP"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d39\u0d32\u0d4b, \u0d38\u0d2c\u0d4d\u0d1c\u0d15\u0d4d\u0d31\u0d4d\u0d31\u0d4d \u0d12.\u0d2a\u0d3f."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0928\u092e\u0938\u094d\u0924\u0947, \u0935\u093f\u0937\u092f \u0913\u092a\u0940"
+  },
+  {
+   "Language": 26,
+   "Text": "Salut, Subiectul OP"
+  },
+  {
+   "Language": 27,
+   "Text": "Kumusta, Paksa OP"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041f\u0440\u0438\u0432\u0456\u0442, \u0442\u0435\u043c\u0430 \u041e\u041f"
+  }
+ ]
+}

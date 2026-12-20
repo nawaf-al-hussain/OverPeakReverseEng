@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_01 (BumpReaction) (Bold) (2) (0)",
+ "DefaultText": "You gonna apologize or what?",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4f60\u4f1a\u9053\u6b49\u8fd8\u662f\u4ec0\u4e48\uff1f"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00bfTe disculpar\u00e1s o qu\u00e9?"
+  },
+  {
+   "Language": 3,
+   "Text": "Voc\u00ea vai se desculpar ou o qu\u00ea?"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0422\u044b \u0441\u043e\u0431\u0438\u0440\u0430\u0435\u0448\u044c\u0441\u044f \u0438\u0437\u0432\u0438\u043d\u0438\u0442\u044c\u0441\u044f \u0438\u043b\u0438 \u0447\u0442\u043e?"
+  },
+  {
+   "Language": 5,
+   "Text": "\u8b1d\u308b\u3064\u3082\u308a\u3067\u3059\u304b\uff1f"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc0ac\uacfc\ud560 \uac74\uac00\uc694, \uc544\ub2c8\uba74 \uc5b4\uca4c\uaca0\uc5b4\uc694?"
+  },
+  {
+   "Language": 7,
+   "Text": "Du wirst dich entschuldigen oder was?"
+  },
+  {
+   "Language": 8,
+   "Text": "Tu vas t'excuser ou quoi ?"
+  },
+  {
+   "Language": 9,
+   "Text": "Anda akan meminta maaf atau apa?"
+  },
+  {
+   "Language": 10,
+   "Text": "\u00d6z\u00fcr dileyecek misin yoksa ne olacak?"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e04\u0e38\u0e13\u0e08\u0e30\u0e02\u0e2d\u0e42\u0e17\u0e29\u0e2b\u0e23\u0e37\u0e2d\u0e2d\u0e30\u0e44\u0e23?"
+  },
+  {
+   "Language": 12,
+   "Text": "B\u1ea1n s\u1ebd xin l\u1ed7i hay sao?"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0647\u0644 \u0633\u062a\u0639\u062a\u0630\u0631 \u0623\u0645 \u0645\u0627\u0630\u0627\u061f"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0906\u092a \u092e\u093e\u092b\u093c\u0940 \u092e\u093e\u0902\u0917\u0947\u0902\u0917\u0947 \u092f\u093e \u0915\u094d\u092f\u093e?"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0bae\u0ba9\u0bcd\u0ba9\u0bbf\u0baa\u0bcd\u0baa\u0bc1 \u0b95\u0bc7\u0b9f\u0bcd\u0b95\u0baa\u0bcd \u0baa\u0bcb\u0b95\u0bbf\u0bb1\u0bc0\u0bb0\u0bcd\u0b95\u0bb3\u0bcd \u0b85\u0bb2\u0bcd\u0bb2\u0ba4\u0bc1 \u0b8e\u0ba9\u0bcd\u0ba9?"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05ea\u05d4 \u05d4\u05d5\u05dc\u05da \u05dc\u05d4\u05ea\u05e0\u05e6\u05dc \u05d0\u05d5 \u05de\u05d4?"
+  },
+  {
+   "Language": 17,
+   "Text": "Ti scuserai o cosa?"
+  },
+  {
+   "Language": 18,
+   "Text": "Przeprosisz czy co?"
+  },
+  {
+   "Language": 19,
+   "Text": "Anda akan minta maaf atau apa?"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09aa\u09a8\u09bf \u0995\u09cd\u09b7\u09ae\u09be \u099a\u09be\u0987\u09ac\u09c7\u09a8 \u09ac\u09be \u0995\u09bf?"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1019\u1004\u103a\u1038 \u1010\u1031\u102c\u1004\u103a\u1038\u1015\u1014\u103a\u101b\u1019\u103e\u102c\u101c\u102c\u1038 \u1012\u102b\u1019\u103e\u1019\u101f\u102f\u1010\u103a \u1018\u102c\u101c\u1032?"
+  },
+  {
+   "Language": 22,
+   "Text": "Ho\u0107e\u0161 li se ispri\u010dati ili \u0161to?"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0398\u03b1 \u03b6\u03b7\u03c4\u03ae\u03c3\u03b5\u03b9\u03c2 \u03c3\u03c5\u03b3\u03b3\u03bd\u03ce\u03bc\u03b7 \u03ae \u03c4\u03b9;"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d7e \u0d15\u0d4d\u0d37\u0d2e \u0d1a\u0d4b\u0d26\u0d3f\u0d15\u0d4d\u0d15\u0d3e\u0d7b \u0d2a\u0d4b\u0d15\u0d41\u0d28\u0d4d\u0d28\u0d41 \u0d05\u0d32\u0d4d\u0d32\u0d46\u0d19\u0d4d\u0d15\u0d3f\u0d7d \u0d0e\u0d28\u0d4d\u0d24\u0d4d?"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u092a\u093e\u0908\u0902 \u092e\u093e\u092b\u0940 \u092e\u093e\u0917\u094d\u0928\u0941\u0939\u0941\u0928\u094d\u091b \u0935\u093e \u0915\u0947?"
+  },
+  {
+   "Language": 26,
+   "Text": "\u00ce\u021bi vei cere scuze sau ce?"
+  },
+  {
+   "Language": 27,
+   "Text": "Hihingi ka ng tawad o ano?"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0422\u0438 \u0437\u0431\u0438\u0440\u0430\u0454\u0448\u0441\u044f \u0432\u0438\u0431\u0430\u0447\u0430\u0442\u0438\u0441\u044f \u0447\u0438 \u0449\u043e?"
+  }
+ ]
+}

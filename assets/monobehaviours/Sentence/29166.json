@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "MC_Intro (23)",
+ "DefaultText": "But because I'm afraid of what I'll become if I do.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4f46\u662f\u56e0\u4e3a\u6211\u5bb3\u6015\u5982\u679c\u6211\u8fd9\u6837\u505a\u7684\u8bdd\u6211\u4f1a\u53d8\u6210\u4ec0\u4e48\u6837\u5b50\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Pero porque tengo miedo de lo que ser\u00e9 si lo hago."
+  },
+  {
+   "Language": 3,
+   "Text": "Mas porque tenho medo do que me tornarei se fizer isso."
+  },
+  {
+   "Language": 4,
+   "Text": "\u041d\u043e \u043f\u043e\u0442\u043e\u043c\u0443 \u0447\u0442\u043e \u044f \u0431\u043e\u044e\u0441\u044c \u0442\u043e\u0433\u043e, \u043a\u0435\u043c \u044f \u0441\u0442\u0430\u043d\u0443, \u0435\u0441\u043b\u0438 \u0441\u0434\u0435\u043b\u0430\u044e \u044d\u0442\u043e."
+  },
+  {
+   "Language": 5,
+   "Text": "\u3067\u3082\u3001\u305d\u3046\u3057\u305f\u3089\u81ea\u5206\u304c\u3069\u3046\u306a\u308b\u304b\u304c\u6016\u3044\u304b\u3089\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\ud558\uc9c0\ub9cc \uadf8\ub807\uac8c \ud558\uba74 \ub0b4\uac00 \uc5b4\ub5bb\uac8c \ub420\uc9c0 \ub450\ub835\uae30 \ub54c\ubb38\uc774\uc8e0."
+  },
+  {
+   "Language": 7,
+   "Text": "Aber weil ich Angst davor habe, was aus mir wird, wenn ich es tue."
+  },
+  {
+   "Language": 8,
+   "Text": "Mais parce que j'ai peur de ce que je deviendrai si je le fais."
+  },
+  {
+   "Language": 9,
+   "Text": "Tetapi karena saya takut akan menjadi apa jika saya melakukannya."
+  },
+  {
+   "Language": 10,
+   "Text": "Ama bunu yaparsam ne olaca\u011f\u0131mdan korktu\u011fum i\u00e7in."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e41\u0e15\u0e48\u0e40\u0e1e\u0e23\u0e32\u0e30\u0e09\u0e31\u0e19\u0e01\u0e25\u0e31\u0e27\u0e27\u0e48\u0e32\u0e09\u0e31\u0e19\u0e08\u0e30\u0e40\u0e1b\u0e47\u0e19\u0e2d\u0e30\u0e44\u0e23\u0e16\u0e49\u0e32\u0e17\u0e33"
+  },
+  {
+   "Language": 12,
+   "Text": "Nh\u01b0ng v\u00ec t\u00f4i s\u1ee3 m\u00ecnh s\u1ebd tr\u1edf th\u00e0nh ng\u01b0\u1eddi nh\u01b0 th\u1ebf n\u00e0o n\u1ebfu l\u00e0m v\u1eady."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0648\u0644\u0643\u0646 \u0644\u0623\u0646\u0646\u064a \u062e\u0627\u0626\u0641 \u0645\u0645\u0627 \u0633\u0623\u0635\u0628\u062d \u0639\u0644\u064a\u0647 \u0625\u0630\u0627 \u0641\u0639\u0644\u062a \u0630\u0644\u0643."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0932\u0947\u0915\u093f\u0928 \u0915\u094d\u092f\u094b\u0902\u0915\u093f \u092e\u0941\u091d\u0947 \u0921\u0930 \u0939\u0948 \u0915\u093f \u0905\u0917\u0930 \u092e\u0948\u0902 \u0910\u0938\u093e \u0915\u0930\u0942\u0902\u0917\u093e \u0924\u094b \u0915\u094d\u092f\u093e \u092c\u0928\u0942\u0902\u0917\u093e\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b86\u0ba9\u0bbe\u0bb2\u0bcd \u0ba8\u0bbe\u0ba9\u0bcd \u0b9a\u0bc6\u0baf\u0bcd\u0ba4\u0bbe\u0bb2\u0bcd \u0ba8\u0bbe\u0ba9\u0bcd \u0b8e\u0ba9\u0bcd\u0ba9 \u0b86\u0b95\u0bc1\u0bb5\u0bc7\u0ba9\u0bcd \u0b8e\u0ba9\u0bcd\u0bb1\u0bc1 \u0baa\u0baf\u0baa\u0bcd\u0baa\u0b9f\u0bc1\u0bb5\u0ba4\u0bbe\u0bb2\u0bcd."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05d1\u05dc \u05d1\u05d2\u05dc\u05dc \u05e9\u05d0\u05e0\u05d9 \u05de\u05e4\u05d7\u05d3 \u05de\u05de\u05d4 \u05e9\u05d0\u05d4\u05d9\u05d4 \u05d0\u05dd \u05d0\u05e2\u05e9\u05d4 \u05d6\u05d0\u05ea."
+  },
+  {
+   "Language": 17,
+   "Text": "Ma perch\u00e9 ho paura di cosa diventer\u00f2 se lo faccio."
+  },
+  {
+   "Language": 18,
+   "Text": "Ale poniewa\u017c boj\u0119 si\u0119 tego, czym si\u0119 stan\u0119, je\u015bli to zrobi\u0119."
+  },
+  {
+   "Language": 19,
+   "Text": "Tetapi kerana saya takut apa yang saya akan jadi jika saya melakukannya."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0995\u09bf\u09a8\u09cd\u09a4\u09c1 \u0995\u09be\u09b0\u09a3 \u0986\u09ae\u09bf \u09ad\u09af\u09bc \u09aa\u09be\u099a\u09cd\u099b\u09bf \u09af\u09c7 \u0986\u09ae\u09bf \u09af\u09a6\u09bf \u0995\u09b0\u09bf \u09a4\u09be\u09b9\u09b2\u09c7 \u0986\u09ae\u09bf \u0995\u09c0 \u09b9\u09ac\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1012\u102b\u1015\u1031\u1019\u101a\u1037\u103a \u1004\u102b\u101c\u102f\u1015\u103a\u101b\u1004\u103a \u1004\u102b\u1018\u102c\u1016\u103c\u1005\u103a\u101c\u102c\u1019\u103e\u102c\u1000\u102d\u102f \u1000\u103c\u1031\u102c\u1000\u103a\u101c\u102d\u102f\u1037\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Ali zato \u0161to se bojim \u0161to \u0107u postati ako to u\u010dinim."
+  },
+  {
+   "Language": 23,
+   "Text": "\u039c\u03b1 \u03b3\u03b9\u03b1\u03c4\u03af \u03c6\u03bf\u03b2\u03ac\u03bc\u03b1\u03b9 \u03c4\u03b9 \u03b8\u03b1 \u03b3\u03af\u03bd\u03c9 \u03b1\u03bd \u03c4\u03bf \u03ba\u03ac\u03bd\u03c9."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d0e\u0d28\u0d4d\u0d28\u0d3e\u0d7d \u0d1e\u0d3e\u0d7b \u0d05\u0d19\u0d4d\u0d19\u0d28\u0d46 \u0d1a\u0d46\u0d2f\u0d4d\u0d24\u0d3e\u0d7d \u0d1e\u0d3e\u0d7b \u0d0e\u0d28\u0d4d\u0d24\u0d3e\u0d2f\u0d3f\u0d24\u0d4d\u0d24\u0d40\u0d30\u0d41\u0d2e\u0d46\u0d28\u0d4d\u0d28\u0d4d \u0d1e\u0d3e\u0d7b \u0d2d\u0d2f\u0d2a\u0d4d\u0d2a\u0d46\u0d1f\u0d41\u0d28\u0d4d\u0d28\u0d41."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u0930 \u0915\u093f\u0928\u0915\u0940 \u092e \u0915\u0947 \u092c\u0928\u094d\u091b\u0941 \u092d\u0928\u0947\u0930 \u0921\u0930\u093e\u0909\u0901\u091b\u0941\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Dar pentru c\u0103 mi-e fric\u0103 de ce voi deveni dac\u0103 o fac."
+  },
+  {
+   "Language": 27,
+   "Text": "Ngunit dahil natatakot ako sa kung ano ang mangyayari kung gagawin ko."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0410\u043b\u0435 \u0442\u043e\u043c\u0443, \u0449\u043e \u044f \u0431\u043e\u044e\u0441\u044f \u0442\u043e\u0433\u043e, \u043a\u0438\u043c \u044f \u0441\u0442\u0430\u043d\u0443, \u044f\u043a\u0449\u043e \u0446\u0435 \u0437\u0440\u043e\u0431\u043b\u044e."
+  }
+ ]
+}

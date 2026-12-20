@@ -1,0 +1,82 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 589
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 37648072704
+ },
+ "m_Name": "",
+ "m_Material": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Color": {
+  "r": 1.0,
+  "g": 1.0,
+  "b": 1.0,
+  "a": 1.0
+ },
+ "m_RaycastTarget": 0,
+ "m_RaycastPadding": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0,
+  "w": 0.0
+ },
+ "m_Maskable": 1,
+ "m_OnCullStateChanged": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "text": "COMMUNITY & MODS",
+ "fontStack": {
+  "m_FileID": 5,
+  "m_PathID": 178
+ },
+ "appearance": {
+  "m_FileID": 5,
+  "m_PathID": 176
+ },
+ "fontSize": 54.400001525878906,
+ "baseDirection": 2,
+ "wordWrap": 1,
+ "horizontalAlignment": 0,
+ "verticalAlignment": 1,
+ "overEdge": 0,
+ "underEdge": 0,
+ "leadingDistribution": 0,
+ "autoSize": 1,
+ "minFontSize": 5.0,
+ "maxFontSize": 72.0,
+ "modRegisters": {
+  "items": []
+ },
+ "modRegisterConfigs": {
+  "items": [
+   {
+    "m_FileID": 3,
+    "m_PathID": 28460
+   }
+  ]
+ },
+ "highlighter": {
+  "rid": -2
+ },
+ "references": {
+  "version": 2,
+  "RefIds": [
+   {
+    "rid": -2,
+    "type": {
+     "class": "",
+     "ns": "",
+     "asm": ""
+    }
+   }
+  ]
+ }
+}

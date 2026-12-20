@@ -1,0 +1,119 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1646
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1929379840
+ },
+ "m_Name": "",
+ "ColorPalette": {
+  "m_FileID": 0,
+  "m_PathID": 4273
+ },
+ "VehicleLight": {
+  "m_FileID": 0,
+  "m_PathID": 1229
+ },
+ "FreezeMultiplier": 1.0,
+ "VehicleBodyForFire": {
+  "m_FileID": 0,
+  "m_PathID": 3303
+ },
+ "FireScale": 2.0,
+ "EngineExplodeSpeed": 1.0,
+ "LiftOffset": 0.3499999940395355,
+ "LiftCameraDistance": 10.0,
+ "NPC_RagdollOnCollide": 1,
+ "CanPark": 0,
+ "PursuitVehicle": 0,
+ "SteerValue": 0.0,
+ "Health": 100.0,
+ "ManualBreak": 0,
+ "isGrounded": 0,
+ "PanicMode": 0,
+ "TyreMeshes": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 3264
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3318
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3172
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3267
+  }
+ ],
+ "TyreMaterials": [
+  {
+   "m_FileID": 4,
+   "m_PathID": 297
+  }
+ ],
+ "LOD0": {
+  "m_FileID": 0,
+  "m_PathID": 879
+ },
+ "LOD1": {
+  "m_FileID": 0,
+  "m_PathID": 912
+ },
+ "com": {
+  "x": 0.0,
+  "y": 0.30000001192092896,
+  "z": 0.44999998807907104
+ },
+ "Front": {
+  "x": 0.0,
+  "y": 0.6200000047683716,
+  "z": 2.259999990463257
+ },
+ "Back": {
+  "x": 0.0,
+  "y": 0.6200000047683716,
+  "z": -2.259999990463257
+ },
+ "layerMask": {
+  "id": "Vehicle Ground Detection"
+ },
+ "distance": 1.0,
+ "AntiFlipWeight": 50.0,
+ "wheelRadius": 0.617114245891571,
+ "suspensionLimit": {
+  "x": 0.3079540431499481,
+  "y": 0.7399340271949768
+ },
+ "suspensionTravel": 0.5,
+ "hoverForce": 20.0,
+ "hoverDamp": 2.0,
+ "frictionForce": 50.0,
+ "frontLeftWheel": {
+  "m_FileID": 0,
+  "m_PathID": 2376
+ },
+ "frontRightWheel": {
+  "m_FileID": 0,
+  "m_PathID": 2628
+ },
+ "rearWheelsMesh": {
+  "m_FileID": 0,
+  "m_PathID": 2747
+ },
+ "VehicleBody": {
+  "m_FileID": 0,
+  "m_PathID": 2005
+ },
+ "pitchAmount": 3.0,
+ "pitchSpeed": 5.0,
+ "rollAmount": 3.0,
+ "rollSpeed": 5.0,
+ "maxSteerAngle": 45.0
+}

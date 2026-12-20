@@ -1,0 +1,139 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1125
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1929379840
+ },
+ "m_Name": "",
+ "ColorPalette": {
+  "m_FileID": 0,
+  "m_PathID": 4270
+ },
+ "VehicleLight": {
+  "m_FileID": 0,
+  "m_PathID": 1365
+ },
+ "FreezeMultiplier": 1.0,
+ "VehicleBodyForFire": {
+  "m_FileID": 0,
+  "m_PathID": 3294
+ },
+ "FireScale": 2.0,
+ "EngineExplodeSpeed": 1.0,
+ "LiftOffset": 0.3499999940395355,
+ "LiftCameraDistance": 4.0,
+ "NPC_RagdollOnCollide": 1,
+ "CanPark": 1,
+ "PursuitVehicle": 0,
+ "SteerValue": 0.0,
+ "Health": 100.0,
+ "ManualBreak": 0,
+ "isGrounded": 0,
+ "PanicMode": 0,
+ "TyreMeshes": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 3272
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3232
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3360
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3260
+  }
+ ],
+ "TyreMaterials": [
+  {
+   "m_FileID": 4,
+   "m_PathID": 295
+  },
+  {
+   "m_FileID": 4,
+   "m_PathID": 296
+  },
+  {
+   "m_FileID": 4,
+   "m_PathID": 298
+  },
+  {
+   "m_FileID": 4,
+   "m_PathID": 300
+  },
+  {
+   "m_FileID": 4,
+   "m_PathID": 301
+  },
+  {
+   "m_FileID": 4,
+   "m_PathID": 302
+  }
+ ],
+ "LOD0": {
+  "m_FileID": 0,
+  "m_PathID": 1533
+ },
+ "LOD1": {
+  "m_FileID": 0,
+  "m_PathID": 1425
+ },
+ "com": {
+  "x": 0.0,
+  "y": 0.3700000047683716,
+  "z": 0.23999999463558197
+ },
+ "Front": {
+  "x": 0.0,
+  "y": 0.3499999940395355,
+  "z": 1.5800000429153442
+ },
+ "Back": {
+  "x": 0.0,
+  "y": 0.3499999940395355,
+  "z": -1.5800000429153442
+ },
+ "layerMask": {
+  "id": "Vehicle Ground Detection"
+ },
+ "distance": 1.0,
+ "AntiFlipWeight": 50.0,
+ "wheelRadius": 0.41849473118782043,
+ "suspensionLimit": {
+  "x": 0.16627080738544464,
+  "y": 0.4592171311378479
+ },
+ "suspensionTravel": 0.5,
+ "hoverForce": 20.0,
+ "hoverDamp": 2.0,
+ "frictionForce": 50.0,
+ "frontLeftWheel": {
+  "m_FileID": 0,
+  "m_PathID": 2764
+ },
+ "frontRightWheel": {
+  "m_FileID": 0,
+  "m_PathID": 2546
+ },
+ "rearWheelsMesh": {
+  "m_FileID": 0,
+  "m_PathID": 2351
+ },
+ "VehicleBody": {
+  "m_FileID": 0,
+  "m_PathID": 2955
+ },
+ "pitchAmount": 2.0,
+ "pitchSpeed": 5.0,
+ "rollAmount": 3.0,
+ "rollSpeed": 5.0,
+ "maxSteerAngle": 45.0
+}

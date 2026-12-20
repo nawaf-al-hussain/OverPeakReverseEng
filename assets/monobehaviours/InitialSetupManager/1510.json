@@ -1,0 +1,180 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 95
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 15586033664
+ },
+ "m_Name": "",
+ "Options": {
+  "m_FileID": 0,
+  "m_PathID": 2005
+ },
+ "Menu": {
+  "m_FileID": 0,
+  "m_PathID": 1741
+ },
+ "Pages": [
+  {
+   "Root": {
+    "m_FileID": 0,
+    "m_PathID": 108
+   },
+   "Next": {
+    "m_FileID": 0,
+    "m_PathID": 1630
+   },
+   "Back": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "Root": {
+    "m_FileID": 0,
+    "m_PathID": 163
+   },
+   "Next": {
+    "m_FileID": 0,
+    "m_PathID": 1342
+   },
+   "Back": {
+    "m_FileID": 0,
+    "m_PathID": 1579
+   }
+  },
+  {
+   "Root": {
+    "m_FileID": 0,
+    "m_PathID": 206
+   },
+   "Next": {
+    "m_FileID": 0,
+    "m_PathID": 1477
+   },
+   "Back": {
+    "m_FileID": 0,
+    "m_PathID": 1750
+   }
+  },
+  {
+   "Root": {
+    "m_FileID": 0,
+    "m_PathID": 150
+   },
+   "Next": {
+    "m_FileID": 0,
+    "m_PathID": 1493
+   },
+   "Back": {
+    "m_FileID": 0,
+    "m_PathID": 1352
+   }
+  }
+ ],
+ "Language": {
+  "Button": {
+   "m_FileID": 0,
+   "m_PathID": 1366
+  },
+  "ValueText": {
+   "m_FileID": 0,
+   "m_PathID": 1727
+  }
+ },
+ "SubtitleLanguage": {
+  "Button": {
+   "m_FileID": 0,
+   "m_PathID": 1503
+  },
+  "ValueText": {
+   "m_FileID": 0,
+   "m_PathID": 1347
+  }
+ },
+ "Subtitles": {
+  "Button": {
+   "m_FileID": 0,
+   "m_PathID": 1660
+  },
+  "ValueText": {
+   "m_FileID": 0,
+   "m_PathID": 1386
+  }
+ },
+ "SubtitleSize": {
+  "Button": {
+   "m_FileID": 0,
+   "m_PathID": 1357
+  },
+  "ValueText": {
+   "m_FileID": 0,
+   "m_PathID": 1576
+  }
+ },
+ "SubtitlePreview": {
+  "m_FileID": 0,
+  "m_PathID": 1679
+ },
+ "SubtitlePreviewLine": {
+  "m_FileID": 3,
+  "m_PathID": 384
+ },
+ "SubtitlePreviewRoot": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "SubtitlePreviewScale": 1.0,
+ "GraphicsPreset": {
+  "Buttons": [
+   {
+    "m_FileID": 0,
+    "m_PathID": 1698
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": 1487
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": 1373
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": 1474
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": 1796
+   }
+  ],
+  "Highlights": []
+ },
+ "ColorPreset": {
+  "Buttons": [
+   {
+    "m_FileID": 0,
+    "m_PathID": 1349
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": 1549
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": 1590
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": 1442
+   }
+  ],
+  "Highlights": []
+ },
+ "SelectedAlpha": 0.30000001192092896,
+ "UnselectedAlpha": 0.0,
+ "ForceShowOnStart": 0
+}

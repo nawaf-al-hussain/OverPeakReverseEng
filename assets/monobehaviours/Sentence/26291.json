@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "HelicopterChase_Start (0)",
+ "DefaultText": "Looks like the prototype works just fine.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u770b\u8d77\u6765\u539f\u578b\u5de5\u4f5c\u5f97\u5f88\u597d\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Parece que el prototipo funciona bien."
+  },
+  {
+   "Language": 3,
+   "Text": "Parece que o prot\u00f3tipo funciona perfeitamente."
+  },
+  {
+   "Language": 4,
+   "Text": "\u041f\u043e\u0445\u043e\u0436\u0435, \u043f\u0440\u043e\u0442\u043e\u0442\u0438\u043f \u0440\u0430\u0431\u043e\u0442\u0430\u0435\u0442 \u043d\u043e\u0440\u043c\u0430\u043b\u044c\u043d\u043e."
+  },
+  {
+   "Language": 5,
+   "Text": "\u30d7\u30ed\u30c8\u30bf\u30a4\u30d7\u306f\u554f\u984c\u306a\u304f\u52d5\u4f5c\u3057\u3066\u3044\u308b\u3088\u3046\u3067\u3059\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\ud504\ub85c\ud1a0\ud0c0\uc785\uc774 \uc81c\ub300\ub85c \uc791\ub3d9\ud558\ub294 \uac83 \uac19\uc2b5\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "Der Prototyp scheint einwandfrei zu funktionieren."
+  },
+  {
+   "Language": 8,
+   "Text": "On dirait que le prototype fonctionne tr\u00e8s bien."
+  },
+  {
+   "Language": 9,
+   "Text": "Sepertinya prototipe berfungsi dengan baik."
+  },
+  {
+   "Language": 10,
+   "Text": "Prototip gayet iyi \u00e7al\u0131\u015f\u0131yor gibi g\u00f6r\u00fcn\u00fcyor."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e14\u0e39\u0e40\u0e2b\u0e21\u0e37\u0e2d\u0e19\u0e27\u0e48\u0e32\u0e15\u0e49\u0e19\u0e41\u0e1a\u0e1a\u0e17\u0e33\u0e07\u0e32\u0e19\u0e44\u0e14\u0e49\u0e14\u0e35"
+  },
+  {
+   "Language": 12,
+   "Text": "C\u00f3 v\u1ebb nh\u01b0 nguy\u00ean m\u1eabu ho\u1ea1t \u0111\u1ed9ng t\u1ed1t."
+  },
+  {
+   "Language": 13,
+   "Text": "\u064a\u0628\u062f\u0648 \u0623\u0646 \u0627\u0644\u0646\u0645\u0648\u0630\u062c \u0627\u0644\u0623\u0648\u0644\u064a \u064a\u0639\u0645\u0644 \u0628\u0634\u0643\u0644 \u062c\u064a\u062f."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0910\u0938\u093e \u0932\u0917\u0924\u093e \u0939\u0948 \u0915\u093f \u092a\u094d\u0930\u094b\u091f\u094b\u091f\u093e\u0907\u092a \u0920\u0940\u0915 \u0915\u093e\u092e \u0915\u0930\u0924\u093e \u0939\u0948\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bae\u0bc1\u0ba9\u0bcd\u0bae\u0bbe\u0ba4\u0bbf\u0bb0\u0bbf \u0ba8\u0ba9\u0bcd\u0bb1\u0bbe\u0b95 \u0bb5\u0bc7\u0bb2\u0bc8 \u0b9a\u0bc6\u0baf\u0bcd\u0b95\u0bbf\u0bb1\u0ba4\u0bc1 \u0baa\u0bcb\u0bb2\u0bcd \u0ba4\u0bc6\u0bb0\u0bbf\u0b95\u0bbf\u0bb1\u0ba4\u0bc1."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e0\u05e8\u05d0\u05d4 \u05e9\u05d0\u05d1 \u05d4\u05d8\u05d9\u05e4\u05d5\u05e1 \u05e2\u05d5\u05d1\u05d3 \u05d1\u05e1\u05d3\u05e8 \u05d2\u05de\u05d5\u05e8."
+  },
+  {
+   "Language": 17,
+   "Text": "Sembra che il prototipo funzioni perfettamente."
+  },
+  {
+   "Language": 18,
+   "Text": "Wygl\u0105da na to, \u017ce prototyp dzia\u0142a dobrze."
+  },
+  {
+   "Language": 19,
+   "Text": "Nampaknya prototaip berfungsi dengan baik."
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a6\u09c7\u0996\u09c7 \u09ae\u09a8\u09c7 \u09b9\u099a\u09cd\u099b\u09c7 \u09aa\u09cd\u09b0\u09cb\u099f\u09cb\u099f\u09be\u0987\u09aa \u09a0\u09bf\u0995 \u0995\u09be\u099c \u0995\u09b0\u09c7\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1014\u1019\u1030\u1014\u102c\u1015\u102f\u1036\u1005\u1036\u101e\u100a\u103a \u1000\u1031\u102c\u1004\u103a\u1038\u1019\u103d\u1014\u103a\u1005\u103d\u102c\u1021\u101c\u102f\u1015\u103a\u101c\u102f\u1015\u103a\u1015\u102f\u1036\u101b\u101e\u100a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "\u010cini se da prototip radi savr\u0161eno."
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a6\u03b1\u03af\u03bd\u03b5\u03c4\u03b1\u03b9 \u03cc\u03c4\u03b9 \u03c4\u03bf \u03c0\u03c1\u03c9\u03c4\u03cc\u03c4\u03c5\u03c0\u03bf \u03bb\u03b5\u03b9\u03c4\u03bf\u03c5\u03c1\u03b3\u03b5\u03af \u03bc\u03b9\u03b1 \u03c7\u03b1\u03c1\u03ac."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2a\u0d4d\u0d30\u0d4b\u0d1f\u0d4d\u0d1f\u0d4b\u0d1f\u0d48\u0d2a\u0d4d\u0d2a\u0d4d \u0d28\u0d28\u0d4d\u0d28\u0d3e\u0d2f\u0d3f \u0d2a\u0d4d\u0d30\u0d35\u0d7c\u0d24\u0d4d\u0d24\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d28\u0d4d\u0d28\u0d24\u0d3e\u0d2f\u0d3f \u0d24\u0d4b\u0d28\u0d4d\u0d28\u0d41\u0d28\u0d4d\u0d28\u0d41."
+  },
+  {
+   "Language": 25,
+   "Text": "\u092a\u094d\u0930\u094b\u091f\u094b\u091f\u093e\u0907\u092a\u0932\u0947 \u0930\u093e\u092e\u094d\u0930\u094b \u0915\u093e\u092e \u0917\u0930\u094d\u091b \u091c\u0938\u094d\u0924\u094b \u0926\u0947\u0916\u093f\u0928\u094d\u091b\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Se pare c\u0103 prototipul func\u021bioneaz\u0103 bine."
+  },
+  {
+   "Language": 27,
+   "Text": "Mukhang gumagana nang maayos ang prototype."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0421\u0445\u043e\u0436\u0435, \u0449\u043e \u043f\u0440\u043e\u0442\u043e\u0442\u0438\u043f \u043f\u0440\u0430\u0446\u044e\u0454 \u0447\u0443\u0434\u043e\u0432\u043e."
+  }
+ ]
+}

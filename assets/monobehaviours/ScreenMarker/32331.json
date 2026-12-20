@@ -1,0 +1,26 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 8180
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 2600468480
+ },
+ "m_Name": "",
+ "Target": {
+  "m_FileID": 0,
+  "m_PathID": 17125
+ },
+ "Offset": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "Visible": 1,
+ "Settings": {
+  "m_FileID": 0,
+  "m_PathID": 28039
+ }
+}

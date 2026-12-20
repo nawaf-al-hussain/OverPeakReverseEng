@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "GraphicsPreset_NewerFile (Title)",
+ "DefaultText": "Newer Preset File",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u8f83\u65b0\u7684\u9884\u8bbe\u6587\u4ef6"
+  },
+  {
+   "Language": 2,
+   "Text": "Archivo preestablecido m\u00e1s nuevo"
+  },
+  {
+   "Language": 3,
+   "Text": "Arquivo predefinido mais recente"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041d\u043e\u0432\u044b\u0439 \u0444\u0430\u0439\u043b \u043f\u0440\u0435\u0434\u0443\u0441\u0442\u0430\u043d\u043e\u0432\u043e\u043a"
+  },
+  {
+   "Language": 5,
+   "Text": "\u65b0\u3057\u3044\u30d7\u30ea\u30bb\u30c3\u30c8 \u30d5\u30a1\u30a4\u30eb"
+  },
+  {
+   "Language": 6,
+   "Text": "\ucd5c\uc2e0 \uc0ac\uc804 \uc124\uc815 \ud30c\uc77c"
+  },
+  {
+   "Language": 7,
+   "Text": "Neuere Voreinstellungsdatei"
+  },
+  {
+   "Language": 8,
+   "Text": "Fichier pr\u00e9d\u00e9fini plus r\u00e9cent"
+  },
+  {
+   "Language": 9,
+   "Text": "File Prasetel Lebih Baru"
+  },
+  {
+   "Language": 10,
+   "Text": "Daha Yeni \u00d6n Ayar Dosyas\u0131"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e44\u0e1f\u0e25\u0e4c\u0e1e\u0e23\u0e35\u0e40\u0e0b\u0e47\u0e15\u0e17\u0e35\u0e48\u0e43\u0e2b\u0e21\u0e48\u0e01\u0e27\u0e48\u0e32"
+  },
+  {
+   "Language": 12,
+   "Text": "T\u1ec7p c\u00e0i s\u1eb5n m\u1edbi h\u01a1n"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0623\u062d\u062f\u062b \u0645\u0644\u0641 \u0645\u062d\u062f\u062f \u0645\u0633\u0628\u0642\u064b\u0627"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0928\u0908 \u092a\u094d\u0930\u0940\u0938\u0947\u091f \u092b\u093c\u093e\u0907\u0932"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0baa\u0bc1\u0ba4\u0bbf\u0baf \u0bae\u0bc1\u0ba9\u0bcd\u0ba9\u0bae\u0bc8\u0b95\u0bcd\u0b95\u0baa\u0bcd\u0baa\u0b9f\u0bcd\u0b9f \u0b95\u0bcb\u0baa\u0bcd\u0baa\u0bc1"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e7\u05d5\u05d1\u05e5 \u05de\u05d5\u05d2\u05d3\u05e8 \u05de\u05e8\u05d0\u05e9 \u05d7\u05d3\u05e9 \u05d9\u05d5\u05ea\u05e8"
+  },
+  {
+   "Language": 17,
+   "Text": "File preimpostato pi\u00f9 recente"
+  },
+  {
+   "Language": 18,
+   "Text": "Nowszy plik ustawie\u0144 wst\u0119pnych"
+  },
+  {
+   "Language": 19,
+   "Text": "Fail Pratetap Lebih Baharu"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a8\u09a4\u09c1\u09a8 \u09aa\u09cd\u09b0\u09bf\u09b8\u09c7\u099f \u09ab\u09be\u0987\u09b2"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u101e\u1005\u103a\u101e\u1031\u102c \u1000\u103c\u102d\u102f\u1010\u1004\u103a\u101e\u1010\u103a\u1019\u103e\u1010\u103a\u1016\u102d\u102f\u1004\u103a"
+  },
+  {
+   "Language": 22,
+   "Text": "Novija unaprijed postavljena datoteka"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039d\u03b5\u03cc\u03c4\u03b5\u03c1\u03bf \u03b1\u03c1\u03c7\u03b5\u03af\u03bf \u03c0\u03c1\u03bf\u03b5\u03c0\u03b9\u03bb\u03bf\u03b3\u03ae\u03c2"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2a\u0d41\u0d24\u0d3f\u0d2f \u0d2a\u0d4d\u0d30\u0d40\u0d38\u0d46\u0d31\u0d4d\u0d31\u0d4d \u0d2b\u0d2f\u0d7d"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0928\u092f\u093e\u0901 \u092a\u094d\u0930\u093f\u0938\u0947\u091f \u092b\u093e\u0907\u0932"
+  },
+  {
+   "Language": 26,
+   "Text": "Fi\u0219ier presetat mai nou"
+  },
+  {
+   "Language": 27,
+   "Text": "Mas Bagong Preset na File"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041d\u043e\u0432\u0456\u0448\u0438\u0439 \u0444\u0430\u0439\u043b \u043f\u043e\u043f\u0435\u0440\u0435\u0434\u043d\u044c\u043e\u0433\u043e \u043d\u0430\u043b\u0430\u0448\u0442\u0443\u0432\u0430\u043d\u043d\u044f"
+  }
+ ]
+}

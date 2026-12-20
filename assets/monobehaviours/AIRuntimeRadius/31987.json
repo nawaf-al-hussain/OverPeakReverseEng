@@ -1,0 +1,18 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 7804
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 11374952448
+ },
+ "m_Name": "",
+ "Global": 0,
+ "Radius": 1000.0,
+ "BlockedTypes": -1,
+ "_2DMode": 0,
+ "GizmoColumnHeight": 100.0,
+ "ClearOnStart": 1
+}

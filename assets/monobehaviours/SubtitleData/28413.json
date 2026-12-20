@@ -1,0 +1,46 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "Victim1",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 2826
+ },
+ "subtitles": [
+  {
+   "_time": 0.057591624557971954,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26627
+   }
+  },
+  {
+   "_time": 0.2696335017681122,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26458
+   }
+  },
+  {
+   "_time": 0.5811518430709839,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27728
+   }
+  },
+  {
+   "_time": 0.9291139245033264,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  }
+ ]
+}

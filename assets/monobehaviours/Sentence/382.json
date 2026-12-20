@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "SubtitlePreference",
+ "DefaultText": "SUBTITLE PREFERENCE",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5b57\u5e55\u9996\u9009\u9879"
+  },
+  {
+   "Language": 2,
+   "Text": "PREFERENCIA DE SUBT\u00cdTULOS"
+  },
+  {
+   "Language": 3,
+   "Text": "PREFER\u00caNCIA DE LEGENDA"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041f\u0420\u0415\u0414\u041f\u041e\u0427\u0422\u0415\u041d\u0418\u0415 \u0421\u0423\u0411\u0422\u0418\u0422\u0420\u041e\u0412"
+  },
+  {
+   "Language": 5,
+   "Text": "\u5b57\u5e55\u306e\u8a2d\u5b9a"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc790\ub9c9 \ud658\uacbd \uc124\uc815"
+  },
+  {
+   "Language": 7,
+   "Text": "UNTERTITELPR\u00c4FERENZ"
+  },
+  {
+   "Language": 8,
+   "Text": "PR\u00c9F\u00c9RENCE DE SOUS-TITRE"
+  },
+  {
+   "Language": 9,
+   "Text": "PREFERENSI SUBTITLE"
+  },
+  {
+   "Language": 10,
+   "Text": "ALTYAZI TERC\u0130H\u0130"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e01\u0e32\u0e23\u0e15\u0e31\u0e49\u0e07\u0e04\u0e48\u0e32\u0e04\u0e33\u0e1a\u0e23\u0e23\u0e22\u0e32\u0e22"
+  },
+  {
+   "Language": 12,
+   "Text": "\u01afU \u0110\u00c3I PH\u1ee4 \u0110\u1ec0"
+  },
+  {
+   "Language": 13,
+   "Text": "\u062a\u0641\u0636\u064a\u0644\u0627\u062a \u0627\u0644\u0639\u0646\u0648\u0627\u0646 \u0627\u0644\u0641\u0631\u0639\u064a"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0909\u092a\u0936\u0940\u0930\u094d\u0937\u0915 \u0935\u0930\u0940\u092f\u0924\u093e"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba4\u0bc1\u0ba3\u0bc8\u0ba4\u0bcd \u0ba4\u0bb2\u0bc8\u0baa\u0bcd\u0baa\u0bc1 \u0bb5\u0bbf\u0bb0\u0bc1\u0baa\u0bcd\u0baa\u0bae\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05e2\u05d3\u05e4\u05ea \u05db\u05d5\u05ea\u05e8\u05ea \u05de\u05e9\u05e0\u05d4"
+  },
+  {
+   "Language": 17,
+   "Text": "PREFERENZA SOTTOTITOLI"
+  },
+  {
+   "Language": 18,
+   "Text": "PREFERENCJA NAPIS\u00d3W"
+  },
+  {
+   "Language": 19,
+   "Text": "KEUTAMAAN SARIKATA"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b8\u09be\u09ac\u099f\u09be\u0987\u099f\u09c7\u09b2 \u09aa\u099b\u09a8\u09cd\u09a6"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1001\u1031\u102b\u1004\u103a\u1038\u1005\u1009\u103a\u1001\u103d\u1032 \u1026\u1038\u1005\u102c\u1038\u1015\u1031\u1038"
+  },
+  {
+   "Language": 22,
+   "Text": "PREFERENCIJA TITLOVA"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a0\u03a1\u039f\u03a4\u0399\u039c\u0397\u03a3\u0397 \u03a5\u03a0\u039f\u03a4\u0399\u03a4\u039b\u03a9\u039d"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d09\u0d2a\u0d36\u0d40\u0d7c\u0d37\u0d15 \u0d2e\u0d41\u0d7b\u0d17\u0d23\u0d28"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0909\u092a\u0936\u0940\u0930\u094d\u0937\u0915 \u092a\u094d\u0930\u093e\u0925\u092e\u093f\u0915\u0924\u093e"
+  },
+  {
+   "Language": 26,
+   "Text": "PREFERIN\u021a\u0102 DE SUBTITRE"
+  },
+  {
+   "Language": 27,
+   "Text": "SUBTITLE PREFERENCE"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041d\u0410\u041b\u0410\u0428\u0422\u0423\u0412\u0410\u041d\u041d\u042f \u0421\u0423\u0411\u0422\u0418\u0422\u0420\u041e\u0412"
+  }
+ ]
+}

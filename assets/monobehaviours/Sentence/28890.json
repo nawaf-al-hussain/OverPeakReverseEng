@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_01 (BumpReaction) (Bold) (1) (1)",
+ "DefaultText": "Now move it.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u73b0\u5728\u79fb\u52a8\u5b83\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Ahora mu\u00e9velo."
+  },
+  {
+   "Language": 3,
+   "Text": "Agora mova-o."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0422\u0435\u043f\u0435\u0440\u044c \u043f\u0435\u0440\u0435\u043c\u0435\u0441\u0442\u0438\u0442\u0435 \u0435\u0433\u043e."
+  },
+  {
+   "Language": 5,
+   "Text": "\u305d\u308c\u3067\u306f\u79fb\u52d5\u3057\u3066\u307f\u307e\u3057\u3087\u3046\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc774\uc81c \uc6c0\uc9c1\uc5ec \ubcf4\uc138\uc694."
+  },
+  {
+   "Language": 7,
+   "Text": "Jetzt verschieben."
+  },
+  {
+   "Language": 8,
+   "Text": "Maintenant, d\u00e9placez-le."
+  },
+  {
+   "Language": 9,
+   "Text": "Sekarang pindahkan."
+  },
+  {
+   "Language": 10,
+   "Text": "\u015eimdi hareket ettirin."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e15\u0e2d\u0e19\u0e19\u0e35\u0e49\u0e22\u0e49\u0e32\u0e22\u0e21\u0e31\u0e19"
+  },
+  {
+   "Language": 12,
+   "Text": "B\u00e2y gi\u1edd h\u00e3y di chuy\u1ec3n n\u00f3."
+  },
+  {
+   "Language": 13,
+   "Text": "\u062d\u0631\u0643\u0647 \u0627\u0644\u0622\u0646."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0905\u092c \u0907\u0938\u0947 \u092e\u0942\u0935 \u0915\u0930\u0947\u0902\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b87\u0baa\u0bcd\u0baa\u0bcb\u0ba4\u0bc1 \u0b85\u0ba4\u0bc8 \u0ba8\u0b95\u0bb0\u0bcd\u0ba4\u0bcd\u0ba4\u0bb5\u0bc1\u0bae\u0bcd."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05db\u05e2\u05ea \u05d4\u05d6\u05d6 \u05d0\u05d5\u05ea\u05d5."
+  },
+  {
+   "Language": 17,
+   "Text": "Ora spostalo."
+  },
+  {
+   "Language": 18,
+   "Text": "Teraz przesu\u0144 go."
+  },
+  {
+   "Language": 19,
+   "Text": "Sekarang alihkannya."
+  },
+  {
+   "Language": 20,
+   "Text": "\u098f\u0996\u09a8 \u098f\u099f\u09bf \u09b8\u09b0\u09be\u09a8\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101a\u1001\u102f \u104e\u1004\u103a\u1038\u1000\u102d\u102f\u101b\u103d\u103e\u1031\u1037\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Sada ga pomakni."
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a4\u03ce\u03c1\u03b1 \u03bc\u03b5\u03c4\u03b1\u03ba\u03b9\u03bd\u03ae\u03c3\u03c4\u03b5 \u03c4\u03bf."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d07\u0d2a\u0d4d\u0d2a\u0d4b\u0d7e \u0d05\u0d24\u0d4d \u0d28\u0d40\u0d15\u0d4d\u0d15\u0d41\u0d15."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0905\u092c \u092f\u0938\u0932\u093e\u0908 \u0938\u093e\u0930\u094d\u0928\u0941\u0939\u094b\u0938\u094d\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Acum muta\u021bi-l."
+  },
+  {
+   "Language": 27,
+   "Text": "Ngayon ilipat ito."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0422\u0435\u043f\u0435\u0440 \u043f\u0435\u0440\u0435\u043c\u0456\u0441\u0442\u0456\u0442\u044c \u0439\u043e\u0433\u043e."
+  }
+ ]
+}

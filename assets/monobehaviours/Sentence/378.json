@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Kills",
+ "DefaultText": "Kills",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u51fb\u6740\u6570"
+  },
+  {
+   "Language": 2,
+   "Text": "Muertes"
+  },
+  {
+   "Language": 3,
+   "Text": "mata"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0423\u0431\u0438\u0439\u0441\u0442\u0432\u0430"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30ad\u30eb\u6570"
+  },
+  {
+   "Language": 6,
+   "Text": "\ud0ac"
+  },
+  {
+   "Language": 7,
+   "Text": "T\u00f6tungen"
+  },
+  {
+   "Language": 8,
+   "Text": "tue"
+  },
+  {
+   "Language": 9,
+   "Text": "Membunuh"
+  },
+  {
+   "Language": 10,
+   "Text": "\u00d6ld\u00fcr\u00fcr"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2a\u0e31\u0e07\u0e2b\u0e32\u0e23"
+  },
+  {
+   "Language": 12,
+   "Text": "gi\u1ebft ch\u1ebft"
+  },
+  {
+   "Language": 13,
+   "Text": "\u064a\u0642\u062a\u0644"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092e\u093e\u0930\u0924\u093e \u0939\u0948"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0baa\u0bb2\u0bbf"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05d5\u05e8\u05d2"
+  },
+  {
+   "Language": 17,
+   "Text": "Uccide"
+  },
+  {
+   "Language": 18,
+   "Text": "Zabija"
+  },
+  {
+   "Language": 19,
+   "Text": "Membunuh"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b9\u09a4\u09cd\u09af\u09be \u0995\u09b0\u09c7"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101e\u1031\u1006\u102f\u1036\u1038\u1019\u103e\u102f\u1019\u103b\u102c\u1038"
+  },
+  {
+   "Language": 22,
+   "Text": "Ubija"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a3\u03ba\u03bf\u03c4\u03ce\u03bd\u03b5\u03b9"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d15\u0d4a\u0d32\u0d4d\u0d32\u0d41\u0d28\u0d4d\u0d28\u0d41"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092e\u093e\u0930\u094d\u091b"
+  },
+  {
+   "Language": 26,
+   "Text": "Kills"
+  },
+  {
+   "Language": 27,
+   "Text": "Nakapatay"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u0431\u0438\u0432\u0430\u0454"
+  }
+ ]
+}

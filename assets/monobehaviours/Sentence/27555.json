@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_03 (BumpReaction) (Fanatic) (1) (1)",
+ "DefaultText": "Seriously?!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u8ba4\u771f\u7684\u5417\uff1f\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1\u00bfEn serio?!"
+  },
+  {
+   "Language": 3,
+   "Text": "S\u00e9rio?!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0421\u0435\u0440\u044c\u0435\u0437\u043d\u043e?!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30de\u30b8\u3067?!"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc9c4\uc2ec\uc73c\ub85c?!"
+  },
+  {
+   "Language": 7,
+   "Text": "Ernsthaft?!"
+  },
+  {
+   "Language": 8,
+   "Text": "S\u00e9rieusement ?!"
+  },
+  {
+   "Language": 9,
+   "Text": "Serius?!"
+  },
+  {
+   "Language": 10,
+   "Text": "Cidden mi?!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e08\u0e23\u0e34\u0e07\u0e40\u0e2b\u0e23\u0e2d?!"
+  },
+  {
+   "Language": 12,
+   "Text": "Nghi\u00eam t\u00fac ch\u1ee9?!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0628\u062c\u062f\u064a\u0629\u061f!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0938\u091a\u092e\u0941\u091a?!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba4\u0bc0\u0bb5\u0bbf\u0bb0\u0bae\u0bbe\u0b95?!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d1\u05e8\u05e6\u05d9\u05e0\u05d5\u05ea?!"
+  },
+  {
+   "Language": 17,
+   "Text": "Sul serio?!"
+  },
+  {
+   "Language": 18,
+   "Text": "Powa\u017cnie?!"
+  },
+  {
+   "Language": 19,
+   "Text": "Serius?!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b8\u09bf\u09b0\u09bf\u09af\u09bc\u09be\u09b8\u09b2\u09bf?!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101c\u1031\u1038\u101c\u1031\u1038\u1014\u1000\u103a\u1014\u1000\u103a ?!"
+  },
+  {
+   "Language": 22,
+   "Text": "Ozbiljno?!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a3\u03bf\u03b2\u03b1\u03c1\u03ac;!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d17\u0d57\u0d30\u0d35\u0d2e\u0d3e\u0d2f\u0d3f?!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0917\u092e\u094d\u092d\u0940\u0930\u0924\u093e\u092a\u0942\u0930\u094d\u0935\u0915?!"
+  },
+  {
+   "Language": 26,
+   "Text": "Serios?!"
+  },
+  {
+   "Language": 27,
+   "Text": "Seryoso?!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0421\u0435\u0440\u0439\u043e\u0437\u043d\u043e?!"
+  }
+ ]
+}

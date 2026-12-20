@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "ThermalBeam (Title)",
+ "DefaultText": "Thermal Beam ",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u70ed\u6881"
+  },
+  {
+   "Language": 2,
+   "Text": "Haz t\u00e9rmico"
+  },
+  {
+   "Language": 3,
+   "Text": "Feixe T\u00e9rmico"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0422\u0435\u043f\u043b\u043e\u0432\u043e\u0439 \u043b\u0443\u0447"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30b5\u30fc\u30de\u30eb\u30d3\u30fc\u30e0"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc5f4\ube54"
+  },
+  {
+   "Language": 7,
+   "Text": "W\u00e4rmestrahl"
+  },
+  {
+   "Language": 8,
+   "Text": "Faisceau thermique"
+  },
+  {
+   "Language": 9,
+   "Text": "Sinar Termal"
+  },
+  {
+   "Language": 10,
+   "Text": "Termal I\u015f\u0131n"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e25\u0e33\u0e41\u0e2a\u0e07\u0e04\u0e27\u0e32\u0e21\u0e23\u0e49\u0e2d\u0e19"
+  },
+  {
+   "Language": 12,
+   "Text": "Tia nhi\u1ec7t"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u0634\u0639\u0627\u0639 \u0627\u0644\u062d\u0631\u0627\u0631\u064a"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0925\u0930\u094d\u092e\u0932 \u092c\u0940\u092e"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba4\u0bc6\u0bb0\u0bcd\u0bae\u0bb2\u0bcd \u0baa\u0bc0\u0bae\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e7\u05e8\u05df \u05ea\u05e8\u05de\u05d9\u05ea"
+  },
+  {
+   "Language": 17,
+   "Text": "Fascio termico"
+  },
+  {
+   "Language": 18,
+   "Text": "Wi\u0105zka termiczna"
+  },
+  {
+   "Language": 19,
+   "Text": "Pancaran Terma"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a4\u09be\u09aa\u09c0\u09af\u09bc \u09ae\u09b0\u09c0\u099a\u09bf"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u1015\u1030\u1001\u1036\u1021\u101c\u1004\u103a\u1038\u1010\u1014\u103a\u1038"
+  },
+  {
+   "Language": 22,
+   "Text": "Toplinska zraka"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0398\u03b5\u03c1\u03bc\u03bf\u03b4\u03ad\u03c3\u03bc\u03b7"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d24\u0d46\u0d7c\u0d2e\u0d7d \u0d2c\u0d40\u0d02"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0925\u0930\u094d\u092e\u0932 \u092c\u0940\u092e"
+  },
+  {
+   "Language": 26,
+   "Text": "Fascicul termic"
+  },
+  {
+   "Language": 27,
+   "Text": "Thermal Beam"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0422\u0435\u043f\u043b\u043e\u0432\u0438\u0439 \u043f\u0440\u043e\u043c\u0456\u043d\u044c"
+  }
+ ]
+}

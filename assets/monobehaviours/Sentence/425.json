@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Game Text Language (Label)",
+ "DefaultText": "Game Text Language",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6e38\u620f\u6587\u672c\u8bed\u8a00"
+  },
+  {
+   "Language": 2,
+   "Text": "Idioma del texto del juego"
+  },
+  {
+   "Language": 3,
+   "Text": "Idioma do texto do jogo"
+  },
+  {
+   "Language": 4,
+   "Text": "\u042f\u0437\u044b\u043a \u0442\u0435\u043a\u0441\u0442\u0430 \u0438\u0433\u0440\u044b"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30b2\u30fc\u30e0\u30c6\u30ad\u30b9\u30c8\u8a00\u8a9e"
+  },
+  {
+   "Language": 6,
+   "Text": "\uac8c\uc784 \ud14d\uc2a4\ud2b8 \uc5b8\uc5b4"
+  },
+  {
+   "Language": 7,
+   "Text": "Spieltextsprache"
+  },
+  {
+   "Language": 8,
+   "Text": "Langue du texte du jeu"
+  },
+  {
+   "Language": 9,
+   "Text": "Bahasa Teks Game"
+  },
+  {
+   "Language": 10,
+   "Text": "Oyun Metin Dili"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e20\u0e32\u0e29\u0e32\u0e02\u0e49\u0e2d\u0e04\u0e27\u0e32\u0e21\u0e02\u0e2d\u0e07\u0e40\u0e01\u0e21"
+  },
+  {
+   "Language": 12,
+   "Text": "Ng\u00f4n ng\u1eef v\u0103n b\u1ea3n tr\u00f2 ch\u01a1i"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0644\u063a\u0629 \u0646\u0635 \u0627\u0644\u0644\u0639\u0628\u0629"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0917\u0947\u092e \u091f\u0947\u0915\u094d\u0938\u094d\u091f \u092d\u093e\u0937\u093e"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bb5\u0bbf\u0bb3\u0bc8\u0baf\u0bbe\u0b9f\u0bcd\u0b9f\u0bc1 \u0b89\u0bb0\u0bc8 \u0bae\u0bca\u0bb4\u0bbf"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e9\u05e4\u05ea \u05d8\u05e7\u05e1\u05d8 \u05de\u05e9\u05d7\u05e7"
+  },
+  {
+   "Language": 17,
+   "Text": "Lingua del testo del gioco"
+  },
+  {
+   "Language": 18,
+   "Text": "J\u0119zyk tekstu gry"
+  },
+  {
+   "Language": 19,
+   "Text": "Bahasa Teks Permainan"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0997\u09c7\u09ae\u09c7\u09b0 \u09aa\u09be\u09a0\u09cd\u09af \u09ad\u09be\u09b7\u09be"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1002\u102d\u1019\u103a\u1038 \u1005\u102c\u101e\u102c\u1038 \u1018\u102c\u101e\u102c\u1005\u1000\u102c\u1038"
+  },
+  {
+   "Language": 22,
+   "Text": "Jezik teksta igre"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0393\u03bb\u03ce\u03c3\u03c3\u03b1 \u03ba\u03b5\u03b9\u03bc\u03ad\u03bd\u03bf\u03c5 \u03c0\u03b1\u03b9\u03c7\u03bd\u03b9\u03b4\u03b9\u03bf\u03cd"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d17\u0d46\u0d2f\u0d3f\u0d02 \u0d1f\u0d46\u0d15\u0d4d\u0d38\u0d4d\u0d31\u0d4d\u0d31\u0d4d \u0d2d\u0d3e\u0d37"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0916\u0947\u0932 \u092a\u093e\u0920 \u092d\u093e\u0937\u093e"
+  },
+  {
+   "Language": 26,
+   "Text": "Limbajul text al jocului"
+  },
+  {
+   "Language": 27,
+   "Text": "Game Text Language"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041c\u043e\u0432\u0430 \u0456\u0433\u0440\u043e\u0432\u043e\u0433\u043e \u0442\u0435\u043a\u0441\u0442\u0443"
+  }
+ ]
+}

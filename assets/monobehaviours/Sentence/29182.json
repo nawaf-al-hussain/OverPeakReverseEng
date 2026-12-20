@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_03 (Panicing) (0) (0)",
+ "DefaultText": "AHHH!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u554a\u554a\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1AHHH!"
+  },
+  {
+   "Language": 3,
+   "Text": "AHHH!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0410\u0410\u0410\u0410!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u3042\u3042\uff01"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc544\uc544\uc544!"
+  },
+  {
+   "Language": 7,
+   "Text": "AHHH!"
+  },
+  {
+   "Language": 8,
+   "Text": "AHHH\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "AHHH!"
+  },
+  {
+   "Language": 10,
+   "Text": "AHHH!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2d\u0e48\u0e32!"
+  },
+  {
+   "Language": 12,
+   "Text": "AHH!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0647!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0906\u0939!"
+  },
+  {
+   "Language": 15,
+   "Text": "AHHH!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05d4\u05d4\u05d4!"
+  },
+  {
+   "Language": 17,
+   "Text": "AHHH!"
+  },
+  {
+   "Language": 18,
+   "Text": "AHAHH!"
+  },
+  {
+   "Language": 19,
+   "Text": "AHHH!"
+  },
+  {
+   "Language": 20,
+   "Text": "AHHH!"
+  },
+  {
+   "Language": 21,
+   "Text": "AHHH\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "AHHH!"
+  },
+  {
+   "Language": 23,
+   "Text": "AHHH!"
+  },
+  {
+   "Language": 24,
+   "Text": "AHHH!"
+  },
+  {
+   "Language": 25,
+   "Text": "AHHH!"
+  },
+  {
+   "Language": 26,
+   "Text": "AHHH!"
+  },
+  {
+   "Language": 27,
+   "Text": "AHHH!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0410\u0425\u0425\u0425!"
+  }
+ ]
+}

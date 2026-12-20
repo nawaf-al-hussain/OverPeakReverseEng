@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Whyalive_MC (4)",
+ "DefaultText": "...You seriously don't remember me?",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "...\u4f60\u771f\u7684\u4e0d\u8bb0\u5f97\u6211\u4e86\u5417\uff1f"
+  },
+  {
+   "Language": 2,
+   "Text": "...\u00bfEn serio no me recuerdas?"
+  },
+  {
+   "Language": 3,
+   "Text": "...Voc\u00ea realmente n\u00e3o se lembra de mim?"
+  },
+  {
+   "Language": 4,
+   "Text": "...\u0422\u044b \u0441\u0435\u0440\u044c\u0435\u0437\u043d\u043e \u043c\u0435\u043d\u044f \u043d\u0435 \u043f\u043e\u043c\u043d\u0438\u0448\u044c?"
+  },
+  {
+   "Language": 5,
+   "Text": "...\u672c\u5f53\u306b\u79c1\u306e\u3053\u3068\u899a\u3048\u3066\u306a\u3044\u306e\uff1f"
+  },
+  {
+   "Language": 6,
+   "Text": "...\uc9c4\uc9dc \uc800 \uae30\uc5b5 \ubabb\ud558\uc2dc\ub098\uc694?"
+  },
+  {
+   "Language": 7,
+   "Text": "...Du erinnerst dich ernsthaft nicht an mich?"
+  },
+  {
+   "Language": 8,
+   "Text": "...Tu ne te souviens vraiment pas de moi ?"
+  },
+  {
+   "Language": 9,
+   "Text": "...Kamu benar-benar tidak mengingatku?"
+  },
+  {
+   "Language": 10,
+   "Text": "...Cidden beni hat\u0131rlam\u0131yor musun?"
+  },
+  {
+   "Language": 11,
+   "Text": "...\u0e04\u0e38\u0e13\u0e08\u0e33\u0e09\u0e31\u0e19\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e08\u0e23\u0e34\u0e07\u0e46\u0e40\u0e2b\u0e23\u0e2d?"
+  },
+  {
+   "Language": 12,
+   "Text": "...B\u1ea1n th\u1ef1c s\u1ef1 kh\u00f4ng nh\u1edb t\u00f4i \u00e0?"
+  },
+  {
+   "Language": 13,
+   "Text": "...\u0623\u0646\u062a \u0628\u062c\u062f\u064a\u0629 \u0644\u0627 \u062a\u062a\u0630\u0643\u0631\u0646\u064a\u061f"
+  },
+  {
+   "Language": 14,
+   "Text": "...\u0915\u094d\u092f\u093e \u0906\u092a \u0938\u091a\u092e\u0941\u091a \u092e\u0941\u091d\u0947 \u092f\u093e\u0926 \u0928\u0939\u0940\u0902 \u0915\u0930\u0924\u0947?"
+  },
+  {
+   "Language": 15,
+   "Text": "...\u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bc1\u0b95\u0bcd\u0b95\u0bc1 \u0b8e\u0ba9\u0bcd\u0ba9\u0bc8 \u0ba8\u0bbf\u0ba9\u0bc8\u0bb5\u0bbf\u0bb2\u0bcd \u0b87\u0bb2\u0bcd\u0bb2\u0bc8\u0baf\u0bbe?"
+  },
+  {
+   "Language": 16,
+   "Text": "...\u05d0\u05ea\u05d4 \u05d1\u05e8\u05e6\u05d9\u05e0\u05d5\u05ea \u05dc\u05d0 \u05d6\u05d5\u05db\u05e8 \u05d0\u05d5\u05ea\u05d9?"
+  },
+  {
+   "Language": 17,
+   "Text": "...Sul serio non ti ricordi di me?"
+  },
+  {
+   "Language": 18,
+   "Text": "...Powa\u017cnie mnie nie pami\u0119tasz?"
+  },
+  {
+   "Language": 19,
+   "Text": "...Awak serius tak ingat saya?"
+  },
+  {
+   "Language": 20,
+   "Text": "...\u0986\u09aa\u09a8\u09bf \u0986\u09ae\u09be\u0995\u09c7 \u09b8\u09bf\u09b0\u09bf\u09af\u09bc\u09be\u09b8\u09b2\u09bf \u09ae\u09a8\u09c7 \u0995\u09b0\u09c7\u09a8 \u09a8\u09be?"
+  },
+  {
+   "Language": 21,
+   "Text": "... \u1019\u1004\u103a\u1038\u1004\u102b\u1037\u1000\u102d\u102f\u1010\u1000\u101a\u103a\u1019\u1019\u103e\u1010\u103a\u1019\u102d\u1018\u1030\u1038\u101c\u102c\u1038\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "...Ti me se ozbiljno ne sje\u0107a\u0161?"
+  },
+  {
+   "Language": 23,
+   "Text": "...\u03a3\u03bf\u03b2\u03b1\u03c1\u03ac \u03b4\u03b5\u03bd \u03bc\u03b5 \u03b8\u03c5\u03bc\u03ac\u03c3\u03b1\u03b9;"
+  },
+  {
+   "Language": 24,
+   "Text": "...\u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d7e \u0d0e\u0d28\u0d4d\u0d28\u0d46 \u0d17\u0d57\u0d30\u0d35\u0d2e\u0d3e\u0d2f\u0d3f \u0d13\u0d7c\u0d15\u0d4d\u0d15\u0d41\u0d28\u0d4d\u0d28\u0d3f\u0d32\u0d4d\u0d32\u0d47?"
+  },
+  {
+   "Language": 25,
+   "Text": "...\u0924\u093f\u092e\u0940\u0932\u0947 \u092e\u0932\u093e\u0908 \u0917\u092e\u094d\u092d\u0940\u0930\u0924\u093e\u092a\u0942\u0930\u094d\u0935\u0915 \u0938\u092e\u094d\u091d\u0947\u0928\u094c?"
+  },
+  {
+   "Language": 26,
+   "Text": "...Serios, nu v\u0103 aminti\u021bi de mine?"
+  },
+  {
+   "Language": 27,
+   "Text": "...Seryoso hindi mo ako naaalala?"
+  },
+  {
+   "Language": 28,
+   "Text": "...\u0422\u0438 \u0441\u043f\u0440\u0430\u0432\u0434\u0456 \u043c\u0435\u043d\u0435 \u043d\u0435 \u043f\u0430\u043c'\u044f\u0442\u0430\u0454\u0448?"
+  }
+ ]
+}

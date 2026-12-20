@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "SKILLS",
+ "DefaultText": "SKILLS",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6280\u80fd"
+  },
+  {
+   "Language": 2,
+   "Text": "HABILIDADES\nTUTORIALES"
+  },
+  {
+   "Language": 3,
+   "Text": "TUTORIAIS"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041d\u0410\u0412\u042b\u041a\u0418"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30b9\u30ad\u30eb"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc2a4\ud0ac"
+  },
+  {
+   "Language": 7,
+   "Text": "F\u00c4HIGKEITEN"
+  },
+  {
+   "Language": 8,
+   "Text": "TUTORIELS"
+  },
+  {
+   "Language": 9,
+   "Text": "TUTORIAL"
+  },
+  {
+   "Language": 10,
+   "Text": "BECER\u0130LER"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e1a\u0e17\u0e40\u0e23\u0e35\u0e22\u0e19"
+  },
+  {
+   "Language": 12,
+   "Text": "H\u01af\u1edaNG D\u1eaaN"
+  },
+  {
+   "Language": 13,
+   "Text": "\u062f\u0631\u0648\u0633"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0915\u094c\u0936\u0932"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba4\u0bbf\u0bb1\u0ba9\u0bcd\u0b95\u0bb3\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05de\u05d9\u05d5\u05de\u05e0\u05d5\u05d9\u05d5\u05ea"
+  },
+  {
+   "Language": 17,
+   "Text": "COMPETENZE"
+  },
+  {
+   "Language": 18,
+   "Text": "UMIEJ\u0118TNO\u015aCI"
+  },
+  {
+   "Language": 19,
+   "Text": "KEMAHIRAN"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a6\u0995\u09cd\u09b7\u09a4\u09be"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1000\u103b\u103d\u1019\u103a\u1038\u1000\u103b\u1004\u103a\u1019\u103e\u102f"
+  },
+  {
+   "Language": 22,
+   "Text": "VJE\u0160TINE"
+  },
+  {
+   "Language": 23,
+   "Text": "SKILLS"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d15\u0d34\u0d3f\u0d35\u0d41\u0d15\u0d7e"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0915\u094c\u0936\u0932"
+  },
+  {
+   "Language": 26,
+   "Text": "ABILIT\u0102\u021aI"
+  },
+  {
+   "Language": 27,
+   "Text": "MGA KASANAYAN"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041d\u0410\u0412\u0418\u0427\u041a\u0418"
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "Whyalive_MC",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 2519
+ },
+ "subtitles": [
+  {
+   "_time": 0.00794702023267746,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26294
+   }
+  },
+  {
+   "_time": 0.0442708320915699,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.10198675841093063,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27399
+   }
+  },
+  {
+   "_time": 0.140625,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.219867542386055,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26277
+   }
+  },
+  {
+   "_time": 0.26953125,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.37511569261550903,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 28695
+   }
+  },
+  {
+   "_time": 0.41389840841293335,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.5536423921585083,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27680
+   }
+  },
+  {
+   "_time": 0.6119791865348816,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.7695364356040955,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27325
+   }
+  },
+  {
+   "_time": 0.8463420271873474,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.9602649211883545,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 30226
+   }
+  }
+ ]
+}

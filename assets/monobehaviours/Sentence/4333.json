@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "NOT UNTIL THIS IS OVER",
+ "DefaultText": "<b>NOT UNTIL THIS IS OVER</b>",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "<b> \u76f4\u5230\u8fd9\u7ed3\u675f</b>"
+  },
+  {
+   "Language": 2,
+   "Text": "<b>NO HASTA QUE ESTO ACABE</b>"
+  },
+  {
+   "Language": 3,
+   "Text": "<b>N\u00c3O AT\u00c9 QUE ISSO ACABE</b>"
+  },
+  {
+   "Language": 4,
+   "Text": "<b>\u041d\u0415 \u041f\u041e\u041a\u0410 \u042d\u0422\u041e \u041d\u0415 \u0417\u0410\u0412\u0415\u0420\u0428\u0415\u041d\u041e</b>"
+  },
+  {
+   "Language": 5,
+   "Text": "<b>\u3053\u308c\u304c\u7d42\u308f\u308b\u307e\u3067\u306f\u3060\u3081\u3067\u3059</b>"
+  },
+  {
+   "Language": 6,
+   "Text": "<b>\uc774\uac83\uc774 \uc624\ubc84\ub420 \ub54c\uae4c\uc9c0\ub294 \uc544\ub2d9\ub2c8\ub2e4</b>"
+  },
+  {
+   "Language": 7,
+   "Text": "<b>NICHT BIS DIES \u00dcBER</b> IST"
+  },
+  {
+   "Language": 8,
+   "Text": "<b>PAS JUSQU'\u00c0 CE QUE CE SOIT PLUS</b>"
+  },
+  {
+   "Language": 9,
+   "Text": "<b>TIDAK SAMPAI INI OVER</b>"
+  },
+  {
+   "Language": 10,
+   "Text": "<b>BU B\u0130TENE KADAR DE\u011e\u0130L</b>"
+  },
+  {
+   "Language": 11,
+   "Text": "<b>\u0e44\u0e21\u0e48\u0e40\u0e01\u0e34\u0e19\u0e08\u0e19\u0e01\u0e27\u0e48\u0e32\u0e08\u0e30\u0e40\u0e01\u0e34\u0e19</b>"
+  },
+  {
+   "Language": 12,
+   "Text": "<b>KH\u00d4NG \u0110\u1ebeN KHI N\u00c0Y L\u00c0 OVER</b>"
+  },
+  {
+   "Language": 13,
+   "Text": "<b>\u0644\u064a\u0633 \u062d\u062a\u0649 \u064a\u062a\u0645 \u0627\u0644\u0627\u0646\u062a\u0647\u0627\u0621 \u0645\u0646 \u0630\u0644\u0643</b>"
+  },
+  {
+   "Language": 14,
+   "Text": "<b>\u091c\u092c \u0924\u0915 \u092f\u0939 \u0916\u0924\u094d\u092e \u0928 \u0939\u094b \u091c\u093e\u090f</b>"
+  },
+  {
+   "Language": 15,
+   "Text": "<b>\u0b87\u0ba4\u0bc1 \u0bb5\u0bb0\u0bc8 \u0b87\u0ba4\u0bc1 OVER</b>"
+  },
+  {
+   "Language": 16,
+   "Text": "<b>NOT \u05e2\u05d3 \u05e9\u05d6\u05d4 OVER</b>"
+  },
+  {
+   "Language": 17,
+   "Text": "<b>NON FINCH\u00c9 QUESTO NON SAR\u00c0 FINITO</b>"
+  },
+  {
+   "Language": 18,
+   "Text": "<b>NIE DOTYCHCZAS\u00d3W, A\u017b TO KONIEC</b>"
+  },
+  {
+   "Language": 19,
+   "Text": "<b>TIDAK SEHINGGA INI BERLEBIHAN</b>"
+  },
+  {
+   "Language": 20,
+   "Text": "<b>\u098f\u099f\u09bf \u09b6\u09c7\u09b7 \u09a8\u09be \u09b9\u0993\u09af\u09bc\u09be \u09aa\u09b0\u09cd\u09af\u09a8\u09cd\u09a4 \u09a8\u09af\u09bc</b>"
+  },
+  {
+   "Language": 21,
+   "Text": "<b>\u1024\u1021\u101b\u102c\u1019\u1015\u103c\u102e\u1038\u1019\u1001\u103b\u1004\u103a\u1038</b>"
+  },
+  {
+   "Language": 22,
+   "Text": "<b>NE DOK OVO NE PRO\u0110E </b>"
+  },
+  {
+   "Language": 23,
+   "Text": "<b>NOT \u039c\u0395\u03a7\u03a1\u0399 \u0391\u03a5\u03a4\u039f \u039d\u0391 \u0395\u0399\u039d\u0391\u0399 \u03a0\u0391\u039d\u03a9 </b>"
+  },
+  {
+   "Language": 24,
+   "Text": "<b>\u0d07\u0d24\u0d4d \u0d24\u0d40\u0d30\u0d41\u0d28\u0d4d\u0d28\u0d24\u0d4d \u0d35\u0d30\u0d46 \u0d05\u0d32\u0d4d\u0d32</b>"
+  },
+  {
+   "Language": 25,
+   "Text": "<b> \u092f\u094b OVER</b> \u0928\u092d\u090f\u0938\u092e\u094d\u092e"
+  },
+  {
+   "Language": 26,
+   "Text": "<b>NU P\u0102N\u0102 ACEST ACEST NU EST EXCESIT</b>"
+  },
+  {
+   "Language": 27,
+   "Text": "<b>HINDI HANGGANG ITO AY OVER</b>"
+  },
+  {
+   "Language": 28,
+   "Text": "<b> \u041d\u0415 \u0417\u0410\u0412\u0415\u0420\u0428\u0418\u0422\u042c\u0421\u042f </b>"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 289
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 5083496448
+ },
+ "m_Name": "",
+ "MovementRange": 50.0,
+ "HorizontalAxisName": "Horizontal",
+ "VerticalAxisName": "Vertical",
+ "AutoRunButtonName": "Boost",
+ "HideOnRelease": 0,
+ "MoveBase": 0,
+ "SnapsToFinger": 1,
+ "JoystickMoveAxis": -1,
+ "JoystickBase": {
+  "m_FileID": 0,
+  "m_PathID": 85147
+ },
+ "JoystickBaseShader": {
+  "m_FileID": 0,
+  "m_PathID": 85269
+ },
+ "Stick": {
+  "m_FileID": 0,
+  "m_PathID": 85646
+ },
+ "TouchZone": {
+  "m_FileID": 0,
+  "m_PathID": 84520
+ },
+ "LockDistance": 130.0,
+ "LockIcon": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "LockHoverColor": {
+  "r": 1.0,
+  "g": 0.5,
+  "b": 0.0,
+  "a": 1.0
+ },
+ "lockEnabled": 1,
+ "released": 0,
+ "isLocked": 0,
+ "HighlightLock": 0,
+ "magnitude_": {
+  "x": 0.0,
+  "y": 0.0
+ }
+}

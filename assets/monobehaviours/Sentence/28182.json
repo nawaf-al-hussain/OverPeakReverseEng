@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Off",
+ "DefaultText": "Off",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5173\u95ed"
+  },
+  {
+   "Language": 2,
+   "Text": "Apagado"
+  },
+  {
+   "Language": 3,
+   "Text": "desligado"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0412\u044b\u043a\u043b."
+  },
+  {
+   "Language": 5,
+   "Text": "\u30aa\u30d5"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub044\uae30"
+  },
+  {
+   "Language": 7,
+   "Text": "Aus"
+  },
+  {
+   "Language": 8,
+   "Text": "D\u00e9sactiv\u00e9"
+  },
+  {
+   "Language": 9,
+   "Text": "Mati"
+  },
+  {
+   "Language": 10,
+   "Text": "Kapal\u0131"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e1b\u0e34\u0e14"
+  },
+  {
+   "Language": 12,
+   "Text": "T\u1eaft"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0645\u0639\u0637\u0644\n\u062a\u0634\u063a\u064a\u0644"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092c\u0902\u0926"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b86\u0b83\u0baa\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05db\u05d1\u05d5\u05d9"
+  },
+  {
+   "Language": 17,
+   "Text": "Spento"
+  },
+  {
+   "Language": 18,
+   "Text": "Wy\u0142\u0105czone"
+  },
+  {
+   "Language": 19,
+   "Text": "Mati"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09ac\u09a8\u09cd\u09a7"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1015\u102d\u1010\u103a"
+  },
+  {
+   "Language": 22,
+   "Text": "Isklju\u010deno"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0391\u03c0\u03b5\u03bd\u03b5\u03c1\u03b3\u03bf\u03c0\u03bf\u03af\u03b7\u03c3\u03b7"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d13\u0d2b\u0d4d"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092c\u0928\u094d\u0926"
+  },
+  {
+   "Language": 26,
+   "Text": "Dezactivat"
+  },
+  {
+   "Language": 27,
+   "Text": "Naka-off"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u0438\u043c\u043a"
+  }
+ ]
+}

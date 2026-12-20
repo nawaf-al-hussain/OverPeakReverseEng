@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_02 (Praising) (2) (1)",
+ "DefaultText": "Don't ever forget that.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6c38\u8fdc\u4e0d\u8981\u5fd8\u8bb0\u8fd9\u4e00\u70b9\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Nunca lo olvides."
+  },
+  {
+   "Language": 3,
+   "Text": "Nunca se esque\u00e7a disso."
+  },
+  {
+   "Language": 4,
+   "Text": "\u041d\u0438\u043a\u043e\u0433\u0434\u0430 \u044d\u0442\u043e\u0433\u043e \u043d\u0435 \u0437\u0430\u0431\u044b\u0432\u0430\u0439\u0442\u0435."
+  },
+  {
+   "Language": 5,
+   "Text": "\u305d\u308c\u3092\u6c7a\u3057\u3066\u5fd8\u308c\u306a\u3044\u3067\u304f\u3060\u3055\u3044\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uadf8 \uc810\uc744 \uc808\ub300 \uc78a\uc9c0 \ub9c8\uc138\uc694."
+  },
+  {
+   "Language": 7,
+   "Text": "Vergessen Sie das nie."
+  },
+  {
+   "Language": 8,
+   "Text": "Ne l\u2019oubliez jamais."
+  },
+  {
+   "Language": 9,
+   "Text": "Jangan pernah lupakan itu."
+  },
+  {
+   "Language": 10,
+   "Text": "Bunu asla unutmay\u0131n."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2d\u0e22\u0e48\u0e32\u0e25\u0e37\u0e21\u0e2a\u0e34\u0e48\u0e07\u0e19\u0e31\u0e49\u0e19\u0e40\u0e14\u0e47\u0e14\u0e02\u0e32\u0e14"
+  },
+  {
+   "Language": 12,
+   "Text": "\u0110\u1eebng bao gi\u1edd qu\u00ean \u0111i\u1ec1u \u0111\u00f3."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0644\u0627 \u062a\u0646\u0633 \u0630\u0644\u0643 \u0623\u0628\u062f\u064b\u0627."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0907\u0938\u0947 \u0915\u092d\u0940 \u092e\u0924 \u092d\u0942\u0932\u0928\u093e\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b85\u0ba4\u0bc8 \u0b8e\u0baa\u0bcd\u0baa\u0bcb\u0ba4\u0bc1\u0bae\u0bcd \u0bae\u0bb1\u0ba8\u0bcd\u0ba4\u0bc1\u0bb5\u0bbf\u0b9f\u0bbe\u0ba4\u0bc0\u0bb0\u0bcd\u0b95\u0bb3\u0bcd."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05dc\u05e2\u05d5\u05dc\u05dd \u05d0\u05dc \u05ea\u05e9\u05db\u05d7 \u05d0\u05ea \u05d6\u05d4."
+  },
+  {
+   "Language": 17,
+   "Text": "Non dimenticarlo mai."
+  },
+  {
+   "Language": 18,
+   "Text": "Nigdy o tym nie zapominaj."
+  },
+  {
+   "Language": 19,
+   "Text": "Jangan sesekali lupa itu."
+  },
+  {
+   "Language": 20,
+   "Text": "\u098f\u099f\u09be \u0995\u0996\u09a8\u09cb \u09ad\u09c1\u09b2\u09c7 \u09af\u09be\u09ac\u09c7\u09a8 \u09a8\u09be\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u1032\u1012\u102b\u1000\u102d\u102f \u1018\u101a\u103a\u1010\u1031\u102c\u1037\u1019\u103e \u1019\u1019\u1031\u1037\u1015\u102b\u1014\u1032\u1037\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Nemojte to nikad zaboraviti."
+  },
+  {
+   "Language": 23,
+   "Text": "\u039c\u03b7\u03bd \u03c4\u03bf \u03be\u03b5\u03c7\u03bd\u03ac\u03c4\u03b5 \u03c0\u03bf\u03c4\u03ad \u03b1\u03c5\u03c4\u03cc."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d05\u0d24\u0d4d \u0d12\u0d30\u0d3f\u0d15\u0d4d\u0d15\u0d32\u0d41\u0d02 \u0d2e\u0d31\u0d15\u0d4d\u0d15\u0d30\u0d41\u0d24\u0d4d."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u094d\u092f\u094b \u0915\u0939\u093f\u0932\u094d\u092f\u0948 \u0928\u092c\u093f\u0930\u094d\u0938\u0928\u0941\u0939\u094b\u0938\u094d\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Nu uita niciodat\u0103 asta."
+  },
+  {
+   "Language": 27,
+   "Text": "Huwag kailanman kalimutan iyon."
+  },
+  {
+   "Language": 28,
+   "Text": "\u041d\u0456\u043a\u043e\u043b\u0438 \u043d\u0435 \u0437\u0430\u0431\u0443\u0432\u0430\u0439\u0442\u0435 \u043f\u0440\u043e \u0446\u0435."
+  }
+ ]
+}

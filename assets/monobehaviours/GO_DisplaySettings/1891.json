@@ -1,0 +1,44 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 459
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 48100278272
+ },
+ "m_Name": "",
+ "Preset": {
+  "m_FileID": 3,
+  "m_PathID": 273
+ },
+ "Brightness": {
+  "m_FileID": 3,
+  "m_PathID": 271
+ },
+ "Contrast": {
+  "m_FileID": 3,
+  "m_PathID": 272
+ },
+ "Saturation": {
+  "m_FileID": 3,
+  "m_PathID": 276
+ },
+ "Sharpness": {
+  "m_FileID": 3,
+  "m_PathID": 277
+ },
+ "Resolution": {
+  "m_FileID": 3,
+  "m_PathID": 275
+ },
+ "Upscaler": {
+  "m_FileID": 3,
+  "m_PathID": 278
+ },
+ "FrameRate": {
+  "m_FileID": 3,
+  "m_PathID": 274
+ }
+}

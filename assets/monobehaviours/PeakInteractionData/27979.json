@@ -1,0 +1,50 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 4177526784
+ },
+ "m_Name": "SliceHead",
+ "AnimationName": "SliceHead_E1",
+ "AnimationHash": 1041383361,
+ "CameraAnimation": {
+  "m_FileID": 0,
+  "m_PathID": 27901
+ },
+ "BoneAnchorPreset": {
+  "m_FileID": 0,
+  "m_PathID": 27895
+ },
+ "GroundCrack": 0,
+ "UseGore": 1,
+ "GoreType": 0,
+ "GoreTime": 2.5,
+ "GoreShake": {
+  "m_FileID": 0,
+  "m_PathID": 27920
+ },
+ "UseLaser": 0,
+ "LaserTime": 0.75,
+ "Name": {
+  "m_FileID": 0,
+  "m_PathID": 26799
+ },
+ "Description": {
+  "m_FileID": 0,
+  "m_PathID": 27392
+ },
+ "Preview": {
+  "m_FileID": 0,
+  "m_PathID": 3106
+ },
+ "Icon": {
+  "m_FileID": 0,
+  "m_PathID": 3057
+ },
+ "SkillID": "_head_slice",
+ "UnlockByDefault": 0
+}

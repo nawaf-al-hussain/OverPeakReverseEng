@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_02 (Cursing) (0) (0)",
+ "DefaultText": "Get lost!!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u8ff7\u8def\uff01\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1\u00a1Pi\u00e9rdete!!"
+  },
+  {
+   "Language": 3,
+   "Text": "Se perca!!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0417\u0430\u0431\u043b\u0443\u0434\u0438\u0442\u0435\u0441\u044c!!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u8ff7\u5b50\u306b\u306a\u308c!!"
+  },
+  {
+   "Language": 6,
+   "Text": "\uae38\uc744 \uc783\uc73c\uc138\uc694!!"
+  },
+  {
+   "Language": 7,
+   "Text": "Verliere dich!!"
+  },
+  {
+   "Language": 8,
+   "Text": "Perdez-vous !!"
+  },
+  {
+   "Language": 9,
+   "Text": "Tersesat!!"
+  },
+  {
+   "Language": 10,
+   "Text": "Kaybolun!!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2b\u0e25\u0e07!!"
+  },
+  {
+   "Language": 12,
+   "Text": "Bi\u1ebfn \u0111i!!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u062a\u0636\u064a\u0639!!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0926\u092b\u093e \u0939\u094b \u091c\u093e\u0913!!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba4\u0bca\u0bb2\u0bc8\u0ba8\u0bcd\u0ba4\u0bc1 \u0baa\u0bcb!!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05dc\u05db\u05d5 \u05dc\u05d0\u05d9\u05d1\u05d5\u05d3!!"
+  },
+  {
+   "Language": 17,
+   "Text": "Perdetevi!!"
+  },
+  {
+   "Language": 18,
+   "Text": "Spadaj!!"
+  },
+  {
+   "Language": 19,
+   "Text": "Sesat!!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b9\u09be\u09b0\u09bf\u09af\u09bc\u09c7 \u09af\u09be\u09a8!!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1015\u103b\u1031\u102c\u1000\u103a\u101c\u102d\u102f\u1000\u103a\u1015\u102b!!"
+  },
+  {
+   "Language": 22,
+   "Text": "Gubi se!!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a7\u03b1\u03b8\u03b5\u03af\u03c4\u03b5!!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d37\u0d4d\u0d1f\u0d2a\u0d4d\u0d2a\u0d46\u0d1f\u0d41\u0d15!!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0939\u0930\u093e\u0909\u0928\u0941\u0939\u094b\u0938\u094d !!"
+  },
+  {
+   "Language": 26,
+   "Text": "Pierde-te!!"
+  },
+  {
+   "Language": 27,
+   "Text": "Mawala!!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0417\u0430\u0433\u0443\u0431\u0438\u0441\u044c!!"
+  }
+ ]
+}

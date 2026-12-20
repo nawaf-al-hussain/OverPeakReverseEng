@@ -1,0 +1,222 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 16542334976
+ },
+ "m_Name": "SequenceHolder",
+ "entries": [
+  {
+   "Key": "Intro_Land",
+   "Prefab": {
+    "m_FileID": 0,
+    "m_PathID": 9721
+   },
+   "Group": "Start-up Intro"
+  },
+  {
+   "Key": "Intro_ShoulderFlight",
+   "Prefab": {
+    "m_FileID": 0,
+    "m_PathID": 4701
+   },
+   "Group": "Start-up Intro"
+  },
+  {
+   "Key": "Intro_Flight",
+   "Prefab": {
+    "m_FileID": 0,
+    "m_PathID": 11365
+   },
+   "Group": "Start-up Intro"
+  },
+  {
+   "Key": "Intro_Chill",
+   "Prefab": {
+    "m_FileID": 0,
+    "m_PathID": 10025
+   },
+   "Group": "Start-up Intro"
+  },
+  {
+   "Key": "Seq0",
+   "Prefab": {
+    "m_FileID": 0,
+    "m_PathID": 8263
+   },
+   "Group": "Chapter 1"
+  },
+  {
+   "Key": "Seq1",
+   "Prefab": {
+    "m_FileID": 0,
+    "m_PathID": 11824
+   },
+   "Group": "Chapter 1"
+  },
+  {
+   "Key": "Seq2",
+   "Prefab": {
+    "m_FileID": 0,
+    "m_PathID": 6755
+   },
+   "Group": "Chapter 1"
+  },
+  {
+   "Key": "Seq3A",
+   "Prefab": {
+    "m_FileID": 0,
+    "m_PathID": 7177
+   },
+   "Group": "Chapter 1"
+  },
+  {
+   "Key": "Seq3B",
+   "Prefab": {
+    "m_FileID": 0,
+    "m_PathID": 3399
+   },
+   "Group": "Chapter 1"
+  },
+  {
+   "Key": "Seq3C",
+   "Prefab": {
+    "m_FileID": 0,
+    "m_PathID": 3596
+   },
+   "Group": "Chapter 1"
+  },
+  {
+   "Key": "Seq3D",
+   "Prefab": {
+    "m_FileID": 0,
+    "m_PathID": 12261
+   },
+   "Group": "Chapter 1"
+  },
+  {
+   "Key": "Seq4",
+   "Prefab": {
+    "m_FileID": 0,
+    "m_PathID": 11237
+   },
+   "Group": "Chapter 2"
+  },
+  {
+   "Key": "Seq5A",
+   "Prefab": {
+    "m_FileID": 0,
+    "m_PathID": 10557
+   },
+   "Group": "Chapter 2"
+  },
+  {
+   "Key": "Seq5B",
+   "Prefab": {
+    "m_FileID": 0,
+    "m_PathID": 3313
+   },
+   "Group": "Chapter 2"
+  },
+  {
+   "Key": "Seq5C",
+   "Prefab": {
+    "m_FileID": 0,
+    "m_PathID": 4840
+   },
+   "Group": "Chapter 2"
+  },
+  {
+   "Key": "Seq6A",
+   "Prefab": {
+    "m_FileID": 0,
+    "m_PathID": 6838
+   },
+   "Group": "Chapter 3"
+  },
+  {
+   "Key": "Seq6B",
+   "Prefab": {
+    "m_FileID": 0,
+    "m_PathID": 7275
+   },
+   "Group": "Chapter 3"
+  },
+  {
+   "Key": "Seq6C",
+   "Prefab": {
+    "m_FileID": 0,
+    "m_PathID": 10514
+   },
+   "Group": "Chapter 3"
+  },
+  {
+   "Key": "Seq7",
+   "Prefab": {
+    "m_FileID": 0,
+    "m_PathID": 4952
+   },
+   "Group": "Chapter 4"
+  },
+  {
+   "Key": "Seq8A",
+   "Prefab": {
+    "m_FileID": 0,
+    "m_PathID": 7126
+   },
+   "Group": "Chapter 5"
+  },
+  {
+   "Key": "Seq8B",
+   "Prefab": {
+    "m_FileID": 0,
+    "m_PathID": 3707
+   },
+   "Group": "Chapter 5"
+  },
+  {
+   "Key": "Seq9A",
+   "Prefab": {
+    "m_FileID": 0,
+    "m_PathID": 10556
+   },
+   "Group": "Chapter 6"
+  },
+  {
+   "Key": "Seq9B",
+   "Prefab": {
+    "m_FileID": 0,
+    "m_PathID": 4395
+   },
+   "Group": "Chapter 6"
+  },
+  {
+   "Key": "Seq9C",
+   "Prefab": {
+    "m_FileID": 0,
+    "m_PathID": 9804
+   },
+   "Group": "Chapter 6"
+  },
+  {
+   "Key": "Seq10A",
+   "Prefab": {
+    "m_FileID": 0,
+    "m_PathID": 9720
+   },
+   "Group": "Chapter 7"
+  },
+  {
+   "Key": "Seq10B",
+   "Prefab": {
+    "m_FileID": 0,
+    "m_PathID": 4321
+   },
+   "Group": "Chapter 7"
+  }
+ ]
+}

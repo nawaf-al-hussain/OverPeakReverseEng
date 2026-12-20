@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "NulliteStone (Title)",
+ "DefaultText": "Nullite Stone",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u7eb3\u83b1\u7279 \u77f3\u6750"
+  },
+  {
+   "Language": 2,
+   "Text": "Nullite Piedra"
+  },
+  {
+   "Language": 3,
+   "Text": "Nullite"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041d\u0430\u043b\u043b\u0430\u0439\u0442 \u041a\u0430\u043c\u0435\u043d\u044c"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30ca\u30e9\u30a4\u30c8 \u77f3"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub110\ub77c\uc774\ud2b8 \uc2a4\ud1a4"
+  },
+  {
+   "Language": 7,
+   "Text": "Nullite Stein"
+  },
+  {
+   "Language": 8,
+   "Text": "Nullite Pierre"
+  },
+  {
+   "Language": 9,
+   "Text": "Nullite"
+  },
+  {
+   "Language": 10,
+   "Text": "Nullite Ta\u015f"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e19\u0e31\u0e25\u0e44\u0e25\u0e15\u0e4c \u0e2b\u0e34\u0e19"
+  },
+  {
+   "Language": 12,
+   "Text": "Nullite \u0110\u00e1"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0646\u0627\u0644\u064a\u062a \u062d\u062c\u0631"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0928\u0932\u093e\u0907\u091f \u0938\u094d\u091f\u094b\u0928"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bb2\u0bcd\u0bb2\u0bc8\u0b9f\u0bcd \u0b95\u0bb2\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e0\u05d0\u05dc\u05d9\u05d9\u05d8"
+  },
+  {
+   "Language": 17,
+   "Text": "Nullite Pietra"
+  },
+  {
+   "Language": 18,
+   "Text": "Nullite Kamie\u0144"
+  },
+  {
+   "Language": 19,
+   "Text": "Nullite Batu"
+  },
+  {
+   "Language": 20,
+   "Text": "Nullite \u09aa\u09be\u09a5\u09b0"
+  },
+  {
+   "Language": 21,
+   "Text": "Nullite \u1000\u103b\u1031\u102c\u1000\u103a\u1005\u102c"
+  },
+  {
+   "Language": 22,
+   "Text": "Nullite Kamen"
+  },
+  {
+   "Language": 23,
+   "Text": "Nullite \u03a0\u03ad\u03c4\u03c1\u03b1"
+  },
+  {
+   "Language": 24,
+   "Text": "Nullite \u0d38\u0d4d\u0d31\u0d4d\u0d31\u0d4b\u0d7a"
+  },
+  {
+   "Language": 25,
+   "Text": "Nullite \u0938\u094d\u091f\u094b\u0928"
+  },
+  {
+   "Language": 26,
+   "Text": "Nullite Piatr\u0103"
+  },
+  {
+   "Language": 27,
+   "Text": "Nullite Bato"
+  },
+  {
+   "Language": 28,
+   "Text": "Nullite \u041a\u0430\u043c\u0456\u043d\u044c"
+  }
+ ]
+}

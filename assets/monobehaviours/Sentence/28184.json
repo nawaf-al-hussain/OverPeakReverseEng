@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "On",
+ "DefaultText": "On",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5f00"
+  },
+  {
+   "Language": 2,
+   "Text": "encendido"
+  },
+  {
+   "Language": 3,
+   "Text": "ativado"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0412\u043a\u043b."
+  },
+  {
+   "Language": 5,
+   "Text": "\u30aa\u30f3"
+  },
+  {
+   "Language": 6,
+   "Text": "\ucf1c\uc9d0"
+  },
+  {
+   "Language": 7,
+   "Text": "Ein"
+  },
+  {
+   "Language": 8,
+   "Text": "activ\u00e9"
+  },
+  {
+   "Language": 9,
+   "Text": "Aktif"
+  },
+  {
+   "Language": 10,
+   "Text": "A\u00e7\u0131k"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e1b\u0e34\u0e14"
+  },
+  {
+   "Language": 12,
+   "Text": "B\u1eadt"
+  },
+  {
+   "Language": 13,
+   "Text": "\u062a\u0634\u063a\u064a\u0644"
+  },
+  {
+   "Language": 14,
+   "Text": "\u091a\u093e\u0932\u0942"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b86\u0ba9\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e4\u05d5\u05e2\u05dc"
+  },
+  {
+   "Language": 17,
+   "Text": "Acceso"
+  },
+  {
+   "Language": 18,
+   "Text": "W\u0142"
+  },
+  {
+   "Language": 19,
+   "Text": "Hidup"
+  },
+  {
+   "Language": 20,
+   "Text": "\u099a\u09be\u09b2\u09c1"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1000\u102d\u102f\u1016\u103d\u1004\u1037\u103a\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Uklju\u010deno"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0395\u03bd\u03b5\u03c1\u03b3\u03cc"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d13\u0d7a"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0905\u0928"
+  },
+  {
+   "Language": 26,
+   "Text": "Pornit"
+  },
+  {
+   "Language": 27,
+   "Text": "Naka-on"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0423\u0432\u0456\u043c\u043a"
+  }
+ ]
+}

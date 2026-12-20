@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "MC_Intro (18)",
+ "DefaultText": "Now, I have these powers.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u73b0\u5728\uff0c\u6211\u62e5\u6709\u8fd9\u4e9b\u6743\u529b\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Ahora tengo estos poderes."
+  },
+  {
+   "Language": 3,
+   "Text": "Agora, eu tenho esses poderes."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0422\u0435\u043f\u0435\u0440\u044c \u0443 \u043c\u0435\u043d\u044f \u0435\u0441\u0442\u044c \u044d\u0442\u0438 \u0441\u043f\u043e\u0441\u043e\u0431\u043d\u043e\u0441\u0442\u0438."
+  },
+  {
+   "Language": 5,
+   "Text": "\u4eca\u3001\u79c1\u306b\u306f\u3053\u308c\u3089\u306e\u529b\u304c\u3042\u308a\u307e\u3059\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc774\uc81c \ub098\uc5d0\uac8c\ub294 \uc774\ub7ec\ud55c \ud798\uc774 \uc788\uc2b5\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "Jetzt habe ich diese Kr\u00e4fte."
+  },
+  {
+   "Language": 8,
+   "Text": "Maintenant, j'ai ces pouvoirs."
+  },
+  {
+   "Language": 9,
+   "Text": "Sekarang, saya memiliki kekuatan ini."
+  },
+  {
+   "Language": 10,
+   "Text": "Art\u0131k bu g\u00fc\u00e7lere sahibim."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e15\u0e2d\u0e19\u0e19\u0e35\u0e49 \u0e09\u0e31\u0e19\u0e21\u0e35\u0e1e\u0e25\u0e31\u0e07\u0e40\u0e2b\u0e25\u0e48\u0e32\u0e19\u0e35\u0e49\u0e41\u0e25\u0e49\u0e27"
+  },
+  {
+   "Language": 12,
+   "Text": "B\u00e2y gi\u1edd, t\u00f4i c\u00f3 nh\u1eefng s\u1ee9c m\u1ea1nh n\u00e0y."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u0622\u0646\u060c \u0644\u062f\u064a \u0647\u0630\u0647 \u0627\u0644\u0642\u0648\u0649."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0905\u092c, \u092e\u0947\u0930\u0947 \u092a\u093e\u0938 \u092f\u0947 \u0936\u0915\u094d\u0924\u093f\u092f\u093e\u0901 \u0939\u0948\u0902\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b87\u0baa\u0bcd\u0baa\u0bcb\u0ba4\u0bc1, \u200b\u200b\u0b8e\u0ba9\u0bcd\u0ba9\u0bbf\u0b9f\u0bae\u0bcd \u0b87\u0ba8\u0bcd\u0ba4 \u0b9a\u0b95\u0bcd\u0ba4\u0bbf\u0b95\u0bb3\u0bcd \u0b89\u0bb3\u0bcd\u0bb3\u0ba9."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e2\u05db\u05e9\u05d9\u05d5, \u05d9\u05e9 \u05dc\u05d9 \u05d0\u05ea \u05d4\u05db\u05d5\u05d7\u05d5\u05ea \u05d4\u05d0\u05dc\u05d4."
+  },
+  {
+   "Language": 17,
+   "Text": "Ora, ho questi poteri."
+  },
+  {
+   "Language": 18,
+   "Text": "Teraz mam te moce."
+  },
+  {
+   "Language": 19,
+   "Text": "Sekarang, saya mempunyai kuasa ini."
+  },
+  {
+   "Language": 20,
+   "Text": "\u098f\u0996\u09a8, \u0986\u09ae\u09be\u09b0 \u0995\u09be\u099b\u09c7 \u098f\u0987 \u0995\u09cd\u09b7\u09ae\u09a4\u09be \u0986\u099b\u09c7\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101a\u1001\u102f \u1000\u103b\u103d\u1014\u103a\u102f\u1015\u103a\u1010\u103d\u1004\u103a \u1024\u1005\u103d\u1019\u103a\u1038\u1021\u102c\u1038\u1019\u103b\u102c\u1038\u101b\u103e\u102d\u101e\u100a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Sada, ja imam te mo\u0107i."
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a4\u03ce\u03c1\u03b1, \u03ad\u03c7\u03c9 \u03b1\u03c5\u03c4\u03ad\u03c2 \u03c4\u03b9\u03c2 \u03b4\u03c5\u03bd\u03ac\u03bc\u03b5\u03b9\u03c2."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d07\u0d2a\u0d4d\u0d2a\u0d4b\u0d7e, \u0d0e\u0d28\u0d3f\u0d15\u0d4d\u0d15\u0d4d \u0d08 \u0d36\u0d15\u0d4d\u0d24\u0d3f\u0d15\u0d33\u0d41\u0d23\u0d4d\u0d1f\u0d4d."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0905\u092c, \u092e\u0938\u0901\u0917 \u092f\u0940 \u0936\u0915\u094d\u0924\u093f\u0939\u0930\u0942 \u091b\u0928\u094d\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Acum, am aceste puteri."
+  },
+  {
+   "Language": 27,
+   "Text": "Ngayon, mayroon akong mga kapangyarihang ito."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0422\u0435\u043f\u0435\u0440 \u044f \u043c\u0430\u044e \u0446\u0456 \u043f\u043e\u0432\u043d\u043e\u0432\u0430\u0436\u0435\u043d\u043d\u044f."
+  }
+ ]
+}

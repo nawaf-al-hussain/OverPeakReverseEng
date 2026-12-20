@@ -1,0 +1,63 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 526
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 35198599168
+ },
+ "m_Name": "",
+ "UE_Panel": {
+  "m_FileID": 0,
+  "m_PathID": 84906
+ },
+ "UE_WatchAd": {
+  "m_FileID": 0,
+  "m_PathID": 85869
+ },
+ "UE_Back": {
+  "m_FileID": 0,
+  "m_PathID": 89420
+ },
+ "UE_Preview": {
+  "m_FileID": 0,
+  "m_PathID": 85014
+ },
+ "UE_Clip": {
+  "m_FileID": 2,
+  "m_PathID": 743
+ },
+ "UE_RewardedAd": {
+  "m_FileID": 0,
+  "m_PathID": 85234
+ },
+ "UE_TimerPanel": {
+  "m_FileID": 0,
+  "m_PathID": 313
+ },
+ "UE_Timer": {
+  "m_FileID": 0,
+  "m_PathID": 85420
+ },
+ "UE_Placement": "Unlimited_Boost",
+ "UE_AutoOpenMinDrains": 2,
+ "UE_AutoOpenMaxDrains": 3,
+ "ST_OutfitMenu": {
+  "m_FileID": 0,
+  "m_PathID": 85526
+ },
+ "ST_RewardedAd": {
+  "m_FileID": 0,
+  "m_PathID": 85109
+ },
+ "ST_Placement": "TrySuit",
+ "Revive_RewardedAd": {
+  "m_FileID": 0,
+  "m_PathID": 85234
+ },
+ "RV_Placement": "Revive",
+ "TransitionSpeed": 8.0,
+ "PopInScale": 1.100000023841858
+}

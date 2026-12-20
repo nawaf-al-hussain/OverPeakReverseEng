@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_02 (BumpReaction) (Fanatic) (0) (0)",
+ "DefaultText": "You think that's funny?!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4f60\u89c9\u5f97\u8fd9\u5f88\u6709\u8da3\u5417\uff1f\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00bfCrees que es gracioso?"
+  },
+  {
+   "Language": 3,
+   "Text": "Voc\u00ea acha isso engra\u00e7ado?!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0414\u0443\u043c\u0430\u0435\u0448\u044c, \u044d\u0442\u043e \u0441\u043c\u0435\u0448\u043d\u043e?!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u305d\u308c\u306f\u9762\u767d\u3044\u3068\u601d\u3044\u307e\u3059\u304b?!"
+  },
+  {
+   "Language": 6,
+   "Text": "\uadf8\uac8c \uc7ac\ubbf8\uc788\ub2e4\uace0 \uc0dd\uac01\ud558\uc2dc\ub098\uc694?!"
+  },
+  {
+   "Language": 7,
+   "Text": "Du findest das lustig?!"
+  },
+  {
+   "Language": 8,
+   "Text": "Vous trouvez \u00e7a dr\u00f4le ?!"
+  },
+  {
+   "Language": 9,
+   "Text": "Menurutmu itu lucu?!"
+  },
+  {
+   "Language": 10,
+   "Text": "Bunun komik oldu\u011funu mu d\u00fc\u015f\u00fcn\u00fcyorsun?"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e04\u0e34\u0e14\u0e27\u0e48\u0e32\u0e15\u0e25\u0e01\u0e40\u0e2b\u0e23\u0e2d?!"
+  },
+  {
+   "Language": 12,
+   "Text": "B\u1ea1n ngh\u0129 \u0111i\u1ec1u \u0111\u00f3 th\u1eadt bu\u1ed3n c\u01b0\u1eddi?!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0647\u0644 \u062a\u0639\u062a\u0642\u062f \u0623\u0646 \u0647\u0630\u0627 \u0645\u0636\u062d\u0643\u061f!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0906\u092a\u0915\u094b \u0932\u0917\u0924\u093e \u0939\u0948 \u0915\u093f \u092f\u0939 \u0939\u093e\u0938\u094d\u092f\u093e\u0938\u094d\u092a\u0926 \u0939\u0948?!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b87\u0ba4\u0bc1 \u0bb5\u0bc7\u0b9f\u0bbf\u0b95\u0bcd\u0b95\u0bc8\u0baf\u0bbe\u0ba9\u0ba4\u0bc1 \u0b8e\u0ba9\u0bcd\u0bb1\u0bc1 \u0ba8\u0bbf\u0ba9\u0bc8\u0b95\u0bcd\u0b95\u0bbf\u0bb1\u0bc0\u0bb0\u0bcd\u0b95\u0bb3\u0bbe?!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05ea\u05d4 \u05d7\u05d5\u05e9\u05d1 \u05e9\u05d6\u05d4 \u05de\u05e6\u05d7\u05d9\u05e7?!"
+  },
+  {
+   "Language": 17,
+   "Text": "Pensi che sia divertente?!"
+  },
+  {
+   "Language": 18,
+   "Text": "My\u015blisz, \u017ce to zabawne?!"
+  },
+  {
+   "Language": 19,
+   "Text": "Anda rasa itu kelakar?!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09aa\u09a8\u09bf \u098f\u099f\u09be \u09ae\u099c\u09be\u09b0 \u09ae\u09a8\u09c7 \u0995\u09b0\u09c7\u09a8?!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u1032\u1012\u102b \u101b\u101a\u103a\u1005\u101b\u102c\u101c\u102d\u102f\u1037 \u1011\u1004\u103a\u101e\u101c\u102c\u1038\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Mislite da je to smije\u0161no?!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039d\u03bf\u03bc\u03af\u03b6\u03b5\u03b9\u03c2 \u03cc\u03c4\u03b9 \u03b5\u03af\u03bd\u03b1\u03b9 \u03b1\u03c3\u03c4\u03b5\u03af\u03bf;!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d05\u0d24\u0d4d \u0d24\u0d2e\u0d3e\u0d36\u0d2f\u0d3e\u0d23\u0d46\u0d28\u0d4d\u0d28\u0d4d \u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d7e \u0d15\u0d30\u0d41\u0d24\u0d41\u0d28\u0d4d\u0d28\u0d41\u0d23\u0d4d\u0d1f\u0d4b?!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u092a\u093e\u0908\u0932\u093e\u0908 \u0924\u094d\u092f\u094b \u0939\u093e\u0938\u094d\u092f\u093e\u0938\u094d\u092a\u0926 \u0932\u093e\u0917\u094d\u091b?!"
+  },
+  {
+   "Language": 26,
+   "Text": "Crezi c\u0103 e amuzant?!"
+  },
+  {
+   "Language": 27,
+   "Text": "Tingin mo nakakatawa?!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0414\u0443\u043c\u0430\u0454\u0442\u0435, \u0446\u0435 \u0441\u043c\u0456\u0448\u043d\u043e?!"
+  }
+ ]
+}

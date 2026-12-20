@@ -1,0 +1,104 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 311
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 4110417920
+ },
+ "m_Name": "",
+ "OptionsContainer": {
+  "m_FileID": 0,
+  "m_PathID": 112
+ },
+ "GameOptionsContainer": {
+  "m_FileID": 0,
+  "m_PathID": 194
+ },
+ "GameSettings": {
+  "m_FileID": 0,
+  "m_PathID": 1571
+ },
+ "DisplaySettings": {
+  "m_FileID": 0,
+  "m_PathID": 1779
+ },
+ "AudioSettings": {
+  "m_FileID": 0,
+  "m_PathID": 1823
+ },
+ "GraphicsSettings": {
+  "m_FileID": 0,
+  "m_PathID": 1642
+ },
+ "ControlSettings": {
+  "m_FileID": 0,
+  "m_PathID": 1690
+ },
+ "GameSettingsPage": {
+  "m_FileID": 0,
+  "m_PathID": 1972
+ },
+ "DisplaySettingsPage": {
+  "m_FileID": 0,
+  "m_PathID": 1891
+ },
+ "AudioSettingsPage": {
+  "m_FileID": 0,
+  "m_PathID": 1939
+ },
+ "GraphicsSettingsPage": {
+  "m_FileID": 0,
+  "m_PathID": 1885
+ },
+ "ControlSettingsPage": {
+  "m_FileID": 0,
+  "m_PathID": 2035
+ },
+ "Container_Template": {
+  "category": "Interface",
+  "id": "GameOptions",
+  "index": 0
+ },
+ "Button_Template": {
+  "category": "Interface",
+  "id": "GameOptions",
+  "index": 1
+ },
+ "Slider_Template": {
+  "category": "Interface",
+  "id": "GameOptions",
+  "index": 2
+ },
+ "Separator_Template": {
+  "category": "Interface",
+  "id": "GameOptions",
+  "index": 3
+ },
+ "LanguageSelector": {
+  "category": "Interface",
+  "id": "GameOptions",
+  "index": 4
+ },
+ "PreviewContainer": {
+  "m_FileID": 0,
+  "m_PathID": 169
+ },
+ "DescriptionText": {
+  "m_FileID": 0,
+  "m_PathID": 1533
+ },
+ "PreviewImage": {
+  "m_FileID": 0,
+  "m_PathID": 1650
+ },
+ "AmbientOcclusion_NotSupport": {
+  "category": "General",
+  "id": "Game Settings",
+  "index": 0
+ },
+ "LoadSettingsOnStart": 1,
+ "SaveOnChange": 1
+}

@@ -1,0 +1,59 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 44845498368
+ },
+ "m_Name": "PrismNewsFall",
+ "target": 1,
+ "amplitude": 4.0,
+ "frequency": 6.0,
+ "duration": 2.0,
+ "blendOverLifetime": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.00714111328125,
+    "inSlope": -0.004164934623986483,
+    "outSlope": -0.004164934623986483,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.46351107954978943
+   },
+   {
+    "time": 0.6291341185569763,
+    "value": 1.0,
+    "inSlope": 0.035152047872543335,
+    "outSlope": 0.035152047872543335,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.5106294751167297
+   },
+   {
+    "time": 0.8197129368782043,
+    "value": 1.0041418075561523,
+    "inSlope": -0.036446064710617065,
+    "outSlope": -0.036446064710617065,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.9998078346252441,
+    "value": 0.0008257627487182617,
+    "inSlope": -0.06402945518493652,
+    "outSlope": -0.06402945518493652,
+    "weightedMode": 0,
+    "inWeight": 0.5518965125083923,
+    "outWeight": 0.36102280020713806
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ }
+}

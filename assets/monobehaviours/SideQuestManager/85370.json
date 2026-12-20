@@ -1,0 +1,683 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 379
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 12784238592
+ },
+ "m_Name": "",
+ "CurrentActiveQuest": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "Difficulty": {
+  "m_FileID": 2,
+  "m_PathID": 4275
+ },
+ "CrimePreset": {
+  "category": "Quest",
+  "id": "Crime"
+ },
+ "CrimePoints": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 28682
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 37794
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 32265
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 33315
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 35076
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 25459
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 30302
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 33107
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 22988
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 33896
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 35815
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 33870
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 42994
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 44036
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 33856
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 34354
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 25020
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 33868
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 44011
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28057
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 25385
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28561
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 25465
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 33316
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 38365
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27418
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 23842
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27618
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27986
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 33188
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 38169
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27993
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27905
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29904
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 38665
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27958
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 33205
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 35031
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 34419
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 38125
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 43139
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 24872
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 30495
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 30483
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27562
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 34426
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 36202
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 34789
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 35383
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 33225
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 35546
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 40464
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27992
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 33771
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 43004
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29927
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 25913
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 22587
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 33329
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28253
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 34955
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 38544
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 36207
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 32631
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28470
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 23972
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27669
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 33859
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 36138
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 35544
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 37734
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28765
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 34068
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 34284
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29143
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 32875
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 32707
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 39900
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 39237
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 33104
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 22820
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 22639
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 25059
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 23347
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 25026
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27429
+  }
+ ],
+ "StuckPreset": {
+  "category": "Quest",
+  "id": "Stuck",
+  "index": 1
+ },
+ "StuckGroups": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 27995
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 34589
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28756
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 38144
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 23223
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 34893
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 40139
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29151
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 32882
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 43112
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 30023
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 37736
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 32987
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 43196
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 37869
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 25778
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 30498
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 25790
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 43206
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 37733
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 39283
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 36038
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 25258
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 38407
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 39983
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 23549
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 38660
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 30009
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 39178
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28265
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 35833
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 33335
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 35529
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 40131
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29180
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29417
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 38135
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28370
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 43109
+  }
+ ],
+ "WaterRescuePreset": {
+  "category": "Quest",
+  "id": "SwimRescue",
+  "index": 0
+ },
+ "WaterRescuePoint": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 33216
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 30491
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 35744
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 22617
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 35224
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 38011
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29430
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 37718
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 41491
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 40223
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 22580
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 32914
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28664
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27667
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 25017
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 40442
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 24988
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 24874
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27940
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 39378
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 22647
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 43107
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 38068
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 32629
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29935
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28058
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 23240
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 41493
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 38277
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27984
+  }
+ ],
+ "BuildingFirePreset": {
+  "category": "Quest",
+  "id": "BuildingFire",
+  "index": 1
+ },
+ "PlaneFallPreset": {
+  "category": "Quest",
+  "id": "PlaneFall",
+  "index": 0
+ },
+ "PlaneSpawnArea": {
+  "m_FileID": 0,
+  "m_PathID": 85241
+ },
+ "MeteorPreset": {
+  "category": "Quest",
+  "id": "Meteor",
+  "index": 1
+ },
+ "MeteorSpawnArea": {
+  "m_FileID": 0,
+  "m_PathID": 85241
+ }
+}

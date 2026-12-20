@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Doctor4_TalkEnd (9)",
+ "DefaultText": "stripping away the very thing that makes you special.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5265\u79bb\u90a3\u4e9b\u8ba9\u4f60\u4e0e\u4f17\u4e0d\u540c\u7684\u4e1c\u897f\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "eliminando aquello que te hace especial."
+  },
+  {
+   "Language": 3,
+   "Text": "eliminando exatamente aquilo que o torna especial."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0438\u0437\u0431\u0430\u0432\u043b\u044f\u0435\u0442 \u0432\u0430\u0441 \u043e\u0442 \u0442\u043e\u0433\u043e, \u0447\u0442\u043e \u0434\u0435\u043b\u0430\u0435\u0442 \u0432\u0430\u0441 \u043e\u0441\u043e\u0431\u0435\u043d\u043d\u044b\u043c."
+  },
+  {
+   "Language": 5,
+   "Text": "\u3042\u306a\u305f\u3092\u7279\u5225\u306b\u3059\u308b\u3082\u306e\u305d\u306e\u3082\u306e\u3092\u305d\u304e\u843d\u3068\u3057\u307e\u3059\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub294 \ub2f9\uc2e0\uc744 \ud2b9\ubcc4\ud558\uac8c \ub9cc\ub4dc\ub294 \ubc14\ub85c \uadf8 \uac83\uc744 \uc81c\uac70\ud569\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "entfernt genau das, was Sie besonders macht."
+  },
+  {
+   "Language": 8,
+   "Text": "\u00e9limine ce qui vous rend sp\u00e9cial."
+  },
+  {
+   "Language": 9,
+   "Text": "menghilangkan hal-hal yang membuat Anda istimewa."
+  },
+  {
+   "Language": 10,
+   "Text": "sizi \u00f6zel k\u0131lan her \u015feyi ortadan kald\u0131r\u0131yor."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e02\u0e08\u0e31\u0e14\u0e2a\u0e34\u0e48\u0e07\u0e17\u0e35\u0e48\u0e17\u0e33\u0e43\u0e2b\u0e49\u0e04\u0e38\u0e13\u0e1e\u0e34\u0e40\u0e28\u0e29\u0e2d\u0e2d\u0e01\u0e44\u0e1b"
+  },
+  {
+   "Language": 12,
+   "Text": "t\u01b0\u1edbc \u0111i \u0111i\u1ec1u khi\u1ebfn b\u1ea1n tr\u1edf n\u00ean \u0111\u1eb7c bi\u1ec7t."
+  },
+  {
+   "Language": 13,
+   "Text": "\u062a\u062c\u0631\u064a\u062f \u0627\u0644\u0634\u064a\u0621 \u0627\u0644\u0630\u064a \u064a\u062c\u0639\u0644\u0643 \u0645\u0645\u064a\u0632\u064b\u0627."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0909\u0938 \u091a\u0940\u091c\u093c \u0915\u094b \u091b\u0940\u0928 \u0930\u0939\u093e \u0939\u0948 \u091c\u094b \u0906\u092a\u0915\u094b \u0935\u093f\u0936\u0947\u0937 \u092c\u0928\u093e\u0924\u0940 \u0939\u0948\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bc8 \u0b9a\u0bbf\u0bb1\u0baa\u0bcd\u0baa\u0bc1\u0bb1\u0b9a\u0bcd \u0b9a\u0bc6\u0baf\u0bcd\u0baf\u0bc1\u0bae\u0bcd \u0bb5\u0bbf\u0bb7\u0baf\u0ba4\u0bcd\u0ba4\u0bc8 \u0ba8\u0bc0\u0b95\u0bcd\u0b95\u0bc1\u0b95\u0bbf\u0bb1\u0ba4\u0bc1."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05de\u05e1\u05d9\u05e8 \u05d0\u05ea \u05e2\u05e6\u05dd \u05d4\u05d3\u05d1\u05e8 \u05e9\u05e2\u05d5\u05e9\u05d4 \u05d0\u05d5\u05ea\u05da \u05de\u05d9\u05d5\u05d7\u05d3."
+  },
+  {
+   "Language": 17,
+   "Text": "eliminando ci\u00f2 che ti rende speciale."
+  },
+  {
+   "Language": 18,
+   "Text": "pozbawia Ci\u0119 tego, co czyni Ci\u0119 wyj\u0105tkowym."
+  },
+  {
+   "Language": 19,
+   "Text": "menanggalkan perkara yang menjadikan anda istimewa."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09aa\u09a8\u09be\u0995\u09c7 \u09ac\u09bf\u09b6\u09c7\u09b7 \u0995\u09b0\u09c7 \u09a4\u09cb\u09b2\u09c7 \u098f\u09ae\u09a8 \u099c\u09bf\u09a8\u09bf\u09b8\u099f\u09bf \u09b8\u09b0\u09bf\u09af\u09bc\u09c7 \u09a8\u09bf\u099a\u09cd\u099b\u09c7\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101e\u1004\u1037\u103a\u1021\u102c\u1038 \u1021\u1011\u1030\u1038\u1016\u103c\u1005\u103a\u1005\u1031\u101e\u1031\u102c \u1021\u101b\u102c\u1021\u102c\u1038 \u1016\u101a\u103a\u1011\u102f\u1010\u103a\u101c\u102d\u102f\u1000\u103a\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "skidaju\u0107i upravo ono \u0161to vas \u010dini posebnim."
+  },
+  {
+   "Language": 23,
+   "Text": "\u03b1\u03c6\u03b1\u03b9\u03c1\u03b5\u03af \u03b1\u03c5\u03c4\u03cc \u03b1\u03ba\u03c1\u03b9\u03b2\u03ce\u03c2 \u03c0\u03bf\u03c5 \u03c3\u03b1\u03c2 \u03ba\u03ac\u03bd\u03b5\u03b9 \u03be\u03b5\u03c7\u03c9\u03c1\u03b9\u03c3\u03c4\u03bf\u03cd\u03c2."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d33\u0d46 \u0d38\u0d35\u0d3f\u0d36\u0d47\u0d37\u0d2e\u0d3e\u0d15\u0d4d\u0d15\u0d41\u0d28\u0d4d\u0d28 \u0d15\u0d3e\u0d30\u0d4d\u0d2f\u0d02 \u0d24\u0d28\u0d4d\u0d28\u0d46 \u0d07\u0d32\u0d4d\u0d32\u0d3e\u0d24\u0d3e\u0d15\u0d4d\u0d15\u0d41\u0d28\u0d4d\u0d28\u0d41."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0932\u0947 \u0924\u092a\u093e\u0908\u0932\u093e\u0908 \u0935\u093f\u0936\u0947\u0937 \u092c\u0928\u093e\u0909\u0901\u091b\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "dezbr\u0103c\u00e2nd exact lucrul care te face special."
+  },
+  {
+   "Language": 27,
+   "Text": "tinatanggal ang mismong bagay na nagpapaespesyal sa iyo."
+  },
+  {
+   "Language": 28,
+   "Text": "\u043f\u043e\u0437\u0431\u0430\u0432\u043b\u044f\u0454 \u0432\u0456\u0434 \u0442\u043e\u0433\u043e, \u0449\u043e \u0440\u043e\u0431\u0438\u0442\u044c \u0432\u0430\u0441 \u043e\u0441\u043e\u0431\u043b\u0438\u0432\u0438\u043c."
+  }
+ ]
+}

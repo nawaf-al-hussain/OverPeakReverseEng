@@ -1,0 +1,20 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 653
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 12968787968
+ },
+ "m_Name": "",
+ "PlaySfx": 1,
+ "Sfx": 0,
+ "Volume": 1.0,
+ "Social": 0,
+ "Message": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

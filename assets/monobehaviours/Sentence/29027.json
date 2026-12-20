@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Doomed (Name)",
+ "DefaultText": "DOOMED",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6ce8\u5b9a"
+  },
+  {
+   "Language": 2,
+   "Text": "CONDENADO"
+  },
+  {
+   "Language": 3,
+   "Text": "CONDENADO"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041e\u0411\u0420\u0415\u0427\u0415\u041d"
+  },
+  {
+   "Language": 5,
+   "Text": "\u904b\u547d"
+  },
+  {
+   "Language": 6,
+   "Text": "\ud30c\uba78"
+  },
+  {
+   "Language": 7,
+   "Text": "Zum Scheitern verurteilt"
+  },
+  {
+   "Language": 8,
+   "Text": "CONDAMN\u00c9"
+  },
+  {
+   "Language": 9,
+   "Text": "HANCUR"
+  },
+  {
+   "Language": 10,
+   "Text": "KIYAMETL\u0130"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e16\u0e36\u0e07\u0e27\u0e32\u0e23\u0e30\u0e41\u0e25\u0e49\u0e27"
+  },
+  {
+   "Language": 12,
+   "Text": "TUY\u1ec6T V\u1edcI"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0645\u062d\u0643\u0648\u0645 \u0639\u0644\u064a\u0647 \u0628\u0627\u0644\u0641\u0634\u0644"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092c\u0930\u094d\u092c\u093e\u0926"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b9f\u0bc2\u0bae\u0bcd\u0b9f\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e0\u05d9\u05d3\u05d5\u05df"
+  },
+  {
+   "Language": 17,
+   "Text": "CONDANNATO"
+  },
+  {
+   "Language": 18,
+   "Text": "Skazany"
+  },
+  {
+   "Language": 19,
+   "Text": "TERAKHIR"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a7\u09cd\u09ac\u0982\u09b8\u09aa\u09cd\u09b0\u09be\u09aa\u09cd\u09a4"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101e\u1031\u1014\u1010\u103a\u1016\u103c\u1004\u1037\u103a \u1015\u1005\u103a\u1011\u102c\u1038\u101e\u100a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "OSU\u0110EN NA PROPAST"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039a\u0391\u03a4\u0391\u0394\u0399\u039a\u0391\u03a3\u039c\u0395\u039d\u039f\u03a3"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d21\u0d42\u0d02\u0d21\u0d4d"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0921\u0942\u092e\u094d\u0921"
+  },
+  {
+   "Language": 26,
+   "Text": "DOOMED"
+  },
+  {
+   "Language": 27,
+   "Text": "MATUTUWA"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041f\u0420\u0418\u0420\u0415\u0427\u0415\u041d\u0418\u0419"
+  }
+ ]
+}

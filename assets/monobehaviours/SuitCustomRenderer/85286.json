@@ -1,0 +1,173 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 304
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 47009759232
+ },
+ "m_Name": "",
+ "_enable": 1,
+ "_pivot": {
+  "m_FileID": 0,
+  "m_PathID": 22387
+ },
+ "_yawPitch": {
+  "x": -5.0,
+  "y": 200.0
+ },
+ "_offset": {
+  "x": 0.5,
+  "y": 1.0,
+  "z": -8.0
+ },
+ "_orthoSize": 1.5,
+ "_camera": {
+  "m_FileID": 0,
+  "m_PathID": 44095
+ },
+ "_senarios": [
+  {
+   "_animationName": "MenuPose_01",
+   "_orthoSize": 0.10000000149011612,
+   "_yawPitch": {
+    "x": -5.0,
+    "y": 200.0
+   },
+   "_offset": {
+    "x": 0.5,
+    "y": 2.0,
+    "z": -8.0
+   },
+   "_spin": 0,
+   "_instant": 1,
+   "_teethGrin": 0.0,
+   "_windMain": 30.0,
+   "_windTurbulence": 0.5,
+   "_windDirectionAngleX": 45.0,
+   "_windDirectionAngleY": 90.0
+  },
+  {
+   "_animationName": "Idle",
+   "_orthoSize": 0.75,
+   "_yawPitch": {
+    "x": -8.0,
+    "y": 180.0
+   },
+   "_offset": {
+    "x": 0.5,
+    "y": 4.050000190734863,
+    "z": -7.0
+   },
+   "_spin": 0,
+   "_instant": 1,
+   "_teethGrin": 0.0,
+   "_windMain": 30.0,
+   "_windTurbulence": 1.0,
+   "_windDirectionAngleX": 0.0,
+   "_windDirectionAngleY": 0.0
+  },
+  {
+   "_animationName": "MenuPose_01",
+   "_orthoSize": 1.4500000476837158,
+   "_yawPitch": {
+    "x": -5.0,
+    "y": 200.0
+   },
+   "_offset": {
+    "x": 0.5,
+    "y": 1.0,
+    "z": -8.0
+   },
+   "_spin": 0,
+   "_instant": 1,
+   "_teethGrin": 0.0,
+   "_windMain": 30.0,
+   "_windTurbulence": 0.5,
+   "_windDirectionAngleX": 45.0,
+   "_windDirectionAngleY": 90.0
+  },
+  {
+   "_animationName": "ZapShooter",
+   "_orthoSize": 0.20000000298023224,
+   "_yawPitch": {
+    "x": -20.0,
+    "y": 175.0
+   },
+   "_offset": {
+    "x": -0.18000000715255737,
+    "y": 0.8999999761581421,
+    "z": -7.460000038146973
+   },
+   "_spin": 0,
+   "_instant": 0,
+   "_teethGrin": 0.0,
+   "_windMain": 30.0,
+   "_windTurbulence": 0.0,
+   "_windDirectionAngleX": 0.0,
+   "_windDirectionAngleY": 0.0
+  }
+ ],
+ "currentSenario": 2,
+ "_zoomSenario": {
+  "_animationName": "",
+  "_orthoSize": 0.3499999940395355,
+  "_yawPitch": {
+   "x": -2.9700000286102295,
+   "y": 175.0
+  },
+  "_offset": {
+   "x": 0.5,
+   "y": 1.7599999904632568,
+   "z": -7.460000038146973
+  },
+  "_spin": 0,
+  "_instant": 0,
+  "_teethGrin": 0.0,
+  "_windMain": 0.0,
+  "_windTurbulence": 0.0,
+  "_windDirectionAngleX": 0.0,
+  "_windDirectionAngleY": 0.0
+ },
+ "controller": {
+  "m_FileID": 2,
+  "m_PathID": 662
+ },
+ "Viewport": {
+  "m_FileID": 0,
+  "m_PathID": 85016
+ },
+ "_resolutionScale": 0.75,
+ "ImageMaterial": {
+  "m_FileID": 3,
+  "m_PathID": 463
+ },
+ "DissolveDuration": 0.3499999940395355,
+ "_suit": {
+  "m_FileID": 0,
+  "m_PathID": 85320
+ },
+ "PreviewLayer": "MenuRenderer",
+ "LoadSavedSuitOnStart": 1,
+ "TeethGrinLerpSpeed": 5.0,
+ "WindRelativeTransform": {
+  "m_FileID": 0,
+  "m_PathID": 22339
+ },
+ "OverrideAmbient": 1,
+ "AmbientColor": {
+  "r": 0.6509804129600525,
+  "g": 0.6509804129600525,
+  "b": 0.6509804129600525,
+  "a": 1.0
+ },
+ "DisableShadows": 1,
+ "DragArea": {
+  "m_FileID": 0,
+  "m_PathID": 84525
+ },
+ "_dragZoom": 0.0,
+ "_dragRotate": 357.25
+}

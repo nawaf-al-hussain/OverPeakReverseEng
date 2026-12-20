@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20434649088
+ },
+ "m_Name": "BigBIte_Fracture_VATAsset",
+ "mesh": {
+  "m_FileID": 0,
+  "m_PathID": 994
+ },
+ "material": {
+  "m_FileID": 0,
+  "m_PathID": 211
+ },
+ "animationTexture": {
+  "m_FileID": 0,
+  "m_PathID": 516
+ },
+ "legacyAnimationClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "cellCount": 15,
+ "frameCount": 61,
+ "fps": 15.0,
+ "duration": 4.0
+}

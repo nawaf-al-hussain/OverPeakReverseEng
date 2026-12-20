@@ -1,0 +1,28 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 309
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 11995709440
+ },
+ "m_Name": "",
+ "HudSize": {
+  "m_FileID": 3,
+  "m_PathID": 268
+ },
+ "ControlSize": {
+  "m_FileID": 3,
+  "m_PathID": 269
+ },
+ "ControlsOpacity": {
+  "m_FileID": 3,
+  "m_PathID": 267
+ },
+ "Sensitivity": {
+  "m_FileID": 3,
+  "m_PathID": 270
+ }
+}

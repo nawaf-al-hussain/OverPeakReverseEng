@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_01 (Praising) (2) (0)",
+ "DefaultText": "Always good seeing you around!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5f88\u9ad8\u5174\u89c1\u5230\u4f60\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1Siempre es un placer verte por aqu\u00ed!"
+  },
+  {
+   "Language": 3,
+   "Text": "\u00c9 sempre bom ver voc\u00ea por a\u00ed!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0412\u0441\u0435\u0433\u0434\u0430 \u043f\u0440\u0438\u044f\u0442\u043d\u043e \u0432\u0438\u0434\u0435\u0442\u044c \u0432\u0430\u0441!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u3044\u3064\u3082\u3088\u308d\u3057\u304f\u304a\u9858\u3044\u3057\u307e\u3059\uff01"
+  },
+  {
+   "Language": 6,
+   "Text": "\ud56d\uc0c1 \ub9cc\ub098\uc11c \ubc18\uac00\uc6cc\uc694!"
+  },
+  {
+   "Language": 7,
+   "Text": "Es ist immer sch\u00f6n, Sie hier zu sehen!"
+  },
+  {
+   "Language": 8,
+   "Text": "Toujours heureux de vous revoir\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "Selalu senang bertemu Anda!"
+  },
+  {
+   "Language": 10,
+   "Text": "Seni etrafta g\u00f6rmek her zaman g\u00fczel!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e22\u0e34\u0e19\u0e14\u0e35\u0e40\u0e2a\u0e21\u0e2d\u0e17\u0e35\u0e48\u0e44\u0e14\u0e49\u0e1e\u0e1a\u0e04\u0e38\u0e13!"
+  },
+  {
+   "Language": 12,
+   "Text": "Lu\u00f4n vui m\u1eebng khi \u0111\u01b0\u1ee3c g\u1eb7p b\u1ea1n xung quanh!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u064a\u0633\u0639\u062f\u0646\u064a \u0631\u0624\u064a\u062a\u0643 \u062f\u0627\u0626\u0645\u064b\u0627!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0906\u092a\u0915\u094b \u0905\u092a\u0928\u0947 \u0906\u0938\u092a\u093e\u0938 \u0926\u0947\u0916\u0915\u0930 \u0939\u092e\u0947\u0936\u093e \u0905\u091a\u094d\u091b\u093e \u0932\u0917\u0924\u093e \u0939\u0948!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bc8\u0b9a\u0bcd \u0b9a\u0bc1\u0bb1\u0bcd\u0bb1\u0bbf\u0baa\u0bcd \u0baa\u0bbe\u0bb0\u0bcd\u0baa\u0bcd\u0baa\u0ba4\u0bc1 \u0b8e\u0baa\u0bcd\u0baa\u0bcb\u0ba4\u0bc1\u0bae\u0bcd \u0ba8\u0bb2\u0bcd\u0bb2\u0ba4\u0bc1!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05ea\u05de\u05d9\u05d3 \u05d8\u05d5\u05d1 \u05dc\u05e8\u05d0\u05d5\u05ea \u05d0\u05d5\u05ea\u05da \u05d1\u05e1\u05d1\u05d9\u05d1\u05d4!"
+  },
+  {
+   "Language": 17,
+   "Text": "\u00c8 sempre bello vederti in giro!"
+  },
+  {
+   "Language": 18,
+   "Text": "Zawsze mi\u0142o ci\u0119 widzie\u0107!"
+  },
+  {
+   "Language": 19,
+   "Text": "Sentiasa gembira dapat berjumpa dengan anda!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09aa\u09a8\u09be\u0995\u09c7 \u099a\u09be\u09b0\u09aa\u09be\u09b6\u09c7 \u09a6\u09c7\u0996\u09c7 \u09b8\u09ac\u09b8\u09ae\u09af\u09bc\u0987 \u09ad\u09be\u09b2\u09cb \u09b2\u09be\u0997\u09c7!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u1019\u103c\u1032\u1010\u1019\u103a\u1038 \u1019\u1004\u103a\u1038\u1000\u102d\u102f \u1010\u103d\u1031\u1037\u101b\u1010\u102c \u1000\u1031\u102c\u1004\u103a\u1038\u1015\u102b\u1010\u101a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Uvijek te je lijepo vidjeti!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a7\u03b1\u03af\u03c1\u03bf\u03bc\u03b1\u03b9 \u03c0\u03bf\u03c5 \u03c3\u03b1\u03c2 \u03b2\u03bb\u03ad\u03c0\u03c9 \u03c0\u03ac\u03bd\u03c4\u03b1!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d33\u0d46 \u0d1a\u0d41\u0d31\u0d4d\u0d31\u0d3f\u0d2a\u0d4d\u0d2a\u0d31\u0d4d\u0d31\u0d3f \u0d15\u0d3e\u0d23\u0d41\u0d28\u0d4d\u0d28\u0d24\u0d4d \u0d0e\u0d32\u0d4d\u0d32\u0d3e\u0d2f\u0d4d\u0d2a\u0d4d\u0d2a\u0d4b\u0d34\u0d41\u0d02 \u0d28\u0d32\u0d4d\u0d32\u0d24\u0d3e\u0d23\u0d4d!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u092a\u093e\u0908\u0932\u093e\u0908 \u0935\u0930\u093f\u092a\u0930\u093f \u0926\u0947\u0916\u0947\u0930 \u0938\u0927\u0948\u0902 \u0930\u093e\u092e\u094d\u0930\u094b \u0939\u0941\u0928\u094d\u091b!"
+  },
+  {
+   "Language": 26,
+   "Text": "\u00centotdeauna m\u0103 bucur s\u0103 te v\u0103d prin preajm\u0103!"
+  },
+  {
+   "Language": 27,
+   "Text": "Palaging magandang makita ka!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0417\u0430\u0432\u0436\u0434\u0438 \u0440\u0430\u0434\u0456 \u0431\u0430\u0447\u0438\u0442\u0438 \u0432\u0430\u0441 \u043f\u043e\u0440\u0443\u0447!"
+  }
+ ]
+}

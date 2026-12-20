@@ -1,0 +1,204 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 213
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 21458059264
+ },
+ "m_Name": "",
+ "Camera": {
+  "m_FileID": 0,
+  "m_PathID": 577
+ },
+ "TapToStartCameraAnimation": "CamStart_Hold",
+ "TouchToStartPanel": {
+  "m_FileID": 0,
+  "m_PathID": 1301
+ },
+ "InitialSetupCameraAnimation": "",
+ "InitialSetupCanvas": {
+  "m_FileID": 0,
+  "m_PathID": 1302
+ },
+ "InitialSetup": {
+  "m_FileID": 0,
+  "m_PathID": 1510
+ },
+ "MainMenuCameraAnimation": "CamStart",
+ "MainMenuCanvas": {
+  "m_FileID": 0,
+  "m_PathID": 1306
+ },
+ "MainMenuBottomBar": {
+  "m_FileID": 0,
+  "m_PathID": 981
+ },
+ "MainMenuTopBar": {
+  "m_FileID": 0,
+  "m_PathID": 955
+ },
+ "MainMenuCenterButtons": {
+  "m_FileID": 0,
+  "m_PathID": 1305
+ },
+ "OptionsCameraAnimation": "CamSky",
+ "GameOptions": {
+  "m_FileID": 0,
+  "m_PathID": 2005
+ },
+ "OptionsCanvas": {
+  "m_FileID": 0,
+  "m_PathID": 1300
+ },
+ "OptionsBackButton": {
+  "m_FileID": 0,
+  "m_PathID": 1585
+ },
+ "PlayScreenInterstitialAd": {
+  "m_FileID": 0,
+  "m_PathID": 1506
+ },
+ "PlayScreenRewardedAd": {
+  "m_FileID": 0,
+  "m_PathID": 1753
+ },
+ "PlayScreenAdPlacement": "",
+ "PlayScreenAdGraceEntries": 3,
+ "TouchToStartMusic": {
+  "m_FileID": 0,
+  "m_PathID": 568
+ },
+ "TouchToStartMusicFadeOut": 1.5,
+ "MainMenuMusic": {
+  "m_FileID": 0,
+  "m_PathID": 570
+ },
+ "MainMenuMusicStartTime": 66.5,
+ "MainMenuMusicFadeIn": 1.0,
+ "ExtraScreens": [
+  {
+   "Screen": 3,
+   "CameraAnimation": "CamStart",
+   "Canvas": {
+    "m_FileID": 0,
+    "m_PathID": 1304
+   },
+   "Content": {
+    "m_FileID": 0,
+    "m_PathID": 1085
+   },
+   "TransitionSpeed": 10.0
+  },
+  {
+   "Screen": 8,
+   "CameraAnimation": "CamSky",
+   "Canvas": {
+    "m_FileID": 0,
+    "m_PathID": 1327
+   },
+   "Content": {
+    "m_FileID": 0,
+    "m_PathID": 1208
+   },
+   "TransitionSpeed": 10.0
+  },
+  {
+   "Screen": 7,
+   "CameraAnimation": "CamSky",
+   "Canvas": {
+    "m_FileID": 0,
+    "m_PathID": 1329
+   },
+   "Content": {
+    "m_FileID": 0,
+    "m_PathID": 1198
+   },
+   "TransitionSpeed": 10.0
+  },
+  {
+   "Screen": 6,
+   "CameraAnimation": "CamSky",
+   "Canvas": {
+    "m_FileID": 0,
+    "m_PathID": 1334
+   },
+   "Content": {
+    "m_FileID": 0,
+    "m_PathID": 1234
+   },
+   "TransitionSpeed": 10.0
+  },
+  {
+   "Screen": 5,
+   "CameraAnimation": "CamSky",
+   "Canvas": {
+    "m_FileID": 0,
+    "m_PathID": 1331
+   },
+   "Content": {
+    "m_FileID": 0,
+    "m_PathID": 1285
+   },
+   "TransitionSpeed": 10.0
+  },
+  {
+   "Screen": 11,
+   "CameraAnimation": "CamSky",
+   "Canvas": {
+    "m_FileID": 0,
+    "m_PathID": 1330
+   },
+   "Content": {
+    "m_FileID": 0,
+    "m_PathID": 1218
+   },
+   "TransitionSpeed": 10.0
+  },
+  {
+   "Screen": 9,
+   "CameraAnimation": "CamSky",
+   "Canvas": {
+    "m_FileID": 0,
+    "m_PathID": 1323
+   },
+   "Content": {
+    "m_FileID": 0,
+    "m_PathID": 1226
+   },
+   "TransitionSpeed": 10.0
+  },
+  {
+   "Screen": 12,
+   "CameraAnimation": "CamSky",
+   "Canvas": {
+    "m_FileID": 0,
+    "m_PathID": 1326
+   },
+   "Content": {
+    "m_FileID": 0,
+    "m_PathID": 1235
+   },
+   "TransitionSpeed": 10.0
+  }
+ ],
+ "OtherPromotions": [],
+ "OtherPromotionChance": 0.5,
+ "OtherPromotionOffset": -1500.0,
+ "OtherPromotionSpeed": 6.0,
+ "OtherPromotionPriority": -10,
+ "TransitionSpeed": 8.0,
+ "CameraBlendTime": 0.3499999940395355,
+ "PopInScale": 1.0499999523162842,
+ "BottomBarOffset": -200.0,
+ "TopBarOffset": 200.0,
+ "CenterButtonsPopInScale": 0.8999999761581421,
+ "CenterButtonsFadeSpeed": 6.0,
+ "CenterButtonsDelay": 0.0,
+ "StartScreen": 0,
+ "TapAnywhereToStart": 1,
+ "TapToStartHandoverDelay": 1.2000000476837158,
+ "TapToStartCooldown": 1.0
+}

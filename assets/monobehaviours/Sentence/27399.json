@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Whyalive_MC (1)",
+ "DefaultText": "I killed you..",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6211\u6740\u4e86\u4f60.."
+  },
+  {
+   "Language": 2,
+   "Text": "Te mat\u00e9.."
+  },
+  {
+   "Language": 3,
+   "Text": "eu matei voc\u00ea.."
+  },
+  {
+   "Language": 4,
+   "Text": "\u042f \u0442\u0435\u0431\u044f \u0443\u0431\u0438\u043b.."
+  },
+  {
+   "Language": 5,
+   "Text": "\u79c1\u304c\u3042\u306a\u305f\u3092\u6bba\u3057\u307e\u3057\u305f\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub0b4\uac00 \ub110 \uc8fd\uc600\uc5b4.."
+  },
+  {
+   "Language": 7,
+   "Text": "Ich habe dich get\u00f6tet."
+  },
+  {
+   "Language": 8,
+   "Text": "Je t'ai tu\u00e9.."
+  },
+  {
+   "Language": 9,
+   "Text": "aku membunuhmu.."
+  },
+  {
+   "Language": 10,
+   "Text": "Seni \u00f6ld\u00fcrd\u00fcm.."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e09\u0e31\u0e19\u0e06\u0e48\u0e32\u0e41\u0e01.."
+  },
+  {
+   "Language": 12,
+   "Text": "T\u00f4i \u0111\u00e3 gi\u1ebft b\u1ea1n.."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0644\u0642\u062f \u0642\u062a\u0644\u062a\u0643.."
+  },
+  {
+   "Language": 14,
+   "Text": "\u092e\u0948\u0902\u0928\u0947 \u0924\u0941\u092e\u094d\u0939\u0947\u0902 \u092e\u093e\u0930 \u0921\u093e\u0932\u093e.."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b89\u0ba9\u0bcd\u0ba9\u0bc8 \u0b95\u0bca\u0ba9\u0bcd\u0bb1\u0bc7\u0ba9\u0bcd.."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05e8\u05d2\u05ea\u05d9 \u05d0\u05d5\u05ea\u05da.."
+  },
+  {
+   "Language": 17,
+   "Text": "Ti ho ucciso.."
+  },
+  {
+   "Language": 18,
+   "Text": "Zabi\u0142em ci\u0119.."
+  },
+  {
+   "Language": 19,
+   "Text": "Saya bunuh awak.."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09ae\u09bf \u09a4\u09cb\u09ae\u09be\u0995\u09c7 \u09ae\u09c7\u09b0\u09c7\u099b\u09bf.."
+  },
+  {
+   "Language": 21,
+   "Text": "\u1004\u102b\u1019\u1004\u103a\u1038\u1000\u102d\u102f\u101e\u1010\u103a\u1001\u1032\u1037\u1010\u101a\u103a.."
+  },
+  {
+   "Language": 22,
+   "Text": "Ubio sam te.."
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a3\u03b5 \u03c3\u03ba\u03cc\u03c4\u03c9\u03c3\u03b1.."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d1e\u0d3e\u0d7b \u0d28\u0d3f\u0d28\u0d4d\u0d28\u0d46 \u0d15\u0d4a\u0d28\u0d4d\u0d28\u0d41.."
+  },
+  {
+   "Language": 25,
+   "Text": "\u092e\u0948\u0932\u0947 \u0924\u093f\u092e\u0940\u0932\u093e\u0908 \u092e\u093e\u0930\u0947\u0964\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Te-am omor\u00e2t.."
+  },
+  {
+   "Language": 27,
+   "Text": "pinatay kita.."
+  },
+  {
+   "Language": 28,
+   "Text": "\u042f \u0432\u0431\u0438\u0432 \u0442\u0435\u0431\u0435.."
+  }
+ ]
+}

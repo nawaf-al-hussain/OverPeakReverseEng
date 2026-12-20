@@ -1,0 +1,141 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 620
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 15133048832
+ },
+ "m_Name": "",
+ "ChapterName": "Chapter 2 - To Space",
+ "ChapterIndex": 2,
+ "AutoStart": 1,
+ "UseSave": 1,
+ "UseProgression": 1,
+ "Progression": [
+  {
+   "QuestType": 0,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 2,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 1,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 4,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 0,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  }
+ ],
+ "ProgressionOnChapterStart": 0,
+ "AutoRequestQuests": 1,
+ "ProgressionDifficulty": {
+  "m_FileID": 2,
+  "m_PathID": 4276
+ },
+ "RequestDelay": 12.0,
+ "ShowProgressionOnHUD": 1,
+ "ProgressionIconUnrevealed": {
+  "m_FileID": 2,
+  "m_PathID": 672
+ },
+ "ProgressionIconRevealed": {
+  "m_FileID": 2,
+  "m_PathID": 702
+ },
+ "ActiveStep": 0,
+ "ToSpaceKey": "Seq4",
+ "BeachKey": "Seq5A",
+ "HeliMidKey": "Seq5B",
+ "HeliEndKey": "Seq5C",
+ "SpaceRegion": {
+  "m_FileID": 0,
+  "m_PathID": 88894
+ },
+ "BeachRegion": {
+  "m_FileID": 0,
+  "m_PathID": 88889
+ },
+ "AirportRegion": {
+  "m_FileID": 0,
+  "m_PathID": 88892
+ },
+ "HeliChase1": {
+  "m_FileID": 0,
+  "m_PathID": 87411
+ },
+ "HeliChase2": {
+  "m_FileID": 0,
+  "m_PathID": 91242
+ },
+ "Helicopter2": {
+  "m_FileID": 0,
+  "m_PathID": 91544
+ },
+ "DoctorFall": {
+  "m_FileID": 0,
+  "m_PathID": 85528
+ },
+ "toSpace": {
+  "m_FileID": 2,
+  "m_PathID": 4295
+ },
+ "crimes": {
+  "m_FileID": 2,
+  "m_PathID": 4310
+ },
+ "toBeach": {
+  "m_FileID": 2,
+  "m_PathID": 4294
+ },
+ "toAirport": {
+  "m_FileID": 2,
+  "m_PathID": 4307
+ },
+ "chaseHelicopter": {
+  "m_FileID": 2,
+  "m_PathID": 4299
+ },
+ "chaseHelicopter2": {
+  "m_FileID": 2,
+  "m_PathID": 4305
+ },
+ "catchDr": {
+  "m_FileID": 2,
+  "m_PathID": 4311
+ },
+ "AfterSpace": {
+  "m_FileID": 2,
+  "m_PathID": 4388
+ },
+ "Chill": {
+  "m_FileID": 2,
+  "m_PathID": 4393
+ },
+ "AfterBeach": {
+  "m_FileID": 2,
+  "m_PathID": 4390
+ },
+ "HeliChase": {
+  "m_FileID": 2,
+  "m_PathID": 4392
+ },
+ "AfterHeliChase": {
+  "m_FileID": 2,
+  "m_PathID": 4391
+ }
+}

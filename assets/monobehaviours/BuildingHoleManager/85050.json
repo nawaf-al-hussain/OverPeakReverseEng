@@ -1,0 +1,54 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 88
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10586423296
+ },
+ "m_Name": "",
+ "hole": {
+  "m_FileID": 2,
+  "m_PathID": 4691
+ },
+ "wallHoleCover": {
+  "category": "Destruction",
+  "id": "Building",
+  "index": 0
+ },
+ "OutsideHoleParticle": {
+  "category": "Destruction",
+  "id": "Building",
+  "index": 1
+ },
+ "SmallRoomHoleParticle": {
+  "category": "Destruction",
+  "id": "Building",
+  "index": 2
+ },
+ "LargeRoomHoleParticle": {
+  "category": "Destruction",
+  "id": "Building",
+  "index": 3
+ },
+ "RoomInstance": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 4605
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 4608
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 4606
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 4607
+  }
+ ]
+}

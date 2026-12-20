@@ -1,0 +1,55 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 9034
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 27816624128
+ },
+ "m_Name": "",
+ "QuestType": 0,
+ "AutoStart": 1,
+ "Difficulty": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "QuestMarker": {
+  "m_FileID": 0,
+  "m_PathID": 31251
+ },
+ "MeteorPrefab": {
+  "category": "Quest",
+  "id": "Meteor",
+  "index": 0
+ },
+ "MeteorLaunchPosition": {
+  "m_FileID": 0,
+  "m_PathID": 18843
+ },
+ "Radius": 200.0,
+ "Cutscenes": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 30990
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 31715
+  }
+ ],
+ "Cooldown": {
+  "x": 3.0,
+  "y": 7.0
+ },
+ "MaxCount": 10,
+ "fogZone": {
+  "m_FileID": 0,
+  "m_PathID": 31395
+ },
+ "MeteorBar": {
+  "m_FileID": 0,
+  "m_PathID": 4720
+ }
+}

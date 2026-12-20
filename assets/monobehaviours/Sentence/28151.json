@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Mid_Hero_02",
+ "DefaultText": "They watched the sky for a while. Nobody came.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4ed6\u4eec\u770b\u4e86\u4e00\u4f1a\u513f\u5929\u7a7a\u3002\u6ca1\u6709\u4eba\u6765\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Observaron un rato el cielo. Nadie vino."
+  },
+  {
+   "Language": 3,
+   "Text": "Eles observaram o c\u00e9u por um tempo. Ningu\u00e9m veio."
+  },
+  {
+   "Language": 4,
+   "Text": "\u041d\u0435\u043a\u043e\u0442\u043e\u0440\u043e\u0435 \u0432\u0440\u0435\u043c\u044f \u043e\u043d\u0438 \u0441\u043c\u043e\u0442\u0440\u0435\u043b\u0438 \u043d\u0430 \u043d\u0435\u0431\u043e. \u041d\u0438\u043a\u0442\u043e \u043d\u0435 \u043f\u0440\u0438\u0448\u0435\u043b."
+  },
+  {
+   "Language": 5,
+   "Text": "\u5f7c\u3089\u306f\u3057\u3070\u3089\u304f\u7a7a\u3092\u773a\u3081\u3066\u3044\u307e\u3057\u305f\u3002\u8ab0\u3082\u6765\u306a\u304b\u3063\u305f\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uadf8\ub4e4\uc740 \uc7a0\uc2dc \ud558\ub298\uc744 \ubc14\ub77c\ubcf4\uc558\uc2b5\ub2c8\ub2e4. \uc544\ubb34\ub3c4 \uc624\uc9c0 \uc54a\uc558\uc2b5\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "Sie beobachteten eine Weile den Himmel. Niemand kam."
+  },
+  {
+   "Language": 8,
+   "Text": "Ils ont observ\u00e9 le ciel pendant un moment. Personne n'est venu."
+  },
+  {
+   "Language": 9,
+   "Text": "Mereka mengamati langit beberapa saat. Tidak ada yang datang."
+  },
+  {
+   "Language": 10,
+   "Text": "Bir s\u00fcre g\u00f6ky\u00fcz\u00fcn\u00fc izlediler. Kimse gelmedi."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e1e\u0e27\u0e01\u0e40\u0e02\u0e32\u0e40\u0e1d\u0e49\u0e32\u0e14\u0e39\u0e17\u0e49\u0e2d\u0e07\u0e1f\u0e49\u0e32\u0e2d\u0e22\u0e39\u0e48\u0e1e\u0e31\u0e01\u0e2b\u0e19\u0e36\u0e48\u0e07 \u0e44\u0e21\u0e48\u0e21\u0e35\u0e43\u0e04\u0e23\u0e21\u0e32."
+  },
+  {
+   "Language": 12,
+   "Text": "H\u1ecd ng\u1eafm nh\u00ecn b\u1ea7u tr\u1eddi m\u1ed9t l\u00fac. Kh\u00f4ng ai \u0111\u1ebfn."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0634\u0627\u0647\u062f\u0648\u0627 \u0627\u0644\u0633\u0645\u0627\u0621 \u0644\u0628\u0639\u0636 \u0627\u0644\u0648\u0642\u062a. \u0644\u0645 \u064a\u0623\u062a \u0623\u062d\u062f."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0909\u0928\u094d\u0939\u094b\u0902\u0928\u0947 \u0915\u0941\u091b \u0926\u0947\u0930 \u0924\u0915 \u0906\u0915\u093e\u0936 \u0915\u094b \u0926\u0947\u0916\u093e\u0964 \u0915\u094b\u0908 \u0928\u0939\u0940\u0902 \u0906\u092f\u093e."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b85\u0bb5\u0bb0\u0bcd\u0b95\u0bb3\u0bcd \u0bb5\u0bbe\u0ba9\u0ba4\u0bcd\u0ba4\u0bc8 \u0b9a\u0bbf\u0bb1\u0bbf\u0ba4\u0bc1 \u0ba8\u0bc7\u0bb0\u0bae\u0bcd \u0baa\u0bbe\u0bb0\u0bcd\u0ba4\u0bcd\u0ba4\u0bbe\u0bb0\u0bcd\u0b95\u0bb3\u0bcd. \u0baf\u0bbe\u0bb0\u0bc1\u0bae\u0bcd \u0bb5\u0bb0\u0bb5\u0bbf\u0bb2\u0bcd\u0bb2\u0bc8."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05dd \u05d4\u05ea\u05d1\u05d5\u05e0\u05e0\u05d5 \u05d1\u05e9\u05de\u05d9\u05dd \u05dc\u05d6\u05de\u05df \u05de\u05d4. \u05d0\u05e3 \u05d0\u05d7\u05d3 \u05dc\u05d0 \u05d4\u05d2\u05d9\u05e2."
+  },
+  {
+   "Language": 17,
+   "Text": "Osservarono il cielo per un po'. Non \u00e8 venuto nessuno."
+  },
+  {
+   "Language": 18,
+   "Text": "Przez chwil\u0119 obserwowali niebo. Nikt nie przyszed\u0142."
+  },
+  {
+   "Language": 19,
+   "Text": "Mereka memerhati langit untuk seketika. Tiada siapa yang datang."
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a4\u09be\u09b0\u09be \u0995\u09bf\u099b\u09c1\u0995\u09cd\u09b7\u09a3 \u0986\u0995\u09be\u09b6 \u09a6\u09c7\u0996\u09b2\u0964 \u0995\u09c7\u0989 \u0986\u09b8\u09c7\u09a8\u09bf\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101e\u1030\u1010\u102d\u102f\u1037 \u1000\u1031\u102c\u1004\u103a\u1038\u1000\u1004\u103a\u1000\u103c\u102e\u1038\u1000\u102d\u102f \u1001\u100f\u101c\u1031\u102c\u1000\u103a\u1000\u103c\u100a\u1037\u103a\u1010\u101a\u103a\u104b \u1018\u101a\u103a\u101e\u1030\u1019\u103e \u1019\u101c\u102c\u1018\u1030\u1038\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Neko su vrijeme promatrali nebo. Nitko nije do\u0161ao."
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a0\u03b1\u03c1\u03b1\u03ba\u03bf\u03bb\u03bf\u03cd\u03b8\u03b7\u03c3\u03b1\u03bd \u03c4\u03bf\u03bd \u03bf\u03c5\u03c1\u03b1\u03bd\u03cc \u03b3\u03b9\u03b1 \u03bb\u03af\u03b3\u03bf. \u0394\u03b5\u03bd \u03ae\u03c1\u03b8\u03b5 \u03ba\u03b1\u03bd\u03b5\u03af\u03c2."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d05\u0d35\u0d7c \u0d05\u0d7d\u0d2a\u0d28\u0d47\u0d30\u0d02 \u0d06\u0d15\u0d3e\u0d36\u0d02 \u0d35\u0d40\u0d15\u0d4d\u0d37\u0d3f\u0d1a\u0d4d\u0d1a\u0d41. \u0d06\u0d30\u0d41\u0d02 \u0d35\u0d28\u0d4d\u0d28\u0d3f\u0d32\u0d4d\u0d32."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u093f\u0928\u0940\u0939\u0930\u0942\u0932\u0947 \u0915\u0947\u0939\u0940 \u092c\u0947\u0930 \u0906\u0915\u093e\u0936 \u0939\u0947\u0930\u0947\u0964 \u0915\u094b\u0939\u0940 \u0906\u090f\u0928\u0928\u094d \u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Au privit cerul o vreme. Nu a venit nimeni."
+  },
+  {
+   "Language": 27,
+   "Text": "Saglit nilang pinagmasdan ang langit. Walang dumating."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0414\u0435\u044f\u043a\u0438\u0439 \u0447\u0430\u0441 \u0432\u043e\u043d\u0438 \u0434\u0438\u0432\u0438\u043b\u0438\u0441\u044f \u043d\u0430 \u043d\u0435\u0431\u043e. \u041d\u0456\u0445\u0442\u043e \u043d\u0435 \u043f\u0440\u0438\u0439\u0448\u043e\u0432."
+  }
+ ]
+}

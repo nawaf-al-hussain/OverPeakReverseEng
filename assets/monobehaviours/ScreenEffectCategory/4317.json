@@ -1,0 +1,74 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 43369103360
+ },
+ "m_Name": "BloodDrop",
+ "categoryID": "Blood",
+ "configs": [
+  {
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 1395
+   },
+   "Frames": 1,
+   "StartEndFrames": {
+    "x": 0,
+    "y": 27
+   },
+   "Animate": 1,
+   "Dissolve": 1
+  },
+  {
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 839
+   },
+   "Frames": 1,
+   "StartEndFrames": {
+    "x": 0,
+    "y": 22
+   },
+   "Animate": 1,
+   "Dissolve": 1
+  },
+  {
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 949
+   },
+   "Frames": 1,
+   "StartEndFrames": {
+    "x": 0,
+    "y": 29
+   },
+   "Animate": 1,
+   "Dissolve": 1
+  },
+  {
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 770
+   },
+   "Frames": 1,
+   "StartEndFrames": {
+    "x": 0,
+    "y": 16
+   },
+   "Animate": 0,
+   "Dissolve": 1
+  }
+ ],
+ "sfx": {
+  "category": "Effects",
+  "id": "ScreenEffects",
+  "index": 0
+ },
+ "effectLifetime": 4.0,
+ "dissolveDuration": 1.0
+}

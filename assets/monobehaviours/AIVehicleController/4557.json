@@ -1,0 +1,71 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1740
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1241513984
+ },
+ "m_Name": "",
+ "hornSound": {
+  "category": "Vehicle",
+  "id": "Horn",
+  "index": -1
+ },
+ "NPCVoiceSource": {
+  "m_FileID": 0,
+  "m_PathID": 3696
+ },
+ "voiceData": {
+  "m_FileID": 4,
+  "m_PathID": 28013
+ },
+ "engineSound": {
+  "m_FileID": 0,
+  "m_PathID": 3694
+ },
+ "brakeSound": {
+  "m_FileID": 0,
+  "m_PathID": 3740
+ },
+ "pitchRange": {
+  "x": 0.6000000238418579,
+  "y": 0.949999988079071
+ },
+ "volumeRange": {
+  "x": 0.20000000298023224,
+  "y": 0.6499999761581421
+ },
+ "maxSpeedForPitch": 15.0,
+ "path": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "arrivalDistance": 10.0,
+ "isTwoWheeler": 0,
+ "engineForce": 30.0,
+ "brakeStrength": 10.0,
+ "maxSpeed": 35.0,
+ "speedMultiplier": 0.44999998807907104,
+ "turnSpeed": 3.0,
+ "turnDamping": 10.0,
+ "obstacleLayers": {
+  "id": "Vehicle"
+ },
+ "boxSize": {
+  "x": 2.630000114440918,
+  "y": 2.1600000858306885,
+  "z": 2.0
+ },
+ "boxHeight": 1.3600000143051147,
+ "detectionDistance": 10.0,
+ "obstacleDetected": 0,
+ "stuckThreshold": 3.0,
+ "reverseDuration": {
+  "x": 0.30000001192092896,
+  "y": 0.5
+ },
+ "isBraking": 0
+}

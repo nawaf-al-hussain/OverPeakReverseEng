@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "SWAT (Cursing) (4) (0)",
+ "DefaultText": "DON'T LET THAT BASTARD GET CLOSE!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u522b\u8ba9\u90a3\u4e2a\u6df7\u86cb\u9760\u8fd1\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1NO DEJES QUE ESE BASTARDO SE ACERQUE!"
+  },
+  {
+   "Language": 3,
+   "Text": "N\u00c3O DEIXE ESSE BASTARDO SE APROXIMAR!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041d\u0415 \u041f\u041e\u0414\u041f\u0423\u0421\u041a\u0410\u0419\u0422\u0415 \u042d\u0422\u041e\u0413\u041e \u0423\u0411\u041b\u042e\u0414\u0410!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u3042\u306e\u91ce\u90ce\u3092\u8fd1\u3065\u3051\u308b\u306a\uff01"
+  },
+  {
+   "Language": 6,
+   "Text": "\uadf8 \ub188\uc774 \uac00\uae4c\uc774 \ub2e4\uac00\uc624\uc9c0 \ubabb\ud558\uac8c \ud558\uc138\uc694!"
+  },
+  {
+   "Language": 7,
+   "Text": "Lass diesen Bastard nicht zu nahe kommen!"
+  },
+  {
+   "Language": 8,
+   "Text": "NE LAISSEZ PAS CE B\u00c2TARD S'APPROCHER\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "JANGAN BIARKAN BAJINGAN ITU DEKAT!"
+  },
+  {
+   "Language": 10,
+   "Text": "O Pi\u00e7in YAKINLA\u015eMASINA \u0130Z\u0130N VERMEY\u0130N!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2d\u0e22\u0e48\u0e32\u0e1b\u0e25\u0e48\u0e2d\u0e22\u0e43\u0e2b\u0e49\u0e44\u0e2d\u0e49\u0e2a\u0e32\u0e23\u0e40\u0e25\u0e27\u0e19\u0e31\u0e48\u0e19\u0e40\u0e02\u0e49\u0e32\u0e21\u0e32\u0e43\u0e01\u0e25\u0e49!"
+  },
+  {
+   "Language": 12,
+   "Text": "\u0110\u1eeaNG \u0110\u1ec2 CON KH\u00d3 \u0110\u00d3 \u0110\u1ebeN L\u1ea0I!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0644\u0627 \u062a\u062f\u0639 \u0647\u0630\u0627 \u0627\u0644\u0644\u0642\u064a\u0637 \u064a\u0642\u062a\u0631\u0628!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0909\u0938 \u0915\u092e\u0940\u0928\u0947 \u0915\u094b \u0915\u0930\u0940\u092c \u092e\u0924 \u0906\u0928\u0947 \u0926\u094b!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b85\u0ba8\u0bcd\u0ba4 \u0baa\u0bbe\u0bb8\u0bcd\u0b9f\u0bb0\u0bcd\u0b9f\u0bc8 \u0ba8\u0bc6\u0bb0\u0bc1\u0b99\u0bcd\u0b95 \u0bb5\u0bbf\u0b9f\u0bbe\u0ba4\u0bc0\u0bb0\u0bcd\u0b95\u0bb3\u0bcd!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05dc \u05ea\u05ea\u05e0\u05d5 \u05dc\u05de\u05de\u05d6\u05e8 \u05d4\u05d6\u05d4 \u05dc\u05d4\u05ea\u05e7\u05e8\u05d1!"
+  },
+  {
+   "Language": 17,
+   "Text": "NON LASCIARE CHE QUEL BASTARDO SI avvicini!"
+  },
+  {
+   "Language": 18,
+   "Text": "NIE POZW\u00d3L ZBLI\u017bENIE SI\u0118 TYM BURNIACZOWI!"
+  },
+  {
+   "Language": 19,
+   "Text": "JANGAN BIARKAN BODOH ITU DEKAT!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b8\u09c7\u0987 \u099c\u09be\u09b0\u099c\u0995\u09c7 \u0995\u09be\u099b\u09c7 \u09af\u09c7\u09a4\u09c7 \u09a6\u09c7\u09ac\u09c7\u09a8 \u09a8\u09be!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1011\u102d\u102f\u101c\u1030\u101a\u102f\u1010\u103a\u1019\u102c\u1019\u103b\u102c\u1038 \u1019\u1015\u102d\u1010\u103a\u1015\u102b\u1005\u1031\u1014\u103e\u1004\u1037\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "NE DOPUSTITE TOM GADU DA SE PRIBLI\u017dI!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039c\u0397\u039d \u0391\u03a6\u0397\u03a3\u0395\u0399\u03a3 \u0391\u03a5\u03a4\u039f \u03a4\u039f \u039a\u0391\u0398\u0391\u03a1\u039c\u0391 \u039d\u0391 \u039a\u039f\u039d\u03a4\u0391\u0395\u0399!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d06 \u0d24\u0d46\u0d23\u0d4d\u0d1f\u0d3f\u0d2f\u0d46 \u0d05\u0d1f\u0d41\u0d15\u0d4d\u0d15\u0d3e\u0d7b \u0d05\u0d28\u0d41\u0d35\u0d26\u0d3f\u0d15\u0d4d\u0d15\u0d30\u0d41\u0d24\u0d4d!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u094d\u092f\u094b \u092c\u093e\u0938\u094d\u091f\u0930\u094d\u0921\u0932\u093e\u0908 \u0928\u091c\u093f\u0915 \u0939\u0941\u0928 \u0928\u0926\u093f\u0928\u0941\u0939\u094b\u0938\u094d!"
+  },
+  {
+   "Language": 26,
+   "Text": "NU-L L\u0102SA\u021aI ACEL DE NEFOND S\u0102 SE APROPE!"
+  },
+  {
+   "Language": 27,
+   "Text": "WAG KANG LUMAPIT ANG BASTA NA YAN!"
+  },
+  {
+   "Language": 28,
+   "Text": "DON'T LET THAT BASTARD GET CLOSE!"
+  }
+ ]
+}

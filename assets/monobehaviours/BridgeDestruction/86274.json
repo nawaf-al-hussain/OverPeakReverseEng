@@ -1,0 +1,69 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 19668
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 14831058944
+ },
+ "m_Name": "",
+ "FullBridge": {
+  "m_FileID": 0,
+  "m_PathID": 19320
+ },
+ "Parts": [
+  {
+   "PartDestruction": {
+    "m_FileID": 0,
+    "m_PathID": 87001
+   },
+   "PartSwap": {
+    "m_FileID": 0,
+    "m_PathID": 14447
+   },
+   "Destruction": {
+    "m_FileID": 2,
+    "m_PathID": 1953
+   },
+   "Destroyed": 0
+  },
+  {
+   "PartDestruction": {
+    "m_FileID": 0,
+    "m_PathID": 91220
+   },
+   "PartSwap": {
+    "m_FileID": 0,
+    "m_PathID": 3739
+   },
+   "Destruction": {
+    "m_FileID": 2,
+    "m_PathID": 1556
+   },
+   "Destroyed": 0
+  },
+  {
+   "PartDestruction": {
+    "m_FileID": 0,
+    "m_PathID": 92816
+   },
+   "PartSwap": {
+    "m_FileID": 0,
+    "m_PathID": 3960
+   },
+   "Destruction": {
+    "m_FileID": 2,
+    "m_PathID": 1380
+   },
+   "Destroyed": 0
+  }
+ ],
+ "CollapseShake": {
+  "category": "Effects",
+  "id": "Destruction",
+  "index": 0
+ },
+ "DefaultCollapseDuration": 15.0
+}

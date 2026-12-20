@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Stay",
+ "DefaultText": "Stay",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u505c\u7559"
+  },
+  {
+   "Language": 2,
+   "Text": "Estancia"
+  },
+  {
+   "Language": 3,
+   "Text": "Ficar"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041e\u0441\u0442\u0430\u0442\u044c\u0441\u044f"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30b9\u30c6\u30a4"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc2a4\ud14c\uc774"
+  },
+  {
+   "Language": 7,
+   "Text": "Aufenthalt"
+  },
+  {
+   "Language": 8,
+   "Text": "S\u00e9jour"
+  },
+  {
+   "Language": 9,
+   "Text": "Tetap"
+  },
+  {
+   "Language": 10,
+   "Text": "Konaklama"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2d\u0e22\u0e39\u0e48"
+  },
+  {
+   "Language": 12,
+   "Text": "\u1ede l\u1ea1i\nB\u1ea7y \u0111\u00e0n ng\u01b0\u1eddi ngo\u00e0i h\u00e0nh tinh"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0628\u0642\u0649"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0930\u0939\u0947\u0902"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba4\u0b99\u0bcd\u0b95\u0bb5\u0bc1\u0bae\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05dc\u05d4\u05d9\u05e9\u05d0\u05e8"
+  },
+  {
+   "Language": 17,
+   "Text": "Resta"
+  },
+  {
+   "Language": 18,
+   "Text": "Podpora"
+  },
+  {
+   "Language": 19,
+   "Text": "Tinggal"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a5\u09be\u0995\u09c1\u09a8"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1014\u1031\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Ostani"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039c\u03b5\u03af\u03bd\u03b5"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d24\u0d3e\u0d2e\u0d38\u0d02"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0930\u0939\u0928\u0941\u0939\u094b\u0938\u094d"
+  },
+  {
+   "Language": 26,
+   "Text": "Stai"
+  },
+  {
+   "Language": 27,
+   "Text": "Manatili"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0417\u0430\u043b\u0438\u0448\u0430\u0439\u0442\u0435\u0441\u044f"
+  }
+ ]
+}

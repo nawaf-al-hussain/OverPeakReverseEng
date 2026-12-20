@@ -1,0 +1,34 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 242
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 38319161344
+ },
+ "m_Name": "",
+ "Value": 1,
+ "From": 1,
+ "Slot": 0,
+ "FilterGender": 0,
+ "Gender": 1,
+ "FilterQuestType": 0,
+ "QuestType": 0,
+ "Text": {
+  "m_FileID": 0,
+  "m_PathID": 1794
+ },
+ "Label": {
+  "m_FileID": 0,
+  "m_PathID": 1793
+ },
+ "Position": 0,
+ "Separator": " ",
+ "Format": "N0",
+ "LayoutRoot": {
+  "m_FileID": 0,
+  "m_PathID": 1046
+ }
+}

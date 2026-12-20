@@ -1,0 +1,110 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 305
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 14948499456
+ },
+ "m_Name": "",
+ "ChapterName": "Chapter 5",
+ "ChapterIndex": 5,
+ "AutoStart": 1,
+ "UseSave": 1,
+ "UseProgression": 1,
+ "Progression": [
+  {
+   "QuestType": 4,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 0,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 3,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 5,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 1,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 2,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 4,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 0,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  }
+ ],
+ "ProgressionOnChapterStart": 0,
+ "AutoRequestQuests": 1,
+ "ProgressionDifficulty": {
+  "m_FileID": 2,
+  "m_PathID": 4279
+ },
+ "RequestDelay": 12.0,
+ "ShowProgressionOnHUD": 1,
+ "ProgressionIconUnrevealed": {
+  "m_FileID": 2,
+  "m_PathID": 726
+ },
+ "ProgressionIconRevealed": {
+  "m_FileID": 2,
+  "m_PathID": 713
+ },
+ "ActiveStep": 0,
+ "MiraStartKey": "Seq8A",
+ "MiraEndKey": "Seq8B",
+ "MiraRegion": {
+  "m_FileID": 0,
+  "m_PathID": 88897
+ },
+ "MiraChase": {
+  "m_FileID": 0,
+  "m_PathID": 88858
+ },
+ "crimes": {
+  "m_FileID": 2,
+  "m_PathID": 4301
+ },
+ "toWater": {
+  "m_FileID": 2,
+  "m_PathID": 4316
+ },
+ "chaseMira": {
+  "m_FileID": 2,
+  "m_PathID": 4298
+ },
+ "beforeMira": {
+  "m_FileID": 2,
+  "m_PathID": 4402
+ },
+ "miraStart": {
+  "m_FileID": 2,
+  "m_PathID": 4403
+ },
+ "miraEnd": {
+  "m_FileID": 2,
+  "m_PathID": 4401
+ }
+}

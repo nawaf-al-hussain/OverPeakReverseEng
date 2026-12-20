@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_02 (WhileDriving) (0) (0)",
+ "DefaultText": "H-Hey!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u563f\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1Hola!"
+  },
+  {
+   "Language": 3,
+   "Text": "E-Ei!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u042d-\u042d\u0439!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u3084\u3042\uff01"
+  },
+  {
+   "Language": 6,
+   "Text": "H-\uc548\ub155\ud558\uc138\uc694!"
+  },
+  {
+   "Language": 7,
+   "Text": "H-Hey!"
+  },
+  {
+   "Language": 8,
+   "Text": "H-H\u00e9\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "H-Hei!"
+  },
+  {
+   "Language": 10,
+   "Text": "H-Hey!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2e-\u0e40\u0e2e\u0e49!"
+  },
+  {
+   "Language": 12,
+   "Text": "H-N\u00e0y!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u062d-\u0645\u0631\u062d\u0628\u064b\u0627!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u090f\u091a-\u0905\u0930\u0947!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b8e\u0b9a\u0bcd-\u0bb9\u0bc7!"
+  },
+  {
+   "Language": 16,
+   "Text": "H-\u05d4\u05d9\u05d9!"
+  },
+  {
+   "Language": 17,
+   "Text": "H-Ehi!"
+  },
+  {
+   "Language": 18,
+   "Text": "H-Hej!"
+  },
+  {
+   "Language": 19,
+   "Text": "H-Hei!"
+  },
+  {
+   "Language": 20,
+   "Text": "H-\u0986\u09b0\u09c7!"
+  },
+  {
+   "Language": 21,
+   "Text": "H-\u101f\u1031\u1037\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "H-Hej!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a7-\u0393\u03b5\u03b9\u03b1!"
+  },
+  {
+   "Language": 24,
+   "Text": "H-\u0d39\u0d47\u0d2f\u0d4d!"
+  },
+  {
+   "Language": 25,
+   "Text": "H-\u0939\u0947!"
+  },
+  {
+   "Language": 26,
+   "Text": "H-Hei!"
+  },
+  {
+   "Language": 27,
+   "Text": "H-Hoy!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0413-\u0413\u0435\u0439!"
+  }
+ ]
+}

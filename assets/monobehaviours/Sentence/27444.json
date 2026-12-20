@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Doctor4_TalkEnd (4)",
+ "DefaultText": "And this... is one of our latest inventions.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u8fd9...\u662f\u6211\u4eec\u7684\u6700\u65b0\u53d1\u660e\u4e4b\u4e00\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Y este... es uno de nuestros \u00faltimos inventos."
+  },
+  {
+   "Language": 3,
+   "Text": "E esta... \u00e9 uma das nossas mais recentes inven\u00e7\u00f5es."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0418 \u044d\u0442\u043e... \u043e\u0434\u043d\u043e \u0438\u0437 \u043d\u0430\u0448\u0438\u0445 \u043f\u043e\u0441\u043b\u0435\u0434\u043d\u0438\u0445 \u0438\u0437\u043e\u0431\u0440\u0435\u0442\u0435\u043d\u0438\u0439."
+  },
+  {
+   "Language": 5,
+   "Text": "\u305d\u3057\u3066\u3001\u3053\u308c\u306f...\u79c1\u305f\u3061\u306e\u6700\u65b0\u306e\u767a\u660e\u306e 1 \u3064\u3067\u3059\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uadf8\ub9ac\uace0 \uc774\uac83\uc740... \uc6b0\ub9ac\uc758 \ucd5c\uc2e0 \ubc1c\uba85\ud488 \uc911 \ud558\ub098\uc785\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "Und das... ist eine unserer neuesten Erfindungen."
+  },
+  {
+   "Language": 8,
+   "Text": "Et ceci... est l'une de nos derni\u00e8res inventions."
+  },
+  {
+   "Language": 9,
+   "Text": "Dan ini... adalah salah satu penemuan terbaru kami."
+  },
+  {
+   "Language": 10,
+   "Text": "Ve bu... en son icatlar\u0131m\u0131zdan biri."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e41\u0e25\u0e30\u0e19\u0e35\u0e48\u0e04\u0e37\u0e2d... \u0e40\u0e1b\u0e47\u0e19\u0e2b\u0e19\u0e36\u0e48\u0e07\u0e43\u0e19\u0e2a\u0e34\u0e48\u0e07\u0e1b\u0e23\u0e30\u0e14\u0e34\u0e29\u0e10\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e25\u0e48\u0e32\u0e2a\u0e38\u0e14\u0e02\u0e2d\u0e07\u0e40\u0e23\u0e32"
+  },
+  {
+   "Language": 12,
+   "Text": "V\u00e0 \u0111\u00e2y... l\u00e0 m\u1ed9t trong nh\u1eefng ph\u00e1t minh m\u1edbi nh\u1ea5t c\u1ee7a ch\u00fang t\u00f4i."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0648\u0647\u0630\u0627... \u0623\u062d\u062f \u0623\u062d\u062f\u062b \u0627\u062e\u062a\u0631\u0627\u0639\u0627\u062a\u0646\u0627."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0914\u0930 \u092f\u0939... \u0939\u092e\u093e\u0930\u0947 \u0928\u0935\u0940\u0928\u0924\u092e \u0906\u0935\u093f\u0937\u094d\u0915\u093e\u0930\u094b\u0902 \u092e\u0947\u0902 \u0938\u0947 \u090f\u0915 \u0939\u0948\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bae\u0bc7\u0bb2\u0bc1\u0bae\u0bcd \u0b87\u0ba4\u0bc1... \u0b8e\u0b99\u0bcd\u0b95\u0bb3\u0bbf\u0ba9\u0bcd \u0b9a\u0bae\u0bc0\u0baa\u0ba4\u0bcd\u0ba4\u0bbf\u0baf \u0b95\u0ba3\u0bcd\u0b9f\u0bc1\u0baa\u0bbf\u0b9f\u0bbf\u0baa\u0bcd\u0baa\u0bc1\u0b95\u0bb3\u0bbf\u0bb2\u0bcd \u0b92\u0ba9\u0bcd\u0bb1\u0bbe\u0b95\u0bc1\u0bae\u0bcd."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d5\u05d6\u05d5... \u05d4\u05d9\u05d0 \u05d0\u05d7\u05ea \u05d4\u05d4\u05de\u05e6\u05d0\u05d5\u05ea \u05d4\u05d0\u05d7\u05e8\u05d5\u05e0\u05d5\u05ea \u05e9\u05dc\u05e0\u05d5."
+  },
+  {
+   "Language": 17,
+   "Text": "E questa... \u00e8 una delle nostre ultime invenzioni."
+  },
+  {
+   "Language": 18,
+   "Text": "A to... to jeden z naszych najnowszych wynalazk\u00f3w."
+  },
+  {
+   "Language": 19,
+   "Text": "Dan ini... adalah salah satu ciptaan terbaru kami."
+  },
+  {
+   "Language": 20,
+   "Text": "\u098f\u09ac\u0982 \u098f\u099f\u09bf... \u0986\u09ae\u09be\u09a6\u09c7\u09b0 \u09b8\u09b0\u09cd\u09ac\u09b6\u09c7\u09b7 \u0986\u09ac\u09bf\u09b7\u09cd\u0995\u09be\u09b0\u0997\u09c1\u09b2\u09bf\u09b0 \u09ae\u09a7\u09cd\u09af\u09c7 \u098f\u0995\u099f\u09bf\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1024\u101e\u100a\u103a... \u1000\u103b\u103d\u1014\u103a\u102f\u1015\u103a\u1010\u102d\u102f\u1037\u104f \u1014\u1031\u102c\u1000\u103a\u1006\u102f\u1036\u1038\u1010\u102e\u1011\u103d\u1004\u103a\u1019\u103e\u102f\u1010\u1005\u103a\u1001\u102f\u1016\u103c\u1005\u103a\u101e\u100a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "A ovo... je jedan od na\u0161ih najnovijih izuma."
+  },
+  {
+   "Language": 23,
+   "Text": "\u039a\u03b1\u03b9 \u03b1\u03c5\u03c4\u03ae... \u03b5\u03af\u03bd\u03b1\u03b9 \u03bc\u03b9\u03b1 \u03b1\u03c0\u03cc \u03c4\u03b9\u03c2 \u03c0\u03b9\u03bf \u03c0\u03c1\u03cc\u03c3\u03c6\u03b1\u03c4\u03b5\u03c2 \u03b5\u03c6\u03b5\u03c5\u03c1\u03ad\u03c3\u03b5\u03b9\u03c2 \u03bc\u03b1\u03c2."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d07\u0d24\u0d4d... \u0d1e\u0d19\u0d4d\u0d19\u0d33\u0d41\u0d1f\u0d46 \u0d0f\u0d31\u0d4d\u0d31\u0d35\u0d41\u0d02 \u0d2a\u0d41\u0d24\u0d3f\u0d2f \u0d15\u0d23\u0d4d\u0d1f\u0d41\u0d2a\u0d3f\u0d1f\u0d41\u0d24\u0d4d\u0d24\u0d19\u0d4d\u0d19\u0d33\u0d3f\u0d7d \u0d12\u0d28\u0d4d\u0d28\u0d3e\u0d23\u0d4d."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0930 \u092f\u094b... \u0939\u093e\u092e\u094d\u0930\u094b \u0928\u0935\u0940\u0928\u0924\u092e \u0906\u0935\u093f\u0937\u094d\u0915\u093e\u0930\u0939\u0930\u0942 \u092e\u0927\u094d\u092f\u0947 \u090f\u0915 \u0939\u094b\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "\u0218i aceasta... este una dintre cele mai recente inven\u021bii ale noastre."
+  },
+  {
+   "Language": 27,
+   "Text": "At ito... ay isa sa aming mga pinakabagong imbensyon."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0406 \u0446\u0435... \u043e\u0434\u0438\u043d \u0456\u0437 \u043d\u0430\u0448\u0438\u0445 \u043e\u0441\u0442\u0430\u043d\u043d\u0456\u0445 \u0432\u0438\u043d\u0430\u0445\u043e\u0434\u0456\u0432."
+  }
+ ]
+}

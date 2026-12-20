@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_03 (BumpReaction) (Timid) (2) (0)",
+ "DefaultText": "Didn't see that coming...",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6ca1\u770b\u5230\u90a3\u4e2a\u6765\u4e86......"
+  },
+  {
+   "Language": 2,
+   "Text": "No lo vi venir..."
+  },
+  {
+   "Language": 3,
+   "Text": "N\u00e3o esperava isso..."
+  },
+  {
+   "Language": 4,
+   "Text": "\u041d\u0435 \u043e\u0436\u0438\u0434\u0430\u043b, \u0447\u0442\u043e \u044d\u0442\u043e \u043f\u0440\u043e\u0438\u0437\u043e\u0439\u0434\u0435\u0442..."
+  },
+  {
+   "Language": 5,
+   "Text": "\u305d\u308c\u304c\u6765\u308b\u3068\u306f\u601d\u308f\u306a\u304b\u3063\u305f..."
+  },
+  {
+   "Language": 6,
+   "Text": "\uadf8\ub7f0 \uc77c\uc774 \uc77c\uc5b4\ub0a0 \uc904\uc740 \ubab0\ub790\uc2b5\ub2c8\ub2e4..."
+  },
+  {
+   "Language": 7,
+   "Text": "Das habe ich nicht kommen sehen..."
+  },
+  {
+   "Language": 8,
+   "Text": "Je n'avais pas vu \u00e7a venir..."
+  },
+  {
+   "Language": 9,
+   "Text": "Tidak melihatnya datang..."
+  },
+  {
+   "Language": 10,
+   "Text": "Bunun olaca\u011f\u0131n\u0131 tahmin edemedim..."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e44\u0e21\u0e48\u0e40\u0e2b\u0e47\u0e19\u0e27\u0e48\u0e32\u0e08\u0e30\u0e21\u0e32..."
+  },
+  {
+   "Language": 12,
+   "Text": "T\u00f4i kh\u00f4ng th\u1ea5y \u0111i\u1ec1u \u0111\u00f3 s\u1ebd x\u1ea3y ra..."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0644\u0645 \u0623\u062a\u0648\u0642\u0639 \u062d\u062f\u0648\u062b \u0630\u0644\u0643..."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0909\u0938\u0947 \u0906\u0924\u0947 \u0928\u0939\u0940\u0902 \u0926\u0947\u0916\u093e..."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bb5\u0bb0\u0bc1\u0bb5\u0ba4\u0bc8\u0baa\u0bcd \u0baa\u0bbe\u0bb0\u0bcd\u0b95\u0bcd\u0b95\u0bb5\u0bbf\u0bb2\u0bcd\u0bb2\u0bc8..."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05dc\u05d0 \u05e8\u05d0\u05d9\u05ea\u05d9 \u05d0\u05ea \u05d6\u05d4 \u05de\u05d2\u05d9\u05e2..."
+  },
+  {
+   "Language": 17,
+   "Text": "Non me lo aspettavo..."
+  },
+  {
+   "Language": 18,
+   "Text": "Nie spodziewa\u0142em si\u0119, \u017ce to nadejdzie..."
+  },
+  {
+   "Language": 19,
+   "Text": "Tidak nampak yang akan datang..."
+  },
+  {
+   "Language": 20,
+   "Text": "\u09af\u09c7 \u0986\u09b8\u099b\u09c7 \u09a4\u09be \u09a6\u09c7\u0996\u09c7\u09a8\u09bf..."
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u1032\u1012\u102b\u1000\u102d\u102f \u1019\u1010\u103d\u1031\u1037\u101c\u102d\u102f\u1000\u103a\u1018\u1030\u1038..."
+  },
+  {
+   "Language": 22,
+   "Text": "Nisam o\u010dekivao da \u0107e to do\u0107i..."
+  },
+  {
+   "Language": 23,
+   "Text": "\u0394\u03b5\u03bd \u03c4\u03bf \u03b5\u03af\u03b4\u03b1 \u03bd\u03b1 \u03ad\u03c1\u03c7\u03b5\u03c4\u03b1\u03b9..."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d05\u0d24\u0d4d \u0d35\u0d30\u0d41\u0d28\u0d4d\u0d28\u0d24\u0d4d \u0d15\u0d23\u0d4d\u0d1f\u0d3f\u0d32\u0d4d\u0d32..."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0906\u0909\u0901\u0926\u0948 \u0917\u0930\u0947\u0915\u094b \u0926\u0947\u0916\u094d\u0928\u0941 \u092d\u090f\u0928..."
+  },
+  {
+   "Language": 26,
+   "Text": "Nu am v\u0103zut c\u0103 vine..."
+  },
+  {
+   "Language": 27,
+   "Text": "Hindi nakita na paparating..."
+  },
+  {
+   "Language": 28,
+   "Text": "\u041d\u0435 \u0431\u0430\u0447\u0438\u0432 \u0446\u044c\u043e\u0433\u043e..."
+  }
+ ]
+}

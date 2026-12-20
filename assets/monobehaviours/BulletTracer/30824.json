@@ -1,0 +1,17 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5847
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 39611006976
+ },
+ "m_Name": "",
+ "dissolveDuration": 0.5,
+ "dissolveRange": {
+  "x": 0.5,
+  "y": 1.0
+ }
+}

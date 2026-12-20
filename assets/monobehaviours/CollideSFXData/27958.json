@@ -1,0 +1,35 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 5469372416
+ },
+ "m_Name": "LightPole",
+ "Volume": 0.5,
+ "Impacts": [
+  {
+   "Impact": {
+    "category": "Hit Impact",
+    "id": "Metal",
+    "index": 1
+   },
+   "MinVelocity": {
+    "x": 4.0,
+    "y": 16.0
+   }
+  }
+ ],
+ "Pitch": {
+  "x": 0.8999999761581421,
+  "y": 1.0
+ },
+ "SpacialDistance": {
+  "x": 1.0,
+  "y": 80.0
+ },
+ "Cooldown": 0.10000000149011612
+}

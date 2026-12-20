@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_02 (Struggle) (2) (0)",
+ "DefaultText": "W-Wait...!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "W-\u7b49\u7b49...\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1E-Espera...!"
+  },
+  {
+   "Language": 3,
+   "Text": "E-Espere...!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041f-\u043f\u043e\u0434\u043e\u0436\u0434\u0438...!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u3061\u3087\u3001\u3061\u3087\u3063\u3068\u2026\uff01"
+  },
+  {
+   "Language": 6,
+   "Text": "W, \uc7a0\uae50...!"
+  },
+  {
+   "Language": 7,
+   "Text": "W-Warte...!"
+  },
+  {
+   "Language": 8,
+   "Text": "W-Attendez...\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "T-Tunggu...!"
+  },
+  {
+   "Language": 10,
+   "Text": "W-Bekle...!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e23\u0e2d\u0e40\u0e14\u0e35\u0e4b\u0e22\u0e27...!"
+  },
+  {
+   "Language": 12,
+   "Text": "\u0110-\u0110\u1ee3i \u0111\u00e3...!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0645-\u0627\u0646\u062a\u0638\u0631...!"
+  },
+  {
+   "Language": 14,
+   "Text": "W-\u0930\u0941\u0915\u094b...!"
+  },
+  {
+   "Language": 15,
+   "Text": "W-\u0b95\u0bbe\u0ba4\u0bcd\u0ba4\u0bbf\u0bb0\u0bc1\u0b99\u0bcd\u0b95\u0bb3\u0bcd...!"
+  },
+  {
+   "Language": 16,
+   "Text": "W-\u05d7\u05db\u05d4...!"
+  },
+  {
+   "Language": 17,
+   "Text": "W-Aspetta...!"
+  },
+  {
+   "Language": 18,
+   "Text": "C-czekaj...!"
+  },
+  {
+   "Language": 19,
+   "Text": "T-Tunggu...!"
+  },
+  {
+   "Language": 20,
+   "Text": "W-\u0985\u09aa\u09c7\u0995\u09cd\u09b7\u09be \u0995\u09b0\u09c1\u09a8...!"
+  },
+  {
+   "Language": 21,
+   "Text": "W-\u1005\u1031\u102c\u1004\u1037\u103a...!"
+  },
+  {
+   "Language": 22,
+   "Text": "W-\u010dekaj...!"
+  },
+  {
+   "Language": 23,
+   "Text": "W-\u03a0\u03b5\u03c1\u03b9\u03bc\u03ad\u03bd\u03b5\u03c4\u03b5...!"
+  },
+  {
+   "Language": 24,
+   "Text": "W-Wayit...!"
+  },
+  {
+   "Language": 25,
+   "Text": "W- \u092a\u094d\u0930\u0924\u0940\u0915\u094d\u0937\u093e...!"
+  },
+  {
+   "Language": 26,
+   "Text": "W-A\u0219tepta\u021bi...!"
+  },
+  {
+   "Language": 27,
+   "Text": "W-Teka...!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0417\u0430\u0447\u0435\u043a\u0430\u0439\u0442\u0435...!"
+  }
+ ]
+}

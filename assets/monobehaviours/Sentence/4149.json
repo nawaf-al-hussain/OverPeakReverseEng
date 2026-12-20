@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Seq5_AfterBeach (1)",
+ "DefaultText": "Gotta be StarBridge.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5fc5\u987b\u662f \u65af\u5854\u5e03\u91cc\u5947\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Tiene que ser StarBridge."
+  },
+  {
+   "Language": 3,
+   "Text": "Deve ser StarBridge."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0414\u043e\u043b\u0436\u043d\u043e \u0431\u044b\u0442\u044c \u0421\u0442\u0430\u0440\u0431\u0440\u0438\u0434\u0436."
+  },
+  {
+   "Language": 5,
+   "Text": "\u30b9\u30bf\u30fc\u30d6\u30ea\u30c3\u30b8 \u3067\u306a\u3051\u308c\u3070\u306a\u308a\u307e\u305b\u3093\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc2a4\ud0c0\ube0c\ub9ac\uc9c0\uc5ec\uc57c \ud569\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "Muss StarBridge sein."
+  },
+  {
+   "Language": 8,
+   "Text": "doit \u00eatre StarBridge."
+  },
+  {
+   "Language": 9,
+   "Text": "Harus menjadi StarBridge."
+  },
+  {
+   "Language": 10,
+   "Text": "StarBridge olmal\u0131."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e15\u0e49\u0e2d\u0e07\u0e40\u0e1b\u0e47\u0e19 \u0e2a\u0e15\u0e32\u0e23\u0e4c\u0e1a\u0e23\u0e34\u0e14\u0e08\u0e4c."
+  },
+  {
+   "Language": 12,
+   "Text": "Ph\u1ea3i l\u00e0 StarBridge."
+  },
+  {
+   "Language": 13,
+   "Text": "\u064a\u062c\u0628 \u0623\u0646 \u064a\u0643\u0648\u0646 \u0633\u062a\u0627\u0631 \u0628\u0631\u064a\u062f\u062c."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0938\u094d\u091f\u093e\u0930\u092c\u094d\u0930\u093f\u091c \u0939\u094b\u0928\u093e \u091a\u093e\u0939\u093f\u090f\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bb8\u0bcd\u0b9f\u0bbe\u0bb0\u0bcd\u0baa\u0bbf\u0bb0\u0bbf\u0b9f\u0bcd\u0b9c\u0bcd \u0b86\u0b95 \u0b87\u0bb0\u0bc1\u0b95\u0bcd\u0b95 \u0bb5\u0bc7\u0ba3\u0bcd\u0b9f\u0bc1\u0bae\u0bcd."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d7\u05d9\u05d9\u05d1 \u05dc\u05d4\u05d9\u05d5\u05ea \u05e1\u05d8\u05d0\u05e8\u05d1\u05e8\u05d9\u05d3\u05d2\u05f3."
+  },
+  {
+   "Language": 17,
+   "Text": "Devo essere StarBridge."
+  },
+  {
+   "Language": 18,
+   "Text": "Musi by\u0107 StarBridge."
+  },
+  {
+   "Language": 19,
+   "Text": "Mesti StarBridge."
+  },
+  {
+   "Language": 20,
+   "Text": "StarBridge \u09b9\u09a4\u09c7 \u09b9\u09ac\u09c7\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "StarBridge \u1016\u103c\u1005\u103a\u101b\u1019\u100a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Mora biti StarBridge."
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a0\u03c1\u03ad\u03c0\u03b5\u03b9 \u03bd\u03b1 \u03b5\u03af\u03bd\u03b1\u03b9 StarBridge."
+  },
+  {
+   "Language": 24,
+   "Text": "StarBridge \u0d06\u0d2f\u0d3f\u0d30\u0d3f\u0d15\u0d4d\u0d15\u0d23\u0d02."
+  },
+  {
+   "Language": 25,
+   "Text": "StarBridge \u0939\u0941\u0928\u0941\u092a\u0930\u094d\u091b\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Trebuie s\u0103 fie StarBridge."
+  },
+  {
+   "Language": 27,
+   "Text": "Kailangang maging StarBridge."
+  },
+  {
+   "Language": 28,
+   "Text": "\u041c\u0430\u0454 \u0431\u0443\u0442\u0438 StarBridge."
+  }
+ ]
+}

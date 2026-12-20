@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "HelicopterChase_Start (3)",
+ "DefaultText": "Now I just need some test subjects.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u73b0\u5728\u6211\u53ea\u9700\u8981\u4e00\u4e9b\u6d4b\u8bd5\u5bf9\u8c61\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Ahora s\u00f3lo necesito algunos sujetos de prueba."
+  },
+  {
+   "Language": 3,
+   "Text": "Agora s\u00f3 preciso de algumas cobaias."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0422\u0435\u043f\u0435\u0440\u044c \u043c\u043d\u0435 \u043f\u0440\u043e\u0441\u0442\u043e \u043d\u0443\u0436\u043d\u044b \u043f\u043e\u0434\u043e\u043f\u044b\u0442\u043d\u044b\u0435."
+  },
+  {
+   "Language": 5,
+   "Text": "\u3042\u3068\u306f\u88ab\u9a13\u8005\u304c\u5fc5\u8981\u3067\u3059\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc774\uc81c \ud14c\uc2a4\ud2b8 \ub300\uc0c1\uc774 \uba87 \uac1c \ud544\uc694\ud569\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "Jetzt brauche ich nur noch ein paar Testpersonen."
+  },
+  {
+   "Language": 8,
+   "Text": "Maintenant, j'ai juste besoin de quelques sujets de test."
+  },
+  {
+   "Language": 9,
+   "Text": "Sekarang saya hanya perlu beberapa subjek tes."
+  },
+  {
+   "Language": 10,
+   "Text": "\u015eimdi sadece birka\u00e7 test konusuna ihtiyac\u0131m var."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e15\u0e2d\u0e19\u0e19\u0e35\u0e49\u0e09\u0e31\u0e19\u0e15\u0e49\u0e2d\u0e07\u0e01\u0e32\u0e23\u0e40\u0e1e\u0e35\u0e22\u0e07\u0e27\u0e34\u0e0a\u0e32\u0e17\u0e14\u0e2a\u0e2d\u0e1a"
+  },
+  {
+   "Language": 12,
+   "Text": "B\u00e2y gi\u1edd t\u00f4i ch\u1ec9 c\u1ea7n m\u1ed9t s\u1ed1 \u0111\u1ed1i t\u01b0\u1ee3ng th\u1eed nghi\u1ec7m."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u0622\u0646 \u0623\u062d\u062a\u0627\u062c \u0641\u0642\u0637 \u0625\u0644\u0649 \u0628\u0639\u0636 \u0645\u0648\u0627\u0636\u064a\u0639 \u0627\u0644\u0627\u062e\u062a\u0628\u0627\u0631."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0905\u092c \u092e\u0941\u091d\u0947 \u092c\u0938 \u0915\u0941\u091b \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0935\u093f\u0937\u092f\u094b\u0902 \u0915\u0940 \u0906\u0935\u0936\u094d\u092f\u0915\u0924\u093e \u0939\u0948\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b87\u0baa\u0bcd\u0baa\u0bcb\u0ba4\u0bc1 \u0b8e\u0ba9\u0b95\u0bcd\u0b95\u0bc1 \u0b9a\u0bbf\u0bb2 \u0ba4\u0bc7\u0bb0\u0bcd\u0bb5\u0bc1 \u0baa\u0bbe\u0b9f\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0ba4\u0bc7\u0bb5\u0bc8."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e2\u05db\u05e9\u05d9\u05d5 \u05d0\u05e0\u05d9 \u05e8\u05e7 \u05e6\u05e8\u05d9\u05da \u05db\u05de\u05d4 \u05e0\u05d1\u05d3\u05e7\u05d9\u05dd."
+  },
+  {
+   "Language": 17,
+   "Text": "Ora mi servono solo alcuni soggetti di prova."
+  },
+  {
+   "Language": 18,
+   "Text": "Teraz potrzebuj\u0119 tylko obiekt\u00f3w testowych."
+  },
+  {
+   "Language": 19,
+   "Text": "Sekarang saya hanya memerlukan beberapa subjek ujian."
+  },
+  {
+   "Language": 20,
+   "Text": "\u098f\u0996\u09a8 \u0986\u09ae\u09be\u09b0 \u0995\u09bf\u099b\u09c1 \u09aa\u09b0\u09c0\u0995\u09cd\u09b7\u09be\u09b0 \u09ac\u09bf\u09b7\u09af\u09bc \u09a6\u09b0\u0995\u09be\u09b0\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101a\u1001\u102f \u1000\u103b\u103d\u1014\u103a\u102f\u1015\u103a\u101e\u100a\u103a \u1005\u102c\u1019\u1031\u1038\u1015\u103d\u1032 \u1018\u102c\u101e\u102c\u101b\u1015\u103a\u1019\u103b\u102c\u1038 \u101c\u102d\u102f\u1021\u1015\u103a\u1015\u102b\u101e\u100a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Sada samo trebam neke ispitanike."
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a4\u03ce\u03c1\u03b1 \u03c7\u03c1\u03b5\u03b9\u03ac\u03b6\u03bf\u03bc\u03b1\u03b9 \u03bc\u03cc\u03bd\u03bf \u03bc\u03b5\u03c1\u03b9\u03ba\u03ac \u03b8\u03ad\u03bc\u03b1\u03c4\u03b1 \u03b4\u03bf\u03ba\u03b9\u03bc\u03ae\u03c2."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d07\u0d2a\u0d4d\u0d2a\u0d4b\u0d7e \u0d0e\u0d28\u0d3f\u0d15\u0d4d\u0d15\u0d4d \u0d15\u0d41\u0d31\u0d1a\u0d4d\u0d1a\u0d4d \u0d1f\u0d46\u0d38\u0d4d\u0d31\u0d4d\u0d31\u0d4d \u0d35\u0d3f\u0d37\u0d2f\u0d19\u0d4d\u0d19\u0d7e \u0d06\u0d35\u0d36\u0d4d\u0d2f\u0d2e\u0d3e\u0d23\u0d4d."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0905\u092c \u092e\u0932\u093e\u0908 \u0915\u0947\u0939\u0940 \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0935\u093f\u0937\u092f\u0939\u0930\u0942 \u091a\u093e\u0939\u093f\u0928\u094d\u091b\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Acum am nevoie doar de ni\u0219te subiec\u021bi de testare."
+  },
+  {
+   "Language": 27,
+   "Text": "Ngayon kailangan ko lang ng ilang mga paksa sa pagsusulit."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0422\u0435\u043f\u0435\u0440 \u043c\u0435\u043d\u0456 \u043f\u0440\u043e\u0441\u0442\u043e \u043f\u043e\u0442\u0440\u0456\u0431\u043d\u0456 \u043a\u0456\u043b\u044c\u043a\u0430 \u043f\u0456\u0434\u0434\u043e\u0441\u043b\u0456\u0434\u043d\u0438\u0445."
+  }
+ ]
+}

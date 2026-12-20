@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "PrismTunnel",
+ "DefaultText": "PRISM TUNNEL",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u68f1\u955c\u96a7\u9053"
+  },
+  {
+   "Language": 2,
+   "Text": "T\u00daNEL PRISMA"
+  },
+  {
+   "Language": 3,
+   "Text": "T\u00daNEL PRISMA"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041f\u0420\u0418\u0417\u041c\u0415\u041d\u041d\u042b\u0419 \u0422\u0423\u041d\u041d\u0415\u041b\u042c"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30d7\u30ea\u30ba\u30e0\u30c8\u30f3\u30cd\u30eb"
+  },
+  {
+   "Language": 6,
+   "Text": "\ud504\ub9ac\uc998 \ud130\ub110"
+  },
+  {
+   "Language": 7,
+   "Text": "PRISMENTUNNEL"
+  },
+  {
+   "Language": 8,
+   "Text": "TUNNEL \u00c0 PRISME"
+  },
+  {
+   "Language": 9,
+   "Text": "TEROWONGAN PRISM"
+  },
+  {
+   "Language": 10,
+   "Text": "PR\u0130ZMA T\u00dcNEL\u0130"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2d\u0e38\u0e42\u0e21\u0e07\u0e04\u0e4c\u0e1b\u0e23\u0e34\u0e0b\u0e36\u0e21"
+  },
+  {
+   "Language": 12,
+   "Text": "H\u1ea7m l\u0103ng k\u00ednh"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0646\u0641\u0642 \u0627\u0644\u0645\u0646\u0634\u0648\u0631"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092a\u094d\u0930\u093f\u091c\u094d\u092e \u0938\u0941\u0930\u0902\u0917"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0baa\u0bcd\u0bb0\u0bbf\u0bb8\u0bae\u0bcd \u0b9f\u0ba9\u0bcd\u0ba9\u0bb2\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05de\u05e0\u05d4\u05e8\u05ea \u05e4\u05e8\u05d9\u05d6\u05de\u05d4"
+  },
+  {
+   "Language": 17,
+   "Text": "TUNNEL PRISMATICO"
+  },
+  {
+   "Language": 18,
+   "Text": "TUNEL PRISM"
+  },
+  {
+   "Language": 19,
+   "Text": "TEROWONG PRISM"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09aa\u09cd\u09b0\u09bf\u099c\u09ae \u099f\u09be\u09a8\u09c7\u09b2"
+  },
+  {
+   "Language": 21,
+   "Text": "PRISM TUNNEL"
+  },
+  {
+   "Language": 22,
+   "Text": "PRISM TUNEL"
+  },
+  {
+   "Language": 23,
+   "Text": "PRISM TUNNEL"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2a\u0d4d\u0d30\u0d3f\u0d38\u0d02 \u0d1f\u0d23\u0d7d"
+  },
+  {
+   "Language": 25,
+   "Text": "PRISM \u091f\u0928\u0947\u0932"
+  },
+  {
+   "Language": 26,
+   "Text": "TUNEL DE PRISM"
+  },
+  {
+   "Language": 27,
+   "Text": "PRISM TUNNEL"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0422\u0423\u041d\u0415\u041b\u042c \u041f\u0420\u0418\u0417\u041c\u0418"
+  }
+ ]
+}

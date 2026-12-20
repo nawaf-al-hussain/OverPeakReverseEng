@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_03 (Panicing) (2) (0)",
+ "DefaultText": "OUT OF THE WAY!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u8ba9\u5f00\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1FUERA DEL CAMINO!"
+  },
+  {
+   "Language": 3,
+   "Text": "FORA DO CAMINHO!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0421 \u041f\u0423\u0422\u0418!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u90aa\u9b54\u306b\u306a\u3089\u306a\u3044\uff01"
+  },
+  {
+   "Language": 6,
+   "Text": "\ube44\ucf1c!"
+  },
+  {
+   "Language": 7,
+   "Text": "AUS DEM WEG!"
+  },
+  {
+   "Language": 8,
+   "Text": "\u00c0 L'\u00c9CART\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "KELUAR!"
+  },
+  {
+   "Language": 10,
+   "Text": "YOLDAN \u00c7EK\u0130L\u0130N!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2d\u0e2d\u0e01\u0e44\u0e1b\u0e43\u0e2b\u0e49\u0e1e\u0e49\u0e19\u0e17\u0e32\u0e07!"
+  },
+  {
+   "Language": 12,
+   "Text": "TUY\u1ec6T V\u1edcI!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0628\u0639\u064a\u062f\u064b\u0627 \u0639\u0646 \u0627\u0644\u0637\u0631\u064a\u0642!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0930\u093e\u0938\u094d\u0924\u0947 \u0938\u0947 \u0939\u091f \u091c\u093e\u0913!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b85\u0bb5\u0bc1\u0b9f\u0bcd \u0b86\u0b83\u0baa\u0bcd \u0ba4\u0bbf \u0bb5\u0bc7!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d9\u05e6\u05d0\u05d5 \u05de\u05d4\u05d3\u05e8\u05da!"
+  },
+  {
+   "Language": 17,
+   "Text": "FUORI DAL MODO!"
+  },
+  {
+   "Language": 18,
+   "Text": "Z DROGI!"
+  },
+  {
+   "Language": 19,
+   "Text": "KELUAR DARI JALAN!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09aa\u09a5\u09c7\u09b0 \u09ac\u09be\u0987\u09b0\u09c7!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101c\u1019\u103a\u1038\u1019\u103e\u1011\u103d\u1000\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "maknite se s puta!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0391\u03a0\u039f \u03a4\u039f\u039d \u0394\u03a1\u039f\u039c\u039f!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d14\u0d1f\u0d4d\u0d1f\u0d4d \u0d13\u0d2b\u0d4d \u0d26 \u0d35\u0d47!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092c\u093e\u091f\u094b \u092c\u093e\u0939\u093f\u0930!"
+  },
+  {
+   "Language": 26,
+   "Text": "FERIT!"
+  },
+  {
+   "Language": 27,
+   "Text": "LABAS!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0417 \u0414\u041e\u0420\u041e\u0413\u0418!"
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_02 (Struggle) (1) (1)",
+ "DefaultText": "going blurry...",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u53d8\u5f97\u6a21\u7cca......"
+  },
+  {
+   "Language": 2,
+   "Text": "se vuelve borroso..."
+  },
+  {
+   "Language": 3,
+   "Text": "ficando emba\u00e7ado..."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0441\u0442\u0430\u043d\u043e\u0432\u0438\u0442\u0441\u044f \u0440\u0430\u0437\u043c\u044b\u0442\u044b\u043c..."
+  },
+  {
+   "Language": 5,
+   "Text": "\u307c\u3084\u3051\u3066\u3057\u307e\u3044\u307e\u3059..."
+  },
+  {
+   "Language": 6,
+   "Text": "\uac00 \ud750\ub824\uc9c0\ub294 \uc911..."
+  },
+  {
+   "Language": 7,
+   "Text": "wird verschwommen..."
+  },
+  {
+   "Language": 8,
+   "Text": "devient flou..."
+  },
+  {
+   "Language": 9,
+   "Text": "menjadi buram..."
+  },
+  {
+   "Language": 10,
+   "Text": "bulan\u0131kla\u015f\u0131yor..."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e1a\u0e25\u0e2d..."
+  },
+  {
+   "Language": 12,
+   "Text": "b\u1ecb m\u1edd..."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0623\u0635\u0628\u062d \u0636\u0628\u0627\u0628\u064a\u064b\u0627..."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0927\u0941\u0902\u0927\u0932\u093e \u0939\u094b \u0930\u0939\u093e \u0939\u0948..."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bae\u0b99\u0bcd\u0b95\u0bb2\u0bbe\u0b95\u0bbf\u0bb1\u0ba4\u0bc1..."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05d5\u05dc\u05da \u05d5\u05de\u05d8\u05d5\u05e9\u05d8\u05e9..."
+  },
+  {
+   "Language": 17,
+   "Text": "diventa sfocato..."
+  },
+  {
+   "Language": 18,
+   "Text": "staje si\u0119 niewyra\u017ane..."
+  },
+  {
+   "Language": 19,
+   "Text": "menjadi kabur..."
+  },
+  {
+   "Language": 20,
+   "Text": "\u099d\u09be\u09aa\u09b8\u09be \u09b9\u09af\u09bc\u09c7 \u09af\u09be\u099a\u09cd\u099b\u09c7..."
+  },
+  {
+   "Language": 21,
+   "Text": "\u1019\u103e\u102f\u1014\u103a\u101d\u102b\u1038\u101e\u103d\u102c\u1038\u101e\u100a\u103a..."
+  },
+  {
+   "Language": 22,
+   "Text": "postaje mutan..."
+  },
+  {
+   "Language": 23,
+   "Text": "\u03b5\u03af\u03bd\u03b1\u03b9 \u03b8\u03bf\u03bb\u03cc..."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2e\u0d19\u0d4d\u0d19\u0d41\u0d28\u0d4d\u0d28\u0d41..."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0927\u092e\u093f\u0932\u094b \u0939\u0941\u0901\u0926\u0948\u091b..."
+  },
+  {
+   "Language": 26,
+   "Text": "devine neclar..."
+  },
+  {
+   "Language": 27,
+   "Text": "nagiging malabo..."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0440\u043e\u0437\u043c\u0438\u0432\u0430\u0454\u0442\u044c\u0441\u044f..."
+  }
+ ]
+}

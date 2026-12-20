@@ -1,0 +1,28 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 405
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10049552384
+ },
+ "m_Name": "",
+ "MasterVolume": {
+  "m_FileID": 3,
+  "m_PathID": 263
+ },
+ "SpeakerMode": {
+  "m_FileID": 3,
+  "m_PathID": 266
+ },
+ "SFXVolume": {
+  "m_FileID": 3,
+  "m_PathID": 265
+ },
+ "MusicVolume": {
+  "m_FileID": 3,
+  "m_PathID": 264
+ }
+}

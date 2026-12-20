@@ -1,0 +1,57 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 31826378752
+ },
+ "m_Name": "PrefabHolder[Enemies]",
+ "containers": [
+  {
+   "ID": "Nullem",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 6454
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 8081
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 6131
+    }
+   ]
+  },
+  {
+   "ID": "Nullite",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 5205
+    }
+   ]
+  },
+  {
+   "ID": "AlienLarva",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 5195
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 11415
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 10222
+    }
+   ]
+  }
+ ]
+}

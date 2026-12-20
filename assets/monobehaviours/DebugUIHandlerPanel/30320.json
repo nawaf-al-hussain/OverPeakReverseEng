@@ -1,0 +1,28 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3215
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 17901289472
+ },
+ "m_Name": "",
+ "nameLabel": {
+  "m_FileID": 0,
+  "m_PathID": 31993
+ },
+ "scrollRect": {
+  "m_FileID": 0,
+  "m_PathID": 30424
+ },
+ "viewport": {
+  "m_FileID": 0,
+  "m_PathID": 24890
+ },
+ "Canvas": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

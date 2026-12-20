@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Auth_AlreadySaved (Title)",
+ "DefaultText": "Cloud Save",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4e91\u5b58\u6863"
+  },
+  {
+   "Language": 2,
+   "Text": "Guardado en la nube"
+  },
+  {
+   "Language": 3,
+   "Text": "Save na nuvem"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041e\u0431\u043b\u0430\u0447\u043d\u043e\u0435 \u0441\u043e\u0445\u0440\u0430\u043d\u0435\u043d\u0438\u0435"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30af\u30e9\u30a6\u30c9\u30bb\u30fc\u30d6"
+  },
+  {
+   "Language": 6,
+   "Text": "\ud074\ub77c\uc6b0\ub4dc \uc800\uc7a5"
+  },
+  {
+   "Language": 7,
+   "Text": "Cloud-Spielstand"
+  },
+  {
+   "Language": 8,
+   "Text": "Sauvegarde cloud"
+  },
+  {
+   "Language": 9,
+   "Text": "Simpanan Cloud"
+  },
+  {
+   "Language": 10,
+   "Text": "Bulut Kayd\u0131"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e0b\u0e1f\u0e1a\u0e19\u0e04\u0e25\u0e32\u0e27\u0e14\u0e4c"
+  },
+  {
+   "Language": 12,
+   "Text": "L\u01b0u \u0111\u00e1m m\u00e2y"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u062d\u0641\u0638 \u0627\u0644\u0633\u062d\u0627\u0628\u064a"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0915\u094d\u0932\u093e\u0909\u0921 \u0938\u0947\u0935"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b95\u0bbf\u0bb3\u0bb5\u0bc1\u0b9f\u0bcd \u0b9a\u0bc7\u0bae\u0bbf\u0baa\u0bcd\u0baa\u0bc1"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e9\u05de\u05d9\u05e8\u05d4 \u05d1\u05e2\u05e0\u05df"
+  },
+  {
+   "Language": 17,
+   "Text": "Salvataggio cloud"
+  },
+  {
+   "Language": 18,
+   "Text": "Zapis w chmurze"
+  },
+  {
+   "Language": 19,
+   "Text": "Simpanan Awan"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0995\u09cd\u09b2\u09be\u0989\u09a1 \u09b8\u09c7\u09ad"
+  },
+  {
+   "Language": 21,
+   "Text": "Cloud \u101e\u102d\u1019\u103a\u1038\u1006\u100a\u103a\u1038\u1019\u103e\u102f"
+  },
+  {
+   "Language": 22,
+   "Text": "Spremanje u oblaku"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0391\u03c0\u03bf\u03b8\u03ae\u03ba\u03b5\u03c5\u03c3\u03b7 \u03c3\u03c4\u03bf cloud"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d15\u0d4d\u0d32\u0d57\u0d21\u0d4d \u0d38\u0d47\u0d35\u0d4d"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0915\u094d\u0932\u093e\u0909\u0921 \u0938\u0947\u092d"
+  },
+  {
+   "Language": 26,
+   "Text": "Salvare \u00een cloud"
+  },
+  {
+   "Language": 27,
+   "Text": "Cloud Save"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0425\u043c\u0430\u0440\u043d\u0435 \u0437\u0431\u0435\u0440\u0435\u0436\u0435\u043d\u043d\u044f"
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "REPUTATION",
+ "DefaultText": "<b>REPUTATION</b>",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "<b>REPUTATION</b>"
+  },
+  {
+   "Language": 2,
+   "Text": "<b>REPUTATION</b>"
+  },
+  {
+   "Language": 3,
+   "Text": "<b>REPUTA\u00c7\u00c3O</b>"
+  },
+  {
+   "Language": 4,
+   "Text": "<b>\u0420\u0415\u041f\u0423\u0422\u0410\u0426\u0418\u042f</b>"
+  },
+  {
+   "Language": 5,
+   "Text": "<b>R\u8a55\u5224</b>"
+  },
+  {
+   "Language": 6,
+   "Text": "<b>REPUTATION</b>"
+  },
+  {
+   "Language": 7,
+   "Text": "<b>REPUTATION</b>"
+  },
+  {
+   "Language": 8,
+   "Text": "<b>REPUTATION</b>"
+  },
+  {
+   "Language": 9,
+   "Text": "<b>REPUTASI</b>"
+  },
+  {
+   "Language": 10,
+   "Text": "<b>REPUTATION</b>"
+  },
+  {
+   "Language": 11,
+   "Text": "<b>\u0e0a\u0e37\u0e48\u0e2d\u0e40\u0e2a\u0e35\u0e22\u0e07</b>"
+  },
+  {
+   "Language": 12,
+   "Text": "<b>REPUTATION</b>"
+  },
+  {
+   "Language": 13,
+   "Text": "<b>\u0627\u0644\u0633\u0645\u0639\u0629</b>"
+  },
+  {
+   "Language": 14,
+   "Text": "<b>\u092a\u094d\u0930\u0924\u093f\u0937\u094d\u0920\u093e</b>"
+  },
+  {
+   "Language": 15,
+   "Text": "<b>REPUTATION</b>"
+  },
+  {
+   "Language": 16,
+   "Text": "<b>REPUTATION</b>"
+  },
+  {
+   "Language": 17,
+   "Text": "<b>REPUTAZIONE</b>"
+  },
+  {
+   "Language": 18,
+   "Text": "<b>REPUTACJA</b>"
+  },
+  {
+   "Language": 19,
+   "Text": "<b>REPUTATION</b>"
+  },
+  {
+   "Language": 20,
+   "Text": "<b>REPUTATION</b>"
+  },
+  {
+   "Language": 21,
+   "Text": "<b>REPUTATION</b>"
+  },
+  {
+   "Language": 22,
+   "Text": "<b>REPUTATION</b>"
+  },
+  {
+   "Language": 23,
+   "Text": "<b>REPUTATION</b>"
+  },
+  {
+   "Language": 24,
+   "Text": "<b>REPUTATION</b>"
+  },
+  {
+   "Language": 25,
+   "Text": "<b>REPUTATION</b>"
+  },
+  {
+   "Language": 26,
+   "Text": "<b>REPUTATION</b>"
+  },
+  {
+   "Language": 27,
+   "Text": "<b>REPUTATION</b>"
+  },
+  {
+   "Language": 28,
+   "Text": "<b>REPUTATION</b>"
+  }
+ ]
+}

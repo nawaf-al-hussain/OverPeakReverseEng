@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "TurboTut (Title)",
+ "DefaultText": "Flight Turbo Tutorial",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u98de\u884c\u6da1\u8f6e\u6559\u7a0b"
+  },
+  {
+   "Language": 2,
+   "Text": "Tutorial de vuelo turbo"
+  },
+  {
+   "Language": 3,
+   "Text": "Tutorial de voo turbo"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0423\u0447\u0435\u0431\u043d\u043e\u0435 \u043f\u043e\u0441\u043e\u0431\u0438\u0435 \u043f\u043e \u043f\u043e\u043b\u0435\u0442\u0443 \u0432 \u0442\u0443\u0440\u0431\u043e\u0440\u0435\u0436\u0438\u043c\u0435"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30d5\u30e9\u30a4\u30c8 \u30bf\u30fc\u30dc \u30c1\u30e5\u30fc\u30c8\u30ea\u30a2\u30eb"
+  },
+  {
+   "Language": 6,
+   "Text": "\ube44\ud589 \ud130\ubcf4 \ud29c\ud1a0\ub9ac\uc5bc"
+  },
+  {
+   "Language": 7,
+   "Text": "Flight Turbo Tutorial"
+  },
+  {
+   "Language": 8,
+   "Text": "Tutoriel Turbo de vol"
+  },
+  {
+   "Language": 9,
+   "Text": "Tutorial Penerbangan Turbo"
+  },
+  {
+   "Language": 10,
+   "Text": "U\u00e7u\u015f Turbo E\u011fitimi"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e1a\u0e17\u0e0a\u0e48\u0e27\u0e22\u0e2a\u0e2d\u0e19 Flight Turbo"
+  },
+  {
+   "Language": 12,
+   "Text": "H\u01b0\u1edbng d\u1eabn bay Turbo"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u0628\u0631\u0646\u0627\u0645\u062c \u0627\u0644\u062a\u0639\u0644\u064a\u0645\u064a \u0644\u0644\u0637\u064a\u0631\u0627\u0646 \u062a\u0648\u0631\u0628\u0648"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092b\u094d\u0932\u093e\u0907\u091f \u091f\u0930\u094d\u092c\u094b \u091f\u094d\u092f\u0942\u091f\u094b\u0930\u093f\u092f\u0932"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b83\u0baa\u0bcd\u0bb3\u0bc8\u0b9f\u0bcd \u0b9f\u0bb0\u0bcd\u0baa\u0bcb \u0b9f\u0bc1\u0b9f\u0bcb\u0bb0\u0bbf\u0baf\u0bb2\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05de\u05d3\u05e8\u05d9\u05da \u05d8\u05d9\u05e1\u05d4 \u05d8\u05d5\u05e8\u05d1\u05d5"
+  },
+  {
+   "Language": 17,
+   "Text": "Tutorial Turbo di volo"
+  },
+  {
+   "Language": 18,
+   "Text": "Samouczek dotycz\u0105cy lotu Turbo"
+  },
+  {
+   "Language": 19,
+   "Text": "Tutorial Turbo Penerbangan"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09ab\u09cd\u09b2\u09be\u0987\u099f \u099f\u09be\u09b0\u09cd\u09ac\u09cb \u099f\u09bf\u0989\u099f\u09cb\u09b0\u09bf\u09af\u09bc\u09be\u09b2"
+  },
+  {
+   "Language": 21,
+   "Text": "Flight Turbo \u1000\u103b\u1030\u1010\u102d\u102f\u101b\u102e\u101b\u101a\u103a"
+  },
+  {
+   "Language": 22,
+   "Text": "Flight Turbo Vodi\u010d"
+  },
+  {
+   "Language": 23,
+   "Text": "Flight Turbo Tutorial"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2b\u0d4d\u0d32\u0d48\u0d31\u0d4d\u0d31\u0d4d \u0d1f\u0d7c\u0d2c\u0d4b \u0d1f\u0d4d\u0d2f\u0d42\u0d1f\u0d4d\u0d1f\u0d4b\u0d31\u0d3f\u0d2f\u0d7d"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0909\u0921\u093e\u0928 \u091f\u0930\u094d\u092c\u094b \u091f\u094d\u092f\u0942\u091f\u094b\u0930\u093f\u092f\u0932"
+  },
+  {
+   "Language": 26,
+   "Text": "Flight Turbo Tutorial"
+  },
+  {
+   "Language": 27,
+   "Text": "Flight Turbo Tutorial"
+  },
+  {
+   "Language": 28,
+   "Text": "Flight Turbo \u0406\u043d\u0441\u0442\u0440\u0443\u043a\u0446\u0456\u044f"
+  }
+ ]
+}

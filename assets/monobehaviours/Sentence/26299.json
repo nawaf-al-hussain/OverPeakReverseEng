@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_01 (BumpReaction) (Bold) (2) (0)",
+ "DefaultText": "Excuse you!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5bf9\u4e0d\u8d77\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1Disculpe!"
+  },
+  {
+   "Language": 3,
+   "Text": "Com licen\u00e7a!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0418\u0437\u0432\u0438\u043d\u0438\u0442\u0435!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u3059\u307f\u307e\u305b\u3093\uff01"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc2e4\ub840\ud569\ub2c8\ub2e4!"
+  },
+  {
+   "Language": 7,
+   "Text": "Entschuldigung!"
+  },
+  {
+   "Language": 8,
+   "Text": "Excusez-vous\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "Permisi!"
+  },
+  {
+   "Language": 10,
+   "Text": "Kusura bakmay\u0131n!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e02\u0e2d\u0e2d\u0e20\u0e31\u0e22!"
+  },
+  {
+   "Language": 12,
+   "Text": "Xin l\u1ed7i!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0639\u0630\u0631\u0627!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0915\u094d\u0937\u092e\u093e \u0915\u0930\u0947\u0902!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bae\u0ba9\u0bcd\u0ba9\u0bbf\u0b95\u0bcd\u0b95\u0bb5\u0bc1\u0bae\u0bcd!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e1\u05dc\u05d9\u05d7\u05d4!"
+  },
+  {
+   "Language": 17,
+   "Text": "Scusate!"
+  },
+  {
+   "Language": 18,
+   "Text": "Przepraszam!"
+  },
+  {
+   "Language": 19,
+   "Text": "Maaf!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09ae\u09be\u09ab \u0995\u09b0\u09ac\u09c7\u09a8!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1001\u103d\u1004\u1037\u103a\u101c\u103d\u103e\u1010\u103a\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Oprostite!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a3\u03c5\u03b3\u03b3\u03bd\u03ce\u03bc\u03b7!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d15\u0d4d\u0d37\u0d2e\u0d3f\u0d15\u0d4d\u0d15\u0d23\u0d02!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092e\u093e\u092b \u0917\u0930\u094d\u0928\u0941\u0939\u094b\u0938\u094d!"
+  },
+  {
+   "Language": 26,
+   "Text": "Scuza\u021bi-v\u0103!"
+  },
+  {
+   "Language": 27,
+   "Text": "Patawad!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u0438\u0431\u0430\u0447\u0442\u0435!"
+  }
+ ]
+}

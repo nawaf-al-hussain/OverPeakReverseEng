@@ -1,0 +1,40 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 337
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 47395635200
+ },
+ "m_Name": "",
+ "Subtitles": {
+  "m_FileID": 3,
+  "m_PathID": 284
+ },
+ "SubtitleSize": {
+  "m_FileID": 3,
+  "m_PathID": 285
+ },
+ "SubtitleLanguage": {
+  "m_FileID": 3,
+  "m_PathID": 283
+ },
+ "GameTextLanguage": {
+  "m_FileID": 3,
+  "m_PathID": 282
+ },
+ "BloodGore": {
+  "m_FileID": 3,
+  "m_PathID": 279
+ },
+ "Difficulty": {
+  "m_FileID": 3,
+  "m_PathID": 280
+ },
+ "FieldOfView": {
+  "m_FileID": 3,
+  "m_PathID": 281
+ }
+}

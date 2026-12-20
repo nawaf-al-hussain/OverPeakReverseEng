@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Auth_AccountConflict (Title)",
+ "DefaultText": "Account Conflict",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u8d26\u53f7\u51b2\u7a81"
+  },
+  {
+   "Language": 2,
+   "Text": "Conflicto de cuentas"
+  },
+  {
+   "Language": 3,
+   "Text": "Conflito de contas"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041a\u043e\u043d\u0444\u043b\u0438\u043a\u0442 \u0430\u043a\u043a\u0430\u0443\u043d\u0442\u043e\u0432"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30a2\u30ab\u30a6\u30f3\u30c8\u306e\u7af6\u5408"
+  },
+  {
+   "Language": 6,
+   "Text": "\uacc4\uc815 \ucda9\ub3cc"
+  },
+  {
+   "Language": 7,
+   "Text": "Kontokonflikt"
+  },
+  {
+   "Language": 8,
+   "Text": "Conflit de comptes"
+  },
+  {
+   "Language": 9,
+   "Text": "Konflik Akun"
+  },
+  {
+   "Language": 10,
+   "Text": "Hesap \u00c7ak\u0131\u015fmas\u0131"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e1a\u0e31\u0e0d\u0e0a\u0e35\u0e02\u0e31\u0e14\u0e41\u0e22\u0e49\u0e07\u0e01\u0e31\u0e19"
+  },
+  {
+   "Language": 12,
+   "Text": "Xung \u0111\u1ed9t t\u00e0i kho\u1ea3n"
+  },
+  {
+   "Language": 13,
+   "Text": "\u062a\u0639\u0627\u0631\u0636 \u0627\u0644\u062d\u0633\u0627\u0628\u0627\u062a"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0916\u093e\u0924\u094b\u0902 \u092e\u0947\u0902 \u091f\u0915\u0930\u093e\u0935"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b95\u0ba3\u0b95\u0bcd\u0b95\u0bc1 \u0bae\u0bc1\u0bb0\u0ba3\u0bcd\u0baa\u0bbe\u0b9f\u0bc1"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05ea\u05e0\u05d2\u05e9\u05d5\u05ea \u05d1\u05d9\u05df \u05d7\u05e9\u05d1\u05d5\u05e0\u05d5\u05ea"
+  },
+  {
+   "Language": 17,
+   "Text": "Conflitto tra account"
+  },
+  {
+   "Language": 18,
+   "Text": "Konflikt kont"
+  },
+  {
+   "Language": 19,
+   "Text": "Percanggahan Akaun"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0985\u09cd\u09af\u09be\u0995\u09be\u0989\u09a8\u09cd\u099f\u09c7\u09b0 \u0985\u09b8\u0982\u0997\u09a4\u09bf"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u1000\u1031\u102c\u1004\u1037\u103a\u1019\u1000\u102d\u102f\u1000\u103a\u100a\u102e\u1019\u103e\u102f"
+  },
+  {
+   "Language": 22,
+   "Text": "Sukob ra\u010duna"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0394\u03b9\u03ad\u03bd\u03b5\u03be\u03b7 \u03bb\u03bf\u03b3\u03b1\u03c1\u03b9\u03b1\u03c3\u03bc\u03ce\u03bd"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d05\u0d15\u0d4d\u0d15\u0d57\u0d23\u0d4d\u0d1f\u0d4d \u0d2a\u0d4a\u0d30\u0d41\u0d24\u0d4d\u0d24\u0d15\u0d4d\u0d15\u0d47\u0d1f\u0d4d"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0916\u093e\u0924\u093e \u092c\u0947\u092e\u0947\u0932"
+  },
+  {
+   "Language": 26,
+   "Text": "Conflict de conturi"
+  },
+  {
+   "Language": 27,
+   "Text": "Magkasalungat na Account"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041a\u043e\u043d\u0444\u043b\u0456\u043a\u0442 \u043e\u0431\u043b\u0456\u043a\u043e\u0432\u0438\u0445 \u0437\u0430\u043f\u0438\u0441\u0456\u0432"
+  }
+ ]
+}

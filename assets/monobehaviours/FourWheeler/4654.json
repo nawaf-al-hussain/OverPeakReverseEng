@@ -1,0 +1,119 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1666
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1929379840
+ },
+ "m_Name": "",
+ "ColorPalette": {
+  "m_FileID": 4,
+  "m_PathID": 27964
+ },
+ "VehicleLight": {
+  "m_FileID": 0,
+  "m_PathID": 1115
+ },
+ "FreezeMultiplier": 1.0,
+ "VehicleBodyForFire": {
+  "m_FileID": 0,
+  "m_PathID": 3227
+ },
+ "FireScale": 2.0,
+ "EngineExplodeSpeed": 1.0,
+ "LiftOffset": 0.3499999940395355,
+ "LiftCameraDistance": 4.0,
+ "NPC_RagdollOnCollide": 1,
+ "CanPark": 1,
+ "PursuitVehicle": 0,
+ "SteerValue": 0.0,
+ "Health": 110.0,
+ "ManualBreak": 0,
+ "isGrounded": 0,
+ "PanicMode": 0,
+ "TyreMeshes": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 3174
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3323
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3261
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3365
+  }
+ ],
+ "TyreMaterials": [
+  {
+   "m_FileID": 4,
+   "m_PathID": 299
+  }
+ ],
+ "LOD0": {
+  "m_FileID": 0,
+  "m_PathID": 1660
+ },
+ "LOD1": {
+  "m_FileID": 0,
+  "m_PathID": 1771
+ },
+ "com": {
+  "x": 0.0,
+  "y": 0.41999998688697815,
+  "z": 0.36000001430511475
+ },
+ "Front": {
+  "x": 0.0,
+  "y": 0.44999998807907104,
+  "z": 2.009000062942505
+ },
+ "Back": {
+  "x": 0.0,
+  "y": 0.46000000834465027,
+  "z": -2.0299999713897705
+ },
+ "layerMask": {
+  "id": "Vehicle Ground Detection"
+ },
+ "distance": 1.0,
+ "AntiFlipWeight": 100.0,
+ "wheelRadius": 0.4906579852104187,
+ "suspensionLimit": {
+  "x": 0.24370354413986206,
+  "y": 0.5871641635894775
+ },
+ "suspensionTravel": 0.5,
+ "hoverForce": 20.0,
+ "hoverDamp": 2.0,
+ "frictionForce": 50.0,
+ "frontLeftWheel": {
+  "m_FileID": 0,
+  "m_PathID": 2140
+ },
+ "frontRightWheel": {
+  "m_FileID": 0,
+  "m_PathID": 3122
+ },
+ "rearWheelsMesh": {
+  "m_FileID": 0,
+  "m_PathID": 3016
+ },
+ "VehicleBody": {
+  "m_FileID": 0,
+  "m_PathID": 2920
+ },
+ "pitchAmount": 2.0,
+ "pitchSpeed": 5.0,
+ "rollAmount": 2.0,
+ "rollSpeed": 5.0,
+ "maxSteerAngle": 45.0
+}

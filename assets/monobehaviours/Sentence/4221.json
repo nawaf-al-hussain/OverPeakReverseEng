@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Seq8_AfterMira (0)",
+ "DefaultText": "Not bad...",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u8fd8\u4e0d\u9519..."
+  },
+  {
+   "Language": 2,
+   "Text": "No est\u00e1 mal..."
+  },
+  {
+   "Language": 3,
+   "Text": "Nada mal..."
+  },
+  {
+   "Language": 4,
+   "Text": "\u041d\u0435\u043f\u043b\u043e\u0445\u043e..."
+  },
+  {
+   "Language": 5,
+   "Text": "\u60aa\u304f\u306a\u3044...\n\u307b\u3068\u3093\u3069\u8a66\u3057\u305f\u3053\u3068\u3092\u8003\u3048\u308b\u3068\u3001"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub098\uc058\uc9c0 \uc54a\uc740\ub370..."
+  },
+  {
+   "Language": 7,
+   "Text": "Nicht schlecht..."
+  },
+  {
+   "Language": 8,
+   "Text": "Pas mal..."
+  },
+  {
+   "Language": 9,
+   "Text": "Lumayan..."
+  },
+  {
+   "Language": 10,
+   "Text": "Fena de\u011fil..."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e44\u0e21\u0e48\u0e40\u0e25\u0e27..."
+  },
+  {
+   "Language": 12,
+   "Text": "Kh\u00f4ng t\u1ec7..."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0644\u064a\u0633 \u0633\u064a\u0626\u0627..."
+  },
+  {
+   "Language": 14,
+   "Text": "\u092c\u0941\u0930\u093e \u0928\u0939\u0940\u0902 \u0939\u0948..."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bae\u0bcb\u0b9a\u0bae\u0bbe\u0b95 \u0b87\u0bb2\u0bcd\u0bb2\u0bc8..."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05dc\u05d0 \u05e0\u05d5\u05e8\u05d0..."
+  },
+  {
+   "Language": 17,
+   "Text": "Non male..."
+  },
+  {
+   "Language": 18,
+   "Text": "Nie\u017ale..."
+  },
+  {
+   "Language": 19,
+   "Text": "Tidak teruk..."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0996\u09be\u09b0\u09be\u09aa \u09a8\u09be..."
+  },
+  {
+   "Language": 21,
+   "Text": "\u1019\u1006\u102d\u102f\u1038\u1015\u102b\u1018\u1030\u1038..."
+  },
+  {
+   "Language": 22,
+   "Text": "Nije lo\u0161e..."
+  },
+  {
+   "Language": 23,
+   "Text": "\u0394\u03b5\u03bd \u03b5\u03af\u03bd\u03b1\u03b9 \u03ba\u03b1\u03ba\u03cc..."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2e\u0d4b\u0d36\u0d2e\u0d32\u0d4d\u0d32..."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0916\u0930\u093e\u092c \u091b\u0948\u0928..."
+  },
+  {
+   "Language": 26,
+   "Text": "Nu-i r\u0103u..."
+  },
+  {
+   "Language": 27,
+   "Text": "Hindi masama..."
+  },
+  {
+   "Language": 28,
+   "Text": "\u041d\u0435\u043f\u043e\u0433\u0430\u043d\u043e..."
+  }
+ ]
+}

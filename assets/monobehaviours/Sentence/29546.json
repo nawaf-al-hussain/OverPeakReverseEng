@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_03 (WhileDriving) (1) (1)",
+ "DefaultText": "You planning on moving..",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u60a8\u6253\u7b97\u642c\u5bb6.."
+  },
+  {
+   "Language": 2,
+   "Text": "\u00bfEst\u00e1s pensando en mudarte?"
+  },
+  {
+   "Language": 3,
+   "Text": "Voc\u00ea est\u00e1 planejando se mudar."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0412\u044b \u043f\u043b\u0430\u043d\u0438\u0440\u0443\u0435\u0442\u0435 \u043f\u0435\u0440\u0435\u0435\u0437\u0434.."
+  },
+  {
+   "Language": 5,
+   "Text": "\u5f15\u3063\u8d8a\u3057\u3092\u8a08\u753b\u3057\u3066\u3044\u308b\u306e\u3067\u3059\u306d\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc774\uc0ac\ud560 \uacc4\ud68d\uc774\uc2dc\uad70\uc694.."
+  },
+  {
+   "Language": 7,
+   "Text": "Sie planen einen Umzug."
+  },
+  {
+   "Language": 8,
+   "Text": "Vous envisagez de d\u00e9m\u00e9nager.."
+  },
+  {
+   "Language": 9,
+   "Text": "Anda berencana pindah.."
+  },
+  {
+   "Language": 10,
+   "Text": "Ta\u015f\u0131nmay\u0131 planl\u0131yorsunuz.."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e04\u0e38\u0e13\u0e21\u0e35\u0e41\u0e1c\u0e19\u0e08\u0e30\u0e22\u0e49\u0e32\u0e22.."
+  },
+  {
+   "Language": 12,
+   "Text": "B\u1ea1n d\u1ef1 \u0111\u1ecbnh chuy\u1ec3n \u0111i.."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0647\u0644 \u062a\u062e\u0637\u0637 \u0644\u0644\u062a\u062d\u0631\u0643.."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0906\u092a \u0906\u0917\u0947 \u092c\u0922\u093c\u0928\u0947 \u0915\u0940 \u092f\u094b\u091c\u0928\u093e \u092c\u0928\u093e \u0930\u0939\u0947 \u0939\u0948\u0902.."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0ba8\u0b95\u0bb0\u0bcd\u0ba4\u0bcd\u0ba4 \u0ba4\u0bbf\u0b9f\u0bcd\u0b9f\u0bae\u0bbf\u0b9f\u0bcd\u0b9f\u0bc1\u0bb3\u0bcd\u0bb3\u0bc0\u0bb0\u0bcd\u0b95\u0bb3\u0bcd.."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05ea\u05d4 \u05de\u05ea\u05db\u05e0\u05df \u05de\u05e2\u05d1\u05e8 \u05d3\u05d9\u05e8\u05d4.."
+  },
+  {
+   "Language": 17,
+   "Text": "Stai pensando di trasferirti.."
+  },
+  {
+   "Language": 18,
+   "Text": "Planujesz przeprowadzk\u0119.."
+  },
+  {
+   "Language": 19,
+   "Text": "Anda merancang untuk berpindah.."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09aa\u09a8\u09bf \u09b8\u09b0\u09be\u09a8\u09cb\u09b0 \u09aa\u09b0\u09bf\u0995\u09b2\u09cd\u09aa\u09a8\u09be \u0995\u09b0\u099b\u09c7\u09a8.."
+  },
+  {
+   "Language": 21,
+   "Text": "\u1019\u1004\u103a\u1038\u1015\u103c\u1031\u102c\u1004\u103a\u1038\u1016\u102d\u102f\u1037\u1005\u102e\u1005\u1009\u103a\u1014\u1031\u1010\u102c.."
+  },
+  {
+   "Language": 22,
+   "Text": "Planirate se preseliti.."
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a3\u03ba\u03bf\u03c0\u03b5\u03cd\u03b5\u03c4\u03b5 \u03bd\u03b1 \u03bc\u03b5\u03c4\u03b1\u03ba\u03bf\u03bc\u03af\u03c3\u03b5\u03c4\u03b5.."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d7e \u0d28\u0d40\u0d19\u0d4d\u0d19\u0d3e\u0d7b \u0d2a\u0d26\u0d4d\u0d27\u0d24\u0d3f\u0d2f\u0d3f\u0d1f\u0d41\u0d28\u0d4d\u0d28\u0d41.."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u092a\u093e\u0908 \u0938\u093e\u0930\u094d\u0928\u0947 \u092f\u094b\u091c\u0928\u093e \u092c\u0928\u093e\u0909\u0928\u0941\u0939\u0941\u0928\u094d\u091b .."
+  },
+  {
+   "Language": 26,
+   "Text": "Inten\u021biona\u021bi s\u0103 v\u0103 muta\u021bi..."
+  },
+  {
+   "Language": 27,
+   "Text": "Nagpaplano kang lumipat.."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u0438 \u043f\u043b\u0430\u043d\u0443\u0454\u0442\u0435 \u043f\u0435\u0440\u0435\u0457\u0445\u0430\u0442\u0438.."
+  }
+ ]
+}

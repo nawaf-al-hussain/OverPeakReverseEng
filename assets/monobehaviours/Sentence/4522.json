@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Seq10_Start (0)",
+ "DefaultText": "Got it...",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u660e\u767d\u4e86..."
+  },
+  {
+   "Language": 2,
+   "Text": "Entendido..."
+  },
+  {
+   "Language": 3,
+   "Text": "Entendi..."
+  },
+  {
+   "Language": 4,
+   "Text": "\u041f\u043e\u043d\u044f\u0442\u043d\u043e..."
+  },
+  {
+   "Language": 5,
+   "Text": "\u308f\u304b\u308a\u307e\u3057\u305f..."
+  },
+  {
+   "Language": 6,
+   "Text": "\uc54c\uaca0\uc2b5\ub2c8\ub2e4..."
+  },
+  {
+   "Language": 7,
+   "Text": "Verstanden..."
+  },
+  {
+   "Language": 8,
+   "Text": "Compris..."
+  },
+  {
+   "Language": 9,
+   "Text": "Mengerti..."
+  },
+  {
+   "Language": 10,
+   "Text": "Anlad\u0131m..."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e44\u0e14\u0e49\u0e41\u0e25\u0e49\u0e27..."
+  },
+  {
+   "Language": 12,
+   "Text": "Hi\u1ec3u r\u1ed3i..."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0641\u0647\u0645\u062a..."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0938\u092e\u091d \u0917\u092f\u093e..."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0baa\u0bc1\u0bb0\u0bbf\u0ba8\u0bcd\u0ba4\u0ba4\u0bc1..."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05d1\u05e0\u05ea\u05d9..."
+  },
+  {
+   "Language": 17,
+   "Text": "Capito..."
+  },
+  {
+   "Language": 18,
+   "Text": "Rozumiem..."
+  },
+  {
+   "Language": 19,
+   "Text": "Faham..."
+  },
+  {
+   "Language": 20,
+   "Text": "\u09ac\u09c1\u099d\u09c7\u099b\u09bf..."
+  },
+  {
+   "Language": 21,
+   "Text": "\u101b\u1015\u102b\u1015\u103c\u102e..."
+  },
+  {
+   "Language": 22,
+   "Text": "Shva\u0107am..."
+  },
+  {
+   "Language": 23,
+   "Text": "\u039a\u03b1\u03c4\u03ac\u03bb\u03b1\u03b2\u03b1..."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2e\u0d28\u0d38\u0d4d\u0d38\u0d3f\u0d32\u0d3e\u0d2f\u0d3f..."
+  },
+  {
+   "Language": 25,
+   "Text": "\u092c\u0941\u091d\u093f\u092f\u094b..."
+  },
+  {
+   "Language": 26,
+   "Text": "Am \u00een\u021beles..."
+  },
+  {
+   "Language": 27,
+   "Text": "Naiintindihan ko..."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0417\u0440\u043e\u0437\u0443\u043c\u0456\u043b\u043e..."
+  }
+ ]
+}

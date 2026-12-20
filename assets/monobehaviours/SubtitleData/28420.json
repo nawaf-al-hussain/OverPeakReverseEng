@@ -1,0 +1,116 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "Crime4",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 2615
+ },
+ "subtitles": [
+  {
+   "_time": 0.01536312885582447,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 30206
+   }
+  },
+  {
+   "_time": 0.08938547223806381,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 30101
+   }
+  },
+  {
+   "_time": 0.12322037667036057,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 30174
+   }
+  },
+  {
+   "_time": 0.20111732184886932,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29686
+   }
+  },
+  {
+   "_time": 0.2653631269931793,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26553
+   }
+  },
+  {
+   "_time": 0.31843575835227966,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27047
+   }
+  },
+  {
+   "_time": 0.39368999004364014,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.5125698447227478,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26873
+   }
+  },
+  {
+   "_time": 0.562414288520813,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.6625337600708008,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 28900
+   }
+  },
+  {
+   "_time": 0.7472066879272461,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 30238
+   }
+  },
+  {
+   "_time": 0.8203017711639404,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.8491619825363159,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 30189
+   }
+  },
+  {
+   "_time": 0.9396433234214783,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  }
+ ]
+}

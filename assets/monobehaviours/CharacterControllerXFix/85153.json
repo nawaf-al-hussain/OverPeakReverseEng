@@ -1,0 +1,26 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 179
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 28403826688
+ },
+ "m_Name": "",
+ "collisionMask": {
+  "m_Bits": 39
+ },
+ "motor": {
+  "m_FileID": 0,
+  "m_PathID": 83765
+ },
+ "capsuleCollider": {
+  "m_FileID": 0,
+  "m_PathID": 83725
+ },
+ "skin": 0.05000000074505806,
+ "speed": 5.0,
+ "isColliding": 0
+}

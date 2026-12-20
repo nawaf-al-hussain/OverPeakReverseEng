@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Cancel",
+ "DefaultText": "Cancel",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u53d6\u6d88"
+  },
+  {
+   "Language": 2,
+   "Text": "Cancelar"
+  },
+  {
+   "Language": 3,
+   "Text": "Cancelar"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041e\u0442\u043c\u0435\u043d\u0430"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30ad\u30e3\u30f3\u30bb\u30eb"
+  },
+  {
+   "Language": 6,
+   "Text": "\ucde8\uc18c"
+  },
+  {
+   "Language": 7,
+   "Text": "Abbrechen"
+  },
+  {
+   "Language": 8,
+   "Text": "Annuler"
+  },
+  {
+   "Language": 9,
+   "Text": "Batal"
+  },
+  {
+   "Language": 10,
+   "Text": "\u0130ptal"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e22\u0e01\u0e40\u0e25\u0e34\u0e01"
+  },
+  {
+   "Language": 12,
+   "Text": "H\u1ee7y"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0625\u0644\u063a\u0627\u0621"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0930\u0926\u094d\u0926 \u0915\u0930\u0947\u0902"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bb0\u0ba4\u0bcd\u0ba4\u0bc1\u0b9a\u0bc6\u0baf\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d1\u05d8\u05dc"
+  },
+  {
+   "Language": 17,
+   "Text": "Annulla"
+  },
+  {
+   "Language": 18,
+   "Text": "Anuluj"
+  },
+  {
+   "Language": 19,
+   "Text": "Batal"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09ac\u09be\u09a4\u09bf\u09b2 \u0995\u09b0\u09c1\u09a8"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1015\u101a\u103a\u1016\u103b\u1000\u103a\u101b\u1014\u103a"
+  },
+  {
+   "Language": 22,
+   "Text": "Odustani"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0391\u03ba\u03cd\u03c1\u03c9\u03c3\u03b7"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d31\u0d26\u0d4d\u0d26\u0d3e\u0d15\u0d4d\u0d15\u0d41\u0d15"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0930\u0926\u094d\u0926 \u0917\u0930\u094d\u0928\u0941\u0939\u094b\u0938\u094d"
+  },
+  {
+   "Language": 26,
+   "Text": "Anuleaz\u0103"
+  },
+  {
+   "Language": 27,
+   "Text": "Kanselahin"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0421\u043a\u0430\u0441\u0443\u0432\u0430\u0442\u0438"
+  }
+ ]
+}

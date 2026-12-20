@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_02 (WhileDriving) (1) (1)",
+ "DefaultText": "MOVE THE FUCK OUTTA THE WAY!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4ed6\u5988\u7684\u8ba9\u5f00\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1MU\u00c9VETE DEL CAMINO!"
+  },
+  {
+   "Language": 3,
+   "Text": "TIRA A PORRA DO CAMINHO!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0423\u0411\u0418\u0420\u0410\u0419\u0421\u042f \u0421 \u0414\u041e\u0420\u041e\u0416\u041a\u0418!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u90aa\u9b54\u306a\u5974\u306f\u3084\u3081\u308d\uff01"
+  },
+  {
+   "Language": 6,
+   "Text": "\ube44\ucf1c\uac00\uc138\uc694!"
+  },
+  {
+   "Language": 7,
+   "Text": "GEHEN SIE VERDAMMT AUS DEM WEG!"
+  },
+  {
+   "Language": 8,
+   "Text": "D\u00c9PLACEZ LA BAISE HORS DU CHEMIN\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "PINDAHKAN KELUAR DARI JALAN!"
+  },
+  {
+   "Language": 10,
+   "Text": "Lanet olsun yolumdan \u00e7ekil!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e22\u0e49\u0e32\u0e22\u0e2d\u0e2d\u0e01\u0e44\u0e1b\u0e0b\u0e30!"
+  },
+  {
+   "Language": 12,
+   "Text": "DI CHUY\u1ec2N RA KH\u1eceI \u0110\u01af\u1edcNG!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u062a\u062d\u0631\u0643 \u0628\u0639\u064a\u062f\u064b\u0627 \u0639\u0646 \u0627\u0644\u0637\u0631\u064a\u0642!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092c\u0915\u0935\u093e\u0938 \u0915\u094b \u0930\u093e\u0938\u094d\u0924\u0947 \u0938\u0947 \u0939\u091f\u093e\u0913!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bb5\u0bb4\u0bbf\u0baf\u0bc8 \u0bb5\u0bbf\u0b9f\u0bcd\u0b9f\u0bc1 \u0bb5\u0bc6\u0bb3\u0bbf\u0baf\u0bc7\u0bb1\u0bc1!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05ea\u05d6\u05d9\u05d6 \u05d0\u05ea \u05d4\u05d3\u05e8\u05da \u05d4\u05d7\u05d5\u05e6\u05d4!"
+  },
+  {
+   "Language": 17,
+   "Text": "MUOVERSI VIA CAZZO!"
+  },
+  {
+   "Language": 18,
+   "Text": "WYPROWAD\u0179 KURWA Z DROGI!"
+  },
+  {
+   "Language": 19,
+   "Text": "KELUAR JALAN!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09aa\u09a5\u09c7\u09b0 \u09ac\u09be\u0987\u09b0\u09c7 \u099a\u09b2\u09c7 \u09af\u09be\u09a8!"
+  },
+  {
+   "Language": 21,
+   "Text": "THE FUCK \u101c\u1019\u103a\u1038\u1000\u103c\u1031\u102c\u1004\u103a\u1038\u1019\u103e \u101b\u103d\u103e\u1031\u1037\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "MIRNI SE S PUTA JEBENO!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039a\u0399\u039d\u0397\u03a3\u03a4\u0395 \u03a4\u039f\u039d \u0393\u0391\u039c\u039f \u0391\u03a0\u039f \u03a4\u039f\u039d \u0394\u03a1\u039f\u039c\u039f!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d35\u0d34\u0d3f\u0d2f\u0d3f\u0d7d \u0d28\u0d3f\u0d28\u0d4d\u0d28\u0d4d \u0d2b\u0d15\u0d4d\u0d15\u0d4d \u0d28\u0d40\u0d15\u0d4d\u0d15\u0d41\u0d15!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092c\u093e\u091f\u094b \u092c\u093e\u0939\u093f\u0930 \u0938\u093e\u0930\u094d\u0928\u0941\u0939\u094b\u0938\u094d!"
+  },
+  {
+   "Language": 26,
+   "Text": "MUTA\u021aI dracu' din cale!"
+  },
+  {
+   "Language": 27,
+   "Text": "LUMABAS SA DAAN!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0420\u0423\u0425\u0410\u0419\u0422\u0415\u0421\u042f \u0417 \u0414\u041e\u0420\u041e\u0413\u0418!"
+  }
+ ]
+}

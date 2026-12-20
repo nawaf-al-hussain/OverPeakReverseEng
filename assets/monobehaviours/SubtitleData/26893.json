@@ -1,0 +1,39 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "Female_01 (BumpReaction) (Bold) (0)",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 2308
+ },
+ "subtitles": [
+  {
+   "_time": 0.0370967723429203,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27462
+   }
+  },
+  {
+   "_time": 0.1967741996049881,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27711
+   }
+  },
+  {
+   "_time": 0.5193548202514648,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 28504
+   }
+  }
+ ]
+}

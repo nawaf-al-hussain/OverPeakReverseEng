@@ -1,0 +1,25 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 7
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 32061259776
+ },
+ "m_Name": "",
+ "DebugLog": 0,
+ "RequestPermissionOnStart": 1,
+ "ComebackMinutes": 4.0,
+ "RetentionDays": 7,
+ "MaxRetentionNotifications": 20,
+ "RewardReminderDays": 3,
+ "LuckyDrawBoardKeys": [
+  "Draw"
+ ],
+ "ReputationThreshold": 250,
+ "EarliestHour": 9,
+ "LatestHour": 21,
+ "MorningHour": 10
+}

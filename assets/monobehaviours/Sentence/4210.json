@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Seq8_Start (1)",
+ "DefaultText": "challenging people..?",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6311\u6218\u4eba..\uff1f"
+  },
+  {
+   "Language": 2,
+   "Text": "desafiando a la gente...?"
+  },
+  {
+   "Language": 3,
+   "Text": "pessoas desafiadoras..?"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0431\u0440\u043e\u0441\u0430\u0435\u0442 \u0432\u044b\u0437\u043e\u0432 \u043b\u044e\u0434\u044f\u043c..?"
+  },
+  {
+   "Language": 5,
+   "Text": "\u6311\u6226\u7684\u306a\u4eba\u3005..?"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub3c4\uc804\ud558\ub294 \uc0ac\ub78c\ub4e4..?"
+  },
+  {
+   "Language": 7,
+   "Text": "fordert Menschen heraus?"
+  },
+  {
+   "Language": 8,
+   "Text": "d\u00e9fier les gens..\u00a0?"
+  },
+  {
+   "Language": 9,
+   "Text": "menantang orang..?"
+  },
+  {
+   "Language": 10,
+   "Text": "insanlara meydan okuyor..?"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e17\u0e49\u0e32\u0e17\u0e32\u0e22\u0e1c\u0e39\u0e49\u0e04\u0e19..?"
+  },
+  {
+   "Language": 12,
+   "Text": "th\u00e1ch th\u1ee9c m\u1ecdi ng\u01b0\u1eddi..?"
+  },
+  {
+   "Language": 13,
+   "Text": "\u062a\u062d\u062f\u064a \u0627\u0644\u0646\u0627\u0633..\u061f"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0932\u094b\u0917\u094b\u0902 \u0915\u094b \u091a\u0941\u0928\u094c\u0924\u0940 \u0926\u0947 \u0930\u0939\u093e \u0939\u0948..?"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bae\u0b95\u0bcd\u0b95\u0bb3\u0bc1\u0b95\u0bcd\u0b95\u0bc1 \u0b9a\u0bb5\u0bbe\u0bb2\u0bbe..?"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05e0\u05e9\u05d9\u05dd \u05de\u05d0\u05ea\u05d2\u05e8\u05d9\u05dd..?"
+  },
+  {
+   "Language": 17,
+   "Text": "sfidare le persone..?"
+  },
+  {
+   "Language": 18,
+   "Text": "ludzie stawiaj\u0105cy wyzwania..?"
+  },
+  {
+   "Language": 19,
+   "Text": "orang yang mencabar..?"
+  },
+  {
+   "Language": 20,
+   "Text": "\u099a\u09cd\u09af\u09be\u09b2\u09c7\u099e\u09cd\u099c\u09bf\u0982 \u09ae\u09be\u09a8\u09c1\u09b7..?"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101c\u1030\u1010\u103d\u1031\u1000\u102d\u102f \u1005\u102d\u1014\u103a\u1001\u1031\u102b\u103a\u1014\u1031\u1010\u102c\u101c\u102c\u1038..?"
+  },
+  {
+   "Language": 22,
+   "Text": "izazivanje ljudi..?"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03c0\u03c1\u03bf\u03ba\u03bb\u03b7\u03c4\u03b9\u03ba\u03bf\u03af \u03ac\u03bd\u03b8\u03c1\u03c9\u03c0\u03bf\u03b9..;"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d06\u0d33\u0d41\u0d15\u0d33\u0d46 \u0d35\u0d46\u0d32\u0d4d\u0d32\u0d41\u0d35\u0d3f\u0d33\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d28\u0d4d\u0d28\u0d41\u0d23\u0d4d\u0d1f\u0d4b..?"
+  },
+  {
+   "Language": 25,
+   "Text": "\u091a\u0941\u0928\u094c\u0924\u0940\u092a\u0942\u0930\u094d\u0923 \u092e\u093e\u0928\u093f\u0938\u0939\u0930\u0942 ..?"
+  },
+  {
+   "Language": 26,
+   "Text": "provoac\u0103 oamenii...?"
+  },
+  {
+   "Language": 27,
+   "Text": "mapaghamong mga tao..?"
+  },
+  {
+   "Language": 28,
+   "Text": "\u043a\u0438\u0434\u0430\u0454 \u0432\u0438\u043a\u043b\u0438\u043a \u043b\u044e\u0434\u044f\u043c..?"
+  }
+ ]
+}

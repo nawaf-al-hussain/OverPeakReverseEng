@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20434649088
+ },
+ "m_Name": "AlienLarva_Fracture_VAT",
+ "mesh": {
+  "m_FileID": 0,
+  "m_PathID": 1025
+ },
+ "material": {
+  "m_FileID": 0,
+  "m_PathID": 81
+ },
+ "animationTexture": {
+  "m_FileID": 0,
+  "m_PathID": 510
+ },
+ "legacyAnimationClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "cellCount": 9,
+ "frameCount": 14,
+ "fps": 5.0,
+ "duration": 2.5
+}

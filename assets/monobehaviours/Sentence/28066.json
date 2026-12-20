@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "World Building",
+ "DefaultText": "World Building",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4e16\u754c\u5927\u53a6"
+  },
+  {
+   "Language": 2,
+   "Text": "Edificio Mundial"
+  },
+  {
+   "Language": 3,
+   "Text": "Edif\u00edcio Mundial"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041c\u0438\u0440\u043e\u0432\u043e\u0435 \u0437\u0434\u0430\u043d\u0438\u0435"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30ef\u30fc\u30eb\u30c9\u30d3\u30eb\u30c7\u30a3\u30f3\u30b0"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc6d4\ub4dc \ube4c\ub529"
+  },
+  {
+   "Language": 7,
+   "Text": "Weltgeb\u00e4ude"
+  },
+  {
+   "Language": 8,
+   "Text": "B\u00e2timent du monde"
+  },
+  {
+   "Language": 9,
+   "Text": "Gedung Dunia"
+  },
+  {
+   "Language": 10,
+   "Text": "D\u00fcnya Binas\u0131"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2d\u0e32\u0e04\u0e32\u0e23\u0e42\u0e25\u0e01"
+  },
+  {
+   "Language": 12,
+   "Text": "B\u1ed8 S\u01afU T\u1eacP"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0645\u0628\u0646\u0649 \u0627\u0644\u0639\u0627\u0644\u0645\n\u062c\u0645\u0639"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0935\u0930\u094d\u0932\u094d\u0921 \u092c\u093f\u0932\u094d\u0921\u093f\u0902\u0917"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b89\u0bb2\u0b95 \u0b95\u0b9f\u0bcd\u0b9f\u0bbf\u0b9f\u0bae\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d1\u05e0\u05d9\u05d9\u05df \u05d4\u05e2\u05d5\u05dc\u05dd"
+  },
+  {
+   "Language": 17,
+   "Text": "Costruzione del mondo"
+  },
+  {
+   "Language": 18,
+   "Text": "Budynek \u015awiata"
+  },
+  {
+   "Language": 19,
+   "Text": "Bangunan Dunia"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0993\u09af\u09bc\u09be\u09b0\u09cd\u09b2\u09cd\u09a1 \u09ac\u09bf\u09b2\u09cd\u09a1\u09bf\u0982"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1000\u1019\u1039\u1018\u102c\u1037\u1021\u1006\u1031\u102c\u1000\u103a\u1021\u1026\u1038"
+  },
+  {
+   "Language": 22,
+   "Text": "Svjetska zgrada"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a0\u03b1\u03b3\u03ba\u03cc\u03c3\u03bc\u03b9\u03bf \u039a\u03c4\u03af\u03c1\u03b9\u03bf"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d35\u0d47\u0d7e\u0d21\u0d4d \u0d2c\u0d3f\u0d7d\u0d21\u0d3f\u0d02\u0d17\u0d4d"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0935\u093f\u0936\u094d\u0935 \u092d\u0935\u0928"
+  },
+  {
+   "Language": 26,
+   "Text": "World Building"
+  },
+  {
+   "Language": 27,
+   "Text": "World Building"
+  },
+  {
+   "Language": 28,
+   "Text": "World Building"
+  }
+ ]
+}

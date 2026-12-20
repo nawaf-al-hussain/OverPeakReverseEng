@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "WhereStarBridgeHiding_MC (7)",
+ "DefaultText": "And you're the one in my hand.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u800c\u4f60\u5c31\u662f\u6211\u624b\u91cc\u7684\u90a3\u4e2a\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Y t\u00fa eres el que est\u00e1 en mi mano."
+  },
+  {
+   "Language": 3,
+   "Text": "E voc\u00ea \u00e9 quem est\u00e1 na minha m\u00e3o."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0418 \u0442\u044b \u0442\u043e\u0442, \u043a\u0442\u043e \u0443 \u043c\u0435\u043d\u044f \u0432 \u0440\u0443\u043a\u0435."
+  },
+  {
+   "Language": 5,
+   "Text": "\u305d\u3057\u3066\u3001\u3042\u306a\u305f\u306f\u79c1\u306e\u624b\u306e\u4e2d\u306b\u3042\u308a\u307e\u3059\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uadf8\ub9ac\uace0 \ub2f9\uc2e0\uc740 \ub0b4 \uc190\uc5d0 \uc788\ub294 \uc0ac\ub78c\uc785\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "Und du bist derjenige in meiner Hand."
+  },
+  {
+   "Language": 8,
+   "Text": "Et c'est toi qui es dans ma main."
+  },
+  {
+   "Language": 9,
+   "Text": "Dan kaulah yang ada di tanganku."
+  },
+  {
+   "Language": 10,
+   "Text": "Ve elimdeki tek ki\u015fi sensin."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e41\u0e25\u0e30\u0e04\u0e38\u0e13\u0e04\u0e37\u0e2d\u0e04\u0e19\u0e17\u0e35\u0e48\u0e2d\u0e22\u0e39\u0e48\u0e43\u0e19\u0e21\u0e37\u0e2d\u0e02\u0e2d\u0e07\u0e09\u0e31\u0e19"
+  },
+  {
+   "Language": 12,
+   "Text": "V\u00e0 em l\u00e0 ng\u01b0\u1eddi trong tay anh."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0648\u0623\u0646\u062a \u0627\u0644\u0630\u064a \u0641\u064a \u064a\u062f\u064a."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0914\u0930 \u0924\u0941\u092e \u0939\u0940 \u092e\u0947\u0930\u0947 \u0939\u093e\u0925 \u092e\u0947\u0902 \u0939\u094b\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bae\u0bb1\u0bcd\u0bb1\u0bc1\u0bae\u0bcd \u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b8e\u0ba9\u0bcd \u0b95\u0bc8\u0baf\u0bbf\u0bb2\u0bcd \u0b89\u0bb3\u0bcd\u0bb3\u0bb5\u0bb0\u0bcd."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d5\u05d0\u05ea\u05d4 \u05d1\u05d9\u05d3 \u05e9\u05dc\u05d9."
+  },
+  {
+   "Language": 17,
+   "Text": "E tu sei quello nelle mie mani."
+  },
+  {
+   "Language": 18,
+   "Text": "I to ciebie trzymam w r\u0119ku."
+  },
+  {
+   "Language": 19,
+   "Text": "Dan awak ada di tangan saya."
+  },
+  {
+   "Language": 20,
+   "Text": "\u098f\u09ac\u0982 \u0986\u09aa\u09a8\u09bf \u0986\u09ae\u09be\u09b0 \u09b9\u09be\u09a4\u09c7 \u098f\u0995\u099c\u09a8\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1019\u1004\u103a\u1038\u1000 \u1004\u102b\u1037\u101c\u1000\u103a\u1011\u1032\u1019\u103e\u102c\u1015\u1032\u101c\u1031\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "I ti si onaj u mojoj ruci."
+  },
+  {
+   "Language": 23,
+   "Text": "\u039a\u03b1\u03b9 \u03b5\u03af\u03c3\u03b1\u03b9 \u03b1\u03c5\u03c4\u03cc\u03c2 \u03c3\u03c4\u03bf \u03c7\u03ad\u03c1\u03b9 \u03bc\u03bf\u03c5."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2a\u0d3f\u0d28\u0d4d\u0d28\u0d46 \u0d28\u0d40\u0d2f\u0d3e\u0d23\u0d4d \u0d0e\u0d7b\u0d4d\u0d31\u0d46 \u0d15\u0d48\u0d2f\u0d3f\u0d32\u0d41\u0d33\u0d4d\u0d33\u0d24\u0d4d."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0930 \u0924\u092a\u093e\u0908\u0902 \u092e\u0947\u0930\u094b \u0939\u093e\u0924\u092e\u093e \u0939\u0941\u0928\u0941\u0939\u0941\u0928\u094d\u091b\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "\u0218i tu e\u0219ti cel din m\u00e2na mea."
+  },
+  {
+   "Language": 27,
+   "Text": "At ikaw ang nasa kamay ko."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0406 \u0442\u0438 \u0454\u0434\u0438\u043d\u0438\u0439 \u0443 \u043c\u043e\u0457\u0439 \u0440\u0443\u0446\u0456."
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "WhereStarBridgeHiding_Borah (8)",
+ "DefaultText": "So?..",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u90a3\u4e48\uff1f.."
+  },
+  {
+   "Language": 2,
+   "Text": "Entonces?.."
+  },
+  {
+   "Language": 3,
+   "Text": "Ent\u00e3o?"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0418 \u0447\u0442\u043e?.."
+  },
+  {
+   "Language": 5,
+   "Text": "\u305d\u308c\u3067?."
+  },
+  {
+   "Language": 6,
+   "Text": "\uadf8\ub798\uc11c?.."
+  },
+  {
+   "Language": 7,
+   "Text": "Also?.."
+  },
+  {
+   "Language": 8,
+   "Text": "Alors ?.."
+  },
+  {
+   "Language": 9,
+   "Text": "Jadi?.."
+  },
+  {
+   "Language": 10,
+   "Text": "Yani?.."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e07\u0e31\u0e49\u0e19\u0e40\u0e2b\u0e23\u0e2d.."
+  },
+  {
+   "Language": 12,
+   "Text": "V\u1eady \u00e0?.."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0625\u0630\u0646\u061f.."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0924\u094b?.."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b85\u0baa\u0bcd\u0baa\u0b9f\u0bbf\u0baf\u0bbe?.."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05d6?.."
+  },
+  {
+   "Language": 17,
+   "Text": "Allora?.."
+  },
+  {
+   "Language": 18,
+   "Text": "Wi\u0119c?.."
+  },
+  {
+   "Language": 19,
+   "Text": "Jadi?.."
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a4\u09be\u0987?.."
+  },
+  {
+   "Language": 21,
+   "Text": "\u1012\u102b\u1006\u102d\u102f?.."
+  },
+  {
+   "Language": 22,
+   "Text": "Dakle?.."
+  },
+  {
+   "Language": 23,
+   "Text": "\u039b\u03bf\u03b9\u03c0\u03cc\u03bd;.."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d05\u0d2a\u0d4d\u0d2a\u0d4b\u0d7e?.."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u094d\u092f\u0938\u0948\u0932\u0947?..."
+  },
+  {
+   "Language": 26,
+   "Text": "Deci?..."
+  },
+  {
+   "Language": 27,
+   "Text": "Kaya?.."
+  },
+  {
+   "Language": 28,
+   "Text": "So?.."
+  }
+ ]
+}

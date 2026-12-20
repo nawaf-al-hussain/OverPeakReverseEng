@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "MANUAL SAVE",
+ "DefaultText": "MANUAL SAVE",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u624b\u52a8\u4fdd\u5b58"
+  },
+  {
+   "Language": 2,
+   "Text": "GUARDADO MANUAL"
+  },
+  {
+   "Language": 3,
+   "Text": "SALVAR MANUAL"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0421\u041e\u0425\u0420\u0410\u041d\u0415\u041d\u0418\u0415 \u0412\u0420\u0423\u0427\u041d\u0423\u042e"
+  },
+  {
+   "Language": 5,
+   "Text": "\u624b\u52d5\u4fdd\u5b58"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc218\ub3d9 \uc800\uc7a5"
+  },
+  {
+   "Language": 7,
+   "Text": "MANUELLES SPEICHERN"
+  },
+  {
+   "Language": 8,
+   "Text": "ENREGISTREMENT MANUEL"
+  },
+  {
+   "Language": 9,
+   "Text": "MANUAL SIMPAN"
+  },
+  {
+   "Language": 10,
+   "Text": "MANUEL KAYDET"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e1a\u0e31\u0e19\u0e17\u0e36\u0e01\u0e14\u0e49\u0e27\u0e22\u0e15\u0e19\u0e40\u0e2d\u0e07"
+  },
+  {
+   "Language": 12,
+   "Text": "L\u01afU TH\u1ee6 C\u00d4NG"
+  },
+  {
+   "Language": 13,
+   "Text": "\u062d\u0641\u0638 \u064a\u062f\u0648\u064a"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092e\u0948\u0928\u0941\u0905\u0932 \u0938\u0947\u0935"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b95\u0bc8\u0baf\u0bc7\u0b9f\u0bc1 \u0b9a\u0bc7\u0bae\u0bbf\u0baa\u0bcd\u0baa\u0bc1"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e9\u05de\u05d9\u05e8\u05d4 \u05d9\u05d3\u05e0\u05d9\u05ea"
+  },
+  {
+   "Language": 17,
+   "Text": "SALVATAGGIO MANUALE"
+  },
+  {
+   "Language": 18,
+   "Text": "ZAPIS R\u0118CZNY"
+  },
+  {
+   "Language": 19,
+   "Text": "MANUAL JIMAT"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09ae\u09cd\u09af\u09be\u09a8\u09c1\u09af\u09bc\u09be\u09b2 \u09b8\u09c7\u09ad"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101c\u1000\u103a\u1016\u103c\u1004\u1037\u103a \u101e\u102d\u1019\u103a\u1038\u1006\u100a\u103a\u1038\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "RU\u010cNO SPREMANJE"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0395\u0393\u03a7\u0395\u0399\u03a1\u0399\u0394\u0399\u039f \u0391\u03a0\u039f\u0398\u0397\u039a\u0395\u03a5\u03a3\u0397"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2e\u0d3e\u0d28\u0d41\u0d35\u0d7d \u0d38\u0d47\u0d35\u0d4d"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092e\u094d\u092f\u093e\u0928\u0941\u0905\u0932 \u0938\u0947\u092d \u0917\u0930\u094d\u0928\u0941\u0939\u094b\u0938\u094d"
+  },
+  {
+   "Language": 26,
+   "Text": "SALVAREA MANUAL\u0102"
+  },
+  {
+   "Language": 27,
+   "Text": "MANUAL I-save"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0417\u0411\u0415\u0420\u0415\u0416\u0415\u041d\u041d\u042f \u0412\u0420\u0423\u0427\u041d\u0423"
+  }
+ ]
+}

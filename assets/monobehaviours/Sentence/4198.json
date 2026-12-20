@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_02 (BumpReaction) (Timid) (0) (1)",
+ "DefaultText": "Sorry, sir.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5bf9\u4e0d\u8d77\uff0c\u5148\u751f\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Lo siento, se\u00f1or."
+  },
+  {
+   "Language": 3,
+   "Text": "Desculpe, senhor."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0418\u0437\u0432\u0438\u043d\u0438\u0442\u0435, \u0441\u044d\u0440."
+  },
+  {
+   "Language": 5,
+   "Text": "\u7533\u3057\u8a33\u3042\u308a\u307e\u305b\u3093\u3001\u5148\u751f\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc8c4\uc1a1\ud569\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "Entschuldigung, Sir."
+  },
+  {
+   "Language": 8,
+   "Text": "D\u00e9sol\u00e9, monsieur."
+  },
+  {
+   "Language": 9,
+   "Text": "Maaf pak."
+  },
+  {
+   "Language": 10,
+   "Text": "\u00dczg\u00fcn\u00fcm efendim."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e02\u0e2d\u0e2d\u0e20\u0e31\u0e22\u0e04\u0e23\u0e31\u0e1a"
+  },
+  {
+   "Language": 12,
+   "Text": "Xin l\u1ed7i, th\u01b0a ng\u00e0i."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0622\u0633\u0641 \u064a\u0627 \u0633\u064a\u062f\u064a."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0915\u094d\u0937\u092e\u093e \u0915\u0930\u0947\u0902 \u0936\u094d\u0930\u0940\u092e\u093e\u0928\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bae\u0ba9\u0bcd\u0ba9\u0bbf\u0b95\u0bcd\u0b95\u0bb5\u0bc1\u0bae\u0bcd, \u0b90\u0baf\u0bbe."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e1\u05dc\u05d9\u05d7\u05d4, \u05d0\u05d3\u05d5\u05e0\u05d9."
+  },
+  {
+   "Language": 17,
+   "Text": "Mi spiace, signore."
+  },
+  {
+   "Language": 18,
+   "Text": "Przepraszam, prosz\u0119 pana."
+  },
+  {
+   "Language": 19,
+   "Text": "Maaf, tuan."
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a6\u09c1\u0983\u0996\u09bf\u09a4, \u09b8\u09cd\u09af\u09be\u09b0\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1010\u1031\u102c\u1004\u103a\u1038\u1015\u1014\u103a\u1015\u102b\u1010\u101a\u103a\u1001\u1004\u103a\u1017\u103b\u102c\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Oprostite, gospodine."
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a3\u03c5\u03b3\u03b3\u03bd\u03ce\u03bc\u03b7, \u03ba\u03cd\u03c1\u03b9\u03b5."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d15\u0d4d\u0d37\u0d2e\u0d3f\u0d15\u0d4d\u0d15\u0d23\u0d02, \u0d38\u0d7c."
+  },
+  {
+   "Language": 25,
+   "Text": "\u092e\u093e\u092b \u0917\u0930\u094d\u0928\u0941\u0939\u094b\u0938\u094d, \u0938\u0930\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Ne pare r\u0103u, domnule."
+  },
+  {
+   "Language": 27,
+   "Text": "Paumanhin, sir."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u0438\u0431\u0430\u0447\u0442\u0435, \u0441\u0435\u0440."
+  }
+ ]
+}

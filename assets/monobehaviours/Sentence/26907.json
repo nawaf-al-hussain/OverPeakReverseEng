@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_03 (Panicing) (1) (0)",
+ "DefaultText": "THIS IS FUCKED!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u8fd9\u592a\u64cd\u86cb\u4e86\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1ESTO EST\u00c1 JODIDO!"
+  },
+  {
+   "Language": 3,
+   "Text": "ISSO \u00c9 FODIDO!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u042d\u0422\u041e \u0425\u041e\u0420\u041e\u0428\u041e!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u3053\u308c\u306f\u30af\u30bd\u3060!"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc774\uac74 \ub9dd\ud588\uc5b4!"
+  },
+  {
+   "Language": 7,
+   "Text": "DAS IST FICKEN!"
+  },
+  {
+   "Language": 8,
+   "Text": "C'EST BAIS\u00c9\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "INI KACAU!"
+  },
+  {
+   "Language": 10,
+   "Text": "BU SAHTEKAR!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e19\u0e35\u0e48\u0e21\u0e31\u0e19\u0e41\u0e22\u0e48\u0e08\u0e23\u0e34\u0e07\u0e46!"
+  },
+  {
+   "Language": 12,
+   "Text": "\u0110I\u1ec0U N\u00c0Y L\u00c0 L\u1ed6I!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0647\u0630\u0627 \u0633\u062e\u064a\u0641!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092f\u0939 \u092c\u0915\u0935\u093e\u0938 \u0939\u0948!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b87\u0ba4\u0bc1 \u0b8f\u0bae\u0bbe\u0bb1\u0bcd\u0bb1\u0baa\u0bcd\u0baa\u0b9f\u0bcd\u0b9f\u0ba4\u0bc1!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d6\u05d4 \u05d3\u05e4\u05d5\u05e7!"
+  },
+  {
+   "Language": 17,
+   "Text": "QUESTO \u00c8 FOTTUTO!"
+  },
+  {
+   "Language": 18,
+   "Text": "TO JEST ZJEBANE!"
+  },
+  {
+   "Language": 19,
+   "Text": "INI SENANG!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u098f\u099f\u09be \u09ab\u09be\u0995\u09a1!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1024\u1021\u101b\u102c\u101e\u100a\u103a Fucked!"
+  },
+  {
+   "Language": 22,
+   "Text": "OVO JE SJEBENO!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0391\u03a5\u03a4\u039f \u0395\u0399\u039d\u0391\u0399 \u0393\u0391\u039c\u0395\u039d\u039f!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d07\u0d24\u0d4d \u0d24\u0d46\u0d31\u0d4d\u0d31\u0d3f\u0d2a\u0d4d\u0d2a\u0d4b\u0d2f\u0d3f!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092f\u094b \u092c\u0915\u0935\u093e\u0938 \u091b!"
+  },
+  {
+   "Language": 26,
+   "Text": "\u0102STA E NECESAR!"
+  },
+  {
+   "Language": 27,
+   "Text": "BASTOS ITO!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0426\u0415 \u0414\u041e \u0425\u0420\u0410\u041d\u0410!"
+  }
+ ]
+}

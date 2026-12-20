@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_02 (Cursing) (2) (0)",
+ "DefaultText": "MAN, YOU ARE BAD NEWS!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4f19\u8ba1\uff0c\u4f60\u662f\u4e2a\u574f\u6d88\u606f\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "HOMBRE, \u00a1ERES UNA MALA NOTICIA!"
+  },
+  {
+   "Language": 3,
+   "Text": "HOMEM, VOC\u00ca \u00c9 M\u00c1S NOT\u00cdCIAS!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0427\u0415\u041b\u041e\u0412\u0415\u041a, \u0422\u042b \u041f\u041b\u041e\u0425\u0418\u0415 \u041d\u041e\u0412\u041e\u0421\u0422\u0418!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u7537\u3001\u3042\u306a\u305f\u306f\u60aa\u3044\u77e5\u3089\u305b\u3067\u3059!"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub0a8\uc790, \ub2f9\uc2e0\uc740 \ub098\uc05c \uc18c\uc2dd\uc785\ub2c8\ub2e4!"
+  },
+  {
+   "Language": 7,
+   "Text": "MANN, DAS SIND SCHLECHTE NACHRICHTEN!"
+  },
+  {
+   "Language": 8,
+   "Text": "HOMME, VOUS \u00caTES UNE MAUVAISE NOUVELLE\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "MAN, KAMU BERITA BURUK!"
+  },
+  {
+   "Language": 10,
+   "Text": "ADAM, S\u0130Z K\u00d6T\u00dc HABERS\u0130N\u0130Z!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e04\u0e38\u0e13\u0e40\u0e1b\u0e47\u0e19\u0e02\u0e48\u0e32\u0e27\u0e23\u0e49\u0e32\u0e22!"
+  },
+  {
+   "Language": 12,
+   "Text": "NG\u01af\u1edcI \u0110\u00c0N \u00d4NG, B\u1ea0N L\u00c0 TIN X\u1ea4U!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u064a\u0627 \u0631\u062c\u0644\u060c \u0623\u0646\u062a \u0623\u062e\u0628\u0627\u0631 \u0633\u064a\u0626\u0629!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092f\u093e\u0930, \u0924\u0941\u092e \u092c\u0941\u0930\u0940 \u0916\u092c\u0930 \u0939\u094b!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bae\u0ba9\u0bbf\u0ba4\u0ba9\u0bc7, \u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b92\u0bb0\u0bc1 \u0bae\u0bcb\u0b9a\u0bae\u0bbe\u0ba9 \u0b9a\u0bc6\u0baf\u0bcd\u0ba4\u0bbf!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d2\u05d1\u05e8, \u05d0\u05ea\u05d4 \u05d7\u05d3\u05e9\u05d5\u05ea \u05e8\u05e2\u05d5\u05ea!"
+  },
+  {
+   "Language": 17,
+   "Text": "UOMO, SEI UNA CATTIVA NOTIZIA!"
+  },
+  {
+   "Language": 18,
+   "Text": "CZ\u0141OWIEKU, JESTE\u015a Z\u0141\u0104 WIADOMO\u015aCI\u0104!"
+  },
+  {
+   "Language": 19,
+   "Text": "LELAKI, ANDA BERITA BURUK!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09ae\u09cd\u09af\u09be\u09a8, \u0986\u09aa\u09a8\u09bf \u0996\u09be\u09b0\u09be\u09aa \u0996\u09ac\u09b0!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101a\u1031\u102c\u1000\u103a\u103b\u102c\u1038\u104a \u1019\u1004\u103a\u1038\u1000 \u101e\u1010\u1004\u103a\u1038\u1006\u102d\u102f\u1038\u1015\u1032\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "\u010cOVJE\u010cE, TI SI LO\u0160A VIJEST!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0391\u039d\u0398\u03a1\u03a9\u03a0\u039f, \u0395\u0399\u03a3\u0391\u0399 \u039a\u0391\u039a\u0391 \u039d\u0395\u0391!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2e\u0d28\u0d41\u0d37\u0d4d\u0d2f\u0d3e, \u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d7e \u0d12\u0d30\u0d41 \u0d2e\u0d4b\u0d36\u0d02 \u0d35\u0d3e\u0d7c\u0d24\u0d4d\u0d24\u0d2f\u0d3e\u0d23\u0d4d!"
+  },
+  {
+   "Language": 25,
+   "Text": "MAN, \u0924\u092a\u093e\u0908\u0902 \u0916\u0930\u093e\u092c \u0938\u092e\u093e\u091a\u093e\u0930 \u0939\u0941\u0928\u0941\u0939\u0941\u0928\u094d\u091b!"
+  },
+  {
+   "Language": 26,
+   "Text": "Omule, e\u0219ti o veste proasta!"
+  },
+  {
+   "Language": 27,
+   "Text": "MAN, BAD NEWS KA!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0427\u041e\u041b\u041e\u0412\u0406\u041a, \u0422\u0418 \u041f\u041e\u0413\u0410\u041d\u0410 \u041d\u041e\u0412\u0418\u041d\u0410!"
+  }
+ ]
+}

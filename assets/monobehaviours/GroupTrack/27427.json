@@ -1,0 +1,70 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 41087401984
+ },
+ "m_Name": "SFX",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 1,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": 28387
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 28948
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29232
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27845
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26703
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26095
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27253
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28633
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27669
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26308
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

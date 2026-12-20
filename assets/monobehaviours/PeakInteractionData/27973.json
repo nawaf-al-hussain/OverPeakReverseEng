@@ -1,0 +1,50 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 4177526784
+ },
+ "m_Name": "Dap",
+ "AnimationName": "Dap_G1",
+ "AnimationHash": 1667278797,
+ "CameraAnimation": {
+  "m_FileID": 0,
+  "m_PathID": 27904
+ },
+ "BoneAnchorPreset": {
+  "m_FileID": 0,
+  "m_PathID": 27888
+ },
+ "GroundCrack": 0,
+ "UseGore": 0,
+ "GoreType": 0,
+ "GoreTime": 0.0,
+ "GoreShake": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "UseLaser": 0,
+ "LaserTime": 0.0,
+ "Name": {
+  "m_FileID": 0,
+  "m_PathID": 27477
+ },
+ "Description": {
+  "m_FileID": 0,
+  "m_PathID": 27219
+ },
+ "Preview": {
+  "m_FileID": 0,
+  "m_PathID": 3090
+ },
+ "Icon": {
+  "m_FileID": 0,
+  "m_PathID": 2995
+ },
+ "SkillID": "_dap",
+ "UnlockByDefault": 0
+}

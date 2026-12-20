@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "CHOOSE MODE",
+ "DefaultText": "CHOOSE MODE",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u9009\u62e9\u6a21\u5f0f"
+  },
+  {
+   "Language": 2,
+   "Text": "ELEGIR MODO"
+  },
+  {
+   "Language": 3,
+   "Text": "ESCOLHER MODO"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0412\u042b\u0411\u0415\u0420\u0418\u0422\u0415 \u0420\u0415\u0416\u0418\u041c"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30e2\u30fc\u30c9\u306e\u9078\u629e"
+  },
+  {
+   "Language": 6,
+   "Text": "\ubaa8\ub4dc \uc120\ud0dd"
+  },
+  {
+   "Language": 7,
+   "Text": "MODUS W\u00c4HLEN"
+  },
+  {
+   "Language": 8,
+   "Text": "CHOISIR LE MODE\nCORRECTION DE COULEUR"
+  },
+  {
+   "Language": 9,
+   "Text": "PILIH MODE\nKOREKSI WARNA"
+  },
+  {
+   "Language": 10,
+   "Text": "MODU SE\u00c7\u0130N"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e42\u0e2b\u0e21\u0e14"
+  },
+  {
+   "Language": 12,
+   "Text": "CH\u1eccN CH\u1ebe \u0110\u1ed8\nCH\u1ec8NH S\u1eecA M\u00c0U"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u062e\u062a\u0631 \u0627\u0644\u0648\u0636\u0639"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092e\u094b\u0921 \u091a\u0941\u0928\u0947\u0902"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0baa\u0baf\u0ba9\u0bcd\u0bae\u0bc1\u0bb1\u0bc8\u0baf\u0bc8\u0ba4\u0bcd \u0ba4\u0bc7\u0bb0\u0bcd\u0bb5\u0bc1\u0b9a\u0bc6\u0baf\u0bcd\u0b95"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d1\u05d7\u05e8 \u05d1\u05de\u05e6\u05d1"
+  },
+  {
+   "Language": 17,
+   "Text": "SCEGLI LA MODALIT\u00c0"
+  },
+  {
+   "Language": 18,
+   "Text": "WYBIERZ TRYB"
+  },
+  {
+   "Language": 19,
+   "Text": "PILIH MOD"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09ae\u09cb\u09a1 \u09ac\u09c7\u099b\u09c7 \u09a8\u09bf\u09a8"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101b\u103d\u1031\u1038\u1001\u103b\u101a\u103a\u1019\u103e\u102f\u1019\u102f\u1012\u103a"
+  },
+  {
+   "Language": 22,
+   "Text": "ODABERITE NA\u010cIN"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0395\u03a0\u0399\u039b\u039f\u0393\u0397 \u039b\u0395\u0399\u03a4\u039f\u03a5\u03a1\u0393\u0399\u0391\u03a3"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2e\u0d4b\u0d21\u0d4d \u0d24\u0d3f\u0d30\u0d1e\u0d4d\u0d1e\u0d46\u0d1f\u0d41\u0d15\u0d4d\u0d15\u0d41\u0d15"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092e\u094b\u0921 \u091b\u093e\u0928\u094d\u0928\u0941\u0939\u094b\u0938\u094d"
+  },
+  {
+   "Language": 26,
+   "Text": "ALEGE MODUL"
+  },
+  {
+   "Language": 27,
+   "Text": "PUMILI NG MODE"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u0418\u0411\u0415\u0420\u0406\u0422\u042c \u0420\u0415\u0416\u0418\u041c"
+  }
+ ]
+}

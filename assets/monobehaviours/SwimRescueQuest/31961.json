@@ -1,0 +1,43 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 7874
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 3724541952
+ },
+ "m_Name": "",
+ "QuestType": 0,
+ "AutoStart": 0,
+ "Difficulty": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "QuestMarker": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "currentState": 0,
+ "questTimer": 180.0,
+ "spawnRadius": 100.0,
+ "targetToSave": 3,
+ "peakCheckRadius": 200.0,
+ "TimerBar": {
+  "m_FileID": 0,
+  "m_PathID": 7998
+ },
+ "SwimRescueBar": {
+  "m_FileID": 0,
+  "m_PathID": 12265
+ },
+ "rescueScreenMarker": {
+  "m_FileID": 0,
+  "m_PathID": 32001
+ },
+ "medicScreenMarker": {
+  "m_FileID": 0,
+  "m_PathID": 31402
+ }
+}

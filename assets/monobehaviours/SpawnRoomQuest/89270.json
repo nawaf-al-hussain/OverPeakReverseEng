@@ -1,0 +1,75 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 14370
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 31658606592
+ },
+ "m_Name": "",
+ "Door": {
+  "Door": {
+   "m_FileID": 0,
+   "m_PathID": 25263
+  },
+  "OpenPosition": {
+   "x": 30.49017333984375,
+   "y": 5.130000114440918,
+   "z": 0.0
+  },
+  "OpenRotation": {
+   "x": 270.019775390625,
+   "y": 0.0,
+   "z": 0.0
+  },
+  "MoveDuration": 1.0
+ },
+ "OpenOnComplete": 1,
+ "CloseBehindPeak": 1,
+ "CloseTimeout": 10.0,
+ "PeakBounds": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 3636
+  }
+ ],
+ "SpawnerHolder": {
+  "m_FileID": 0,
+  "m_PathID": 16565
+ },
+ "ScareOrFleeOnSpawn": 1,
+ "KeepSpawnsAlive": 1,
+ "AutoStart": 1,
+ "ConnectedRoom": {
+  "m_FileID": 0,
+  "m_PathID": 89266
+ },
+ "AreaCenter": {
+  "m_FileID": 0,
+  "m_PathID": 28770
+ },
+ "BoxArea": 1,
+ "BoxSize": {
+  "x": 58.0,
+  "y": 26.68000030517578,
+  "z": 40.599998474121094
+ },
+ "Radius": 8.0,
+ "OnRoomStarted": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "OnRoomCleared": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "OnComplete": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ }
+}

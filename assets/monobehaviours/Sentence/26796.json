@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_01 (Cursing) (2) (0)",
+ "DefaultText": "You're nothing but a walking disaster.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4f60\u53ea\u4e0d\u8fc7\u662f\u4e00\u4e2a\u884c\u8d70\u7684\u707e\u96be\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "No eres m\u00e1s que un desastre andante."
+  },
+  {
+   "Language": 3,
+   "Text": "Voc\u00ea n\u00e3o passa de um desastre ambulante."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0422\u044b \u0432\u0441\u0435\u0433\u043e \u043b\u0438\u0448\u044c \u0445\u043e\u0434\u044f\u0447\u0430\u044f \u043a\u0430\u0442\u0430\u0441\u0442\u0440\u043e\u0444\u0430."
+  },
+  {
+   "Language": 5,
+   "Text": "\u3042\u306a\u305f\u306f\u305f\u3060\u6b69\u304f\u3060\u3051\u306e\u707d\u5bb3\u3067\u3059\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub2f9\uc2e0\uc740 \uac77\ub294 \uc7ac\uc559\uc5d0 \uc9c0\ub098\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "Du bist nichts weiter als eine wandelnde Katastrophe."
+  },
+  {
+   "Language": 8,
+   "Text": "Vous n'\u00eates rien d'autre qu'un d\u00e9sastre ambulant."
+  },
+  {
+   "Language": 9,
+   "Text": "Anda hanyalah bencana berjalan."
+  },
+  {
+   "Language": 10,
+   "Text": "Y\u00fcr\u00fcyen bir felaketten ba\u015fka bir \u015fey de\u011filsiniz."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e04\u0e38\u0e13\u0e40\u0e1b\u0e47\u0e19\u0e40\u0e1e\u0e35\u0e22\u0e07\u0e2b\u0e32\u0e22\u0e19\u0e30\u0e08\u0e32\u0e01\u0e01\u0e32\u0e23\u0e40\u0e14\u0e34\u0e19"
+  },
+  {
+   "Language": 12,
+   "Text": "B\u1ea1n ch\u1eb3ng l\u00e0 g\u00ec ngo\u00e0i m\u1ed9t th\u1ea3m h\u1ecda bi\u1ebft \u0111i."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0623\u0646\u062a \u0644\u0633\u062a \u0633\u0648\u0649 \u0643\u0627\u0631\u062b\u0629 \u062a\u0633\u064a\u0631 \u0639\u0644\u0649 \u0627\u0644\u0623\u0642\u062f\u0627\u0645.\n\u062a\u0634\u063a\u064a\u0644"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0906\u092a \u090f\u0915 \u091a\u0932\u0924\u0940-\u092b\u093f\u0930\u0924\u0940 \u0906\u092a\u0926\u093e \u0915\u0947 \u0905\u0932\u093e\u0935\u093e \u0914\u0930 \u0915\u0941\u091b \u0928\u0939\u0940\u0902 \u0939\u0948\u0902\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b92\u0bb0\u0bc1 \u0ba8\u0b9f\u0bc8 \u0baa\u0bc7\u0bb0\u0bb4\u0bbf\u0bb5\u0bc8\u0ba4\u0bcd \u0ba4\u0bb5\u0bbf\u0bb0 \u0bb5\u0bc7\u0bb1\u0bbf\u0bb2\u0bcd\u0bb2\u0bc8."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05d9\u05e0\u05da \u05d0\u05dc\u05d0 \u05d0\u05e1\u05d5\u05df \u05de\u05d4\u05dc\u05da."
+  },
+  {
+   "Language": 17,
+   "Text": "Non sei altro che un disastro ambulante."
+  },
+  {
+   "Language": 18,
+   "Text": "Jeste\u015b po prostu chodz\u0105c\u0105 katastrof\u0105."
+  },
+  {
+   "Language": 19,
+   "Text": "Anda hanyalah bencana berjalan kaki."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09aa\u09a8\u09bf \u098f\u0995\u099f\u09bf \u09b9\u09be\u0981\u099f\u09be \u09ac\u09bf\u09aa\u09b0\u09cd\u09af\u09af\u09bc \u099b\u09be\u09a1\u09bc\u09be \u0995\u09bf\u099b\u09c1\u0987 \u09a8\u09a8."
+  },
+  {
+   "Language": 21,
+   "Text": "\u101e\u1004\u103a\u101e\u100a\u103a \u101c\u1019\u103a\u1038\u101c\u103b\u103e\u1031\u102c\u1000\u103a\u1001\u103c\u1004\u103a\u1038\u1018\u1031\u1038\u1012\u102f\u1000\u1039\u1001\u1019\u103e\u101c\u103d\u1032\u104d \u1018\u102c\u1019\u103e\u1019\u1016\u103c\u1005\u103a\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Ti si samo hodaju\u0107a katastrofa."
+  },
+  {
+   "Language": 23,
+   "Text": "\u0394\u03b5\u03bd \u03b5\u03af\u03c3\u03c4\u03b5 \u03c0\u03b1\u03c1\u03ac \u03bc\u03b9\u03b1 \u03ba\u03b1\u03c4\u03b1\u03c3\u03c4\u03c1\u03bf\u03c6\u03ae \u03c0\u03bf\u03c5 \u03c0\u03b5\u03c1\u03c0\u03b1\u03c4\u03ac."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d7e \u0d12\u0d30\u0d41 \u0d15\u0d3e\u0d7d\u0d28\u0d1f \u0d26\u0d41\u0d30\u0d28\u0d4d\u0d24\u0d2e\u0d32\u0d4d\u0d32\u0d3e\u0d24\u0d46 \u0d2e\u0d31\u0d4d\u0d31\u0d4a\u0d28\u0d4d\u0d28\u0d41\u0d2e\u0d32\u0d4d\u0d32."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u092a\u093e\u0908\u0902 \u0939\u093f\u0921\u094d\u0928\u0947 \u092a\u094d\u0930\u0915\u094b\u092a\u092c\u093e\u0939\u0947\u0915 \u0915\u0947\u0939\u0940 \u0939\u094b\u0907\u0928\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Nu e\u0219ti dec\u00e2t un dezastru ambulant."
+  },
+  {
+   "Language": 27,
+   "Text": "Ikaw ay walang iba kundi isang sakuna sa paglalakad."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u0438 \u043d\u0435 \u0449\u043e \u0456\u043d\u0448\u0435, \u044f\u043a \u0445\u043e\u0434\u044f\u0447\u0438\u0435 \u043b\u0438\u0445\u043e."
+  }
+ ]
+}

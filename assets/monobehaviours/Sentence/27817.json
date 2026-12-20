@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "SWAT (Struggle) (2) (0)",
+ "DefaultText": "MY TEAM WILL TAKE YOU DOWN!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6211\u7684\u56e2\u961f\u4f1a\u6253\u8d25\u4f60\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1MI EQUIPO TE DERRIBAR\u00c1!"
+  },
+  {
+   "Language": 3,
+   "Text": "MINHA EQUIPE VAI TE DERRUBAR!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041c\u041e\u042f \u041a\u041e\u041c\u0410\u041d\u0414\u0410 \u0421\u041d\u0418\u0416\u0410\u0415\u0422 \u0422\u0415\u0411\u042f!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u79c1\u306e\u30c1\u30fc\u30e0\u304c\u3042\u306a\u305f\u3092\u5012\u3057\u307e\u3059!"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc6b0\ub9ac \ud300\uc774 \ub2f9\uc2e0\uc744 \uc4f0\ub7ec\ub728\ub9b4 \uac83\uc785\ub2c8\ub2e4!"
+  },
+  {
+   "Language": 7,
+   "Text": "MEIN TEAM WIRD DICH FESTLEGEN!"
+  },
+  {
+   "Language": 8,
+   "Text": "MON \u00c9QUIPE VOUS Abattra\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "TIM SAYA AKAN MENGHANCURKAN ANDA!"
+  },
+  {
+   "Language": 10,
+   "Text": "EK\u0130B\u0130M SEN\u0130 A\u015eA\u011eIYA \u00c7IKACAK!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e17\u0e35\u0e21\u0e02\u0e2d\u0e07\u0e09\u0e31\u0e19\u0e08\u0e30\u0e19\u0e33\u0e04\u0e38\u0e13\u0e25\u0e07!"
+  },
+  {
+   "Language": 12,
+   "Text": "\u0110\u1ed8I C\u1ee6A T\u00d4I S\u1ebc H\u1ea4P D\u1eaaN B\u1ea0N!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0641\u0631\u064a\u0642\u064a \u0633\u0648\u0641 \u064a\u062d\u0628\u0637\u0643!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092e\u0947\u0930\u0940 \u091f\u0940\u092e \u0924\u0941\u092e\u094d\u0939\u0947\u0902 \u092a\u0915\u0921\u093c \u0932\u0947\u0917\u0940!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b8e\u0ba9\u0bcd \u0b95\u0bc1\u0bb4\u0bc1 \u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bc8 \u0bb5\u0bc0\u0bb4\u0bcd\u0ba4\u0bcd\u0ba4\u0bc1\u0bae\u0bcd!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05e6\u05d5\u05d5\u05ea \u05e9\u05dc\u05d9 \u05ea\u05d5\u05e8\u05d9\u05d3 \u05d0\u05d5\u05ea\u05da \u05dc\u05de\u05d8\u05d4!"
+  },
+  {
+   "Language": 17,
+   "Text": "IL MIO TEAM TI ELIMINER\u00c0!"
+  },
+  {
+   "Language": 18,
+   "Text": "M\u00f3j zesp\u00f3\u0142 ci\u0119 pokona!"
+  },
+  {
+   "Language": 19,
+   "Text": "PASUKAN SAYA AKAN MEMBAWA ANDA!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09ae\u09be\u09b0 \u09a6\u09b2 \u0986\u09aa\u09a8\u09be\u0995\u09c7 \u09a8\u09bf\u09af\u09bc\u09c7 \u09af\u09be\u09ac\u09c7!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1000\u103b\u103d\u1014\u103a\u102f\u1015\u103a\u104f\u1021\u1016\u103d\u1032\u1037\u101e\u100a\u103a \u101e\u1004\u1037\u103a\u1021\u102c\u1038 \u1016\u103c\u102f\u1010\u103a\u1001\u103b\u1015\u102b\u1019\u100a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "MOJ TIM \u0106E TE SKINUTI!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0397 \u039f\u039c\u0391\u0394\u0391 \u039c\u039f\u03a5 \u0398\u0391 \u03a3\u0391\u03a3 \u039a\u0391\u03a4\u0391\u0392\u0391\u039b\u0395\u0399!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d0e\u0d7b\u0d4d\u0d31\u0d46 \u0d1f\u0d40\u0d02 \u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d33\u0d46 \u0d24\u0d3e\u0d34\u0d46\u0d2f\u0d3f\u0d31\u0d15\u0d4d\u0d15\u0d41\u0d02!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092e\u0947\u0930\u094b \u091f\u094b\u0932\u0940\u0932\u0947 \u0924\u092a\u093e\u0908\u0932\u093e\u0908 \u0924\u0932 \u0932\u0948\u091c\u093e\u0928\u0947\u091b!"
+  },
+  {
+   "Language": 26,
+   "Text": "ECHIPA MEA VA DOBOR\u0102!"
+  },
+  {
+   "Language": 27,
+   "Text": "IBABA KA NG TEAM KO!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041c\u041e\u042f \u041a\u041e\u041c\u0410\u041d\u0414\u0410 \u0422\u0415\u0411\u0415 \u0417\u041d\u0418\u0429\u0415!"
+  }
+ ]
+}

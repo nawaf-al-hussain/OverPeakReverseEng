@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_02 (Struggle) (0) (0)",
+ "DefaultText": "What are you doing?!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4f60\u5728\u505a\u4ec0\u4e48\uff1f\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1\u00bfQu\u00e9 est\u00e1s haciendo?!"
+  },
+  {
+   "Language": 3,
+   "Text": "O que voc\u00ea est\u00e1 fazendo?!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0427\u0442\u043e \u0442\u044b \u0434\u0435\u043b\u0430\u0435\u0448\u044c?!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u4f55\u3092\u3057\u3066\u3044\u308b\u306e\u3067\u3059\u304b\uff1f"
+  },
+  {
+   "Language": 6,
+   "Text": "\ubb50\ud558\ub294\uac70\uc57c?!"
+  },
+  {
+   "Language": 7,
+   "Text": "Was machst du?!"
+  },
+  {
+   "Language": 8,
+   "Text": "Que fais-tu ?!"
+  },
+  {
+   "Language": 9,
+   "Text": "Apa yang kamu lakukan?!"
+  },
+  {
+   "Language": 10,
+   "Text": "Ne yap\u0131yorsun?!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e17\u0e33\u0e2d\u0e30\u0e44\u0e23\u0e2d\u0e22\u0e39\u0e48!"
+  },
+  {
+   "Language": 12,
+   "Text": "B\u1ea1n \u0111ang l\u00e0m g\u00ec v\u1eady?!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0645\u0627\u0630\u0627 \u062a\u0641\u0639\u0644\u061f!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0906\u092a \u0915\u094d\u092f\u093e \u0915\u0930 \u0930\u0939\u0947 \u0939\u0948\u0902?!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b8e\u0ba9\u0bcd\u0ba9 \u0b9a\u0bc6\u0baf\u0bcd\u0b95\u0bbf\u0bb1\u0bc0\u0bb0\u0bcd\u0b95\u0bb3\u0bcd?!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05de\u05d4 \u05d0\u05ea\u05d4 \u05e2\u05d5\u05e9\u05d4?!"
+  },
+  {
+   "Language": 17,
+   "Text": "Cosa stai facendo?!"
+  },
+  {
+   "Language": 18,
+   "Text": "Co robisz?!"
+  },
+  {
+   "Language": 19,
+   "Text": "Apa yang kamu lakukan?!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09aa\u09a8\u09bf \u0995\u09bf \u0995\u09b0\u099b\u09c7\u09a8?!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1019\u1004\u103a\u1038\u1018\u102c\u101c\u102f\u1015\u103a\u1014\u1031\u1010\u102c\u101c\u1032?"
+  },
+  {
+   "Language": 22,
+   "Text": "\u0160to to radi\u0161?!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a4\u03b9 \u03ba\u03ac\u03bd\u03b5\u03b9\u03c2;!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d7e \u0d0e\u0d28\u0d4d\u0d24\u0d3e\u0d23\u0d4d \u0d1a\u0d46\u0d2f\u0d4d\u0d2f\u0d41\u0d28\u0d4d\u0d28\u0d24\u0d4d?!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0915\u0947 \u0917\u0930\u094d\u0926\u0948 \u0939\u0941\u0928\u0941\u0939\u0941\u0928\u094d\u091b?!"
+  },
+  {
+   "Language": 26,
+   "Text": "Ce faci?!"
+  },
+  {
+   "Language": 27,
+   "Text": "Anong ginagawa mo?!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0429\u043e \u0442\u0438 \u0440\u043e\u0431\u0438\u0448?!"
+  }
+ ]
+}

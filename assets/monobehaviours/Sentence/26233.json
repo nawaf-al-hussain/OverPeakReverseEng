@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "SliceSpine (Description)",
+ "DefaultText": "Grab the civilian and slice the upper body.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6293\u4f4f\u5e73\u6c11\u5e76\u5207\u7247\u4e0a\u534a\u8eab\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Agarra al civil y corta la parte superior del cuerpo."
+  },
+  {
+   "Language": 3,
+   "Text": "Agarre o civil e corte a parte superior do corpo."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0421\u0445\u0432\u0430\u0442\u0438\u0442\u0435 \u0433\u0440\u0430\u0436\u0434\u0430\u043d\u0441\u043a\u043e\u0433\u043e \u0438 \u0440\u0430\u0437\u0440\u0435\u0436\u044c\u0442\u0435 \u0432\u0435\u0440\u0445\u043d\u044e\u044e \u0447\u0430\u0441\u0442\u044c \u0442\u0435\u043b\u0430."
+  },
+  {
+   "Language": 5,
+   "Text": "\u6c11\u9593\u4eba\u3092\u63b4\u307f\u3001\u4e0a\u534a\u8eab\u3092\u5207\u308a\u88c2\u304f\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\ubbfc\uac04\uc778\uc744 \uc7a1\uace0 \uc0c1\uccb4\ub97c \uc790\ub985\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "Schnappen Sie sich den Zivilisten und schneiden Sie ihm den Oberk\u00f6rper auf."
+  },
+  {
+   "Language": 8,
+   "Text": "Attrapez le civil et tranchez le haut du corps."
+  },
+  {
+   "Language": 9,
+   "Text": "Ambil warga sipil dan potong tubuh bagian atas."
+  },
+  {
+   "Language": 10,
+   "Text": "Sivili yakalay\u0131n ve v\u00fccudunun \u00fcst k\u0131sm\u0131n\u0131 dilimleyin."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e08\u0e31\u0e1a\u0e1e\u0e25\u0e40\u0e23\u0e37\u0e2d\u0e19\u0e41\u0e25\u0e49\u0e27\u0e40\u0e0a\u0e37\u0e2d\u0e14\u0e23\u0e48\u0e32\u0e07\u0e01\u0e32\u0e22\u0e2a\u0e48\u0e27\u0e19\u0e1a\u0e19"
+  },
+  {
+   "Language": 12,
+   "Text": "N\u1eafm l\u1ea5y d\u00e2n th\u01b0\u1eddng v\u00e0 c\u1eaft ph\u1ea7n th\u00e2n tr\u00ean."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0623\u0645\u0633\u0643 \u0628\u0627\u0644\u0634\u062e\u0635 \u0627\u0644\u0645\u062f\u0646\u064a \u0648\u0627\u0642\u0637\u0639 \u0627\u0644\u062c\u0632\u0621 \u0627\u0644\u0639\u0644\u0648\u064a \u0645\u0646 \u062c\u0633\u062f\u0647."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0928\u093e\u0917\u0930\u093f\u0915 \u0915\u094b \u092a\u0915\u0921\u093c\u0947\u0902 \u0914\u0930 \u090a\u092a\u0930\u0940 \u0936\u0930\u0940\u0930 \u0915\u094b \u0915\u093e\u091f \u0926\u0947\u0902\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b9a\u0bbf\u0bb5\u0bbf\u0bb2\u0bbf\u0baf\u0ba9\u0bc8\u0baa\u0bcd \u0baa\u0bbf\u0b9f\u0bbf\u0ba4\u0bcd\u0ba4\u0bc1, \u0bae\u0bc7\u0bb2\u0bcd \u0b89\u0b9f\u0bb2\u0bc8 \u0bb5\u0bc6\u0b9f\u0bcd\u0b9f\u0bb5\u0bc1\u0bae\u0bcd."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05ea\u05e4\u05d5\u05e1 \u05d0\u05ea \u05d4\u05d0\u05d6\u05e8\u05d7 \u05d5\u05d7\u05ea\u05da \u05d0\u05ea \u05e4\u05dc\u05d2 \u05d4\u05d2\u05d5\u05e3 \u05d4\u05e2\u05dc\u05d9\u05d5\u05df."
+  },
+  {
+   "Language": 17,
+   "Text": "Afferra il civile e affetta la parte superiore del corpo."
+  },
+  {
+   "Language": 18,
+   "Text": "Z\u0142ap cywila i pokr\u00f3j g\u00f3rn\u0105 cz\u0119\u015b\u0107 cia\u0142a."
+  },
+  {
+   "Language": 19,
+   "Text": "Tangkap orang awam dan potong bahagian atas badan."
+  },
+  {
+   "Language": 20,
+   "Text": "\u09ac\u09c7\u09b8\u09be\u09ae\u09b0\u09bf\u0995\u0995\u09c7 \u09a7\u09b0\u09c1\u09a8 \u098f\u09ac\u0982 \u0989\u09aa\u09b0\u09c7\u09b0 \u0985\u0982\u09b6\u099f\u09bf \u099f\u09c1\u0995\u09b0\u09cb \u099f\u09c1\u0995\u09b0\u09cb \u0995\u09b0\u09c1\u09a8\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u101b\u1015\u103a\u101e\u102c\u1038\u1000\u102d\u102f \u1016\u1019\u103a\u1038\u1015\u103c\u102e\u1038 \u1001\u1014\u1039\u1013\u102c\u1000\u102d\u102f\u101a\u103a\u1021\u1015\u1031\u102b\u103a\u1015\u102d\u102f\u1004\u103a\u1038\u1000\u102d\u102f \u101c\u103e\u102e\u1038\u1016\u103c\u1010\u103a\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Zgrabite civila i rasjecite gornji dio tijela."
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a0\u03b9\u03ac\u03c3\u03b5 \u03c4\u03bf\u03bd \u03c0\u03bf\u03bb\u03af\u03c4\u03b7 \u03ba\u03b1\u03b9 \u03ba\u03cc\u03c8\u03b5 \u03c4\u03bf \u03c0\u03ac\u03bd\u03c9 \u03bc\u03ad\u03c1\u03bf\u03c2 \u03c4\u03bf\u03c5 \u03c3\u03ce\u03bc\u03b1\u03c4\u03bf\u03c2."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d38\u0d3f\u0d35\u0d3f\u0d32\u0d3f\u0d2f\u0d28\u0d46 \u0d2a\u0d3f\u0d1f\u0d3f\u0d1a\u0d4d\u0d1a\u0d4d \u0d2e\u0d41\u0d15\u0d33\u0d3f\u0d32\u0d46 \u0d2d\u0d3e\u0d17\u0d02 \u0d2e\u0d41\u0d31\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d15."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0928\u093e\u0917\u0930\u093f\u0915\u0932\u093e\u0908 \u0938\u092e\u093e\u0924\u094d\u0928\u0941\u0939\u094b\u0938\u094d \u0930 \u092e\u093e\u0925\u093f\u0932\u094d\u0932\u094b \u092d\u093e\u0917 \u091f\u0941\u0915\u094d\u0930\u093e \u092a\u093e\u0930\u094d\u0928\u0941\u0939\u094b\u0938\u094d\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Prinde\u021bi civilul \u0219i t\u0103ia\u021bi partea superioar\u0103 a corpului."
+  },
+  {
+   "Language": 27,
+   "Text": "Kunin ang sibilyan at hiwain ang itaas na bahagi ng katawan."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u0456\u0437\u044c\u043c\u0456\u0442\u044c \u0446\u0438\u0432\u0456\u043b\u044c\u043d\u043e\u0433\u043e \u0456 \u0440\u043e\u0437\u0440\u0456\u0436\u0442\u0435 \u0432\u0435\u0440\u0445\u043d\u044e \u0447\u0430\u0441\u0442\u0438\u043d\u0443 \u0442\u0456\u043b\u0430."
+  }
+ ]
+}

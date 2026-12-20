@@ -1,0 +1,77 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 37832622080
+ },
+ "m_Name": "Lab_Start",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 27375
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27589
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 30036
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 30246
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 30255
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26136
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29850
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 30076
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 30023
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26747
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26976
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26979
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26338
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

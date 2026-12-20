@@ -1,0 +1,189 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 220
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 42815455232
+ },
+ "m_Name": "",
+ "BoardKey": "DailyDraw",
+ "TabIndex": 0,
+ "BoardVisuals": {
+  "m_FileID": 0,
+  "m_PathID": 261
+ },
+ "Rewards": [
+  {
+   "Container": {
+    "m_FileID": 0,
+    "m_PathID": 1589
+   },
+   "IsCredits": 0,
+   "Credits": 100,
+   "Suit": {
+    "m_FileID": 2,
+    "m_PathID": 28009
+   },
+   "DuplicateCredits": 1500,
+   "OwnedIcon": {
+    "m_FileID": 0,
+    "m_PathID": 232
+   },
+   "Weight": 2
+  },
+  {
+   "Container": {
+    "m_FileID": 0,
+    "m_PathID": 1596
+   },
+   "IsCredits": 1,
+   "Credits": 25,
+   "Suit": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "DuplicateCredits": 500,
+   "OwnedIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Weight": 400
+  },
+  {
+   "Container": {
+    "m_FileID": 0,
+    "m_PathID": 1756
+   },
+   "IsCredits": 1,
+   "Credits": 100,
+   "Suit": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "DuplicateCredits": 500,
+   "OwnedIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Weight": 300
+  },
+  {
+   "Container": {
+    "m_FileID": 0,
+    "m_PathID": 1622
+   },
+   "IsCredits": 1,
+   "Credits": 250,
+   "Suit": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "DuplicateCredits": 500,
+   "OwnedIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Weight": 180
+  },
+  {
+   "Container": {
+    "m_FileID": 0,
+    "m_PathID": 1414
+   },
+   "IsCredits": 1,
+   "Credits": 500,
+   "Suit": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "DuplicateCredits": 500,
+   "OwnedIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Weight": 90
+  },
+  {
+   "Container": {
+    "m_FileID": 0,
+    "m_PathID": 1820
+   },
+   "IsCredits": 1,
+   "Credits": 1500,
+   "Suit": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "DuplicateCredits": 500,
+   "OwnedIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Weight": 28
+  }
+ ],
+ "DrawButton": {
+  "m_FileID": 0,
+  "m_PathID": 1802
+ },
+ "DrawLabel": {
+  "m_FileID": 0,
+  "m_PathID": 1722
+ },
+ "FreeDrawSentence": {
+  "m_FileID": 3,
+  "m_PathID": 352
+ },
+ "PaidDrawSentence": {
+  "m_FileID": 3,
+  "m_PathID": 355
+ },
+ "FreeDaily": 1,
+ "GrandPrizeColdDraws": 3,
+ "GrandPrizePity": 45,
+ "MinHops": 25,
+ "MaxHops": 30,
+ "HopInterval": 0.10000000149011612,
+ "LandingHold": 0.3499999940395355,
+ "HighlightAlpha": 0.3499999940395355,
+ "HighlightScale": 1.0499999523162842,
+ "HopSound": {
+  "category": "Interface",
+  "id": "LuckyDraw",
+  "index": 2
+ },
+ "WinSound": {
+  "category": "Interface",
+  "id": "LuckyDraw",
+  "index": 3
+ },
+ "RewardPopup": {
+  "m_FileID": 3,
+  "m_PathID": 201
+ },
+ "CreditsWonSentence": {
+  "m_FileID": 3,
+  "m_PathID": 356
+ },
+ "CreditsSentence": {
+  "m_FileID": 3,
+  "m_PathID": 332
+ },
+ "SuitWonSentence": {
+  "m_FileID": 3,
+  "m_PathID": 354
+ },
+ "OnDrawFinished": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "PromotionPopup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "PromotionPriority": 1
+}

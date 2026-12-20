@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Doctor3_TalkEnd (10)",
+ "DefaultText": "Do you know what that means, Subject O.P?",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4f60\u77e5\u9053\u8fd9\u610f\u5473\u7740\u4ec0\u4e48\u5417\uff0c\u5bf9\u8c61 O.P\uff1f"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00bfSabes lo que eso significa, Sujeto O.P?"
+  },
+  {
+   "Language": 3,
+   "Text": "Voc\u00ea sabe o que isso significa, Sujeito O.P?"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0417\u043d\u0430\u0435\u0448\u044c, \u0447\u0442\u043e \u044d\u0442\u043e \u0437\u043d\u0430\u0447\u0438\u0442, \u0421\u0443\u0431\u044a\u0435\u043a\u0442 \u041e.\u041f.?"
+  },
+  {
+   "Language": 5,
+   "Text": "\u305d\u308c\u304c\u4f55\u3092\u610f\u5473\u3059\u308b\u304b\u308f\u304b\u308a\u307e\u3059\u304b\u3001\u88ab\u9a13\u8005 O.P\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uadf8\uac8c \ubb34\uc2a8 \ub73b\uc778\uc9c0 \uc544\uc2dc\ub098\uc694, \ud53c\ud5d8\uc790 O.P?"
+  },
+  {
+   "Language": 7,
+   "Text": "Wissen Sie, was das bedeutet, Betreff O.P?"
+  },
+  {
+   "Language": 8,
+   "Text": "Savez-vous ce que cela signifie, Sujet O.P\u00a0?"
+  },
+  {
+   "Language": 9,
+   "Text": "Tahukah kamu apa maksudnya, Subjek O.P?"
+  },
+  {
+   "Language": 10,
+   "Text": "Bunun ne anlama geldi\u011fini biliyor musun, Denek O.P?"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e04\u0e38\u0e13\u0e23\u0e39\u0e49\u0e44\u0e2b\u0e21\u0e27\u0e48\u0e32\u0e19\u0e31\u0e48\u0e19\u0e2b\u0e21\u0e32\u0e22\u0e04\u0e27\u0e32\u0e21\u0e27\u0e48\u0e32\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e44\u0e23 \u0e2b\u0e31\u0e27\u0e40\u0e23\u0e37\u0e48\u0e2d\u0e07 O.P"
+  },
+  {
+   "Language": 12,
+   "Text": "B\u1ea1n c\u00f3 bi\u1ebft \u0111i\u1ec1u \u0111\u00f3 c\u00f3 ngh\u0129a l\u00e0 g\u00ec kh\u00f4ng, Ch\u1ee7 \u0111\u1ec1 O.P?"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0647\u0644 \u062a\u0639\u0631\u0641 \u0645\u0627\u0630\u0627 \u064a\u0639\u0646\u064a \u0630\u0644\u0643\u060c \u0627\u0644\u0645\u0648\u0636\u0648\u0639 O.P\u061f"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0915\u094d\u092f\u093e \u0906\u092a \u091c\u093e\u0928\u0924\u0947 \u0939\u0948\u0902 \u0935\u093f\u0937\u092f \u0913.\u092a\u0940. \u0915\u093e \u0915\u094d\u092f\u093e \u092e\u0924\u0932\u092c \u0939\u0948?"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b9a\u0baa\u0bcd\u0b9c\u0bc6\u0b95\u0bcd\u0b9f\u0bcd \u0b93.\u0baa\u0bbf \u0b8e\u0ba9\u0bcd\u0bb1\u0bbe\u0bb2\u0bcd \u0b8e\u0ba9\u0bcd\u0ba9 \u0ba4\u0bc6\u0bb0\u0bbf\u0baf\u0bc1\u0bae\u0bbe?"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05d0\u05dd \u05d0\u05ea\u05d4 \u05d9\u05d5\u05d3\u05e2 \u05de\u05d4 \u05d6\u05d4 \u05d0\u05d5\u05de\u05e8, \u05e0\u05d5\u05e9\u05d0 O.P?"
+  },
+  {
+   "Language": 17,
+   "Text": "Sai cosa significa, Soggetto O.P?"
+  },
+  {
+   "Language": 18,
+   "Text": "Czy wiesz, co to znaczy, temat O.P?"
+  },
+  {
+   "Language": 19,
+   "Text": "Adakah anda tahu maksudnya, Subjek O.P?"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09aa\u09a8\u09bf \u0995\u09bf \u099c\u09be\u09a8\u09c7\u09a8 \u098f\u09b0 \u09ae\u09be\u09a8\u09c7 \u0995\u09bf, \u09b8\u09be\u09ac\u099c\u09c7\u0995\u09cd\u099f O.P?"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1018\u102c\u101e\u102c\u101b\u1015\u103a O.P \u1006\u102d\u102f\u101c\u102d\u102f\u101e\u100a\u103a\u1019\u103e\u102c \u101e\u1004\u103a\u101e\u102d\u1015\u102b\u101e\u101c\u102c\u1038\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Znate li \u0161to to zna\u010di, Subjekt O.P?"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039e\u03ad\u03c1\u03b5\u03c4\u03b5 \u03c4\u03b9 \u03c3\u03b7\u03bc\u03b1\u03af\u03bd\u03b5\u03b9 \u03b1\u03c5\u03c4\u03cc, \u0398\u03ad\u03bc\u03b1 O.P;"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d05\u0d24\u0d3f\u0d7b\u0d4d\u0d31\u0d46 \u0d05\u0d7c\u0d24\u0d4d\u0d25\u0d2e\u0d46\u0d28\u0d4d\u0d24\u0d3e\u0d23\u0d46\u0d28\u0d4d\u0d28\u0d4d \u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d7e\u0d15\u0d4d\u0d15\u0d31\u0d3f\u0d2f\u0d3e\u0d2e\u0d4b, \u0d35\u0d3f\u0d37\u0d2f\u0d02 O.P?"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0915\u0947 \u0924\u092a\u093e\u0908\u0932\u093e\u0908 \u0925\u093e\u0939\u093e \u091b \u092f\u0938\u0915\u094b \u0905\u0930\u094d\u0925 \u0915\u0947 \u0939\u094b, \u0935\u093f\u0937\u092f O.P?"
+  },
+  {
+   "Language": 26,
+   "Text": "\u0218tii ce \u00eenseamn\u0103 asta, subiect O.P?"
+  },
+  {
+   "Language": 27,
+   "Text": "Alam mo ba ang ibig sabihin niyan, Subject O.P?"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0422\u0438 \u0437\u043d\u0430\u0454\u0448, \u0449\u043e \u0446\u0435 \u043e\u0437\u043d\u0430\u0447\u0430\u0454, \u0441\u0443\u0431\u2019\u0454\u043a\u0442 \u041e.\u041f.?"
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 7713
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 16055795712
+ },
+ "m_Name": "",
+ "Checkpoints": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 23929
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 34788
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 23375
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 36050
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 34840
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 32468
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 30013
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 43211
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 39986
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 39826
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27902
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 37777
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 39729
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 39930
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 37732
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29998
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 38137
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 36042
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 30297
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 35473
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29346
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 38095
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27985
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 40463
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27594
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 33239
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 37982
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 36008
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 25540
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 34954
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 33247
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 23038
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 25771
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 23912
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27366
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 23481
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 24993
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 23061
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 37776
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 38670
+  }
+ ],
+ "InitialPosition": {
+  "m_FileID": 0,
+  "m_PathID": 40135
+ },
+ "Time": 90,
+ "isLocked": 1
+}

@@ -1,0 +1,33 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 81
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 5687476224
+ },
+ "m_Name": "",
+ "AutoStart": 1,
+ "victimSpawner": {
+  "m_FileID": 0,
+  "m_PathID": 85042
+ },
+ "snapToWaterLevel": 1,
+ "swimScreenMarker": {
+  "m_FileID": 0,
+  "m_PathID": 85458
+ },
+ "markerOffset": {
+  "x": 0.0,
+  "y": 2.0,
+  "z": 0.0
+ },
+ "useTimer": 1,
+ "timerDuration": 90.0,
+ "timerBarPrefab": {
+  "m_FileID": 3,
+  "m_PathID": 7998
+ }
+}

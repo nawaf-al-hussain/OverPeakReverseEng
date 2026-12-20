@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "INFANT SKELETON",
+ "DefaultText": "INFANT SKELETON",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5a74\u513f\u9aa8\u9abc"
+  },
+  {
+   "Language": 2,
+   "Text": "ESQUELETO INFANTIL"
+  },
+  {
+   "Language": 3,
+   "Text": "ESQUELETO INFANTIL"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041c\u041b\u0410\u0414\u0415\u041d\u0427\u0415\u0421\u041a\u0418\u0419 \u0421\u041a\u0415\u041b\u0415\u0422"
+  },
+  {
+   "Language": 5,
+   "Text": "\u4e73\u5150\u306e\u9aa8\u683c"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc720\uc544 \uace8\uaca9"
+  },
+  {
+   "Language": 7,
+   "Text": "S\u00c4UGLINGSSKELETT"
+  },
+  {
+   "Language": 8,
+   "Text": "SQUELETTE DE NOURRISSON"
+  },
+  {
+   "Language": 9,
+   "Text": "RANGKA BAYI"
+  },
+  {
+   "Language": 10,
+   "Text": "BEBEK \u0130SKELET\u0130"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e42\u0e04\u0e23\u0e07\u0e01\u0e23\u0e30\u0e14\u0e39\u0e01\u0e17\u0e32\u0e23\u0e01"
+  },
+  {
+   "Language": 12,
+   "Text": "B\u1ed8 X\u01af\u01a0NG TR\u1eba S\u01a0 SINH"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0647\u064a\u0643\u0644 \u0639\u0638\u0645\u064a \u0644\u0637\u0641\u0644 \u0631\u0636\u064a\u0639"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0936\u093f\u0936\u0941 \u0915\u0902\u0915\u093e\u0932"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b95\u0bc1\u0bb4\u0ba8\u0bcd\u0ba4\u0bc8 \u0b8e\u0bb2\u0bc1\u0bae\u0bcd\u0baa\u0bc1\u0b95\u0bcd\u0b95\u0bc2\u0b9f\u0bc1"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e9\u05dc\u05d3 \u05ea\u05d9\u05e0\u05d5\u05e7\u05d5\u05ea"
+  },
+  {
+   "Language": 17,
+   "Text": "SCHELETRO DI UN NEONATO"
+  },
+  {
+   "Language": 18,
+   "Text": "SZKIELET NIEMOWL\u0118CY"
+  },
+  {
+   "Language": 19,
+   "Text": "RANGKA BAYI"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b6\u09bf\u09b6\u09c1\u09b0 \u0995\u0999\u09cd\u0995\u09be\u09b2"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1000\u101c\u1031\u1038\u1004\u101a\u103a \u1021\u101b\u102d\u102f\u1038\u1005\u102f"
+  },
+  {
+   "Language": 22,
+   "Text": "KOSTUR DOJEN\u010cATKA"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a3\u03ba\u03b5\u03bb\u03b5\u03c4\u03cc\u03c2 \u03b2\u03c1\u03ad\u03c6\u03bf\u03c5\u03c2"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d36\u0d3f\u0d36\u0d41 \u0d05\u0d38\u0d4d\u0d25\u0d3f\u0d15\u0d42\u0d1f\u0d02"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0936\u093f\u0936\u0941 \u0938\u094d\u0915\u0947\u0932\u0947\u091f\u0928"
+  },
+  {
+   "Language": 26,
+   "Text": "SCHELET DE SUGARI"
+  },
+  {
+   "Language": 27,
+   "Text": "KALANSALE NG SANGGOL"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0421\u041a\u0415\u041b\u0415\u0422 \u041d\u0415\u041c\u041e\u0412\u041b\u042f\u0422\u0406"
+  }
+ ]
+}

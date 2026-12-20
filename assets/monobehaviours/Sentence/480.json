@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Shadows (Label)",
+ "DefaultText": "Shadows",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u9634\u5f71"
+  },
+  {
+   "Language": 2,
+   "Text": "Sombras"
+  },
+  {
+   "Language": 3,
+   "Text": "Sombras"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0422\u0435\u043d\u0438"
+  },
+  {
+   "Language": 5,
+   "Text": "\u5f71"
+  },
+  {
+   "Language": 6,
+   "Text": "\uadf8\ub9bc\uc790"
+  },
+  {
+   "Language": 7,
+   "Text": "Schatten"
+  },
+  {
+   "Language": 8,
+   "Text": "Ombres"
+  },
+  {
+   "Language": 9,
+   "Text": "Bayangan"
+  },
+  {
+   "Language": 10,
+   "Text": "G\u00f6lgeler"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e07\u0e32"
+  },
+  {
+   "Language": 12,
+   "Text": "B\u00f3ng t\u1ed1i"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u0638\u0644\u0627\u0644"
+  },
+  {
+   "Language": 14,
+   "Text": "\u091b\u093e\u092f\u093e"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bbf\u0bb4\u0bb2\u0bcd\u0b95\u0bb3\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "Shadows"
+  },
+  {
+   "Language": 17,
+   "Text": "Ombre"
+  },
+  {
+   "Language": 18,
+   "Text": "Cienie"
+  },
+  {
+   "Language": 19,
+   "Text": "Bayang-bayang"
+  },
+  {
+   "Language": 20,
+   "Text": "\u099b\u09be\u09af\u09bc\u09be"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u101b\u102d\u1015\u103a\u1019\u103b\u102c\u1038"
+  },
+  {
+   "Language": 22,
+   "Text": "Sjene"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a3\u03ba\u03b9\u03ad\u03c2"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d37\u0d3e\u0d21\u0d4b\u0d15\u0d7e"
+  },
+  {
+   "Language": 25,
+   "Text": "\u091b\u093e\u092f\u093e\u0939\u0930\u0942"
+  },
+  {
+   "Language": 26,
+   "Text": "Umbre"
+  },
+  {
+   "Language": 27,
+   "Text": "Mga Anino"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0422\u0456\u043d\u0456"
+  }
+ ]
+}

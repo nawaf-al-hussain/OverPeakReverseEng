@@ -1,0 +1,36 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1627389952
+ },
+ "m_Name": "Cosmic",
+ "Name": {
+  "m_FileID": 0,
+  "m_PathID": 27487
+ },
+ "Description": {
+  "m_FileID": 0,
+  "m_PathID": 30150
+ },
+ "Icon": {
+  "m_FileID": 0,
+  "m_PathID": 3055
+ },
+ "Template": {
+  "m_FileID": 0,
+  "m_PathID": 30976
+ },
+ "UnlockByDefault": 0,
+ "CustomUnlock": 0,
+ "UnlockMessage": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "Credits": 12000,
+ "TryUsingAds": 1
+}

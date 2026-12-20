@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_01 (Struggle) (1) (1)",
+ "DefaultText": "Somebody, please help me!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6709\u4eba\uff0c\u8bf7\u5e2e\u52a9\u6211\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1Alguien, por favor ay\u00fademe!"
+  },
+  {
+   "Language": 3,
+   "Text": "Algu\u00e9m, por favor me ajude!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041a\u0442\u043e-\u043d\u0438\u0431\u0443\u0434\u044c, \u043f\u043e\u0436\u0430\u043b\u0443\u0439\u0441\u0442\u0430, \u043f\u043e\u043c\u043e\u0433\u0438\u0442\u0435 \u043c\u043d\u0435!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u8ab0\u304b\u52a9\u3051\u3066\u304f\u3060\u3055\u3044\uff01"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub204\uad70\uac00 \uc800\ub97c \ub3c4\uc640\uc8fc\uc138\uc694!"
+  },
+  {
+   "Language": 7,
+   "Text": "Jemand, bitte helfen Sie mir!"
+  },
+  {
+   "Language": 8,
+   "Text": "Quelqu\u2019un, aidez-moi s\u2019il vous pla\u00eet\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "Seseorang, tolong bantu saya!"
+  },
+  {
+   "Language": 10,
+   "Text": "Birisi l\u00fctfen bana yard\u0131m etsin!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e43\u0e04\u0e23\u0e01\u0e47\u0e44\u0e14\u0e49\u0e0a\u0e48\u0e27\u0e22\u0e09\u0e31\u0e19\u0e14\u0e49\u0e27\u0e22!"
+  },
+  {
+   "Language": 12,
+   "Text": "Ai \u0111\u00f3 l\u00e0m \u01a1n gi\u00fap t\u00f4i v\u1edbi!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0634\u062e\u0635 \u0645\u0627\u060c \u0627\u0644\u0631\u062c\u0627\u0621 \u0645\u0633\u0627\u0639\u062f\u062a\u064a!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0915\u094b\u0908, \u0915\u0943\u092a\u092f\u093e \u092e\u0947\u0930\u0940 \u092e\u0926\u0926 \u0915\u0930\u094b!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0baf\u0bbe\u0bb0\u0bbe\u0bb5\u0ba4\u0bc1, \u0ba4\u0baf\u0bb5\u0bc1\u0b9a\u0bc6\u0baf\u0bcd\u0ba4\u0bc1 \u0b8e\u0ba9\u0b95\u0bcd\u0b95\u0bc1 \u0b89\u0ba4\u0bb5\u0bc1\u0b99\u0bcd\u0b95\u0bb3\u0bcd!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05de\u05d9\u05e9\u05d4\u05d5, \u05d1\u05d1\u05e7\u05e9\u05d4 \u05ea\u05e2\u05d6\u05d5\u05e8 \u05dc\u05d9!"
+  },
+  {
+   "Language": 17,
+   "Text": "Qualcuno mi aiuti per favore!"
+  },
+  {
+   "Language": 18,
+   "Text": "Niech kto\u015b mi pomo\u017ce!"
+  },
+  {
+   "Language": 19,
+   "Text": "Seseorang, sila bantu saya!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0995\u09c7\u0989, \u0986\u09ae\u09be\u0995\u09c7 \u09b8\u09be\u09b9\u09be\u09af\u09cd\u09af \u0995\u09b0\u09c1\u09a8!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1010\u1005\u103a\u1005\u102f\u1036\u1010\u1005\u103a\u1026\u1038\u104a \u1000\u103b\u103d\u1014\u103a\u102f\u1015\u103a\u1000\u102d\u102f\u1000\u1030\u100a\u102e\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Neka mi netko pomogne!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039a\u03ac\u03c0\u03bf\u03b9\u03bf\u03c2, \u03c0\u03b1\u03c1\u03b1\u03ba\u03b1\u03bb\u03ce \u03bd\u03b1 \u03bc\u03b5 \u03b2\u03bf\u03b7\u03b8\u03ae\u03c3\u03b5\u03b9!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d06\u0d30\u0d46\u0d19\u0d4d\u0d15\u0d3f\u0d32\u0d41\u0d02, \u0d26\u0d2f\u0d35\u0d3e\u0d2f\u0d3f \u0d0e\u0d28\u0d4d\u0d28\u0d46 \u0d38\u0d39\u0d3e\u0d2f\u0d3f\u0d15\u0d4d\u0d15\u0d42!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0915\u094b\u0939\u0940, \u0915\u0943\u092a\u092f\u093e \u092e\u0932\u093e\u0908 \u092e\u0926\u094d\u0926\u0924 \u0917\u0930\u094d\u0928\u0941\u0939\u094b\u0938\u094d!"
+  },
+  {
+   "Language": 26,
+   "Text": "Cineva, v\u0103 rog s\u0103 m\u0103 ajuta\u021bi!"
+  },
+  {
+   "Language": 27,
+   "Text": "Isang tao, mangyaring tulungan ako!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0411\u0443\u0434\u044c \u043b\u0430\u0441\u043a\u0430, \u0434\u043e\u043f\u043e\u043c\u043e\u0436\u0456\u0442\u044c \u043c\u0435\u043d\u0456!"
+  }
+ ]
+}

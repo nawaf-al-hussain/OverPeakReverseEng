@@ -1,0 +1,36 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1627389952
+ },
+ "m_Name": "PeakUnit01",
+ "Name": {
+  "m_FileID": 0,
+  "m_PathID": 28694
+ },
+ "Description": {
+  "m_FileID": 0,
+  "m_PathID": 29500
+ },
+ "Icon": {
+  "m_FileID": 0,
+  "m_PathID": 2997
+ },
+ "Template": {
+  "m_FileID": 0,
+  "m_PathID": 30986
+ },
+ "UnlockByDefault": 0,
+ "CustomUnlock": 1,
+ "UnlockMessage": {
+  "m_FileID": 0,
+  "m_PathID": 29913
+ },
+ "Credits": 200,
+ "TryUsingAds": 1
+}

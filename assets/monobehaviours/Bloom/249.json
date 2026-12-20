@@ -1,0 +1,66 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 13254000640
+ },
+ "m_Name": "Bloom",
+ "active": 1,
+ "enabled": {
+  "overrideState": 1,
+  "value": 1
+ },
+ "intensity": {
+  "overrideState": 1,
+  "value": 0.0
+ },
+ "threshold": {
+  "overrideState": 1,
+  "value": 0.7827532291412354
+ },
+ "softKnee": {
+  "overrideState": 0,
+  "value": 0.5
+ },
+ "clamp": {
+  "overrideState": 0,
+  "value": 0.699999988079071
+ },
+ "diffusion": {
+  "overrideState": 0,
+  "value": 5.0
+ },
+ "anamorphicRatio": {
+  "overrideState": 0,
+  "value": -1.0
+ },
+ "color": {
+  "overrideState": 0,
+  "value": {
+   "r": 1.0,
+   "g": 0.0,
+   "b": 0.0,
+   "a": 1.0
+  }
+ },
+ "fastMode": {
+  "overrideState": 1,
+  "value": 1
+ },
+ "dirtTexture": {
+  "overrideState": 1,
+  "value": {
+   "m_FileID": 0,
+   "m_PathID": 10
+  },
+  "defaultState": 1
+ },
+ "dirtIntensity": {
+  "overrideState": 1,
+  "value": 2.0
+ }
+}

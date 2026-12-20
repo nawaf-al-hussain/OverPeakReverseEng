@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "CREDITS",
+ "DefaultText": "<b>CREDITS</b>",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "<b>CREDITS</b>"
+  },
+  {
+   "Language": 2,
+   "Text": "<b>CR\u00c9DITOS</b>"
+  },
+  {
+   "Language": 3,
+   "Text": "<b>CREDITOS</b>"
+  },
+  {
+   "Language": 4,
+   "Text": "<b>\u041a\u0420\u0415\u0414\u0418\u0422\u042b</b>"
+  },
+  {
+   "Language": 5,
+   "Text": "<b>\u30af\u30ec\u30b8\u30c3\u30c8</b>"
+  },
+  {
+   "Language": 6,
+   "Text": "<b>CREDITS</b>"
+  },
+  {
+   "Language": 7,
+   "Text": "<b>CREDITS</b>"
+  },
+  {
+   "Language": 8,
+   "Text": "<b>CR\u00c9DITS</b>"
+  },
+  {
+   "Language": 9,
+   "Text": "<b>KREDIT</b>"
+  },
+  {
+   "Language": 10,
+   "Text": "<b>KRED\u0130LER</b>"
+  },
+  {
+   "Language": 11,
+   "Text": "<b>\u0e40\u0e04\u0e23\u0e14\u0e34\u0e15</b>"
+  },
+  {
+   "Language": 12,
+   "Text": "<b>CREDITS</b>"
+  },
+  {
+   "Language": 13,
+   "Text": "<b>CREDITS</b>"
+  },
+  {
+   "Language": 14,
+   "Text": "<b>CREDITS</b>"
+  },
+  {
+   "Language": 15,
+   "Text": "<b>CREDITS</b>"
+  },
+  {
+   "Language": 16,
+   "Text": "<b>CREDITS</b>"
+  },
+  {
+   "Language": 17,
+   "Text": "<b>CREDITI</b>"
+  },
+  {
+   "Language": 18,
+   "Text": "<b>CREDITS</b>"
+  },
+  {
+   "Language": 19,
+   "Text": "<b>KREDIT</b>"
+  },
+  {
+   "Language": 20,
+   "Text": "<b>CREDITS</b>"
+  },
+  {
+   "Language": 21,
+   "Text": "<b>CREDITS</b>"
+  },
+  {
+   "Language": 22,
+   "Text": "<b>CREDITS</b>"
+  },
+  {
+   "Language": 23,
+   "Text": "<b>CREDITS</b>"
+  },
+  {
+   "Language": 24,
+   "Text": "<b>CREDITS</b>"
+  },
+  {
+   "Language": 25,
+   "Text": "<b>CREDITS</b>"
+  },
+  {
+   "Language": 26,
+   "Text": "<b>CREDITS</b>"
+  },
+  {
+   "Language": 27,
+   "Text": "<b>CREDITS</b>"
+  },
+  {
+   "Language": 28,
+   "Text": "<b>CREDITS</b>"
+  }
+ ]
+}

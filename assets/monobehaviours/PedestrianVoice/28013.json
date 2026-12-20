@@ -1,0 +1,140 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 6157238272
+ },
+ "m_Name": "Female_02",
+ "BumpReaction": {
+  "Timid": [
+   {
+    "m_FileID": 0,
+    "m_PathID": 27276
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": 27885
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": 29923
+   }
+  ],
+  "Bold": [
+   {
+    "m_FileID": 0,
+    "m_PathID": 27840
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": 27244
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": 29618
+   }
+  ],
+  "Fanatic": [
+   {
+    "m_FileID": 0,
+    "m_PathID": 27006
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": 29495
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": 29654
+   }
+  ]
+ },
+ "Struggle": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 27214
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29391
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29454
+  }
+ ],
+ "WhileDriving": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 30113
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26146
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27781
+  }
+ ],
+ "Praising": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 26340
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26852
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29372
+  }
+ ],
+ "Cursing": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 26253
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29729
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26329
+  }
+ ],
+ "Panicing": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 29258
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29719
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29928
+  }
+ ],
+ "Grunt": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 2755
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2757
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2534
+  }
+ ]
+}

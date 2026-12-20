@@ -1,0 +1,74 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 23
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 27799846912
+ },
+ "m_Name": "",
+ "Intro": {
+  "m_FileID": 0,
+  "m_PathID": 478
+ },
+ "AssetLoadingPanel": {
+  "m_FileID": 0,
+  "m_PathID": 21
+ },
+ "AssetLoadingProgressFill": {
+  "m_FileID": 0,
+  "m_PathID": 515
+ },
+ "AssetLoadingProgressContext": {
+  "m_FileID": 0,
+  "m_PathID": 490
+ },
+ "LanguagePanel": {
+  "m_FileID": 0,
+  "m_PathID": 476
+ },
+ "LanguageButton": {
+  "m_FileID": 0,
+  "m_PathID": 488
+ },
+ "LanguageNextButton": {
+  "m_FileID": 0,
+  "m_PathID": 496
+ },
+ "LanguageLabel": {
+  "m_FileID": 0,
+  "m_PathID": 507
+ },
+ "LanguageSelectorPrefab": {
+  "m_FileID": 2,
+  "m_PathID": 226
+ },
+ "LanguageAlsoSetsSubtitles": 1,
+ "PrivacyPanel": {
+  "m_FileID": 0,
+  "m_PathID": 477
+ },
+ "Fader": {
+  "m_FileID": 0,
+  "m_PathID": 475
+ },
+ "DnsDetectedPanel": {
+  "m_FileID": 0,
+  "m_PathID": 50
+ },
+ "DnsPenaltyFill": {
+  "m_FileID": 0,
+  "m_PathID": 510
+ },
+ "DnsPenaltyCountdown": {
+  "m_FileID": 0,
+  "m_PathID": 494
+ },
+ "DnsPenaltySeconds": 60.0,
+ "MinPanelSeconds": 2.0,
+ "KeepScreenAwake": 1,
+ "AlwaysShowPrivacyInEditor": 1,
+ "SimulateDnsBlockInEditor": 1
+}

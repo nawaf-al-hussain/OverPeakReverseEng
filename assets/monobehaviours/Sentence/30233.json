@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Doctor4_TalkEnd (0)",
+ "DefaultText": "Missed me?",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u60f3\u6211\u4e86\u5417\uff1f"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00bfMe extra\u00f1aste?"
+  },
+  {
+   "Language": 3,
+   "Text": "Sentiu minha falta?"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0421\u043a\u0443\u0447\u0430\u043b\u0438 \u043f\u043e \u043c\u043d\u0435?"
+  },
+  {
+   "Language": 5,
+   "Text": "\u5bc2\u3057\u304b\u3063\u305f\u3067\u3059\u304b\uff1f"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub098\ub97c \ubcf4\uace0 \uc2f6\uc5c8\ub098\uc694?"
+  },
+  {
+   "Language": 7,
+   "Text": "Hast du mich verpasst?"
+  },
+  {
+   "Language": 8,
+   "Text": "Je vous ai manqu\u00e9\u00a0?"
+  },
+  {
+   "Language": 9,
+   "Text": "Merindukanku?"
+  },
+  {
+   "Language": 10,
+   "Text": "Beni \u00f6zledin mi?"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e04\u0e34\u0e14\u0e16\u0e36\u0e07\u0e09\u0e31\u0e19\u0e40\u0e2b\u0e23\u0e2d?"
+  },
+  {
+   "Language": 12,
+   "Text": "B\u1ea1n c\u00f3 nh\u1edb t\u00f4i kh\u00f4ng?"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0647\u0644 \u0627\u0634\u062a\u0642\u062a \u0644\u064a\u061f"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092e\u0941\u091d\u0947 \u092f\u093e\u0926 \u0915\u093f\u092f\u093e?"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b8e\u0ba9\u0bcd\u0ba9\u0bc8 \u0ba4\u0bb5\u0bb1\u0bb5\u0bbf\u0b9f\u0bcd\u0b9f\u0ba4\u0bbe?"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05ea\u05d2\u05e2\u05d2\u05e2\u05ea \u05d0\u05dc\u05d9\u05d9?"
+  },
+  {
+   "Language": 17,
+   "Text": "Ti sono mancato?"
+  },
+  {
+   "Language": 18,
+   "Text": "T\u0119skni\u0142e\u015b za mn\u0105?"
+  },
+  {
+   "Language": 19,
+   "Text": "Rindu saya?"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09ae\u09be\u0995\u09c7 \u09ae\u09bf\u09b8 \u0995\u09b0\u09c7\u099b\u09c7\u09a8?"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1004\u102b\u1037\u1000\u102d\u102f\u101c\u103d\u1019\u103a\u1038\u1014\u1031\u101c\u102c\u1038\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Nedostajao sam ti?"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039c\u03bf\u03c5 \u03ad\u03bb\u03b5\u03b9\u03c8\u03b5;"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d0e\u0d28\u0d4d\u0d28\u0d46 \u0d28\u0d37\u0d4d\u0d1f\u0d2e\u0d3e\u0d2f\u0d4b?"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092e\u0932\u093e\u0908 \u092e\u093f\u0938 \u0917\u0930\u094d\u0928\u0941\u092d\u092f\u094b?"
+  },
+  {
+   "Language": 26,
+   "Text": "Mi-a fost dor?"
+  },
+  {
+   "Language": 27,
+   "Text": "Na-miss ako?"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0421\u0443\u043c\u0443\u0432\u0430\u0432 \u0437\u0430 \u043c\u043d\u043e\u044e?"
+  }
+ ]
+}

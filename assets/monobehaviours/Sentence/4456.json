@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_02 (WhileDriving) (0) (0)",
+ "DefaultText": "I'M TRYING TO GET TO WORK HERE!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6211\u6b63\u5728\u5c1d\u8bd5\u6765\u8fd9\u91cc\u5de5\u4f5c\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1ESTOY INTENTANDO LLEGAR A TRABAJAR AQU\u00cd!"
+  },
+  {
+   "Language": 3,
+   "Text": "ESTOU TENTANDO TRABALHAR AQUI!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u042f \u041f\u042b\u0422\u0410\u042e\u0421\u042c \u0417\u0414\u0415\u0421\u042c \u041f\u0420\u0418\u041d\u042f\u0422\u042c\u0421\u042f \u041d\u0410 \u0420\u0410\u0411\u041e\u0422\u0423!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u3053\u3053\u3067\u50cd\u3053\u3046\u3068\u601d\u3063\u3066\u3044\u307e\u3059!"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc800\ub294 \uc5ec\uae30\uc11c \uc77c\ud558\ub824\uace0 \ud569\ub2c8\ub2e4!"
+  },
+  {
+   "Language": 7,
+   "Text": "ICH VERSUCHE HIER ZUR ARBEIT ZU KOMMEN!"
+  },
+  {
+   "Language": 8,
+   "Text": "J'ESSAYE DE SE METTRE AU TRAVAIL ICI\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "SAYA MENCOBA BEKERJA DI SINI!"
+  },
+  {
+   "Language": 10,
+   "Text": "BURADA \u00c7ALI\u015eMAYA \u00c7ALI\u015eMAYA \u00c7ALI\u015eIYORUM!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e09\u0e31\u0e19\u0e01\u0e33\u0e25\u0e31\u0e07\u0e1e\u0e22\u0e32\u0e22\u0e32\u0e21\u0e44\u0e1b\u0e17\u0e33\u0e07\u0e32\u0e19\u0e17\u0e35\u0e48\u0e19\u0e35\u0e48!"
+  },
+  {
+   "Language": 12,
+   "Text": "T\u00d4I \u0110ANG L\u00c0M VI\u1ec6C T\u1ea0I \u0110\u00c2Y!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0623\u062d\u0627\u0648\u0644 \u0627\u0644\u0639\u0645\u0644 \u0647\u0646\u0627!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092e\u0948\u0902 \u092f\u0939\u093e\u0901 \u0915\u093e\u092e \u0915\u0930\u0928\u0947 \u0915\u093e \u092a\u094d\u0930\u092f\u093e\u0938 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bbe\u0ba9\u0bcd \u0b87\u0b99\u0bcd\u0b95\u0bc7 \u0bb5\u0bc7\u0bb2\u0bc8 \u0b9a\u0bc6\u0baf\u0bcd\u0baf \u0bae\u0bc1\u0baf\u0bb1\u0bcd\u0b9a\u0bbf\u0b95\u0bcd\u0b95\u0bbf\u0bb1\u0bc7\u0ba9\u0bcd!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05e0\u05d9 \u05de\u05e0\u05e1\u05d4 \u05dc\u05d4\u05ea\u05d7\u05d9\u05dc \u05dc\u05e2\u05d1\u05d5\u05d3 \u05db\u05d0\u05df!"
+  },
+  {
+   "Language": 17,
+   "Text": "STO CERCANDO DI ANDARE A LAVORARE QUI!"
+  },
+  {
+   "Language": 18,
+   "Text": "PR\u00d3BUJ\u0118 TU PRACOWA\u0106!"
+  },
+  {
+   "Language": 19,
+   "Text": "SAYA CUBA UNTUK BEKERJA DI SINI!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09ae\u09bf \u098f\u0996\u09be\u09a8\u09c7 \u0995\u09be\u099c \u0995\u09b0\u09be\u09b0 \u099a\u09c7\u09b7\u09cd\u099f\u09be \u0995\u09b0\u099b\u09bf!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1004\u102b\u1012\u102e\u1019\u103e\u102c\u1021\u101c\u102f\u1015\u103a\u101c\u102f\u1015\u103a\u1016\u102d\u102f\u1037\u1000\u103c\u102d\u102f\u1038\u1005\u102c\u1038\u1014\u1031\u1010\u101a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "OVDJE POKU\u0160AVAM DO\u0106I NA POSAO!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a0\u03a1\u039f\u03a3\u03a0\u0391\u0398\u03a9 \u039d\u0391 \u0394\u039f\u03a5\u039b\u0395\u03a8\u03a9 \u0395\u0394\u03a9!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d1e\u0d3e\u0d7b \u0d07\u0d35\u0d3f\u0d1f\u0d46 \u0d1c\u0d4b\u0d32\u0d3f \u0d1a\u0d46\u0d2f\u0d4d\u0d2f\u0d3e\u0d7b \u0d36\u0d4d\u0d30\u0d2e\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d15\u0d2f\u0d3e\u0d23\u0d4d!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092e \u092f\u0939\u093e\u0901 \u0915\u093e\u092e \u0917\u0930\u094d\u0928 \u0916\u094b\u091c\u094d\u0926\u0948 \u091b\u0941!"
+  },
+  {
+   "Language": 26,
+   "Text": "\u00ceNCERC S\u0102 PUN LA MUNC\u0102 AICI!"
+  },
+  {
+   "Language": 27,
+   "Text": "SINUSUKAN KO NA MAGTRABAHO DITO!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u042f \u041d\u0410\u041c\u0410\u0413\u0410\u042e\u0421\u042f \u0412\u0421\u0422\u0420\u0410\u0422\u0418\u0421\u042f \u0422\u0423\u0422 \u041d\u0410 \u0420\u041e\u0411\u041e\u0422\u0423!"
+  }
+ ]
+}

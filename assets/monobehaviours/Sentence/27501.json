@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_03 (WhileDriving) (1) (0)",
+ "DefaultText": "This is definitely not covered in driving school.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u8fd9\u7edd\u5bf9\u4e0d\u662f\u9a7e\u6821\u6db5\u76d6\u7684\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Esto definitivamente no est\u00e1 cubierto en la escuela de manejo."
+  },
+  {
+   "Language": 3,
+   "Text": "Definitivamente, isso n\u00e3o \u00e9 abordado na autoescola."
+  },
+  {
+   "Language": 4,
+   "Text": "\u042d\u0442\u043e \u043e\u043f\u0440\u0435\u0434\u0435\u043b\u0435\u043d\u043d\u043e \u043d\u0435 \u0438\u0437\u0443\u0447\u0430\u0435\u0442\u0441\u044f \u0432 \u0430\u0432\u0442\u043e\u0448\u043a\u043e\u043b\u0435."
+  },
+  {
+   "Language": 5,
+   "Text": "\u3053\u308c\u306f\u6559\u7fd2\u6240\u3067\u306f\u7d76\u5bfe\u306b\u6271\u3044\u307e\u305b\u3093\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc774\uac83\uc740 \uc6b4\uc804\ud559\uc6d0\uc5d0\uc11c\ub294 \ud655\uc2e4\ud788 \ub2e4\ub8e8\uc5b4\uc9c0\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "Das wird in der Fahrschule definitiv nicht abgedeckt."
+  },
+  {
+   "Language": 8,
+   "Text": "Ce n\u2019est certainement pas couvert dans les \u00e9coles de conduite."
+  },
+  {
+   "Language": 9,
+   "Text": "Hal ini jelas tidak tercakup dalam sekolah mengemudi."
+  },
+  {
+   "Language": 10,
+   "Text": "Bu kesinlikle s\u00fcr\u00fcc\u00fc kursu kapsam\u0131nda de\u011fildir."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e42\u0e23\u0e07\u0e40\u0e23\u0e35\u0e22\u0e19\u0e2a\u0e2d\u0e19\u0e02\u0e31\u0e1a\u0e23\u0e16\u0e44\u0e21\u0e48\u0e04\u0e23\u0e2d\u0e1a\u0e04\u0e25\u0e38\u0e21\u0e16\u0e36\u0e07\u0e42\u0e23\u0e07\u0e40\u0e23\u0e35\u0e22\u0e19\u0e2a\u0e2d\u0e19\u0e02\u0e31\u0e1a\u0e23\u0e16\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e41\u0e19\u0e48\u0e19\u0e2d\u0e19"
+  },
+  {
+   "Language": 12,
+   "Text": "\u0110i\u1ec1u n\u00e0y ch\u1eafc ch\u1eafn kh\u00f4ng \u0111\u01b0\u1ee3c \u0111\u1ec1 c\u1eadp trong tr\u01b0\u1eddng d\u1ea1y l\u00e1i xe."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0647\u0630\u0627 \u0628\u0627\u0644\u062a\u0623\u0643\u064a\u062f \u0644\u0627 \u064a\u062a\u0645 \u062a\u0646\u0627\u0648\u0644\u0647 \u0641\u064a \u0645\u062f\u0631\u0633\u0629 \u062a\u0639\u0644\u064a\u0645 \u0627\u0644\u0642\u064a\u0627\u062f\u0629."
+  },
+  {
+   "Language": 14,
+   "Text": "\u092f\u0939 \u0928\u093f\u0936\u094d\u091a\u093f\u0924 \u0930\u0942\u092a \u0938\u0947 \u0921\u094d\u0930\u093e\u0907\u0935\u093f\u0902\u0917 \u0938\u094d\u0915\u0942\u0932 \u092e\u0947\u0902 \u0936\u093e\u092e\u093f\u0932 \u0928\u0939\u0940\u0902 \u0939\u0948\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b87\u0ba4\u0bc1 \u0ba8\u0bbf\u0b9a\u0bcd\u0b9a\u0baf\u0bae\u0bbe\u0b95 \u0b93\u0b9f\u0bcd\u0b9f\u0bc1\u0ba8\u0bb0\u0bcd \u0baa\u0bb3\u0bcd\u0bb3\u0bbf\u0baf\u0bbf\u0bb2\u0bcd \u0b87\u0bb2\u0bcd\u0bb2\u0bc8."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d6\u05d4 \u05d1\u05d4\u05d7\u05dc\u05d8 \u05dc\u05d0 \u05de\u05db\u05d5\u05e1\u05d4 \u05d1\u05d1\u05d9\u05ea \u05e1\u05e4\u05e8 \u05dc\u05e0\u05d4\u05d9\u05d2\u05d4."
+  },
+  {
+   "Language": 17,
+   "Text": "Questo sicuramente non \u00e8 coperto nella scuola guida."
+  },
+  {
+   "Language": 18,
+   "Text": "Z pewno\u015bci\u0105 nie jest to omawiane w szkole nauki jazdy."
+  },
+  {
+   "Language": 19,
+   "Text": "Ini pastinya tidak termasuk dalam sekolah memandu."
+  },
+  {
+   "Language": 20,
+   "Text": "\u098f\u099f\u09bf \u0985\u09ac\u09b6\u09cd\u09af\u0987 \u09a1\u09cd\u09b0\u09be\u0987\u09ad\u09bf\u0982 \u09b8\u09cd\u0995\u09c1\u09b2\u09c7 \u0985\u09a8\u09cd\u09a4\u09b0\u09cd\u09ad\u09c1\u0995\u09cd\u09a4 \u09a8\u09af\u09bc\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1024\u101e\u100a\u103a\u1019\u103e\u102c \u1000\u102c\u1038\u1019\u1031\u102c\u1004\u103a\u1038\u1000\u103b\u1031\u102c\u1004\u103a\u1038\u1010\u103d\u1004\u103a \u101e\u1031\u1001\u103b\u102c\u1015\u1031\u102b\u1000\u103a \u1019\u1015\u102b\u101d\u1004\u103a\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Ovo definitivno nije pokriveno u auto\u0161koli."
+  },
+  {
+   "Language": 23,
+   "Text": "\u0391\u03c5\u03c4\u03cc \u03c3\u03af\u03b3\u03bf\u03c5\u03c1\u03b1 \u03b4\u03b5\u03bd \u03ba\u03b1\u03bb\u03cd\u03c0\u03c4\u03b5\u03c4\u03b1\u03b9 \u03c3\u03c4\u03b7 \u03c3\u03c7\u03bf\u03bb\u03ae \u03bf\u03b4\u03b7\u03b3\u03ce\u03bd."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d07\u0d24\u0d4d \u0d24\u0d40\u0d7c\u0d1a\u0d4d\u0d1a\u0d2f\u0d3e\u0d2f\u0d41\u0d02 \u0d21\u0d4d\u0d30\u0d48\u0d35\u0d3f\u0d02\u0d17\u0d4d \u0d38\u0d4d\u0d15\u0d42\u0d33\u0d3f\u0d7d \u0d09\u0d7e\u0d2a\u0d4d\u0d2a\u0d46\u0d1f\u0d41\u0d24\u0d4d\u0d24\u0d3f\u0d2f\u0d3f\u0d1f\u0d4d\u0d1f\u0d3f\u0d32\u0d4d\u0d32."
+  },
+  {
+   "Language": 25,
+   "Text": "\u092f\u094b \u0928\u093f\u0936\u094d\u091a\u093f\u0924 \u0930\u0942\u092a\u092e\u093e \u0921\u094d\u0930\u093e\u0907\u092d\u093f\u0919 \u0938\u094d\u0915\u0942\u0932\u092e\u093e \u0915\u092d\u0930 \u0917\u0930\u093f\u090f\u0915\u094b \u091b\u0948\u0928\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Acest lucru cu siguran\u021b\u0103 nu este acoperit \u00een \u0219coala de \u0219oferi."
+  },
+  {
+   "Language": 27,
+   "Text": "Ito ay tiyak na hindi sakop sa driving school."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0426\u0435 \u0442\u043e\u0447\u043d\u043e \u043d\u0435 \u0440\u043e\u0437\u0433\u043b\u044f\u0434\u0430\u0454\u0442\u044c\u0441\u044f \u0432 \u0430\u0432\u0442\u043e\u0448\u043a\u043e\u043b\u0456."
+  }
+ ]
+}

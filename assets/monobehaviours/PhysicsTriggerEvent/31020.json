@@ -1,0 +1,28 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 7163
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 17448304640
+ },
+ "m_Name": "",
+ "OnTriggerEnterEvent": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "OnTriggerExitEvent": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "OnTriggerStayEvent": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "OnlyPlayer": 1
+}

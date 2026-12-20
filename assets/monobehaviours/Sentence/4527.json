@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_02 (Panicing) (1) (1)",
+ "DefaultText": "GET OUT OF HERE!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u79bb\u5f00\u8fd9\u91cc\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1SALGA DE AQU\u00cd!"
+  },
+  {
+   "Language": 3,
+   "Text": "SAIA AQUI!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0423\u0419\u0422\u0418 \u041e\u0422\u0421\u042e\u0414\u0410!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u3053\u3053\u304b\u3089\u51fa\u3066\u884c\u3051\uff01"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc5ec\uae30\uc11c \ub098\uac00\uc138\uc694!"
+  },
+  {
+   "Language": 7,
+   "Text": "HIER RAUS!"
+  },
+  {
+   "Language": 8,
+   "Text": "SORTEZ D'ICI\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "KELUAR DARI SINI!"
+  },
+  {
+   "Language": 10,
+   "Text": "DEFOLUN BURADAN!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2d\u0e2d\u0e01\u0e44\u0e1b\u0e08\u0e32\u0e01\u0e17\u0e35\u0e48\u0e19\u0e35\u0e48!"
+  },
+  {
+   "Language": 12,
+   "Text": "RA KH\u1eceI \u0110\u00c2Y!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u062e\u0631\u062c \u0645\u0646 \u0647\u0646\u0627!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092f\u0939\u093e\u0901 \u0938\u0947 \u091a\u0932\u0947 \u091c\u093e\u0913!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b87\u0b99\u0bcd\u0b95\u0bbf\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bc1 \u0bb5\u0bc6\u0bb3\u0bbf\u0baf\u0bc7\u0bb1\u0bc1!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e6\u05d0 \u05de\u05e4\u05d4!"
+  },
+  {
+   "Language": 17,
+   "Text": "ESCI DA QUI!"
+  },
+  {
+   "Language": 18,
+   "Text": "WYJD\u0179 ST\u0104D!"
+  },
+  {
+   "Language": 19,
+   "Text": "KELUAR DARI SINI!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u098f\u0996\u09be\u09a8 \u09a5\u09c7\u0995\u09c7 \u09ac\u09c7\u09b0\u09bf\u09af\u09bc\u09c7 \u0986\u09b8\u09c1\u09a8!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1024\u1014\u1031\u101b\u102c\u1019\u103e \u1011\u103d\u1000\u103a\u101c\u102d\u102f\u1000\u103a\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "BJE\u017dI ODAVDE!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a6\u03a5\u0393\u0395 \u0391\u03a0\u039f \u0395\u0394\u03a9!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d07\u0d35\u0d3f\u0d1f\u0d46 \u0d28\u0d3f\u0d28\u0d4d\u0d28\u0d4d \u0d2a\u0d41\u0d31\u0d24\u0d4d\u0d24\u0d41\u0d15\u0d1f\u0d15\u0d4d\u0d15\u0d41\u0d15!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092f\u0939\u093e\u0901\u092c\u093e\u091f \u092c\u093e\u0939\u093f\u0930 \u091c\u093e\u0928\u0941\u0939\u094b\u0938\u094d!"
+  },
+  {
+   "Language": 26,
+   "Text": "PL\u0102C\u0102\u021aI DE AICI!"
+  },
+  {
+   "Language": 27,
+   "Text": "UMALIS KA DITO!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0417\u0410\u0411\u0415\u0420\u0406\u0413\u0410\u0419\u0422\u0415 \u0417\u0421\u0406\u0414\u0421\u0418!"
+  }
+ ]
+}

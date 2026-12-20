@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "CantEnterDuringCutscene (Title)",
+ "DefaultText": "Section Unavailable",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u90e8\u5206\u4e0d\u53ef\u7528"
+  },
+  {
+   "Language": 2,
+   "Text": "Secci\u00f3n no disponible"
+  },
+  {
+   "Language": 3,
+   "Text": "indispon\u00edvel"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0420\u0430\u0437\u0434\u0435\u043b \u043d\u0435\u0434\u043e\u0441\u0442\u0443\u043f\u0435\u043d"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30bb\u30af\u30b7\u30e7\u30f3\u306f\u4f7f\u7528\u3067\u304d\u307e\u305b\u3093"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc139\uc158\uc744 \uc0ac\uc6a9\ud560 \uc218 \uc5c6\uc74c"
+  },
+  {
+   "Language": 7,
+   "Text": "Abschnitt nicht verf\u00fcgbar"
+  },
+  {
+   "Language": 8,
+   "Text": "indisponible"
+  },
+  {
+   "Language": 9,
+   "Text": "Tidak Tersedia"
+  },
+  {
+   "Language": 10,
+   "Text": "B\u00f6l\u00fcm\u00fc Mevcut De\u011fil"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e44\u0e21\u0e48\u0e1e\u0e23\u0e49\u0e2d\u0e21\u0e43\u0e0a\u0e49\u0e07\u0e32\u0e19"
+  },
+  {
+   "Language": 12,
+   "Text": "kh\u00f4ng c\u00f3 s\u1eb5n"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u0642\u0633\u0645 \u063a\u064a\u0631 \u0645\u062a\u0627\u062d"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0905\u0928\u0941\u092d\u093e\u0917 \u0905\u0928\u0941\u092a\u0932\u092c\u094d\u0927 \u0939\u0948"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0baa\u0bbf\u0bb0\u0bbf\u0bb5\u0bc1 \u0b95\u0bbf\u0b9f\u0bc8\u0b95\u0bcd\u0b95\u0bb5\u0bbf\u0bb2\u0bcd\u0bb2\u0bc8"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05dc\u05d0 \u05d6\u05de\u05d9\u05df"
+  },
+  {
+   "Language": 17,
+   "Text": "Sezione non disponibile"
+  },
+  {
+   "Language": 18,
+   "Text": "Sekcja niedost\u0119pna"
+  },
+  {
+   "Language": 19,
+   "Text": "Tidak Tersedia"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09ac\u09bf\u09ad\u09be\u0997 \u0985\u09a8\u09c1\u09aa\u09b2\u09ac\u09cd\u09a7\u09f7"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u1015\u102d\u102f\u1004\u103a\u1038 \u1019\u101b\u1014\u102d\u102f\u1004\u103a\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Odjeljak nedostupan"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03b4\u03b5\u03bd \u03b5\u03af\u03bd\u03b1\u03b9 \u03b4\u03b9\u03b1\u03b8\u03ad\u03c3\u03b9\u03bc\u03b7"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d35\u0d3f\u0d2d\u0d3e\u0d17\u0d02 \u0d32\u0d2d\u0d4d\u0d2f\u0d2e\u0d32\u0d4d\u0d32"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0916\u0923\u094d\u0921 \u0909\u092a\u0932\u092c\u094d\u0927 \u091b\u0948\u0928"
+  },
+  {
+   "Language": 26,
+   "Text": "Sec\u021biunea indisponibil\u0103"
+  },
+  {
+   "Language": 27,
+   "Text": "Seksyon Hindi magagamit"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0420\u043e\u0437\u0434\u0456\u043b \u043d\u0435\u0434\u043e\u0441\u0442\u0443\u043f\u043d\u0438\u0439"
+  }
+ ]
+}

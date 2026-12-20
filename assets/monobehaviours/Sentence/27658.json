@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_01 (Panicing) (2) (1)",
+ "DefaultText": "Just RUNNN!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u8dd1\u5427\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1Simplemente CORRE!"
+  },
+  {
+   "Language": 3,
+   "Text": "Apenas CORRA!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041f\u0440\u043e\u0441\u0442\u043e \u0411\u0415\u0413\u0418!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u305f\u3060\u8d70\u3063\u3066\u304f\u3060\u3055\u3044\uff01"
+  },
+  {
+   "Language": 6,
+   "Text": "\uadf8\ub0e5 RUNNN!"
+  },
+  {
+   "Language": 7,
+   "Text": "Einfach LAUFEN!"
+  },
+  {
+   "Language": 8,
+   "Text": "Juste RUNNN\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "LARI Saja!"
+  },
+  {
+   "Language": 10,
+   "Text": "Sadece \u00c7ALI\u015eIN!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e41\u0e04\u0e48\u0e27\u0e34\u0e48\u0e07!"
+  },
+  {
+   "Language": 12,
+   "Text": "CH\u1ea0Y!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0641\u0642\u0637 \u0642\u0645 \u0628\u0627\u0644\u062a\u0634\u063a\u064a\u0644!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092c\u0938 \u092d\u093e\u0917\u094b!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b87\u0baa\u0bcd\u0baa\u0bcb\u0ba4\u0bc1\u0ba4\u0bbe\u0ba9\u0bcd \u0b93\u0b9f\u0bc1\u0b95\u0bbf\u0bb1\u0ba4\u0bc1!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e4\u05e9\u05d5\u05d8 \u05e8\u05e5!"
+  },
+  {
+   "Language": 17,
+   "Text": "CORRI e basta!"
+  },
+  {
+   "Language": 18,
+   "Text": "Po prostu UCIEKAJ!"
+  },
+  {
+   "Language": 19,
+   "Text": "Hanya RUNNN!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b6\u09c1\u09a7\u09c1 \u099a\u09be\u09b2\u09be\u09a8!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101b\u102f\u1036\u1016\u103d\u1004\u1037\u103a\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Samo TR\u010cI!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0391\u03c0\u03bb\u03ac \u03a4\u03a1\u0395\u039e\u0395!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d07\u0d2a\u0d4d\u0d2a\u0d4b\u0d7e \u0d2a\u0d4d\u0d30\u0d35\u0d7c\u0d24\u0d4d\u0d24\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d28\u0d4d\u0d28\u0d41!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092c\u0938 \u091a\u0932\u093e\u0909\u0928\u0941\u0939\u094b\u0938\u094d!"
+  },
+  {
+   "Language": 26,
+   "Text": "Doar RUNNN!"
+  },
+  {
+   "Language": 27,
+   "Text": "RUNNN lang!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041f\u0440\u043e\u0441\u0442\u043e \u0411\u0406\u0416\u0418!"
+  }
+ ]
+}

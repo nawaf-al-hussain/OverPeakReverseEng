@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Technical Art & VFX",
+ "DefaultText": "Technical Art & VFX",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6280\u672f\u827a\u672f\u4e0e\u89c6\u89c9\u7279\u6548"
+  },
+  {
+   "Language": 2,
+   "Text": "Arte t\u00e9cnico y efectos visuales"
+  },
+  {
+   "Language": 3,
+   "Text": "Arte t\u00e9cnica e efeitos visuais"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0422\u0435\u0445\u043d\u0438\u0447\u0435\u0441\u043a\u043e\u0435 \u0438\u0441\u043a\u0443\u0441\u0441\u0442\u0432\u043e \u0438 \u0432\u0438\u0437\u0443\u0430\u043b\u044c\u043d\u044b\u0435 \u044d\u0444\u0444\u0435\u043a\u0442\u044b"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30c6\u30af\u30cb\u30ab\u30eb \u30a2\u30fc\u30c8 & VFX"
+  },
+  {
+   "Language": 6,
+   "Text": "\uae30\uc220 \uc544\ud2b8 \ubc0f VFX"
+  },
+  {
+   "Language": 7,
+   "Text": "Technische Kunst und VFX"
+  },
+  {
+   "Language": 8,
+   "Text": "Art technique et effets visuels"
+  },
+  {
+   "Language": 9,
+   "Text": "Seni Teknis & VFX\nPENGEMBANGAN TEKNIS"
+  },
+  {
+   "Language": 10,
+   "Text": "Teknik Sanat ve VFX"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e17\u0e04\u0e19\u0e34\u0e04\u0e28\u0e34\u0e25\u0e1b\u0e4c & VFX"
+  },
+  {
+   "Language": 12,
+   "Text": "Ngh\u1ec7 thu\u1eadt k\u1ef9 thu\u1eadt & VFX\nPH\u00c1T TRI\u1ec2N K\u1ef8 THU\u1eacT"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u0641\u0646 \u0627\u0644\u0641\u0646\u064a \u0648\u0627\u0644\u0645\u0624\u062b\u0631\u0627\u062a \u0627\u0644\u0628\u0635\u0631\u064a\u0629"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0924\u0915\u0928\u0940\u0915\u0940 \u0915\u0932\u093e \u0914\u0930 \u0935\u0940\u090f\u092b\u090f\u0915\u094d\u0938"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba4\u0bca\u0bb4\u0bbf\u0bb2\u0bcd\u0ba8\u0bc1\u0b9f\u0bcd\u0baa \u0b95\u0bb2\u0bc8 & VFX"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05de\u05e0\u05d5\u05ea \u05d8\u05db\u05e0\u05d9\u05ea \u05d5-VFX"
+  },
+  {
+   "Language": 17,
+   "Text": "Grafica tecnica ed effetti grafici"
+  },
+  {
+   "Language": 18,
+   "Text": "Grafika techniczna i efekty wizualne"
+  },
+  {
+   "Language": 19,
+   "Text": "Seni Teknikal & VFX"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09aa\u09cd\u09b0\u09af\u09c1\u0995\u09cd\u09a4\u09bf\u0997\u09a4 \u09b6\u09bf\u09b2\u09cd\u09aa \u0993 \u09ad\u09bf\u098f\u09ab\u098f\u0995\u09cd\u09b8"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1014\u100a\u103a\u1038\u1015\u100a\u102c\u1006\u102d\u102f\u1004\u103a\u101b\u102c\u1021\u1014\u102f\u1015\u100a\u102c & VFX"
+  },
+  {
+   "Language": 22,
+   "Text": "Tehni\u010dka umjetnost i VFX"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a4\u03b5\u03c7\u03bd\u03b9\u03ba\u03ae \u03a4\u03ad\u03c7\u03bd\u03b7 & VFX"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d38\u0d3e\u0d19\u0d4d\u0d15\u0d47\u0d24\u0d3f\u0d15 \u0d15\u0d32 & VFX"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092a\u094d\u0930\u093e\u0935\u093f\u0927\u093f\u0915 \u0915\u0932\u093e \u0930 VFX"
+  },
+  {
+   "Language": 26,
+   "Text": "Art\u0103 tehnic\u0103 \u0219i efecte vizuale"
+  },
+  {
+   "Language": 27,
+   "Text": "Teknikal na Sining at VFX"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0422\u0435\u0445\u043d\u0456\u0447\u043d\u0435 \u043c\u0438\u0441\u0442\u0435\u0446\u0442\u0432\u043e \u0442\u0430 VFX"
+  }
+ ]
+}

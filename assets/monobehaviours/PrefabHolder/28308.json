@@ -1,0 +1,98 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 31826378752
+ },
+ "m_Name": "PrefabHolder[Marker]",
+ "containers": [
+  {
+   "ID": "Internal3D",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 5893
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 5896
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 5897
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 5259
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 5260
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 5892
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 5891
+    }
+   ]
+  },
+  {
+   "ID": "Internal2D",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 6625
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 6626
+    }
+   ]
+  },
+  {
+   "ID": "Marker",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 7168
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 7167
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 7830
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 7169
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 7829
+    }
+   ]
+  },
+  {
+   "ID": "InternalBlinker",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 5895
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 5894
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 5469372416
+ },
+ "m_Name": "VehicleBody",
+ "Volume": 0.5,
+ "Impacts": [
+  {
+   "Impact": {
+    "category": "Vehicle",
+    "id": "Crash",
+    "index": 0
+   },
+   "MinVelocity": {
+    "x": 3.0,
+    "y": 9.0
+   }
+  },
+  {
+   "Impact": {
+    "category": "Vehicle",
+    "id": "Crash",
+    "index": 1
+   },
+   "MinVelocity": {
+    "x": 8.0,
+    "y": 64.0
+   }
+  }
+ ],
+ "Pitch": {
+  "x": 0.8999999761581421,
+  "y": 1.0499999523162842
+ },
+ "SpacialDistance": {
+  "x": 1.0,
+  "y": 80.0
+ },
+ "Cooldown": 0.10000000149011612
+}

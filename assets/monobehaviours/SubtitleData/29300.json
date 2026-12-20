@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "Male_03 (BumpReaction) (Timid) (1)",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 2573
+ },
+ "subtitles": [
+  {
+   "_time": 0.11233480274677277,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29353
+   }
+  },
+  {
+   "_time": 0.5275330543518066,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26594
+   }
+  }
+ ]
+}

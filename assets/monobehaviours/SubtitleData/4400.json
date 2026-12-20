@@ -1,0 +1,46 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "Seq7_NullemStones",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 628
+ },
+ "subtitles": [
+  {
+   "_time": 0.07216494530439377,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4216
+   }
+  },
+  {
+   "_time": 0.2901325523853302,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4509
+   }
+  },
+  {
+   "_time": 0.5968208312988281,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.7555228471755981,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4475
+   }
+  }
+ ]
+}

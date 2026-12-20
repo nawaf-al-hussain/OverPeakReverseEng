@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Seq8_MiraStart (1)",
+ "DefaultText": "might as well play along.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4e0d\u59a8\u4e00\u8d77\u73a9\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "tambi\u00e9n podr\u00eda seguir el juego."
+  },
+  {
+   "Language": 3,
+   "Text": "tamb\u00e9m pode jogar junto."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0442\u0430\u043a\u0436\u0435 \u043c\u043e\u0436\u0435\u0442 \u043f\u043e\u0434\u044b\u0433\u0440\u0430\u0442\u044c."
+  },
+  {
+   "Language": 5,
+   "Text": "\u3082\u4e00\u7dd2\u306b\u904a\u3093\u3067\u307f\u3066\u306f\u3044\u304b\u304c\u3067\u3057\u3087\u3046\u304b\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub3c4 \ud568\uaed8 \ud50c\ub808\uc774\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "k\u00f6nnte genauso gut mitspielen."
+  },
+  {
+   "Language": 8,
+   "Text": "pourrait tout aussi bien jouer le jeu."
+  },
+  {
+   "Language": 9,
+   "Text": "sebaiknya ikut bermain."
+  },
+  {
+   "Language": 10,
+   "Text": "de birlikte oynayabilir."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2d\u0e32\u0e08\u0e08\u0e30\u0e40\u0e25\u0e48\u0e19\u0e44\u0e1b\u0e14\u0e49\u0e27\u0e22"
+  },
+  {
+   "Language": 12,
+   "Text": "c\u0169ng c\u00f3 th\u1ec3 ph\u00f9 h\u1ee3p."
+  },
+  {
+   "Language": 13,
+   "Text": "\u062f\u0648\u0631\u064b\u0627 \u062c\u064a\u062f\u064b\u0627 \u0623\u064a\u0636\u064b\u0627."
+  },
+  {
+   "Language": 14,
+   "Text": "\u092d\u0940 \u0938\u093e\u0925 \u0916\u0947\u0932 \u0938\u0915\u0924\u093e \u0939\u0948\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b95\u0bc2\u0b9f \u0bb5\u0bbf\u0bb3\u0bc8\u0baf\u0bbe\u0b9f\u0bb2\u0bbe\u0bae\u0bcd."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d9\u05db\u05d5\u05dc \u05d2\u05dd \u05dc\u05e9\u05d7\u05e7 \u05d9\u05d7\u05d3."
+  },
+  {
+   "Language": 17,
+   "Text": "potrebbe anche stare al gioco."
+  },
+  {
+   "Language": 18,
+   "Text": "."
+  },
+  {
+   "Language": 19,
+   "Text": "juga boleh bermain bersama."
+  },
+  {
+   "Language": 20,
+   "Text": "\u09aa\u09be\u09b6\u09be\u09aa\u09be\u09b6\u09bf \u0996\u09c7\u09b2\u09a4\u09c7 \u09aa\u09be\u09b0\u09c7\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101c\u100a\u103a\u1038 \u1010\u103d\u1032\u1000\u1005\u102c\u1038\u1014\u102d\u102f\u1004\u103a\u1015\u102b\u1010\u101a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "bi se isto mogao poigrati."
+  },
+  {
+   "Language": 23,
+   "Text": "\u03bc\u03c0\u03bf\u03c1\u03b5\u03af \u03b5\u03c0\u03af\u03c3\u03b7\u03c2 \u03bd\u03b1 \u03c0\u03b1\u03af\u03be\u03b5\u03b9 \u03bc\u03b1\u03b6\u03af."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d12\u0d2a\u0d4d\u0d2a\u0d02 \u0d15\u0d33\u0d3f\u0d1a\u0d4d\u0d1a\u0d47\u0d15\u0d4d\u0d15\u0d3e\u0d02."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0938\u0901\u0917\u0938\u0901\u0917\u0948 \u0916\u0947\u0932\u094d\u0928 \u0938\u0915\u094d\u091b\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "ar putea la fel de bine s\u0103 joace \u00eempreun\u0103."
+  },
+  {
+   "Language": 27,
+   "Text": "ay maaari ring maglaro kasama."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0442\u0430\u043a\u043e\u0436 \u043c\u043e\u0436\u0435 \u043f\u0456\u0434\u0456\u0433\u0440\u0430\u0442\u0438."
+  }
+ ]
+}

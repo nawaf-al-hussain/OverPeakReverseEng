@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Victim2_2 (0)",
+ "DefaultText": "No..",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u53f7.."
+  },
+  {
+   "Language": 2,
+   "Text": "No.."
+  },
+  {
+   "Language": 3,
+   "Text": "N\u00e3o.."
+  },
+  {
+   "Language": 4,
+   "Text": "\u041d\u043e\u043c\u0435\u0440.."
+  },
+  {
+   "Language": 5,
+   "Text": "No.."
+  },
+  {
+   "Language": 6,
+   "Text": "\ubc88\ud638.."
+  },
+  {
+   "Language": 7,
+   "Text": "Nr.."
+  },
+  {
+   "Language": 8,
+   "Text": "No.."
+  },
+  {
+   "Language": 9,
+   "Text": "No.."
+  },
+  {
+   "Language": 10,
+   "Text": "Hay\u0131r.."
+  },
+  {
+   "Language": 11,
+   "Text": "No.."
+  },
+  {
+   "Language": 12,
+   "Text": "s\u1ed1..\nXin vui l\u00f2ng"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0631\u0642\u0645.."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0928\u0902\u092c\u0930..\n\u0915\u0943\u092a\u092f\u093e"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b8e\u0ba3\u0bcd.."
+  },
+  {
+   "Language": 16,
+   "Text": "No.."
+  },
+  {
+   "Language": 17,
+   "Text": "N.."
+  },
+  {
+   "Language": 18,
+   "Text": "nr.."
+  },
+  {
+   "Language": 19,
+   "Text": "No.."
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a8\u09ae\u09cd\u09ac\u09b0\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u1019\u103e\u1010\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Br."
+  },
+  {
+   "Language": 23,
+   "Text": "\u0391\u03c1.."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d2e\u0d4d\u0d2a\u0d7c.."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0928\u092e\u094d\u092c\u0930\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "nr.."
+  },
+  {
+   "Language": 27,
+   "Text": "Hindi.."
+  },
+  {
+   "Language": 28,
+   "Text": "\u2116."
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_01 (BumpReaction) (Bold) (1) (2)",
+ "DefaultText": "I've got a bus to catch.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6211\u8981\u8d76\u516c\u5171\u6c7d\u8f66\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Tengo que tomar un autob\u00fas."
+  },
+  {
+   "Language": 3,
+   "Text": "Tenho que pegar um \u00f4nibus."
+  },
+  {
+   "Language": 4,
+   "Text": "\u041c\u043d\u0435 \u043d\u0443\u0436\u043d\u043e \u0443\u0441\u043f\u0435\u0442\u044c \u043d\u0430 \u0430\u0432\u0442\u043e\u0431\u0443\u0441."
+  },
+  {
+   "Language": 5,
+   "Text": "\u30d0\u30b9\u306b\u4e57\u3089\u306a\u3051\u308c\u3070\u306a\u308a\u307e\u305b\u3093\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\ubc84\uc2a4\ub97c \ud0c0\uc57c \ud574\uc694."
+  },
+  {
+   "Language": 7,
+   "Text": "Ich muss einen Bus erwischen."
+  },
+  {
+   "Language": 8,
+   "Text": "J'ai un bus \u00e0 prendre."
+  },
+  {
+   "Language": 9,
+   "Text": "Saya harus naik bus."
+  },
+  {
+   "Language": 10,
+   "Text": "Yakalamam gereken bir otob\u00fcs var."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e21\u0e35\u0e23\u0e16\u0e1a\u0e31\u0e2a\u0e44\u0e1b\u0e23\u0e31\u0e1a"
+  },
+  {
+   "Language": 12,
+   "Text": "T\u00f4i ph\u1ea3i \u0111\u00f3n xe bu\u00fdt."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0644\u062f\u064a \u062d\u0627\u0641\u0644\u0629 \u0644\u0623\u0644\u062d\u0642 \u0628\u0647\u0627."
+  },
+  {
+   "Language": 14,
+   "Text": "\u092e\u0941\u091d\u0947 \u092a\u0915\u0921\u093c\u0928\u0947 \u0915\u0947 \u0932\u093f\u090f \u090f\u0915 \u092c\u0938 \u092e\u093f\u0932 \u0917\u0908 \u0939\u0948\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b8e\u0ba9\u0b95\u0bcd\u0b95\u0bc1\u0baa\u0bcd \u0baa\u0bbf\u0b9f\u0bbf\u0b95\u0bcd\u0b95 \u0b92\u0bb0\u0bc1 \u0baa\u0bc7\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bc1 \u0b89\u0bb3\u0bcd\u0bb3\u0ba4\u0bc1."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d9\u05e9 \u05dc\u05d9 \u05d0\u05d5\u05d8\u05d5\u05d1\u05d5\u05e1 \u05dc\u05ea\u05e4\u05d5\u05e1."
+  },
+  {
+   "Language": 17,
+   "Text": "Devo prendere un autobus."
+  },
+  {
+   "Language": 18,
+   "Text": "Musz\u0119 z\u0142apa\u0107 autobus."
+  },
+  {
+   "Language": 19,
+   "Text": "Saya ada bas untuk dinaiki."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09ae\u09bf \u09a7\u09b0\u09be\u09b0 \u099c\u09a8\u09cd\u09af \u098f\u0995\u099f\u09bf \u09ac\u09be\u09b8 \u09aa\u09c7\u09af\u09bc\u09c7\u099b\u09bf\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1004\u102b\u1037\u1019\u103e\u102c \u1016\u1019\u103a\u1038\u1016\u102d\u102f\u1037 \u1018\u1010\u103a\u1005\u103a\u1000\u102c\u1038\u1010\u1005\u103a\u1005\u102e\u1038\u101b\u103e\u102d\u1010\u101a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Moram uhvatiti autobus."
+  },
+  {
+   "Language": 23,
+   "Text": "\u0388\u03c7\u03c9 \u03ad\u03bd\u03b1 \u03bb\u03b5\u03c9\u03c6\u03bf\u03c1\u03b5\u03af\u03bf \u03bd\u03b1 \u03c0\u03c1\u03bf\u03bb\u03ac\u03b2\u03c9."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d0e\u0d28\u0d3f\u0d15\u0d4d\u0d15\u0d4d \u0d2a\u0d3f\u0d1f\u0d3f\u0d15\u0d4d\u0d15\u0d3e\u0d7b \u0d12\u0d30\u0d41 \u0d2c\u0d38\u0d4d \u0d09\u0d23\u0d4d\u0d1f\u0d4d."
+  },
+  {
+   "Language": 25,
+   "Text": "\u092e\u0948\u0932\u0947 \u0938\u092e\u093e\u0924\u094d\u0928\u0915\u094b \u0932\u093e\u0917\u093f \u092c\u0938 \u092a\u093e\u090f\u0915\u094b \u091b\u0941\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Am un autobuz de luat."
+  },
+  {
+   "Language": 27,
+   "Text": "Mayroon akong bus na sasakyan."
+  },
+  {
+   "Language": 28,
+   "Text": "\u041c\u0435\u043d\u0456 \u043f\u043e\u0442\u0440\u0456\u0431\u043d\u043e \u0432\u0441\u0442\u0438\u0433\u043d\u0443\u0442\u0438 \u043d\u0430 \u0430\u0432\u0442\u043e\u0431\u0443\u0441."
+  }
+ ]
+}

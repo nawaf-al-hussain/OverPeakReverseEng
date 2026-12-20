@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "SELECT INTERFACE LANGUAGE",
+ "DefaultText": "SELECT INTERFACE LANGUAGE",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u9009\u62e9\u754c\u9762\u8bed\u8a00"
+  },
+  {
+   "Language": 2,
+   "Text": "SELECCIONAR IDIOMA DE LA INTERFAZ"
+  },
+  {
+   "Language": 3,
+   "Text": "SELECIONE O IDIOMA DA INTERFACE"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0412\u042b\u0411\u041e\u0420 \u042f\u0417\u042b\u041a\u0410 \u0418\u041d\u0422\u0415\u0420\u0424\u0415\u0419\u0421\u0410"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30a4\u30f3\u30bf\u30fc\u30d5\u30a7\u30fc\u30b9\u8a00\u8a9e\u306e\u9078\u629e"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc778\ud130\ud398\uc774\uc2a4 \uc5b8\uc5b4 \uc120\ud0dd"
+  },
+  {
+   "Language": 7,
+   "Text": "SCHNITTSTELLENSPRACHE AUSW\u00c4HLEN"
+  },
+  {
+   "Language": 8,
+   "Text": "S\u00c9LECTIONNER LA LANGUE DE L'INTERFACE"
+  },
+  {
+   "Language": 9,
+   "Text": "PILIH BAHASA ANTARMUKA"
+  },
+  {
+   "Language": 10,
+   "Text": "ARAY\u00dcZ D\u0130L\u0130 SE\u00c7\u0130N"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e20\u0e32\u0e29\u0e32\u0e2d\u0e34\u0e19\u0e40\u0e17\u0e2d\u0e23\u0e4c\u0e40\u0e1f\u0e0b"
+  },
+  {
+   "Language": 12,
+   "Text": "CH\u1eccN NG\u00d4N NG\u1eee GIAO DI\u1ec6N"
+  },
+  {
+   "Language": 13,
+   "Text": "\u062d\u062f\u062f \u0644\u063a\u0629 \u0627\u0644\u0648\u0627\u062c\u0647\u0629"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0907\u0902\u091f\u0930\u092b\u093c\u0947\u0938 \u092d\u093e\u0937\u093e \u091a\u0941\u0928\u0947\u0902"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b87\u0b9f\u0bc8\u0bae\u0bc1\u0b95 \u0bae\u0bca\u0bb4\u0bbf\u0baf\u0bc8\u0ba4\u0bcd \u0ba4\u0bc7\u0bb0\u0bcd\u0ba8\u0bcd\u0ba4\u0bc6\u0b9f\u0bc1\u0b95\u0bcd\u0b95\u0bb5\u0bc1\u0bae\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d1\u05d7\u05e8 \u05e9\u05e4\u05ea \u05de\u05de\u05e9\u05e7"
+  },
+  {
+   "Language": 17,
+   "Text": "SELEZIONE LINGUA INTERFACCIA"
+  },
+  {
+   "Language": 18,
+   "Text": "WYBIERZ J\u0118ZYK INTERFEJSU"
+  },
+  {
+   "Language": 19,
+   "Text": "PILIH BAHASA ANTARA MUKA"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0987\u09a8\u09cd\u099f\u09be\u09b0\u09ab\u09c7\u09b8 \u09ad\u09be\u09b7\u09be \u09a8\u09bf\u09b0\u09cd\u09ac\u09be\u099a\u09a8 \u0995\u09b0\u09c1\u09a8"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101b\u103d\u1031\u1038\u101b\u1014\u103a INTERFACE LANGUAGE"
+  },
+  {
+   "Language": 22,
+   "Text": "ODABERITE JEZIK SU\u010cELJA"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0395\u03a0\u0399\u039b\u039f\u0393\u0397 \u0393\u039b\u03a9\u03a3\u03a3\u0391\u03a3 \u0394\u0399\u0391\u03a0\u03a1\u0391\u039e\u0397\u03a3"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d07\u0d7b\u0d4d\u0d31\u0d7c\u0d2b\u0d47\u0d38\u0d4d \u0d2d\u0d3e\u0d37 \u0d24\u0d3f\u0d30\u0d1e\u0d4d\u0d1e\u0d46\u0d1f\u0d41\u0d15\u0d4d\u0d15\u0d41\u0d15"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0907\u0928\u094d\u091f\u0930\u092b\u0947\u0938 \u092d\u093e\u0937\u093e \u091a\u092f\u0928 \u0917\u0930\u094d\u0928\u0941\u0939\u094b\u0938\u094d"
+  },
+  {
+   "Language": 26,
+   "Text": "SELECTARE LIMBA INTERFE\u021a\u0102"
+  },
+  {
+   "Language": 27,
+   "Text": "PUMILI NG INTERFACE NA WIKA"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u0418\u0411\u0415\u0420\u0406\u0422\u042c \u041c\u041e\u0412\u0423 \u0406\u041d\u0422\u0415\u0420\u0424\u0415\u0419\u0421\u0423"
+  }
+ ]
+}

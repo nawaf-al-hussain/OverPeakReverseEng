@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "Seq8_AfterMira",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 633
+ },
+ "subtitles": [
+  {
+   "_time": 0.23564064502716064,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4221
+   }
+  },
+  {
+   "_time": 0.539027988910675,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4470
+   }
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20434649088
+ },
+ "m_Name": "HighwaySign_Frac_VATAsset",
+ "mesh": {
+  "m_FileID": 0,
+  "m_PathID": 851
+ },
+ "material": {
+  "m_FileID": 0,
+  "m_PathID": 184
+ },
+ "animationTexture": {
+  "m_FileID": 0,
+  "m_PathID": 709
+ },
+ "legacyAnimationClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "cellCount": 91,
+ "frameCount": 21,
+ "fps": 5.0,
+ "duration": 4.0
+}

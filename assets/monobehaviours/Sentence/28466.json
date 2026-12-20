@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_01 (Cursing) (2) (0)",
+ "DefaultText": "Nobody wants your ass around!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6ca1\u4eba\u60f3\u8981\u4f60\u7684\u5c41\u80a1\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1Nadie quiere tu trasero cerca!"
+  },
+  {
+   "Language": 3,
+   "Text": "Ningu\u00e9m quer sua bunda por perto!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041d\u0438\u043a\u0442\u043e \u043d\u0435 \u0445\u043e\u0447\u0435\u0442, \u0447\u0442\u043e\u0431\u044b \u0442\u0432\u043e\u044f \u0437\u0430\u0434\u043d\u0438\u0446\u0430 \u0431\u044b\u043b\u0430 \u0440\u044f\u0434\u043e\u043c!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u8ab0\u3082\u3042\u306a\u305f\u306e\u304a\u5c3b\u3092\u671b\u3093\u3067\u3044\u307e\u305b\u3093!"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc544\ubb34\ub3c4 \ub2f9\uc2e0\uc758 \uc5c9\ub369\uc774\ub97c \uc6d0\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4!"
+  },
+  {
+   "Language": 7,
+   "Text": "Niemand will deinen Arsch haben!"
+  },
+  {
+   "Language": 8,
+   "Text": "Personne ne veut de votre cul !"
+  },
+  {
+   "Language": 9,
+   "Text": "Tak seorang pun menginginkanmu!"
+  },
+  {
+   "Language": 10,
+   "Text": "Kimse senin k\u0131\u00e7\u0131n\u0131 ortal\u0131kta istemiyor!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e44\u0e21\u0e48\u0e21\u0e35\u0e43\u0e04\u0e23\u0e2d\u0e22\u0e32\u0e01\u0e43\u0e2b\u0e49\u0e04\u0e38\u0e13\u0e44\u0e1b\u0e44\u0e2b\u0e19!"
+  },
+  {
+   "Language": 12,
+   "Text": "Kh\u00f4ng ai mu\u1ed1n b\u1ea1n \u1edf b\u00ean c\u1ea1nh c\u1ea3!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0644\u0627 \u0623\u062d\u062f \u064a\u0631\u064a\u062f \u0645\u0624\u062e\u0631\u062a\u0643!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0915\u094b\u0908 \u092d\u0940 \u0906\u092a\u0915\u0940 \u0917\u093e\u0902\u0921 \u0928\u0939\u0940\u0902 \u091a\u093e\u0939\u0924\u093e!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b95\u0bb4\u0bc1\u0ba4\u0bc8\u0baf\u0bc8 \u0baf\u0bbe\u0bb0\u0bc1\u0bae\u0bcd \u0bb5\u0bbf\u0bb0\u0bc1\u0bae\u0bcd\u0baa\u0bb5\u0bbf\u0bb2\u0bcd\u0bb2\u0bc8!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05e3 \u05d0\u05d7\u05d3 \u05dc\u05d0 \u05e8\u05d5\u05e6\u05d4 \u05d0\u05ea \u05d4\u05ea\u05d7\u05ea \u05e9\u05dc\u05da \u05d1\u05e1\u05d1\u05d9\u05d1\u05d4!"
+  },
+  {
+   "Language": 17,
+   "Text": "Nessuno vuole il tuo culo in giro!"
+  },
+  {
+   "Language": 18,
+   "Text": "Nikt nie chce twojego ty\u0142ka!"
+  },
+  {
+   "Language": 19,
+   "Text": "Tiada siapa yang mahukan anda!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0995\u09c7\u0989 \u0986\u09aa\u09a8\u09be\u09b0 \u0997\u09be\u09a7\u09be \u0995\u09be\u099b\u09be\u0995\u09be\u099b\u09bf \u099a\u09be\u09af\u09bc \u09a8\u09be!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101e\u1004\u1037\u103a\u1016\u1004\u103a\u1000\u102d\u102f \u1018\u101a\u103a\u101e\u1030\u1019\u103e \u1019\u101c\u102d\u102f\u1001\u103b\u1004\u103a\u1015\u102b\u1018\u1030\u1038\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Nitko ne \u017eeli tvoje dupe u blizini!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039a\u03b1\u03bd\u03b5\u03af\u03c2 \u03b4\u03b5\u03bd \u03b8\u03ad\u03bb\u03b5\u03b9 \u03c4\u03bf\u03bd \u03ba\u03ce\u03bb\u03bf \u03c3\u03bf\u03c5!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d33\u0d41\u0d1f\u0d46 \u0d15\u0d34\u0d41\u0d24\u0d2f\u0d46 \u0d06\u0d30\u0d41\u0d02 \u0d06\u0d17\u0d4d\u0d30\u0d39\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d28\u0d4d\u0d28\u0d3f\u0d32\u0d4d\u0d32!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0915\u094b\u0939\u0940 \u092a\u0928\u093f \u0924\u092a\u093e\u0908\u0902\u0915\u094b \u0917\u0927\u093e \u0935\u0930\u093f\u092a\u0930\u093f \u091a\u093e\u0939\u0901\u0926\u0948\u0928\u0928\u094d!"
+  },
+  {
+   "Language": 26,
+   "Text": "Nimeni nu-\u021bi vrea fundul \u00een preajm\u0103!"
+  },
+  {
+   "Language": 27,
+   "Text": "Walang gustong umikot ang iyong asno!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041d\u0456\u043a\u043e\u043c\u0443 \u043d\u0435 \u043f\u043e\u0442\u0440\u0456\u0431\u043d\u0430 \u0442\u0432\u043e\u044f \u0434\u0443\u043f\u0430!"
+  }
+ ]
+}

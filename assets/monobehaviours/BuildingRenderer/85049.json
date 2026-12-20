@@ -1,0 +1,651 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 88
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 48452599808
+ },
+ "m_Name": "",
+ "buildingInstances": [
+  {
+   "LOD0": {
+    "m_FileID": 2,
+    "m_PathID": 432
+   },
+   "LOD1": {
+    "m_FileID": 2,
+    "m_PathID": 204
+   },
+   "LOD2_Index": 0,
+   "DESTRUCTION": {
+    "m_FileID": 2,
+    "m_PathID": 1069
+   },
+   "LOD1_GPU": {
+    "mesh": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "material": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "ambientColor": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   }
+  },
+  {
+   "LOD0": {
+    "m_FileID": 2,
+    "m_PathID": 485
+   },
+   "LOD1": {
+    "m_FileID": 2,
+    "m_PathID": 213
+   },
+   "LOD2_Index": 1,
+   "DESTRUCTION": {
+    "m_FileID": 2,
+    "m_PathID": 1626
+   },
+   "LOD1_GPU": {
+    "mesh": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "material": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "ambientColor": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   }
+  },
+  {
+   "LOD0": {
+    "m_FileID": 2,
+    "m_PathID": 497
+   },
+   "LOD1": {
+    "m_FileID": 2,
+    "m_PathID": 472
+   },
+   "LOD2_Index": 2,
+   "DESTRUCTION": {
+    "m_FileID": 2,
+    "m_PathID": 1277
+   },
+   "LOD1_GPU": {
+    "mesh": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "material": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "ambientColor": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   }
+  },
+  {
+   "LOD0": {
+    "m_FileID": 2,
+    "m_PathID": 470
+   },
+   "LOD1": {
+    "m_FileID": 2,
+    "m_PathID": 506
+   },
+   "LOD2_Index": 3,
+   "DESTRUCTION": {
+    "m_FileID": 2,
+    "m_PathID": 1768
+   },
+   "LOD1_GPU": {
+    "mesh": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "material": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "ambientColor": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   }
+  },
+  {
+   "LOD0": {
+    "m_FileID": 2,
+    "m_PathID": 165
+   },
+   "LOD1": {
+    "m_FileID": 2,
+    "m_PathID": 290
+   },
+   "LOD2_Index": 4,
+   "DESTRUCTION": {
+    "m_FileID": 2,
+    "m_PathID": 1302
+   },
+   "LOD1_GPU": {
+    "mesh": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "material": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "ambientColor": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   }
+  },
+  {
+   "LOD0": {
+    "m_FileID": 2,
+    "m_PathID": 255
+   },
+   "LOD1": {
+    "m_FileID": 2,
+    "m_PathID": 481
+   },
+   "LOD2_Index": 5,
+   "DESTRUCTION": {
+    "m_FileID": 2,
+    "m_PathID": 853
+   },
+   "LOD1_GPU": {
+    "mesh": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "material": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "ambientColor": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   }
+  },
+  {
+   "LOD0": {
+    "m_FileID": 2,
+    "m_PathID": 152
+   },
+   "LOD1": {
+    "m_FileID": 2,
+    "m_PathID": 145
+   },
+   "LOD2_Index": 6,
+   "DESTRUCTION": {
+    "m_FileID": 2,
+    "m_PathID": 1527
+   },
+   "LOD1_GPU": {
+    "mesh": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "material": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "ambientColor": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   }
+  },
+  {
+   "LOD0": {
+    "m_FileID": 2,
+    "m_PathID": 333
+   },
+   "LOD1": {
+    "m_FileID": 2,
+    "m_PathID": 429
+   },
+   "LOD2_Index": 7,
+   "DESTRUCTION": {
+    "m_FileID": 2,
+    "m_PathID": 1949
+   },
+   "LOD1_GPU": {
+    "mesh": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "material": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "ambientColor": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   }
+  },
+  {
+   "LOD0": {
+    "m_FileID": 2,
+    "m_PathID": 393
+   },
+   "LOD1": {
+    "m_FileID": 2,
+    "m_PathID": 156
+   },
+   "LOD2_Index": 8,
+   "DESTRUCTION": {
+    "m_FileID": 2,
+    "m_PathID": 1673
+   },
+   "LOD1_GPU": {
+    "mesh": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "material": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "ambientColor": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   }
+  },
+  {
+   "LOD0": {
+    "m_FileID": 2,
+    "m_PathID": 206
+   },
+   "LOD1": {
+    "m_FileID": 2,
+    "m_PathID": 248
+   },
+   "LOD2_Index": 9,
+   "DESTRUCTION": {
+    "m_FileID": 2,
+    "m_PathID": 837
+   },
+   "LOD1_GPU": {
+    "mesh": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "material": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "ambientColor": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   }
+  },
+  {
+   "LOD0": {
+    "m_FileID": 2,
+    "m_PathID": 377
+   },
+   "LOD1": {
+    "m_FileID": 2,
+    "m_PathID": 149
+   },
+   "LOD2_Index": 10,
+   "DESTRUCTION": {
+    "m_FileID": 2,
+    "m_PathID": 1835
+   },
+   "LOD1_GPU": {
+    "mesh": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "material": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "ambientColor": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   }
+  },
+  {
+   "LOD0": {
+    "m_FileID": 2,
+    "m_PathID": 223
+   },
+   "LOD1": {
+    "m_FileID": 2,
+    "m_PathID": 236
+   },
+   "LOD2_Index": 11,
+   "DESTRUCTION": {
+    "m_FileID": 2,
+    "m_PathID": 1561
+   },
+   "LOD1_GPU": {
+    "mesh": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "material": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "ambientColor": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   }
+  },
+  {
+   "LOD0": {
+    "m_FileID": 2,
+    "m_PathID": 298
+   },
+   "LOD1": {
+    "m_FileID": 2,
+    "m_PathID": 499
+   },
+   "LOD2_Index": 12,
+   "DESTRUCTION": {
+    "m_FileID": 2,
+    "m_PathID": 1437
+   },
+   "LOD1_GPU": {
+    "mesh": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "material": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "ambientColor": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   }
+  },
+  {
+   "LOD0": {
+    "m_FileID": 2,
+    "m_PathID": 498
+   },
+   "LOD1": {
+    "m_FileID": 2,
+    "m_PathID": 381
+   },
+   "LOD2_Index": 13,
+   "DESTRUCTION": {
+    "m_FileID": 2,
+    "m_PathID": 1868
+   },
+   "LOD1_GPU": {
+    "mesh": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "material": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "ambientColor": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   }
+  },
+  {
+   "LOD0": {
+    "m_FileID": 2,
+    "m_PathID": 493
+   },
+   "LOD1": {
+    "m_FileID": 2,
+    "m_PathID": 482
+   },
+   "LOD2_Index": 14,
+   "DESTRUCTION": {
+    "m_FileID": 2,
+    "m_PathID": 1418
+   },
+   "LOD1_GPU": {
+    "mesh": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "material": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "ambientColor": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   }
+  },
+  {
+   "LOD0": {
+    "m_FileID": 2,
+    "m_PathID": 196
+   },
+   "LOD1": {
+    "m_FileID": 2,
+    "m_PathID": 360
+   },
+   "LOD2_Index": 15,
+   "DESTRUCTION": {
+    "m_FileID": 2,
+    "m_PathID": 1704
+   },
+   "LOD1_GPU": {
+    "mesh": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "material": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "ambientColor": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   }
+  },
+  {
+   "LOD0": {
+    "m_FileID": 2,
+    "m_PathID": 300
+   },
+   "LOD1": {
+    "m_FileID": 2,
+    "m_PathID": 452
+   },
+   "LOD2_Index": 16,
+   "DESTRUCTION": {
+    "m_FileID": 2,
+    "m_PathID": 1586
+   },
+   "LOD1_GPU": {
+    "mesh": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "material": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "ambientColor": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   }
+  },
+  {
+   "LOD0": {
+    "m_FileID": 2,
+    "m_PathID": 249
+   },
+   "LOD1": {
+    "m_FileID": 2,
+    "m_PathID": 441
+   },
+   "LOD2_Index": 17,
+   "DESTRUCTION": {
+    "m_FileID": 2,
+    "m_PathID": 1627
+   },
+   "LOD1_GPU": {
+    "mesh": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "material": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "ambientColor": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   }
+  },
+  {
+   "LOD0": {
+    "m_FileID": 2,
+    "m_PathID": 210
+   },
+   "LOD1": {
+    "m_FileID": 2,
+    "m_PathID": 345
+   },
+   "LOD2_Index": 18,
+   "DESTRUCTION": {
+    "m_FileID": 2,
+    "m_PathID": 1496
+   },
+   "LOD1_GPU": {
+    "mesh": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "material": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "ambientColor": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   }
+  },
+  {
+   "LOD0": {
+    "m_FileID": 2,
+    "m_PathID": 241
+   },
+   "LOD1": {
+    "m_FileID": 2,
+    "m_PathID": 176
+   },
+   "LOD2_Index": 19,
+   "DESTRUCTION": {
+    "m_FileID": 2,
+    "m_PathID": 1148
+   },
+   "LOD1_GPU": {
+    "mesh": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "material": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "ambientColor": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   }
+  }
+ ],
+ "layer": 0,
+ "LODMaterial": {
+  "m_FileID": 3,
+  "m_PathID": 23
+ },
+ "RoofMaterial": {
+  "m_FileID": 3,
+  "m_PathID": 26
+ },
+ "LOD2Mesh": {
+  "m_FileID": 2,
+  "m_PathID": 405
+ },
+ "LOD2Material": {
+  "m_FileID": 3,
+  "m_PathID": 24
+ }
+}

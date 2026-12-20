@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Hug (Title)",
+ "DefaultText": "Friendly Hug",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u53cb\u597d\u7684\u62e5\u62b1"
+  },
+  {
+   "Language": 2,
+   "Text": "Abrazo amistoso"
+  },
+  {
+   "Language": 3,
+   "Text": "Abra\u00e7o Amig\u00e1vel"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0414\u0440\u0443\u0436\u0435\u0441\u043a\u043e\u0435 \u043e\u0431\u044a\u044f\u0442\u0438\u0435"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30d5\u30ec\u30f3\u30c9\u30ea\u30fc\u306a\u30cf\u30b0"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub2e4\uc815\ud55c \ud3ec\uc639"
+  },
+  {
+   "Language": 7,
+   "Text": "Freundliche Umarmung"
+  },
+  {
+   "Language": 8,
+   "Text": "C\u00e2lin amical"
+  },
+  {
+   "Language": 9,
+   "Text": "Pelukan Ramah"
+  },
+  {
+   "Language": 10,
+   "Text": "Dost\u00e7a Sar\u0131lma"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e01\u0e2d\u0e14\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e40\u0e1b\u0e47\u0e19\u0e21\u0e34\u0e15\u0e23"
+  },
+  {
+   "Language": 12,
+   "Text": "C\u00e1i \u00f4m th\u00e2n thi\u1ec7n"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0639\u0646\u0627\u0642 \u0648\u062f\u0648\u062f"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0926\u094b\u0938\u094d\u0924\u093e\u0928\u093e \u0906\u0932\u093f\u0902\u0917\u0928"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0b9f\u0bcd\u0baa\u0bc1 \u0b85\u0bb0\u0bb5\u0ba3\u0bc8\u0baa\u0bcd\u0baa\u0bc1"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d7\u05d9\u05d1\u05d5\u05e7 \u05d9\u05d3\u05d9\u05d3\u05d5\u05ea\u05d9"
+  },
+  {
+   "Language": 17,
+   "Text": "Abbraccio amichevole"
+  },
+  {
+   "Language": 18,
+   "Text": "Przyjazny u\u015bcisk"
+  },
+  {
+   "Language": 19,
+   "Text": "Pelukan Mesra"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09ac\u09a8\u09cd\u09a7\u09c1\u09a4\u09cd\u09ac\u09aa\u09c2\u09b0\u09cd\u09a3 \u0986\u09b2\u09bf\u0999\u09cd\u0997\u09a8"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u1006\u1004\u103a\u1015\u103c\u1031\u1005\u103d\u102c \u1015\u103d\u1031\u1037\u1016\u1000\u103a\u1001\u103c\u1004\u103a\u1038\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Friendly Hug"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a6\u03b9\u03bb\u03b9\u03ba\u03ae \u03b1\u03b3\u03ba\u03b1\u03bb\u03b9\u03ac"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d38\u0d57\u0d39\u0d43\u0d26 \u0d06\u0d32\u0d3f\u0d02\u0d17\u0d28\u0d02"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092e\u0948\u0924\u094d\u0930\u0940\u092a\u0942\u0930\u094d\u0923 \u0905\u0902\u0917\u093e\u0932\u094b"
+  },
+  {
+   "Language": 26,
+   "Text": "\u00cembr\u0103\u021bi\u0219are prietenoas\u0103"
+  },
+  {
+   "Language": 27,
+   "Text": "Friendly Yakap"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0414\u0440\u0443\u0436\u043d\u0456 \u043e\u0431\u0456\u0439\u043c\u0438"
+  }
+ ]
+}

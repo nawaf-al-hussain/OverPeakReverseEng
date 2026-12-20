@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "NO SIGNAL",
+ "DefaultText": "NO SIGNAL",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u65e0\u4fe1\u53f7"
+  },
+  {
+   "Language": 2,
+   "Text": "SIN SE\u00d1AL"
+  },
+  {
+   "Language": 3,
+   "Text": "SEM SINAL"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041d\u0415\u0422 \u0421\u0418\u0413\u041d\u0410\u041b\u0410"
+  },
+  {
+   "Language": 5,
+   "Text": "\u4fe1\u53f7\u304c\u3042\u308a\u307e\u305b\u3093"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc2e0\ud638 \uc5c6\uc74c"
+  },
+  {
+   "Language": 7,
+   "Text": "KEIN SIGNAL"
+  },
+  {
+   "Language": 8,
+   "Text": "AUCUN SIGNAL"
+  },
+  {
+   "Language": 9,
+   "Text": "TIDAK ADA SINYAL"
+  },
+  {
+   "Language": 10,
+   "Text": "S\u0130NYAL YOK"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e44\u0e21\u0e48\u0e21\u0e35\u0e2a\u0e31\u0e0d\u0e0d\u0e32\u0e13"
+  },
+  {
+   "Language": 12,
+   "Text": "KH\u00d4NG C\u00d3 T\u00cdN HI\u1ec6U"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0644\u0627 \u062a\u0648\u062c\u062f \u0625\u0634\u0627\u0631\u0629"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0915\u094b\u0908 \u0938\u093f\u0917\u094d\u0928\u0932 \u0928\u0939\u0940\u0902"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b9a\u0bbf\u0b95\u0bcd\u0ba9\u0bb2\u0bcd \u0b87\u0bb2\u0bcd\u0bb2\u0bc8"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05dc\u05dc\u05d0 \u05d0\u05d5\u05ea"
+  },
+  {
+   "Language": 17,
+   "Text": "NESSUN SEGNALE"
+  },
+  {
+   "Language": 18,
+   "Text": "BRAK SYGNA\u0141U"
+  },
+  {
+   "Language": 19,
+   "Text": "TIADA ISYARAT"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0995\u09cb\u09a8 \u09b8\u0982\u0995\u09c7\u09a4 \u09a8\u09c7\u0987\u09f7"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101c\u1000\u1039\u1001\u100f\u102c\u1019\u101b\u103e\u102d\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "NEMA SIGNALA"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a7\u03a9\u03a1\u0399\u03a3 \u03a3\u0397\u039c\u0391"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d38\u0d3f\u0d17\u0d4d\u0d28\u0d7d \u0d07\u0d32\u0d4d\u0d32"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0915\u0941\u0928\u0948 \u0938\u0902\u0915\u0947\u0924 \u091b\u0948\u0928"
+  },
+  {
+   "Language": 26,
+   "Text": "F\u0102R\u0102 SEMN"
+  },
+  {
+   "Language": 27,
+   "Text": "WALANG SIGNAL"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041d\u0415\u041c\u0410\u0404 \u0421\u0418\u0413\u041d\u0410\u041b\u0423"
+  }
+ ]
+}

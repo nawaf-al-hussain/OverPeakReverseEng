@@ -1,0 +1,17 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23269998592
+ },
+ "m_Name": "LaserSight",
+ "target": 1,
+ "amplitude": 0.8999999761581421,
+ "frequency": 4.0,
+ "inSpeed": 1.0,
+ "outSpeed": 4.0
+}

@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Mira_Start (0)",
+ "DefaultText": "Hey there, handsome.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u563f\uff0c\u5e05\u54e5\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Hola, guapo."
+  },
+  {
+   "Language": 3,
+   "Text": "Ol\u00e1, lindo."
+  },
+  {
+   "Language": 4,
+   "Text": "\u041f\u0440\u0438\u0432\u0435\u0442, \u043a\u0440\u0430\u0441\u0430\u0432\u0447\u0438\u043a."
+  },
+  {
+   "Language": 5,
+   "Text": "\u3084\u3042\u3001\u30cf\u30f3\u30b5\u30e0\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc548\ub155\ud558\uc138\uc694, \ubbf8\ub0a8\ub2d8."
+  },
+  {
+   "Language": 7,
+   "Text": "Hallo, H\u00fcbscher."
+  },
+  {
+   "Language": 8,
+   "Text": "Salut, mon beau."
+  },
+  {
+   "Language": 9,
+   "Text": "Hai, tampan."
+  },
+  {
+   "Language": 10,
+   "Text": "Selam yak\u0131\u015f\u0131kl\u0131."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2a\u0e27\u0e31\u0e2a\u0e14\u0e35\u0e04\u0e23\u0e31\u0e1a \u0e2a\u0e38\u0e14\u0e2b\u0e25\u0e48\u0e2d"
+  },
+  {
+   "Language": 12,
+   "Text": "N\u00e0y anh ch\u00e0ng \u0111\u1eb9p trai."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0645\u0631\u062d\u0628\u064b\u0627 \u0623\u064a\u0647\u0627 \u0627\u0644\u0648\u0633\u064a\u0645."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0905\u0930\u0947, \u0938\u0941\u0928\u094d\u0926\u0930\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b8f\u0baf\u0bcd, \u0b85\u0bb4\u0b95\u0bbe\u0ba9\u0bb5\u0ba9\u0bcd."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05d9\u05d9, \u05d7\u05ea\u05d9\u05da."
+  },
+  {
+   "Language": 17,
+   "Text": "Ehi, bello."
+  },
+  {
+   "Language": 18,
+   "Text": "Cze\u015b\u0107, przystojniaku."
+  },
+  {
+   "Language": 19,
+   "Text": "Hai, kacak."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09b0\u09c7, \u09b8\u09c1\u09a6\u09b0\u09cd\u09b6\u09a8\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101f\u1031\u1037 \u101c\u1030\u1001\u103b\u1031\u102c\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Bok, ljepotice."
+  },
+  {
+   "Language": 23,
+   "Text": "\u0393\u03b5\u03b9\u03b1 \u03c3\u03bf\u03c5, \u03cc\u03bc\u03bf\u03c1\u03c6\u03bf\u03c2."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d39\u0d47\u0d2f\u0d4d, \u0d38\u0d41\u0d28\u0d4d\u0d26\u0d30\u0d7b."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0939\u0947, \u0938\u0941\u0928\u094d\u0926\u0930\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Bun\u0103, frumosule."
+  },
+  {
+   "Language": 27,
+   "Text": "Hoy, gwapo."
+  },
+  {
+   "Language": 28,
+   "Text": "\u041f\u0440\u0438\u0432\u0456\u0442, \u043a\u0440\u0430\u0441\u0443\u043d\u0435."
+  }
+ ]
+}

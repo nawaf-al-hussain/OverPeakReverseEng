@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "SWAT (BumpReaction) (Timid) (0)",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 2545
+ },
+ "subtitles": [
+  {
+   "_time": 0.31462332606315613,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29129
+   }
+  },
+  {
+   "_time": 0.7090103626251221,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  }
+ ]
+}

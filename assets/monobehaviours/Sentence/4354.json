@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "START",
+ "DefaultText": "START",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5f00\u59cb"
+  },
+  {
+   "Language": 2,
+   "Text": "INICIO"
+  },
+  {
+   "Language": 3,
+   "Text": "IN\u00cdCIO"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0421\u0422\u0410\u0420\u0422"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30b9\u30bf\u30fc\u30c8"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc2dc\uc791"
+  },
+  {
+   "Language": 7,
+   "Text": "START"
+  },
+  {
+   "Language": 8,
+   "Text": "D\u00c9MARRER"
+  },
+  {
+   "Language": 9,
+   "Text": "MULAI\nMODE CERITA"
+  },
+  {
+   "Language": 10,
+   "Text": "BA\u015eLANGI\u00c7"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2a\u0e15\u0e32\u0e23\u0e4c\u0e17"
+  },
+  {
+   "Language": 12,
+   "Text": "B\u1eaeT \u0110\u1ea6U\nCH\u1ebe \u0110\u1ed8 C\u00c2U CHUY\u1ec6N"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0628\u062f\u0623"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092a\u094d\u0930\u093e\u0930\u0902\u092d"
+  },
+  {
+   "Language": 15,
+   "Text": "START"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05ea\u05d7\u05dc"
+  },
+  {
+   "Language": 17,
+   "Text": "INIZIO"
+  },
+  {
+   "Language": 18,
+   "Text": "START"
+  },
+  {
+   "Language": 19,
+   "Text": "MULA"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b6\u09c1\u09b0\u09c1"
+  },
+  {
+   "Language": 21,
+   "Text": "START"
+  },
+  {
+   "Language": 22,
+   "Text": "START"
+  },
+  {
+   "Language": 23,
+   "Text": "START"
+  },
+  {
+   "Language": 24,
+   "Text": "START"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0938\u094d\u091f\u093e\u0930\u094d\u091f"
+  },
+  {
+   "Language": 26,
+   "Text": "START"
+  },
+  {
+   "Language": 27,
+   "Text": "SIMULA"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041f\u041e\u0427\u0410\u0422\u041e\u041a"
+  }
+ ]
+}

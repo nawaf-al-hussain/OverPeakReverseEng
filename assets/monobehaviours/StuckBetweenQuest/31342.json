@@ -1,0 +1,45 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 8967
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 35299262464
+ },
+ "m_Name": "",
+ "QuestType": 0,
+ "AutoStart": 0,
+ "Difficulty": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "QuestMarker": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "questTimer": 180.0,
+ "StuckPrefab": {
+  "category": "Quest",
+  "id": "Stuck",
+  "index": 0
+ },
+ "spawnCount": {
+  "x": 2,
+  "y": 4
+ },
+ "SpawnGroups": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "QuestBar": {
+  "m_FileID": 0,
+  "m_PathID": 11623
+ },
+ "startAreaRadius": 300.0,
+ "stuckScreenMarker": {
+  "m_FileID": 0,
+  "m_PathID": 32313
+ }
+}

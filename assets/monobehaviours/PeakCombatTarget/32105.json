@@ -1,0 +1,60 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3899
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 48419045376
+ },
+ "m_Name": "",
+ "Health": 20.0,
+ "IncomingDamageMultiplier": 1.0,
+ "Priority": 0,
+ "IncludeChildColliders": 0,
+ "InvokeOnHit_WhenDead": 1,
+ "DontSnap": 0,
+ "SnapClosestPoint": 1,
+ "SnapRadiusOffset": {
+  "x": 2.0,
+  "y": 0.10000000149011612
+ },
+ "HitImpact": {
+  "category": "",
+  "id": "",
+  "index": -1
+ },
+ "OnHit": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "OnDead": {
+  "m_PersistentCalls": {
+   "m_Calls": [
+    {
+     "m_Target": {
+      "m_FileID": 0,
+      "m_PathID": 31865
+     },
+     "m_TargetAssemblyTypeName": "PropDestruction, Assembly-CSharp",
+     "m_MethodName": "DestroyGeneric",
+     "m_Mode": 1,
+     "m_Arguments": {
+      "m_ObjectArgument": {
+       "m_FileID": 0,
+       "m_PathID": 0
+      },
+      "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+      "m_IntArgument": 0,
+      "m_FloatArgument": 0.0,
+      "m_StringArgument": "",
+      "m_BoolArgument": 0
+     },
+     "m_CallState": 2
+    }
+   ]
+  }
+ }
+}

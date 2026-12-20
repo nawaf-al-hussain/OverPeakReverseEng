@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_02 (Struggle) (0) (2)",
+ "DefaultText": "B-Breathe...",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "B-\u547c\u5438..."
+  },
+  {
+   "Language": 2,
+   "Text": "B-Respiraci\u00f3n..."
+  },
+  {
+   "Language": 3,
+   "Text": "B-Respira..."
+  },
+  {
+   "Language": 4,
+   "Text": "B-\u0414\u044b\u0445\u0430\u043d\u0438\u0435..."
+  },
+  {
+   "Language": 5,
+   "Text": "B-\u30d6\u30ec\u30b9..."
+  },
+  {
+   "Language": 6,
+   "Text": "B-\ud638\ud761..."
+  },
+  {
+   "Language": 7,
+   "Text": "B-Breathe..."
+  },
+  {
+   "Language": 8,
+   "Text": "B-Breathe..."
+  },
+  {
+   "Language": 9,
+   "Text": "B-Bernafas..."
+  },
+  {
+   "Language": 10,
+   "Text": "B-Nefes..."
+  },
+  {
+   "Language": 11,
+   "Text": "B-Breathe..."
+  },
+  {
+   "Language": 12,
+   "Text": "B-Th\u1edf..."
+  },
+  {
+   "Language": 13,
+   "Text": "B-\u0627\u0644\u062a\u0646\u0641\u0633..."
+  },
+  {
+   "Language": 14,
+   "Text": "\u092c\u0940-\u092c\u094d\u0930\u0940\u0926..."
+  },
+  {
+   "Language": 15,
+   "Text": "B-\u0baa\u0bcd\u0bb0\u0bc0\u0ba4\u0bcd..."
+  },
+  {
+   "Language": 16,
+   "Text": "B-Breathe..."
+  },
+  {
+   "Language": 17,
+   "Text": "B-Respira..."
+  },
+  {
+   "Language": 18,
+   "Text": "B-Oddychaj..."
+  },
+  {
+   "Language": 19,
+   "Text": "B-Bernafas..."
+  },
+  {
+   "Language": 20,
+   "Text": "\u09ac\u09bf-\u09b6\u09cd\u09ac\u09be\u09b8..."
+  },
+  {
+   "Language": 21,
+   "Text": "B-Breath..."
+  },
+  {
+   "Language": 22,
+   "Text": "B-Breathe..."
+  },
+  {
+   "Language": 23,
+   "Text": "B-Breathe..."
+  },
+  {
+   "Language": 24,
+   "Text": "B-\u0d36\u0d4d\u0d35\u0d38\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d15..."
+  },
+  {
+   "Language": 25,
+   "Text": "B-\u092c\u094d\u0930\u0947\u0925..."
+  },
+  {
+   "Language": 26,
+   "Text": "B-Breathe..."
+  },
+  {
+   "Language": 27,
+   "Text": "B-Hinga..."
+  },
+  {
+   "Language": 28,
+   "Text": "B-Breathe..."
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 17431527424
+ },
+ "m_Name": "AudioHolder[Blood]",
+ "containers": [
+  {
+   "ID": "Explode",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 26005
+    }
+   ]
+  },
+  {
+   "ID": "BodyFall",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 26003
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 26010
+    }
+   ]
+  },
+  {
+   "ID": "Bash",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 26002
+    }
+   ]
+  }
+ ]
+}

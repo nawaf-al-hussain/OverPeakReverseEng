@@ -1,0 +1,30 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 94
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 12029263872
+ },
+ "m_Name": "",
+ "Rules": [
+  {
+   "Label": "Prism News",
+   "Chapter": 2,
+   "Step": 4,
+   "Quest": 0,
+   "Mode": 0,
+   "Objects": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 19093
+    }
+   ],
+   "InvertedObjects": []
+  }
+ ],
+ "KeepWatching": 0,
+ "DisableWhenBehind": 1
+}

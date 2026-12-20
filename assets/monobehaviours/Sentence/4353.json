@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "PREVIEW",
+ "DefaultText": "PREVIEW",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u9884\u89c8"
+  },
+  {
+   "Language": 2,
+   "Text": "VISTA PREVIA"
+  },
+  {
+   "Language": 3,
+   "Text": "POL\u00cdTICA DE PRIVACIDADE"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041f\u0420\u0415\u0414\u0412\u0410\u0420\u0418\u0422\u0415\u041b\u042c\u041d\u042b\u0419 \u041f\u0420\u041e\u0421\u041c\u041e\u0422\u0420"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30d7\u30ec\u30d3\u30e5\u30fc"
+  },
+  {
+   "Language": 6,
+   "Text": "\ubbf8\ub9ac\ubcf4\uae30"
+  },
+  {
+   "Language": 7,
+   "Text": "VORSCHAU"
+  },
+  {
+   "Language": 8,
+   "Text": "POLITIQUE DE CONFIDENTIALIT\u00c9"
+  },
+  {
+   "Language": 9,
+   "Text": "KEBIJAKAN PRIVASI"
+  },
+  {
+   "Language": 10,
+   "Text": "\u00d6N\u0130ZLEME"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e14\u0e39\u0e15\u0e31\u0e27\u0e2d\u0e22\u0e48\u0e32\u0e07"
+  },
+  {
+   "Language": 12,
+   "Text": "CH\u00cdNH S\u00c1CH RI\u00caNG T\u01af"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0645\u0639\u0627\u064a\u0646\u0629"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092a\u0942\u0930\u094d\u0935\u093e\u0935\u0932\u094b\u0915\u0928"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bae\u0bc1\u0ba9\u0bcd\u0ba9\u0bcb\u0b9f\u0bcd\u0b9f\u0bae\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05ea\u05e6\u05d5\u05d2\u05d4 \u05de\u05e7\u05d3\u05d9\u05de\u05d4"
+  },
+  {
+   "Language": 17,
+   "Text": "ANTEPRIMA"
+  },
+  {
+   "Language": 18,
+   "Text": "ZAPOWIED\u0179"
+  },
+  {
+   "Language": 19,
+   "Text": "PREVIEW"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09aa\u09c2\u09b0\u09cd\u09ac\u09b0\u09c2\u09aa"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u1000\u103c\u102d\u102f\u101e\u102f\u1036\u1038\u101e\u1015\u103a\u1001\u103b\u1000\u103a"
+  },
+  {
+   "Language": 22,
+   "Text": "PREGLED"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a0\u03a1\u039f\u0395\u03a0\u0399\u03a3\u039a\u039f\u03a0\u0397\u03a3\u0397"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2a\u0d4d\u0d30\u0d3f\u0d35\u0d4d\u0d2f\u0d42"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092a\u0942\u0930\u094d\u0935\u093e\u0935\u0932\u094b\u0915\u0928"
+  },
+  {
+   "Language": 26,
+   "Text": "PREVIEW"
+  },
+  {
+   "Language": 27,
+   "Text": "PREVIEW"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041f\u041e\u041f\u0415\u0420\u0415\u0414\u041d\u0406\u0419 \u041f\u0415\u0420\u0415\u0413\u041b\u042f\u0414"
+  }
+ ]
+}

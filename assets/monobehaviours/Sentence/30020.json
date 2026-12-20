@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "FireBlow (Name)",
+ "DefaultText": "FireBlow",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u706b\u7206"
+  },
+  {
+   "Language": 2,
+   "Text": "Golpe de fuego"
+  },
+  {
+   "Language": 3,
+   "Text": "FireBlow"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041e\u0433\u043d\u0435\u043d\u043d\u044b\u0439 \u0443\u0434\u0430\u0440"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30d5\u30a1\u30a4\u30a2\u30d6\u30ed\u30fc"
+  },
+  {
+   "Language": 6,
+   "Text": "\ud30c\uc774\uc5b4\ube14\ub85c\uc6b0"
+  },
+  {
+   "Language": 7,
+   "Text": "FireBlow"
+  },
+  {
+   "Language": 8,
+   "Text": "Coup de feu"
+  },
+  {
+   "Language": 9,
+   "Text": "Pukulan Api"
+  },
+  {
+   "Language": 10,
+   "Text": "FireBlow"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e44\u0e1f\u0e23\u0e4c\u0e42\u0e1a\u0e25\u0e27\u0e4c"
+  },
+  {
+   "Language": 12,
+   "Text": "FireBlow"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0641\u0627\u064a\u0631 \u0628\u0644\u0648"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092b\u093e\u092f\u0930\u092c\u094d\u0932\u094b"
+  },
+  {
+   "Language": 15,
+   "Text": "FireBlow"
+  },
+  {
+   "Language": 16,
+   "Text": "FireBlow"
+  },
+  {
+   "Language": 17,
+   "Text": "Colpo di fuoco"
+  },
+  {
+   "Language": 18,
+   "Text": "Ognisty cios"
+  },
+  {
+   "Language": 19,
+   "Text": "FireBlow"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09ab\u09be\u09af\u09bc\u09be\u09b0\u09ac\u09cd\u09b2\u09cb"
+  },
+  {
+   "Language": 21,
+   "Text": "FireBlow"
+  },
+  {
+   "Language": 22,
+   "Text": "FireBlow"
+  },
+  {
+   "Language": 23,
+   "Text": "FireBlow"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2b\u0d2f\u0d7c\u0d2c\u0d4d\u0d32\u0d4b"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092b\u093e\u092f\u0930\u092c\u094d\u0932\u094b"
+  },
+  {
+   "Language": 26,
+   "Text": "FireBlow"
+  },
+  {
+   "Language": 27,
+   "Text": "FireBlow"
+  },
+  {
+   "Language": 28,
+   "Text": "FireBlow"
+  }
+ ]
+}

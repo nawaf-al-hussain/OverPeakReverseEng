@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "COMPLETED",
+ "DefaultText": "<b>COMPLETED</b>",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "<b>COMPLETED</b>"
+  },
+  {
+   "Language": 2,
+   "Text": "<b>COMPLETO</b>"
+  },
+  {
+   "Language": 3,
+   "Text": "<b>COMPLETO</b>"
+  },
+  {
+   "Language": 4,
+   "Text": "<b>COMPLETED</b>"
+  },
+  {
+   "Language": 5,
+   "Text": "<b>\u5b8c\u4e86</b>"
+  },
+  {
+   "Language": 6,
+   "Text": "<b>\uc644\ub8cc</b>"
+  },
+  {
+   "Language": 7,
+   "Text": "<b>COMPLETED</b>"
+  },
+  {
+   "Language": 8,
+   "Text": "<b>COMPLET</b>"
+  },
+  {
+   "Language": 9,
+   "Text": "<b>SELESAI</b>"
+  },
+  {
+   "Language": 10,
+   "Text": "<b>TAMAMLANDI</b>"
+  },
+  {
+   "Language": 11,
+   "Text": "<b>\u0e40\u0e2a\u0e23\u0e47\u0e08\u0e2a\u0e21\u0e1a\u0e39\u0e23\u0e13\u0e4c</b>"
+  },
+  {
+   "Language": 12,
+   "Text": "<b>COMPLETED</b>"
+  },
+  {
+   "Language": 13,
+   "Text": "<b>\u0627\u0643\u062a\u0645\u0627\u0644</b>"
+  },
+  {
+   "Language": 14,
+   "Text": "<b>COMPLETED</b>"
+  },
+  {
+   "Language": 15,
+   "Text": "<b>\u0bae\u0bc1\u0bb4\u0bc1\u0bae\u0bc8 </b>"
+  },
+  {
+   "Language": 16,
+   "Text": "<b>COMPLETED</b>"
+  },
+  {
+   "Language": 17,
+   "Text": "<b>COMPLETO</b>"
+  },
+  {
+   "Language": 18,
+   "Text": "<b>KOMPLETED</b>"
+  },
+  {
+   "Language": 19,
+   "Text": "<b>COMPLETED</b>"
+  },
+  {
+   "Language": 20,
+   "Text": "<b>COMPLETED</b>"
+  },
+  {
+   "Language": 21,
+   "Text": "<b>COMPLETED</b>"
+  },
+  {
+   "Language": 22,
+   "Text": "<b>COMPLETED</b>"
+  },
+  {
+   "Language": 23,
+   "Text": "<b>COMPLETED</b>"
+  },
+  {
+   "Language": 24,
+   "Text": "<b>\u0d15\u0d02\u0d2a\u0d4d\u0d32\u0d40\u0d31\u0d4d\u0d31\u0d21\u0d4d</b>"
+  },
+  {
+   "Language": 25,
+   "Text": "<b>COMPLETED</b>"
+  },
+  {
+   "Language": 26,
+   "Text": "<b>COMPLETED</b>"
+  },
+  {
+   "Language": 27,
+   "Text": "<b>COMPLETED</b>"
+  },
+  {
+   "Language": 28,
+   "Text": "<b>COMPLETED</b>"
+  }
+ ]
+}

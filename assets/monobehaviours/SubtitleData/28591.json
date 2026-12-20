@@ -1,0 +1,39 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "Male_03 (Panicing) (0)",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 2791
+ },
+ "subtitles": [
+  {
+   "_time": 0.1629955917596817,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26884
+   }
+  },
+  {
+   "_time": 0.6275787353515625,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26731
+   }
+  },
+  {
+   "_time": 0.813246488571167,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27806
+   }
+  }
+ ]
+}

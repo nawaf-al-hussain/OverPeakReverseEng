@@ -1,0 +1,42 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 11394
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 36809211904
+ },
+ "m_Name": "",
+ "asset": {
+  "m_FileID": 0,
+  "m_PathID": 28281
+ },
+ "meshFilter": {
+  "m_FileID": 0,
+  "m_PathID": 21416
+ },
+ "targetRenderer": {
+  "m_FileID": 0,
+  "m_PathID": 21181
+ },
+ "useDirectSharedMaterial": 0,
+ "playOnRuntime": 1,
+ "loop": 0,
+ "playbackSpeed": 1.0,
+ "startTime": 0.0,
+ "startDelay": 0.0,
+ "autoDestroy": 1,
+ "autoDestroyDelay": 0.0,
+ "syncWithLegacyAnimation": 0,
+ "legacyAnimation": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "useFadeDistance": 1,
+ "fadeDistanceProperty": "_FadeDistance",
+ "fadeDistance": 500.0,
+ "fadeStartNormalized": 0.699999988079071,
+ "fadeEndNormalized": 1.0
+}

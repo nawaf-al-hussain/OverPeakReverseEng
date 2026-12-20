@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_02 (Cursing) (1) (1)",
+ "DefaultText": "My insurance bill is high enough already",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6211\u7684\u4fdd\u9669\u8d39\u5df2\u7ecf\u591f\u9ad8\u4e86"
+  },
+  {
+   "Language": 2,
+   "Text": "Mi factura de seguro ya es lo suficientemente alta"
+  },
+  {
+   "Language": 3,
+   "Text": "Minha conta de seguro j\u00e1 \u00e9 alta o suficiente"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041c\u043e\u0439 \u0441\u0447\u0435\u0442 \u0437\u0430 \u0441\u0442\u0440\u0430\u0445\u043e\u0432\u043a\u0443 \u0443\u0436\u0435 \u0434\u043e\u0441\u0442\u0430\u0442\u043e\u0447\u043d\u043e \u0432\u044b\u0441\u043e\u043a"
+  },
+  {
+   "Language": 5,
+   "Text": "\u79c1\u306e\u4fdd\u967a\u8acb\u6c42\u984d\u306f\u3059\u3067\u306b\u5341\u5206\u306a\u984d\u3067\u3059"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub0b4 \ubcf4\ud5d8\ub8cc\ub294 \uc774\ubbf8 \ucda9\ubd84\ud788 \ub192\uc2b5\ub2c8\ub2e4"
+  },
+  {
+   "Language": 7,
+   "Text": "Meine Versicherungsrechnung ist bereits hoch genug"
+  },
+  {
+   "Language": 8,
+   "Text": "Ma facture d\u2019assurance est d\u00e9j\u00e0 assez \u00e9lev\u00e9e"
+  },
+  {
+   "Language": 9,
+   "Text": "Tagihan asuransi saya sudah cukup tinggi"
+  },
+  {
+   "Language": 10,
+   "Text": "Sigorta faturam zaten yeterince y\u00fcksek"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e04\u0e48\u0e32\u0e1b\u0e23\u0e30\u0e01\u0e31\u0e19\u0e02\u0e2d\u0e07\u0e09\u0e31\u0e19\u0e2a\u0e39\u0e07\u0e1e\u0e2d\u0e41\u0e25\u0e49\u0e27"
+  },
+  {
+   "Language": 12,
+   "Text": "H\u00f3a \u0111\u01a1n b\u1ea3o hi\u1ec3m c\u1ee7a t\u00f4i \u0111\u00e3 \u0111\u1ee7 cao r\u1ed3i"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0641\u0627\u062a\u0648\u0631\u0629 \u0627\u0644\u062a\u0623\u0645\u064a\u0646 \u0627\u0644\u062e\u0627\u0635\u0629 \u0628\u064a \u0645\u0631\u062a\u0641\u0639\u0629 \u0628\u0645\u0627 \u064a\u0643\u0641\u064a \u0628\u0627\u0644\u0641\u0639\u0644"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092e\u0947\u0930\u093e \u092c\u0940\u092e\u093e \u092c\u093f\u0932 \u092a\u0939\u0932\u0947 \u0938\u0947 \u0939\u0940 \u0915\u093e\u092b\u0940 \u0905\u0927\u093f\u0915 \u0939\u0948"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b8e\u0ba9\u0ba4\u0bc1 \u0b95\u0bbe\u0baa\u0bcd\u0baa\u0bc0\u0b9f\u0bcd\u0b9f\u0bc1 \u0baa\u0bbf\u0bb2\u0bcd \u0b8f\u0bb1\u0bcd\u0b95\u0ba9\u0bb5\u0bc7 \u0baa\u0bcb\u0ba4\u0bc1\u0bae\u0bbe\u0ba9 \u0b85\u0bb3\u0bb5\u0bc1 \u0b85\u0ba4\u0bbf\u0b95\u0bae\u0bbe\u0b95 \u0b89\u0bb3\u0bcd\u0bb3\u0ba4\u0bc1"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d7\u05e9\u05d1\u05d5\u05df \u05d4\u05d1\u05d9\u05d8\u05d5\u05d7 \u05e9\u05dc\u05d9 \u05de\u05e1\u05e4\u05d9\u05e7 \u05d2\u05d1\u05d5\u05d4 \u05db\u05d1\u05e8"
+  },
+  {
+   "Language": 17,
+   "Text": "La mia fattura assicurativa \u00e8 gi\u00e0 abbastanza alta"
+  },
+  {
+   "Language": 18,
+   "Text": "M\u00f3j rachunek za ubezpieczenie jest ju\u017c wystarczaj\u0105co wysoki"
+  },
+  {
+   "Language": 19,
+   "Text": "Bil insurans saya sudah cukup tinggi"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09ae\u09be\u09b0 \u09ac\u09c0\u09ae\u09be \u09ac\u09bf\u09b2 \u0987\u09a4\u09bf\u09ae\u09a7\u09cd\u09af\u09c7\u0987 \u09af\u09a5\u09c7\u09b7\u09cd\u099f \u09ac\u09c7\u09b6\u09bf"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1000\u103b\u103d\u1014\u103a\u102f\u1015\u103a\u104f \u1021\u102c\u1019\u1001\u1036\u1004\u103d\u1031\u101e\u100a\u103a \u101c\u102f\u1036\u101c\u1031\u102c\u1000\u103a\u1014\u1031\u1015\u103c\u102e\u1016\u103c\u1005\u103a\u101e\u100a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Moj ra\u010dun za osiguranje ve\u0107 je dovoljno visok"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039f \u03bb\u03bf\u03b3\u03b1\u03c1\u03b9\u03b1\u03c3\u03bc\u03cc\u03c2 \u03b1\u03c3\u03c6\u03ac\u03bb\u03b9\u03c3\u03ae\u03c2 \u03bc\u03bf\u03c5 \u03b5\u03af\u03bd\u03b1\u03b9 \u03ae\u03b4\u03b7 \u03b1\u03c1\u03ba\u03b5\u03c4\u03ac \u03c5\u03c8\u03b7\u03bb\u03cc\u03c2"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d0e\u0d7b\u0d4d\u0d31\u0d46 \u0d07\u0d7b\u0d37\u0d41\u0d31\u0d7b\u0d38\u0d4d \u0d2c\u0d3f\u0d7d \u0d07\u0d24\u0d3f\u0d28\u0d15\u0d02 \u0d24\u0d28\u0d4d\u0d28\u0d46 \u0d09\u0d2f\u0d7c\u0d28\u0d4d\u0d28\u0d24\u0d3e\u0d23\u0d4d"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092e\u0947\u0930\u094b \u092c\u0940\u092e\u093e \u092c\u093f\u0932 \u092a\u0939\u093f\u0932\u0947 \u0928\u0948 \u092a\u0930\u094d\u092f\u093e\u092a\u094d\u0924 \u091b"
+  },
+  {
+   "Language": 26,
+   "Text": "Factura mea de asigurare este deja suficient de mare"
+  },
+  {
+   "Language": 27,
+   "Text": "Ang aking insurance bill ay sapat na mataas na"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041c\u0456\u0439 \u0441\u0442\u0440\u0430\u0445\u043e\u0432\u0438\u0439 \u0440\u0430\u0445\u0443\u043d\u043e\u043a \u0443\u0436\u0435 \u0434\u043e\u0441\u0438\u0442\u044c \u0432\u0435\u043b\u0438\u043a\u0438\u0439"
+  }
+ ]
+}

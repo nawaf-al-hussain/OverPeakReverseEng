@@ -1,0 +1,67 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 13438550016
+ },
+ "m_Name": "Melee Combat",
+ "unique_id": "_melee",
+ "Title": {
+  "m_FileID": 0,
+  "m_PathID": 29396
+ },
+ "Icon": {
+  "m_FileID": 0,
+  "m_PathID": 2988
+ },
+ "PreviewVideo": {
+  "m_FileID": 0,
+  "m_PathID": 3098
+ },
+ "Levels": [
+  {
+   "Description": {
+    "m_FileID": 0,
+    "m_PathID": 29891
+   },
+   "Tail": " 10%",
+   "Cost": 600
+  },
+  {
+   "Description": {
+    "m_FileID": 0,
+    "m_PathID": 29891
+   },
+   "Tail": " 20%",
+   "Cost": 1200
+  },
+  {
+   "Description": {
+    "m_FileID": 0,
+    "m_PathID": 29891
+   },
+   "Tail": " 30%",
+   "Cost": 2200
+  },
+  {
+   "Description": {
+    "m_FileID": 0,
+    "m_PathID": 29891
+   },
+   "Tail": " 40%",
+   "Cost": 3600
+  },
+  {
+   "Description": {
+    "m_FileID": 0,
+    "m_PathID": 29891
+   },
+   "Tail": " 50%",
+   "Cost": 5400
+  }
+ ]
+}

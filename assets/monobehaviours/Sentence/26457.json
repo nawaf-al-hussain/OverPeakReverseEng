@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Crime2 (1)",
+ "DefaultText": "YOU!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4f60\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1T\u00fa!"
+  },
+  {
+   "Language": 3,
+   "Text": "VOC\u00ca!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0422\u042b!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u3042\u306a\u305f!"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub2f9\uc2e0!"
+  },
+  {
+   "Language": 7,
+   "Text": "SIE!"
+  },
+  {
+   "Language": 8,
+   "Text": "VOUS\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "ANDA!"
+  },
+  {
+   "Language": 10,
+   "Text": "S\u0130Z!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e04\u0e38\u0e13!"
+  },
+  {
+   "Language": 12,
+   "Text": "B\u1ea0N!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0623\u0646\u062a!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0906\u092a!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05ea\u05d4!"
+  },
+  {
+   "Language": 17,
+   "Text": "TU!"
+  },
+  {
+   "Language": 18,
+   "Text": "TY!"
+  },
+  {
+   "Language": 19,
+   "Text": "ANDA!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09aa\u09a8\u09bf!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1019\u1004\u103a\u1038\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "TI!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0395\u03a3\u03a5!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d7e!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u092a\u093e\u0908!"
+  },
+  {
+   "Language": 26,
+   "Text": "TU!"
+  },
+  {
+   "Language": 27,
+   "Text": "IKAW!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0422\u0418!"
+  }
+ ]
+}

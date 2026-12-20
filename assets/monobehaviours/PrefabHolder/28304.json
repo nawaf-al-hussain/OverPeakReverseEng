@@ -1,0 +1,395 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 31826378752
+ },
+ "m_Name": "PrefabHolder[Destruction]",
+ "containers": [
+  {
+   "ID": "AirVehicle",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 6713
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 4597
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 6716
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 6718
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 6715
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 6714
+    }
+   ]
+  },
+  {
+   "ID": "Building",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 7362
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 8944
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 4299
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 6902
+    }
+   ]
+  },
+  {
+   "ID": "Props",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 9347
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 8466
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 7076
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 10322
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 7805
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 11713
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 4499
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 9600
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 7354
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 4909
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 7665
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 9235
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 11242
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 4409
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 4528
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 11972
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 8547
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 12134
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 10433
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 11441
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 5435
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 6181
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 5273
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 8320
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 6038
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 9961
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 11256
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 12154
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 5887
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 9800
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 6678
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 6933
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 5151
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 5037
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 3329
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 7199
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 5610
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 8971
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 5238
+    }
+   ]
+  },
+  {
+   "ID": "Signs",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 4669
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 7334
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 4884
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 6812
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 4566
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 9177
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 4436
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 9680
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 11394
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 11536
+    }
+   ]
+  },
+  {
+   "ID": "Umbrella",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 8378
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 5881
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 8378
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 11482
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 8378
+    }
+   ]
+  },
+  {
+   "ID": "Vehicle",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 11777
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 3345
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 6406
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 6263
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 5863
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 8665
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 3344
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 5605
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 6073
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 7824
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 11778
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 5526
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 5527
+    }
+   ]
+  },
+  {
+   "ID": "WaterVehicles",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 6717
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 6717
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 6711
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 6712
+    }
+   ]
+  },
+  {
+   "ID": "Specials",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 10813
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 12154
+    }
+   ]
+  },
+  {
+   "ID": "Birds",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 11508
+    }
+   ]
+  }
+ ]
+}

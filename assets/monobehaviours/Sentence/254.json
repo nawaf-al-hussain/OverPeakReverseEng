@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Auth_ConfirmLogout (Title)",
+ "DefaultText": "Log Out?",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u9000\u51fa\u767b\u5f55\uff1f"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00bfCerrar sesi\u00f3n?"
+  },
+  {
+   "Language": 3,
+   "Text": "Sair da conta?"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0412\u044b\u0439\u0442\u0438 \u0438\u0437 \u0430\u043a\u043a\u0430\u0443\u043d\u0442\u0430?"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30ed\u30b0\u30a2\u30a6\u30c8\u3057\u307e\u3059\u304b\uff1f"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub85c\uadf8\uc544\uc6c3\ud560\uae4c\uc694?"
+  },
+  {
+   "Language": 7,
+   "Text": "Abmelden?"
+  },
+  {
+   "Language": 8,
+   "Text": "Se d\u00e9connecter ?"
+  },
+  {
+   "Language": 9,
+   "Text": "Keluar dari Akun?"
+  },
+  {
+   "Language": 10,
+   "Text": "\u00c7\u0131k\u0131\u015f Yap\u0131ls\u0131n m\u0131?"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2d\u0e2d\u0e01\u0e08\u0e32\u0e01\u0e23\u0e30\u0e1a\u0e1a?"
+  },
+  {
+   "Language": 12,
+   "Text": "\u0110\u0103ng xu\u1ea5t?"
+  },
+  {
+   "Language": 13,
+   "Text": "\u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062e\u0631\u0648\u062c\u061f"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0932\u0949\u0917 \u0906\u0909\u091f \u0915\u0930\u0947\u0902?"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bb5\u0bc6\u0bb3\u0bbf\u0baf\u0bc7\u0bb1\u0bb5\u0bbe?"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05dc\u05d4\u05ea\u05e0\u05ea\u05e7?"
+  },
+  {
+   "Language": 17,
+   "Text": "Disconnettersi?"
+  },
+  {
+   "Language": 18,
+   "Text": "Wylogowa\u0107 si\u0119?"
+  },
+  {
+   "Language": 19,
+   "Text": "Log Keluar?"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b2\u0997\u0986\u0989\u099f \u0995\u09b0\u09ac\u09c7\u09a8?"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u1000\u1031\u102c\u1004\u1037\u103a\u1019\u103e \u1011\u103d\u1000\u103a\u1019\u101c\u102c\u1038\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Odjaviti se?"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0391\u03c0\u03bf\u03c3\u03cd\u03bd\u03b4\u03b5\u03c3\u03b7;"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d32\u0d4b\u0d17\u0d4d \u0d14\u0d1f\u0d4d\u0d1f\u0d4d \u0d1a\u0d46\u0d2f\u0d4d\u0d2f\u0d23\u0d4b?"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0932\u0917\u0906\u0909\u091f \u0917\u0930\u094d\u0928\u0947?"
+  },
+  {
+   "Language": 26,
+   "Text": "Te deconectezi?"
+  },
+  {
+   "Language": 27,
+   "Text": "Mag-log Out?"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u0438\u0439\u0442\u0438 \u0437 \u043e\u0431\u043b\u0456\u043a\u043e\u0432\u043e\u0433\u043e \u0437\u0430\u043f\u0438\u0441\u0443?"
+  }
+ ]
+}

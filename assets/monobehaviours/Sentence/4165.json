@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Seq10A_StartLab (0)",
+ "DefaultText": "Found you bastards...",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u53d1\u73b0\u4f60\u4eec\u8fd9\u4e9b\u6df7\u86cb..."
+  },
+  {
+   "Language": 2,
+   "Text": "Los encontr\u00e9 bastardos..."
+  },
+  {
+   "Language": 3,
+   "Text": "Encontrei voc\u00eas, bastardos..."
+  },
+  {
+   "Language": 4,
+   "Text": "\u041d\u0430\u0448\u0451\u043b \u0432\u0430\u0441, \u0443\u0431\u043b\u044e\u0434\u043a\u0438..."
+  },
+  {
+   "Language": 5,
+   "Text": "\u898b\u3064\u304b\u3063\u305f\u3088\u3001\u91ce\u90ce\u3069\u3082\u2026"
+  },
+  {
+   "Language": 6,
+   "Text": "\ucc3e\uc558\uc5b4 \uc0c8\ub07c\ub4e4\uc544..."
+  },
+  {
+   "Language": 7,
+   "Text": "Habt euch gefunden, Bastarde..."
+  },
+  {
+   "Language": 8,
+   "Text": "Vous avez trouv\u00e9, salauds..."
+  },
+  {
+   "Language": 9,
+   "Text": "Menemukanmu bajingan..."
+  },
+  {
+   "Language": 10,
+   "Text": "Sizi buldum pi\u00e7ler..."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e08\u0e2d\u0e41\u0e25\u0e49\u0e27\u0e44\u0e2d\u0e49\u0e2a\u0e32\u0e23\u0e40\u0e25\u0e27..."
+  },
+  {
+   "Language": 12,
+   "Text": "T\u00ecm th\u1ea5y r\u1ed3i l\u0169 kh\u1ed1n n\u1ea1n..."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0648\u062c\u062f\u062a\u0643\u0645 \u0623\u064a\u0647\u0627 \u0627\u0644\u0623\u0648\u063a\u0627\u062f..."
+  },
+  {
+   "Language": 14,
+   "Text": "\u092e\u093f\u0932 \u0917\u092f\u093e \u0915\u092e\u0940\u0928\u094b\u0902..."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0baa\u0bbe\u0bb8\u0bcd\u0b9f\u0bb0\u0bcd\u0b9f\u0bcd\u0bb8\u0bcd..."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05de\u05e6\u05d0\u05ea\u05d9 \u05d0\u05d5\u05ea\u05da \u05de\u05de\u05d6\u05e8\u05d9\u05dd..."
+  },
+  {
+   "Language": 17,
+   "Text": "Vi ho trovati, bastardi..."
+  },
+  {
+   "Language": 18,
+   "Text": "Znalaz\u0142em was, dranie..."
+  },
+  {
+   "Language": 19,
+   "Text": "Terjumpa kamu keparat..."
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a4\u09cb\u09ae\u09be\u0995\u09c7 \u099c\u09be\u09b0\u099c \u0996\u09c1\u0981\u099c\u09c7 \u09aa\u09c7\u09af\u09bc\u09c7\u099b\u09bf..."
+  },
+  {
+   "Language": 21,
+   "Text": "\u1019\u1004\u103a\u1038\u1000\u102d\u102f \u101c\u1030\u101a\u102f\u1010\u103a\u1019\u102c\u1010\u103d\u1031 \u1010\u103d\u1031\u1037\u1010\u101a\u103a..."
+  },
+  {
+   "Language": 22,
+   "Text": "Na\u0161ao sam vas gadovi..."
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a3\u03b1\u03c2 \u03b2\u03c1\u03ae\u03ba\u03b1 \u03ba\u03b1\u03b8\u03ac\u03c1\u03bc\u03b1\u03c4\u03b1..."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d33\u0d46 \u0d24\u0d46\u0d23\u0d4d\u0d1f\u0d3f\u0d15\u0d33\u0d46 \u0d15\u0d23\u0d4d\u0d1f\u0d46\u0d24\u0d4d\u0d24\u0d3f..."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u093f\u092e\u0940\u0932\u093e\u0908 \u0939\u0930\u093e\u092e\u0940 \u092d\u0947\u091f\u094d\u091f\u093e\u090f..."
+  },
+  {
+   "Language": 26,
+   "Text": "V-am g\u0103sit nenoroci\u021bi..."
+  },
+  {
+   "Language": 27,
+   "Text": "Natagpuan kayong mga bastos..."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0417\u043d\u0430\u0439\u0448\u043e\u0432 \u0432\u0430\u0441, \u0432\u0438\u0440\u043e\u0434\u043a\u0438..."
+  }
+ ]
+}

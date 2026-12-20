@@ -1,0 +1,40 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 545
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 469762048
+ },
+ "m_Name": "",
+ "EntryPreset": {
+  "m_FileID": 0,
+  "m_PathID": 85066
+ },
+ "Content": {
+  "m_FileID": 0,
+  "m_PathID": 84873
+ },
+ "Scroll": {
+  "m_FileID": 0,
+  "m_PathID": 91222
+ },
+ "PreviewContainer": {
+  "m_FileID": 0,
+  "m_PathID": 217
+ },
+ "PreviewVideoImage": {
+  "m_FileID": 0,
+  "m_PathID": 85547
+ },
+ "DescriptionText": {
+  "m_FileID": 0,
+  "m_PathID": 85092
+ },
+ "ViewButton": {
+  "m_FileID": 0,
+  "m_PathID": 84994
+ }
+}

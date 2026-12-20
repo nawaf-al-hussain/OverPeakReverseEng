@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Whyalive_Borah (4)",
+ "DefaultText": "Remember you?!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u8fd8\u8bb0\u5f97\u4f60\u5417\uff1f\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00bfTe acuerdas?"
+  },
+  {
+   "Language": 3,
+   "Text": "Lembra de voc\u00ea?!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041f\u043e\u043c\u043d\u0438\u0448\u044c?!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u899a\u3048\u3066\u3044\u307e\u3059\u304b?!"
+  },
+  {
+   "Language": 6,
+   "Text": "\uae30\uc5b5\ud558\uc2dc\ub098\uc694?!"
+  },
+  {
+   "Language": 7,
+   "Text": "Erinnerst du dich?!"
+  },
+  {
+   "Language": 8,
+   "Text": "Vous vous souvenez de vous ?!"
+  },
+  {
+   "Language": 9,
+   "Text": "Ingat kamu?!"
+  },
+  {
+   "Language": 10,
+   "Text": "Sizi hat\u0131rlad\u0131n\u0131z m\u0131?!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e08\u0e33\u0e44\u0e14\u0e49\u0e21\u0e31\u0e49\u0e22?!"
+  },
+  {
+   "Language": 12,
+   "Text": "B\u1ea1n c\u00f3 nh\u1edb kh\u00f4ng?!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0647\u0644 \u062a\u0630\u0643\u0631\u064a\u0646\u0643\u061f!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0906\u092a\u0915\u094b \u092f\u093e\u0926 \u0939\u0948?!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bc1\u0b95\u0bcd\u0b95\u0bc1 \u0ba8\u0bbf\u0ba9\u0bc8\u0bb5\u0bbf\u0bb0\u0bc1\u0b95\u0bcd\u0b95\u0bbf\u0bb1\u0ba4\u0bbe?!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d6\u05d5\u05db\u05e8\u05d9\u05dd \u05d0\u05d5\u05ea\u05da?!"
+  },
+  {
+   "Language": 17,
+   "Text": "Ti ricordi?!"
+  },
+  {
+   "Language": 18,
+   "Text": "Pami\u0119tasz Ci\u0119?!"
+  },
+  {
+   "Language": 19,
+   "Text": "Ingat awak?!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09aa\u09a8\u09be\u0995\u09c7 \u09ae\u09a8\u09c7 \u0986\u099b\u09c7?!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1019\u1004\u103a\u1038\u1000\u102d\u102f \u1019\u103e\u1010\u103a\u1019\u102d\u101c\u102c\u1038\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Sje\u0107ate li se?!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a3\u03b5 \u03b8\u03c5\u03bc\u03ac\u03c3\u03b1\u03b9;!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d33\u0d46 \u0d13\u0d7c\u0d15\u0d4d\u0d15\u0d41\u0d28\u0d4d\u0d28\u0d41\u0d23\u0d4d\u0d1f\u0d4b?!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u092a\u093e\u0908\u0902\u0932\u093e\u0908 \u092f\u093e\u0926 \u091b?!"
+  },
+  {
+   "Language": 26,
+   "Text": "V\u0103 aminti\u021bi?!"
+  },
+  {
+   "Language": 27,
+   "Text": "Naalala mo?!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u0438 \u043f\u0430\u043c'\u044f\u0442\u0430\u0454\u0442\u0435?!"
+  }
+ ]
+}

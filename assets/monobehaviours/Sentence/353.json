@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "LUCKY DRAW TITLE",
+ "DefaultText": "LUCKY DRAW",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u62bd\u5956"
+  },
+  {
+   "Language": 2,
+   "Text": "SORTEO DE LA SUERTE"
+  },
+  {
+   "Language": 3,
+   "Text": "SORTEIO DE SORTE"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0423\u0414\u0410\u0427\u041d\u042b\u0419 \u0420\u041e\u0417\u042b\u0413\u0420\u042b\u0428"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30e9\u30c3\u30ad\u30fc\u30c9\u30ed\u30fc"
+  },
+  {
+   "Language": 6,
+   "Text": "\ud589\uc6b4\uad8c \ucd94\ucca8"
+  },
+  {
+   "Language": 7,
+   "Text": "GL\u00dcCKLICHE VERLOSUNG"
+  },
+  {
+   "Language": 8,
+   "Text": "TIRAGE CHANCE\nCombinaison"
+  },
+  {
+   "Language": 9,
+   "Text": "Setelan"
+  },
+  {
+   "Language": 10,
+   "Text": "\u015eANSLI \u00c7EK\u0130L\u0130\u015e"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e01\u0e32\u0e23\u0e08\u0e31\u0e1a\u0e23\u0e32\u0e07\u0e27\u0e31\u0e25\n\u0e1b\u0e25\u0e14\u0e25\u0e47\u0e2d\u0e04\u0e0a\u0e38\u0e14"
+  },
+  {
+   "Language": 12,
+   "Text": "R\u00daT MAY M\u1eaeN"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0642\u0631\u0639\u0629 \u0645\u062d\u0638\u0648\u0638\u0629\n\u062a\u0645 \u0641\u062a\u062d \u0628\u062f\u0644\u0629"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0932\u0915\u0940 \u0921\u094d\u0930\u093e"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bb2\u0b95\u0bcd\u0b95\u0bbf \u0b9f\u0bbf\u0bb0\u0bbe"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05d2\u05e8\u05dc\u05ea \u05de\u05d6\u05dc\n\u05d7\u05dc\u05d9\u05e4\u05d4"
+  },
+  {
+   "Language": 17,
+   "Text": "ESTRAZIONE FORTUNATA"
+  },
+  {
+   "Language": 18,
+   "Text": "SZCZ\u0118\u015aLIWE LOSOWANIE"
+  },
+  {
+   "Language": 19,
+   "Text": "CABUTAN BERTUAH"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b2\u09be\u0995\u09bf \u09a1\u09cd\u09b0"
+  },
+  {
+   "Language": 21,
+   "Text": "LUCKY Draw"
+  },
+  {
+   "Language": 22,
+   "Text": "SRETNO IZVLA\u010cENJE"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a4\u03a5\u03a7\u0395\u03a1\u0397 \u039a\u039b\u0397\u03a1\u03a9\u03a3\u0397"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d32\u0d15\u0d4d\u0d15\u0d3f \u0d21\u0d4d\u0d30\u0d4b"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0932\u0915\u0940 \u0921\u094d\u0930"
+  },
+  {
+   "Language": 26,
+   "Text": "EXTRAGERE"
+  },
+  {
+   "Language": 27,
+   "Text": "LUCKY DRAW\nNAKA-unlock ang"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u0414\u0410\u0427\u0418\u0419 \u0420\u041e\u0417\u0406\u0413\u0420\u0410\u0428"
+  }
+ ]
+}

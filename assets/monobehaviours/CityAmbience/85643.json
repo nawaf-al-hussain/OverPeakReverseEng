@@ -1,0 +1,55 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 617
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 14059307008
+ },
+ "m_Name": "",
+ "NightSwitch_AudioArea": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 85220
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 85602
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 85590
+  }
+ ],
+ "PeopleMurmuringAmb": {
+  "m_FileID": 0,
+  "m_PathID": 83584
+ },
+ "RainAmbience": {
+  "m_FileID": 0,
+  "m_PathID": 83590
+ },
+ "RainVolume": 0.5,
+ "LightingSFX": {
+  "m_FileID": 0,
+  "m_PathID": 83598
+ },
+ "LightningVolume": 0.699999988079071,
+ "LightningPitchRange": {
+  "x": 0.949999988079071,
+  "y": 1.0499999523162842
+ },
+ "RainAmbienceThreshold": 0.75,
+ "RainFadeSpeed": 0.25,
+ "actionMusicSource": {
+  "m_FileID": 0,
+  "m_PathID": 83601
+ },
+ "ActionMusicVolume": 0.5,
+ "ActionMusicFadeIn": 0.5,
+ "ActionMusicFadeOut": 2.0,
+ "ForceMuteActionMusic": 0,
+ "ForcePlayActionMusic": 0
+}

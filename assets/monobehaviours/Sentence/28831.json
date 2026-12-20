@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Blank (Name)",
+ "DefaultText": "BLANK.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5e03\u5170\u514b."
+  },
+  {
+   "Language": 2,
+   "Text": "BLANK."
+  },
+  {
+   "Language": 3,
+   "Text": "BLANK."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0411\u041b\u042d\u041d\u041a."
+  },
+  {
+   "Language": 5,
+   "Text": "\u30d6\u30e9\u30f3\u30af."
+  },
+  {
+   "Language": 6,
+   "Text": "\ube14\ub7ad\ud06c."
+  },
+  {
+   "Language": 7,
+   "Text": "BLANK."
+  },
+  {
+   "Language": 8,
+   "Text": "BLANK."
+  },
+  {
+   "Language": 9,
+   "Text": "BLANK."
+  },
+  {
+   "Language": 10,
+   "Text": "BLANK."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e41\u0e1a\u0e25\u0e07\u0e01\u0e4c."
+  },
+  {
+   "Language": 12,
+   "Text": "BLANK."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0628\u0644\u0627\u0646\u0643."
+  },
+  {
+   "Language": 14,
+   "Text": "\u092c\u094d\u0932\u0948\u0902\u0915."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0baa\u0bbf\u0bb3\u0bbe\u0b99\u0bcd\u0b95\u0bcd."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d1\u05dc\u05d0\u05e0\u05e7."
+  },
+  {
+   "Language": 17,
+   "Text": "BLANK."
+  },
+  {
+   "Language": 18,
+   "Text": "BLANK."
+  },
+  {
+   "Language": 19,
+   "Text": "BLANK."
+  },
+  {
+   "Language": 20,
+   "Text": "BLANK."
+  },
+  {
+   "Language": 21,
+   "Text": "BLANK."
+  },
+  {
+   "Language": 22,
+   "Text": "BLANK."
+  },
+  {
+   "Language": 23,
+   "Text": "BLANK."
+  },
+  {
+   "Language": 24,
+   "Text": "BLANK."
+  },
+  {
+   "Language": 25,
+   "Text": "BLANK."
+  },
+  {
+   "Language": 26,
+   "Text": "BLANK."
+  },
+  {
+   "Language": 27,
+   "Text": "BLANK."
+  },
+  {
+   "Language": 28,
+   "Text": "BLANK."
+  }
+ ]
+}

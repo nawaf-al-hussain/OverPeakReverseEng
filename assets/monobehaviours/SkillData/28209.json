@@ -1,0 +1,67 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 13438550016
+ },
+ "m_Name": "Charge Punch",
+ "unique_id": "_charge_punch",
+ "Title": {
+  "m_FileID": 0,
+  "m_PathID": 29854
+ },
+ "Icon": {
+  "m_FileID": 0,
+  "m_PathID": 2983
+ },
+ "PreviewVideo": {
+  "m_FileID": 0,
+  "m_PathID": 3097
+ },
+ "Levels": [
+  {
+   "Description": {
+    "m_FileID": 0,
+    "m_PathID": 26273
+   },
+   "Tail": " 5%",
+   "Cost": 1200
+  },
+  {
+   "Description": {
+    "m_FileID": 0,
+    "m_PathID": 26273
+   },
+   "Tail": " 10%",
+   "Cost": 2000
+  },
+  {
+   "Description": {
+    "m_FileID": 0,
+    "m_PathID": 26273
+   },
+   "Tail": " 15%",
+   "Cost": 3200
+  },
+  {
+   "Description": {
+    "m_FileID": 0,
+    "m_PathID": 26273
+   },
+   "Tail": " 20%",
+   "Cost": 4800
+  },
+  {
+   "Description": {
+    "m_FileID": 0,
+    "m_PathID": 26273
+   },
+   "Tail": " 25%",
+   "Cost": 7000
+  }
+ ]
+}

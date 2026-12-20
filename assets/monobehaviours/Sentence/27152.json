@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Researcher_1 (10)",
+ "DefaultText": "CODE RED!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u7ea2\u8272\u4ee3\u7801\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1C\u00d3DIGO ROJO!"
+  },
+  {
+   "Language": 3,
+   "Text": "C\u00d3DIGO VERMELHO!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041a\u041e\u0414 \u041a\u0420\u0410\u0421\u041d\u042b\u0419!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30b3\u30fc\u30c9\u30ec\u30c3\u30c9!"
+  },
+  {
+   "Language": 6,
+   "Text": "\ucf54\ub4dc \ub808\ub4dc!"
+  },
+  {
+   "Language": 7,
+   "Text": "CODE ROT!"
+  },
+  {
+   "Language": 8,
+   "Text": "CODE ROUGE\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "KODE MERAH!"
+  },
+  {
+   "Language": 10,
+   "Text": "KOD KIRMIZI!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e23\u0e2b\u0e31\u0e2a\u0e2a\u0e35\u0e41\u0e14\u0e07!"
+  },
+  {
+   "Language": 12,
+   "Text": "\u0110\u1ece!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u0643\u0648\u062f \u0623\u062d\u0645\u0631!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0915\u094b\u0921 \u0932\u093e\u0932!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b95\u0bc1\u0bb1\u0bbf\u0baf\u0bc0\u0b9f\u0bc1 \u0b9a\u0bbf\u0bb5\u0baa\u0bcd\u0baa\u0bc1!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e7\u05d5\u05d3 \u05d0\u05d3\u05d5\u05dd!"
+  },
+  {
+   "Language": 17,
+   "Text": "CODICE ROSSO!"
+  },
+  {
+   "Language": 18,
+   "Text": "KOD CZERWONY!"
+  },
+  {
+   "Language": 19,
+   "Text": "KOD MERAH!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0995\u09cb\u09a1 \u09b2\u09be\u09b2!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1000\u102f\u1012\u103a\u1021\u1014\u102e\u101b\u1031\u102c\u1004\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "\u0160IFRA CRVENO!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039a\u03a9\u0394\u0399\u039a\u039f\u03a3 \u039a\u039f\u039a\u039a\u0399\u039d\u039f!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d15\u0d4b\u0d21\u0d4d \u0d1a\u0d41\u0d35\u0d2a\u0d4d\u0d2a\u0d4d!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0915\u094b\u0921 \u0930\u093e\u0924\u094b!"
+  },
+  {
+   "Language": 26,
+   "Text": "COD RO\u0218U!"
+  },
+  {
+   "Language": 27,
+   "Text": "CODE RED!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041a\u041e\u0414 \u0427\u0415\u0420\u0412\u041e\u041d\u0418\u0419!"
+  }
+ ]
+}

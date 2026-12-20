@@ -1,0 +1,94 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 28387049472
+ },
+ "m_Name": "ShakeHolder[Effects]",
+ "containers": [
+  {
+   "ID": "ScreenEffects",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 27936
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 27937
+    }
+   ]
+  },
+  {
+   "ID": "Destruction",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 27908
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 27909
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 27910
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 27945
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 27944
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 27943
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 27919
+    }
+   ]
+  },
+  {
+   "ID": "Generics",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 27927
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 27925
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 27924
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 27923
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 27926
+    }
+   ]
+  },
+  {
+   "ID": "Miscs",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 27938
+    }
+   ]
+  }
+ ]
+}

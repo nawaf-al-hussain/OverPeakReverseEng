@@ -1,0 +1,93 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 37832622080
+ },
+ "m_Name": "SkelBoss_Defeated",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 29003
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27601
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26240
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 30026
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26749
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29099
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28917
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27224
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26673
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28487
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28714
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27608
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28619
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27852
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29066
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29237
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26469
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 8412
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 33755758592
+ },
+ "m_Name": "",
+ "QuestType": 0,
+ "AutoStart": 1,
+ "Difficulty": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "QuestMarker": {
+  "m_FileID": 0,
+  "m_PathID": 30910
+ },
+ "currentState": 0,
+ "airWaypoint": {
+  "m_FileID": 0,
+  "m_PathID": 31325
+ },
+ "cutscene": {
+  "m_FileID": 0,
+  "m_PathID": 32242
+ },
+ "Victim": {
+  "m_FileID": 0,
+  "m_PathID": 31786
+ },
+ "fallScreenMarker": {
+  "m_FileID": 0,
+  "m_PathID": 31954
+ },
+ "medicScreenMarker": {
+  "m_FileID": 0,
+  "m_PathID": 31542
+ },
+ "questBarPrefab": {
+  "m_FileID": 0,
+  "m_PathID": 9590
+ },
+ "initialTimer": 60.0,
+ "catchDistanceThreshold": 100.0,
+ "biPlane": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

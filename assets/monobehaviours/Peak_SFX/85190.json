@@ -1,0 +1,340 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 221
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20703084544
+ },
+ "m_Name": "",
+ "Vocal": {
+  "m_FileID": 0,
+  "m_PathID": 83595
+ },
+ "CurseCounter": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 4378
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 4379
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 4380
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 4381
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 4382
+  }
+ ],
+ "SideQuestDialogue": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 4373
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 4374
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 4375
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 4376
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 4377
+  }
+ ],
+ "Wind": {
+  "audioSource": {
+   "m_FileID": 0,
+   "m_PathID": 83600
+  },
+  "Mute": 0,
+  "VelocitySmooth": 10.0,
+  "Volume": {
+   "x": 0.10000000149011612,
+   "y": 1.0
+  },
+  "MaxVolume": 1.0,
+  "UseVolumeCurve": 1,
+  "VolumeCurve": {
+   "m_Curve": [
+    {
+     "time": 0.0,
+     "value": 0.15000000596046448,
+     "inSlope": 0.0028996681794524193,
+     "outSlope": 0.0028996681794524193,
+     "weightedMode": 2,
+     "inWeight": 0.0,
+     "outWeight": 0.6979166269302368
+    },
+    {
+     "time": 1.0,
+     "value": 1.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0,
+     "weightedMode": 0,
+     "inWeight": 0.0,
+     "outWeight": 0.0
+    }
+   ],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  },
+  "VelocityVolumeMultiplier": 0.20000000298023224,
+  "Pitch": {
+   "x": 0.8999999761581421,
+   "y": 0.949999988079071
+  },
+  "PitchClamp": {
+   "x": 0.8999999761581421,
+   "y": 1.2000000476837158
+  },
+  "VelocityPitchMultiplier": 1.0
+ },
+ "SonicBoom": {
+  "category": "Effects",
+  "id": "Sonic",
+  "index": 0
+ },
+ "Generic_Footsteps": {
+  "SpawnCount": 15,
+  "clips": {
+   "category": "Foley",
+   "id": "Footsteps",
+   "index": 0
+  },
+  "volumeRange": {
+   "x": 0.800000011920929,
+   "y": 0.8999999761581421
+  },
+  "pitchRange": {
+   "x": 0.8999999761581421,
+   "y": 1.0
+  },
+  "spatialDistanceRange": {
+   "x": 0.0,
+   "y": 25.0
+  }
+ },
+ "Player_Footsteps": {
+  "SpawnCount": 7,
+  "clips": {
+   "category": "Foley",
+   "id": "Footsteps",
+   "index": 1
+  },
+  "volumeRange": {
+   "x": 0.699999988079071,
+   "y": 0.800000011920929
+  },
+  "pitchRange": {
+   "x": 0.8999999761581421,
+   "y": 1.0
+  },
+  "spatialDistanceRange": {
+   "x": 0.0,
+   "y": 15.0
+  }
+ },
+ "Player_Footsteps_Dirt": {
+  "SpawnCount": 7,
+  "clips": {
+   "category": "Foley",
+   "id": "Footsteps",
+   "index": 2
+  },
+  "volumeRange": {
+   "x": 0.699999988079071,
+   "y": 0.800000011920929
+  },
+  "pitchRange": {
+   "x": 0.8999999761581421,
+   "y": 1.0
+  },
+  "spatialDistanceRange": {
+   "x": 0.0,
+   "y": 15.0
+  }
+ },
+ "Player_Footsteps_Sand": {
+  "SpawnCount": 7,
+  "clips": {
+   "category": "Foley",
+   "id": "Footsteps",
+   "index": 3
+  },
+  "volumeRange": {
+   "x": 0.699999988079071,
+   "y": 0.800000011920929
+  },
+  "pitchRange": {
+   "x": 0.8999999761581421,
+   "y": 1.0
+  },
+  "spatialDistanceRange": {
+   "x": 0.0,
+   "y": 15.0
+  }
+ },
+ "Player_FootSlide": {
+  "category": "Foley",
+  "id": "Slide"
+ },
+ "CapeFlap": {
+  "audioSource": {
+   "m_FileID": 0,
+   "m_PathID": 83594
+  },
+  "Mute": 0,
+  "VelocitySmooth": 15.0,
+  "Volume": {
+   "x": 0.10000000149011612,
+   "y": 0.5
+  },
+  "MaxVolume": 1.0,
+  "UseVolumeCurve": 0,
+  "VolumeCurve": {
+   "m_Curve": [
+    {
+     "time": 0.0,
+     "value": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 1.0,
+     "weightedMode": 0,
+     "inWeight": 0.0,
+     "outWeight": 0.0
+    },
+    {
+     "time": 1.0,
+     "value": 1.0,
+     "inSlope": 1.0,
+     "outSlope": 0.0,
+     "weightedMode": 0,
+     "inWeight": 0.0,
+     "outWeight": 0.0
+    }
+   ],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  },
+  "VelocityVolumeMultiplier": 0.5,
+  "Pitch": {
+   "x": 0.800000011920929,
+   "y": 0.8500000238418579
+  },
+  "PitchClamp": {
+   "x": 0.800000011920929,
+   "y": 1.2999999523162842
+  },
+  "VelocityPitchMultiplier": 1.0
+ },
+ "CapeUp": {
+  "SpawnCount": 5,
+  "clips": {
+   "category": "Foley",
+   "id": "Cape",
+   "index": 1
+  },
+  "volumeRange": {
+   "x": 0.6000000238418579,
+   "y": 0.699999988079071
+  },
+  "pitchRange": {
+   "x": 0.8999999761581421,
+   "y": 1.0
+  },
+  "spatialDistanceRange": {
+   "x": 1.0,
+   "y": 30.0
+  }
+ },
+ "CapeDown": {
+  "SpawnCount": 5,
+  "clips": {
+   "category": "Foley",
+   "id": "Cape",
+   "index": 2
+  },
+  "volumeRange": {
+   "x": 0.6000000238418579,
+   "y": 0.699999988079071
+  },
+  "pitchRange": {
+   "x": 0.8999999761581421,
+   "y": 1.0
+  },
+  "spatialDistanceRange": {
+   "x": 1.0,
+   "y": 30.0
+  }
+ },
+ "CombatWoosh": {
+  "SpawnCount": 5,
+  "clips": {
+   "category": "Foley",
+   "id": "Woosh",
+   "index": 0
+  },
+  "volumeRange": {
+   "x": 1.0,
+   "y": 1.0
+  },
+  "pitchRange": {
+   "x": 0.8999999761581421,
+   "y": 1.0
+  },
+  "spatialDistanceRange": {
+   "x": 1.0,
+   "y": 30.0
+  }
+ },
+ "Punch": {
+  "category": "Foley",
+  "id": "Punch",
+  "index": 0
+ },
+ "ChargePunch_Start": {
+  "category": "Foley",
+  "id": "ChargePunch",
+  "index": 0
+ },
+ "ChargePunch_End": {
+  "category": "Foley",
+  "id": "ChargePunch",
+  "index": 1
+ },
+ "ChargePunch_Loop": {
+  "category": "Foley",
+  "id": "ChargePunch",
+  "index": 3
+ },
+ "ChargePunch_Loop_Volume": {
+  "x": 0.3499999940395355,
+  "y": 0.6000000238418579
+ },
+ "ChargePunch_Loop_Pitch": {
+  "x": 0.6000000238418579,
+  "y": 1.399999976158142
+ },
+ "ChargePunch_Max": {
+  "category": "Foley",
+  "id": "ChargePunch",
+  "index": 2
+ }
+}

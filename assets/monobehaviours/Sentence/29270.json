@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Doctor_NullemStart (7)",
+ "DefaultText": "YES!!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u662f\u7684\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1\u00a1S\u00cd!!"
+  },
+  {
+   "Language": 3,
+   "Text": "SIM!!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0414\u0410!!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u306f\u3044!!"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc608!!"
+  },
+  {
+   "Language": 7,
+   "Text": "JA!!"
+  },
+  {
+   "Language": 8,
+   "Text": "OUI !!"
+  },
+  {
+   "Language": 9,
+   "Text": "YA!!"
+  },
+  {
+   "Language": 10,
+   "Text": "EVET!!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e43\u0e0a\u0e48!!"
+  },
+  {
+   "Language": 12,
+   "Text": "C\u00d3!!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0646\u0639\u0645!!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0939\u093e\u0901!!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b86\u0bae\u0bcd!!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05db\u05df!!"
+  },
+  {
+   "Language": 17,
+   "Text": "S\u00cc!!"
+  },
+  {
+   "Language": 18,
+   "Text": "TAK!!"
+  },
+  {
+   "Language": 19,
+   "Text": "YA!!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b9\u09cd\u09af\u09be\u0981!!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101f\u102f\u1010\u103a\u1015\u102b\u1010\u101a\u103a!!"
+  },
+  {
+   "Language": 22,
+   "Text": "DA!!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039d\u0391\u0399!!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d05\u0d24\u0d46!!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0939\u094b!!"
+  },
+  {
+   "Language": 26,
+   "Text": "DA!!"
+  },
+  {
+   "Language": 27,
+   "Text": "OO!!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0422\u0410\u041a!!"
+  }
+ ]
+}

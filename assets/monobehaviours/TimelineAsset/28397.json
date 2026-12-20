@@ -1,0 +1,89 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 37832622080
+ },
+ "m_Name": "PeakyScare",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 28754
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29154
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27045
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 30094
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29333
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27710
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28557
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29064
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26366
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29196
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29475
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27332
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28928
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26870
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29490
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26699
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

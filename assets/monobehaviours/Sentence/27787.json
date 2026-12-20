@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "GraphicsPreset_Failed (Title)",
+ "DefaultText": "Preset Failed",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u9884\u8bbe\u5931\u8d25"
+  },
+  {
+   "Language": 2,
+   "Text": "Preajuste fallido"
+  },
+  {
+   "Language": 3,
+   "Text": "Falha na predefini\u00e7\u00e3o"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041e\u0448\u0438\u0431\u043a\u0430 \u043f\u0440\u0435\u0434\u0443\u0441\u0442\u0430\u043d\u043e\u0432\u043a\u0438"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30d7\u30ea\u30bb\u30c3\u30c8\u304c\u5931\u6557\u3057\u307e\u3057\u305f"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc0ac\uc804 \uc124\uc815 \uc2e4\ud328"
+  },
+  {
+   "Language": 7,
+   "Text": "Voreinstellung fehlgeschlagen"
+  },
+  {
+   "Language": 8,
+   "Text": "\u00c9chec du pr\u00e9r\u00e9glage"
+  },
+  {
+   "Language": 9,
+   "Text": "Preset Gagal"
+  },
+  {
+   "Language": 10,
+   "Text": "\u00d6n Ayar Ba\u015far\u0131s\u0131z"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e25\u0e49\u0e21\u0e40\u0e2b\u0e25\u0e27"
+  },
+  {
+   "Language": 12,
+   "Text": "kh\u00f4ng th\u00e0nh c\u00f4ng"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0641\u0634\u0644 \u0627\u0644\u0625\u0639\u062f\u0627\u062f \u0627\u0644\u0645\u0633\u0628\u0642"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092a\u094d\u0930\u0940\u0938\u0947\u091f \u0935\u093f\u092b\u0932"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bae\u0bc1\u0ba9\u0bcd\u0ba9\u0bae\u0bc8\u0bb5\u0bc1 \u0ba4\u0bcb\u0bb2\u0bcd\u0bb5\u0bbf\u0baf\u0b9f\u0bc8\u0ba8\u0bcd\u0ba4\u0ba4\u0bc1"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e0\u05db\u05e9\u05dc\u05d4"
+  },
+  {
+   "Language": 17,
+   "Text": "Preimpostazione non riuscita"
+  },
+  {
+   "Language": 18,
+   "Text": "Ustawienie wst\u0119pne nie powiod\u0142o si\u0119"
+  },
+  {
+   "Language": 19,
+   "Text": "Pratetap Gagal"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09aa\u09cd\u09b0\u09bf\u09b8\u09c7\u099f \u09ac\u09cd\u09af\u09b0\u09cd\u09a5 \u09b9\u09af\u09bc\u09c7\u099b\u09c7\u09f7"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1000\u103c\u102d\u102f\u1010\u1004\u103a\u101e\u1010\u103a\u1019\u103e\u1010\u103a\u1019\u103e\u102f \u1019\u1021\u1031\u102c\u1004\u103a\u1019\u103c\u1004\u103a\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Unaprijed postavljeno nije uspjelo"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0397 \u03c0\u03c1\u03bf\u03b5\u03c0\u03b9\u03bb\u03bf\u03b3\u03ae \u03b1\u03c0\u03ad\u03c4\u03c5\u03c7\u03b5"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2a\u0d4d\u0d30\u0d40\u0d38\u0d46\u0d31\u0d4d\u0d31\u0d4d \u0d2a\u0d30\u0d3e\u0d1c\u0d2f\u0d2a\u0d4d\u0d2a\u0d46\u0d1f\u0d4d\u0d1f\u0d41"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092a\u094d\u0930\u093f\u0938\u0947\u091f \u0905\u0938\u092b\u0932 \u092d\u092f\u094b"
+  },
+  {
+   "Language": 26,
+   "Text": "Presetarea a e\u0219uat"
+  },
+  {
+   "Language": 27,
+   "Text": "Preset"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041f\u043e\u043c\u0438\u043b\u043a\u0430 \u043f\u043e\u043f\u0435\u0440\u0435\u0434\u043d\u044c\u043e\u0433\u043e \u043d\u0430\u043b\u0430\u0448\u0442\u0443\u0432\u0430\u043d\u043d\u044f"
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Late_Villain_03",
+ "DefaultText": "Everything you took is being taken back, quietly.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4f60\u62ff\u8d70\u7684\u4e00\u5207\u90fd\u5c06\u88ab\u6084\u6084\u6536\u56de\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Todo lo que tomaste te lo est\u00e1n recuperando, en silencio."
+  },
+  {
+   "Language": 3,
+   "Text": "Tudo o que voc\u00ea pegou est\u00e1 sendo levado de volta, silenciosamente."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0412\u0441\u0435, \u0447\u0442\u043e \u0432\u044b \u0432\u0437\u044f\u043b\u0438, \u0442\u0438\u0445\u043e \u0437\u0430\u0431\u0438\u0440\u0430\u044e\u0442 \u043e\u0431\u0440\u0430\u0442\u043d\u043e."
+  },
+  {
+   "Language": 5,
+   "Text": "\u3042\u306a\u305f\u304c\u596a\u3063\u305f\u3082\u306e\u306f\u3059\u3079\u3066\u3001\u9759\u304b\u306b\u53d6\u308a\u623b\u3055\u308c\u307e\u3059\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub2f9\uc2e0\uc774 \uac00\uc838\uac04 \ubaa8\ub4e0 \uac83\uc744 \uc870\uc6a9\ud788 \ub418\ucc3e\uace0 \uc788\uc2b5\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "Alles, was Sie gestohlen haben, wird still und leise zur\u00fcckgenommen."
+  },
+  {
+   "Language": 8,
+   "Text": "Tout ce que vous avez pris est repris, tranquillement."
+  },
+  {
+   "Language": 9,
+   "Text": "Semua yang Anda ambil diambil kembali secara diam-diam."
+  },
+  {
+   "Language": 10,
+   "Text": "Ald\u0131\u011f\u0131n\u0131z her \u015fey sessizce geri al\u0131n\u0131yor."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e17\u0e38\u0e01\u0e2a\u0e34\u0e48\u0e07\u0e17\u0e35\u0e48\u0e04\u0e38\u0e13\u0e40\u0e2d\u0e32\u0e44\u0e1b\u0e08\u0e30\u0e16\u0e39\u0e01\u0e19\u0e33\u0e01\u0e25\u0e31\u0e1a\u0e44\u0e1b\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e40\u0e07\u0e35\u0e22\u0e1a\u0e46"
+  },
+  {
+   "Language": 12,
+   "Text": "M\u1ecdi th\u1ee9 b\u1ea1n l\u1ea5y \u0111ang \u0111\u01b0\u1ee3c l\u1ea5y l\u1ea1i m\u1ed9t c\u00e1ch l\u1eb7ng l\u1ebd."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0643\u0644 \u0645\u0627 \u0623\u062e\u0630\u062a\u0647 \u0633\u064a\u062a\u0645 \u0627\u0633\u062a\u0639\u0627\u062f\u062a\u0647 \u0628\u0647\u062f\u0648\u0621."
+  },
+  {
+   "Language": 14,
+   "Text": "\u091c\u094b \u0915\u0941\u091b \u092d\u0940 \u0906\u092a\u0928\u0947 \u0932\u093f\u092f\u093e \u0925\u093e \u0909\u0938\u0947 \u091a\u0941\u092a\u091a\u093e\u092a \u0935\u093e\u092a\u0938 \u0932\u0947 \u0932\u093f\u092f\u093e \u091c\u093e \u0930\u0939\u093e \u0939\u0948\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b8e\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4 \u0b85\u0ba9\u0bc8\u0ba4\u0bcd\u0ba4\u0bc1\u0bae\u0bcd \u0b85\u0bae\u0bc8\u0ba4\u0bbf\u0baf\u0bbe\u0b95, \u0ba4\u0bbf\u0bb0\u0bc1\u0bae\u0bcd\u0baa\u0baa\u0bcd \u0baa\u0bc6\u0bb1\u0baa\u0bcd\u0baa\u0b9f\u0bc1\u0b95\u0bbf\u0ba9\u0bcd\u0bb1\u0ba9."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05db\u05dc \u05de\u05d4 \u05e9\u05dc\u05e7\u05d7\u05ea \u05e0\u05dc\u05e7\u05d7 \u05d1\u05d7\u05d6\u05e8\u05d4, \u05d1\u05e9\u05e7\u05d8."
+  },
+  {
+   "Language": 17,
+   "Text": "Tutto ci\u00f2 che hai preso ti verr\u00e0 ripreso, in silenzio."
+  },
+  {
+   "Language": 18,
+   "Text": "Wszystko, co zabra\u0142e\u015b, zostanie po cichu odebrane."
+  },
+  {
+   "Language": 19,
+   "Text": "Semua yang anda ambil akan dibawa balik, secara senyap-senyap."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09aa\u09a8\u09bf \u09af\u09be \u09a8\u09bf\u09af\u09bc\u09c7\u099b\u09bf\u09b2\u09c7\u09a8 \u09b8\u09ac\u0987 \u09ab\u09bf\u09b0\u09bf\u09af\u09bc\u09c7 \u09a8\u09c7\u0993\u09af\u09bc\u09be \u09b9\u099a\u09cd\u099b\u09c7, \u09a8\u09c0\u09b0\u09ac\u09c7\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101e\u1004\u103a\u101a\u1030\u1001\u1032\u1037\u101e\u1019\u103b\u103e\u1000\u102d\u102f \u1010\u102d\u1010\u103a\u1010\u1006\u102d\u1010\u103a \u1015\u103c\u1014\u103a\u101a\u1030\u101e\u103d\u102c\u1038\u1015\u102b\u101e\u100a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Sve \u0161to ste uzeli se vra\u0107a, tiho."
+  },
+  {
+   "Language": 23,
+   "Text": "\u038c\u03bb\u03b1 \u03cc\u03c3\u03b1 \u03c0\u03ae\u03c1\u03b1\u03c4\u03b5 \u03b8\u03b1 \u03bb\u03b7\u03c6\u03b8\u03bf\u03cd\u03bd \u03c0\u03af\u03c3\u03c9, \u03b1\u03b8\u03cc\u03c1\u03c5\u03b2\u03b1."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d7e \u0d0e\u0d1f\u0d41\u0d24\u0d4d\u0d24\u0d24\u0d46\u0d32\u0d4d\u0d32\u0d3e\u0d02 \u0d28\u0d3f\u0d36\u0d2c\u0d4d\u0d26\u0d2e\u0d3e\u0d2f\u0d3f \u0d24\u0d3f\u0d30\u0d3f\u0d1a\u0d4d\u0d1a\u0d46\u0d1f\u0d41\u0d15\u0d4d\u0d15\u0d41\u0d28\u0d4d\u0d28\u0d41."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u092a\u093e\u0908\u0902\u0932\u0947 \u0932\u093f\u0928\u0941\u092d\u090f\u0915\u094b \u0938\u092c\u0948 \u0915\u0941\u0930\u093e \u091a\u0941\u092a\u091a\u093e\u092a \u092b\u093f\u0930\u094d\u0924\u093e \u0932\u093f\u0907\u0928\u094d\u091b\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Tot ce ai luat este luat \u00eenapoi, \u00een lini\u0219te."
+  },
+  {
+   "Language": 27,
+   "Text": "Lahat ng kinuha mo ay binabawi, tahimik."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u0441\u0435, \u0449\u043e \u0432\u0438 \u0432\u0437\u044f\u043b\u0438, \u0442\u0438\u0445\u043e \u0437\u0430\u0431\u0438\u0440\u0430\u044e\u0442\u044c \u043d\u0430\u0437\u0430\u0434."
+  }
+ ]
+}

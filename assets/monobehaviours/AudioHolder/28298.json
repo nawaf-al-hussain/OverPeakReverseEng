@@ -1,0 +1,193 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 17431527424
+ },
+ "m_Name": "AudioHolder[Interface]",
+ "containers": [
+  {
+   "ID": "Counter",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 2642
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2532
+    }
+   ]
+  },
+  {
+   "ID": "Failed",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 2548
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2548
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2331
+    }
+   ]
+  },
+  {
+   "ID": "CelebrationBox",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 2379
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2543
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2801
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2651
+    }
+   ]
+  },
+  {
+   "ID": "Marker",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 2808
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2740
+    }
+   ]
+  },
+  {
+   "ID": "ProgressBar",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 2528
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2723
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2673
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2560
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2560
+    }
+   ]
+  },
+  {
+   "ID": "Quest",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 2560
+    }
+   ]
+  },
+  {
+   "ID": "QTE",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 2815
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2765
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2436
+    }
+   ]
+  },
+  {
+   "ID": "Generic",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 2665
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2569
+    }
+   ]
+  },
+  {
+   "ID": "OutfitSkill",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 2694
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2924
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2797
+    }
+   ]
+  },
+  {
+   "ID": "PauseMenu",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 2807
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2585
+    }
+   ]
+  },
+  {
+   "ID": "LuckyDraw",
+   "Assets": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 2561
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2890
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2527
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2403
+    }
+   ]
+  }
+ ]
+}

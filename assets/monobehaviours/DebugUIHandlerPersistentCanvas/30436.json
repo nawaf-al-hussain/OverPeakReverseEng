@@ -1,0 +1,20 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3261
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 26491224064
+ },
+ "m_Name": "",
+ "panel": {
+  "m_FileID": 0,
+  "m_PathID": 24903
+ },
+ "valuePrefab": {
+  "m_FileID": 0,
+  "m_PathID": 24932
+ }
+}

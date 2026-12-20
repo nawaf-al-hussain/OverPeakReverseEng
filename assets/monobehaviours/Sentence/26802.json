@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "TorsoBlast (Title)",
+ "DefaultText": "Torso Blast",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u8eaf\u5e72\u7206\u70b8"
+  },
+  {
+   "Language": 2,
+   "Text": "Explosi\u00f3n del torso"
+  },
+  {
+   "Language": 3,
+   "Text": "Explos\u00e3o de tronco"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0412\u0437\u0440\u044b\u0432 \u0442\u0443\u043b\u043e\u0432\u0438\u0449\u0430"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30c8\u30eb\u30bd\u30fc\u30d6\u30e9\u30b9\u30c8"
+  },
+  {
+   "Language": 6,
+   "Text": "\ud1a0\ub974\uc18c \ube14\ub798\uc2a4\ud2b8"
+  },
+  {
+   "Language": 7,
+   "Text": "Torso-Explosion"
+  },
+  {
+   "Language": 8,
+   "Text": "Explosion du torse"
+  },
+  {
+   "Language": 9,
+   "Text": "Ledakan Tubuh"
+  },
+  {
+   "Language": 10,
+   "Text": "G\u00f6vde Patlamas\u0131"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e23\u0e30\u0e40\u0e1a\u0e34\u0e14\u0e25\u0e33\u0e15\u0e31\u0e27"
+  },
+  {
+   "Language": 12,
+   "Text": "v\u1ee5 n\u1ed5 th\u00e2n"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0646\u0641\u062c\u0627\u0631 \u0627\u0644\u062c\u0630\u0639"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0927\u0921\u093c \u0935\u093f\u0938\u094d\u092b\u094b\u091f"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b9f\u0bbe\u0bb0\u0bcd\u0b9a\u0bcb \u0baa\u0bbf\u0bb3\u0bbe\u0bb8\u0bcd\u0b9f\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "Torso Blast"
+  },
+  {
+   "Language": 17,
+   "Text": "Esplosione del torso"
+  },
+  {
+   "Language": 18,
+   "Text": "Wybuch tu\u0142owia"
+  },
+  {
+   "Language": 19,
+   "Text": "Torso Blast"
+  },
+  {
+   "Language": 20,
+   "Text": "\u099f\u09b0\u09b8\u09cb \u09ac\u09bf\u09b8\u09cd\u09ab\u09cb\u09b0\u09a3"
+  },
+  {
+   "Language": 21,
+   "Text": "Torso \u1015\u1031\u102b\u1000\u103a\u1000\u103d\u1032\u1019\u103e\u102f"
+  },
+  {
+   "Language": 22,
+   "Text": "Razbijanje torza"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0388\u03ba\u03c1\u03b7\u03be\u03b7 \u03ba\u03bf\u03c1\u03bc\u03bf\u03cd"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d1f\u0d4b\u0d7c\u0d38\u0d4b \u0d2c\u0d4d\u0d32\u0d3e\u0d38\u0d4d\u0d31\u0d4d\u0d31\u0d4d"
+  },
+  {
+   "Language": 25,
+   "Text": "\u091f\u094b\u0930\u094d\u0938\u094b \u092c\u094d\u0932\u093e\u0938\u094d\u091f"
+  },
+  {
+   "Language": 26,
+   "Text": "explozie de trunchi"
+  },
+  {
+   "Language": 27,
+   "Text": "Torso Blast"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u0438\u0431\u0443\u0445 \u0442\u0443\u043b\u0443\u0431\u0430"
+  }
+ ]
+}

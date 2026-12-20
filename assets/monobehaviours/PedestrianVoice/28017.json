@@ -1,0 +1,153 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 6157238272
+ },
+ "m_Name": "SWAT",
+ "BumpReaction": {
+  "Timid": [
+   {
+    "m_FileID": 0,
+    "m_PathID": 29135
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": 29772
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": 27227
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": 28543
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": 26850
+   }
+  ],
+  "Bold": [
+   {
+    "m_FileID": 0,
+    "m_PathID": 29135
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": 29772
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": 27227
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": 28543
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": 26850
+   }
+  ],
+  "Fanatic": [
+   {
+    "m_FileID": 0,
+    "m_PathID": 29135
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": 29772
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": 27227
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": 28543
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": 26850
+   }
+  ]
+ },
+ "Struggle": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 29503
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27285
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29431
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29457
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28657
+  }
+ ],
+ "WhileDriving": [],
+ "Praising": [],
+ "Cursing": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 26193
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29837
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27056
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27804
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28932
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26924
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29703
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29348
+  }
+ ],
+ "Panicing": [],
+ "Grunt": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 2437
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2447
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2619
+  }
+ ]
+}

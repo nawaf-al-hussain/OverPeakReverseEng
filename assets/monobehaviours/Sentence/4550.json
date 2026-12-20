@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_02 (Panicing) (1) (0)",
+ "DefaultText": "HE'S LOST HIS FUCKING MIND!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4ed6\u4ed6\u5988\u7684\u75af\u4e86\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1HA PERDIDO LA MENTE!"
+  },
+  {
+   "Language": 3,
+   "Text": "ELE PERDEU A PORRA DA MENTE!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041e\u041d \u0421\u0428\u0415\u041b \u0421\u0412\u041e\u0415\u0413\u041e \u0420\u0410\u0417\u0423\u041c\u0410!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u5f7c\u306f\u6b63\u6c17\u3092\u5931\u3063\u305f!"
+  },
+  {
+   "Language": 6,
+   "Text": "\uadf8\ub188\uc774 \uc815\uc2e0\uc744 \uc783\uc5c8\uc5b4!"
+  },
+  {
+   "Language": 7,
+   "Text": "ER HAT SEINEN VERDAMMTEN VERSTAND VERLOREN!"
+  },
+  {
+   "Language": 8,
+   "Text": "IL A PERDU SON PUTAIN D'ESPRIT\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "DIA KEHILANGAN PIKIRANNYA!"
+  },
+  {
+   "Language": 10,
+   "Text": "AKLINI KAYBETT\u0130!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e02\u0e32\u0e40\u0e2a\u0e35\u0e22\u0e2a\u0e15\u0e34\u0e44\u0e1b\u0e41\u0e25\u0e49\u0e27!"
+  },
+  {
+   "Language": 12,
+   "Text": "ANH \u0110\u00c3 M\u1ea4T T\u00c2M M\u00ccNH!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0644\u0642\u062f \u0641\u0642\u062f \u0639\u0642\u0644\u0647 \u0627\u0644\u0644\u0639\u064a\u0646!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0909\u0938\u0915\u093e \u0926\u093f\u092e\u093e\u0917 \u0916\u0930\u093e\u092c \u0939\u094b \u0917\u092f\u093e \u0939\u0948!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b85\u0bb5\u0bb0\u0bcd \u0ba4\u0ba9\u0ba4\u0bc1 \u0bae\u0ba9\u0ba4\u0bc8 \u0b87\u0bb4\u0ba8\u0bcd\u0ba4\u0bc1\u0bb5\u0bbf\u0b9f\u0bcd\u0b9f\u0bbe\u0bb0\u0bcd!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05d5\u05d0 \u05d0\u05d9\u05d1\u05d3 \u05d0\u05ea \u05d4\u05e9\u05db\u05dc \u05d4\u05de\u05d6\u05d5\u05d9\u05df!"
+  },
+  {
+   "Language": 17,
+   "Text": "HA PERSO LA MENTE!"
+  },
+  {
+   "Language": 18,
+   "Text": "ON STRACI\u0141 PIEPRZONY UMYS\u0141!"
+  },
+  {
+   "Language": 19,
+   "Text": "DIA HILANG FIKIRAN!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b8\u09c7 \u09a4\u09be\u09b0 \u099a\u09cb\u09a6\u09a8 \u09ae\u09a8 \u09b9\u09be\u09b0\u09bf\u09af\u09bc\u09c7\u099b\u09c7!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101e\u1030\u101e\u100a\u103a Fucking mind \u1015\u103b\u1031\u102c\u1000\u103a\u101e\u103d\u102c\u1038\u1015\u103c\u102e\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "IZGUBIO JE JEBENI PAMET!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0395\u03a7\u0391\u03a3\u0395 \u03a4\u039f \u0393\u0391\u039c\u0395\u039d\u039f \u03a4\u039f\u03a5 \u039c\u03a5\u0391\u039b\u039f!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d05\u0d35\u0d28\u0d4d \u0d05\u0d35\u0d7b\u0d4d\u0d31\u0d46 \u0d2e\u0d28\u0d38\u0d4d\u0d38\u0d4d \u0d28\u0d37\u0d4d\u0d1f\u0d2a\u0d4d\u0d2a\u0d46\u0d1f\u0d4d\u0d1f\u0d41!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0909\u0938\u0932\u0947 \u0906\u092b\u094d\u0928\u094b \u091a\u094b\u0916\u094b \u0926\u093f\u092e\u093e\u0917 \u0917\u0941\u092e\u093e\u090f\u0915\u094b \u091b!"
+  },
+  {
+   "Language": 26,
+   "Text": "SI-A PIERDUT MINTELE!"
+  },
+  {
+   "Language": 27,
+   "Text": "NAWALA NA SYA!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u0406\u041d \u0417'\u0407\u0425\u0410\u0412 \u0417 \u0413\u041e\u0417\u0423\u041c\u0423!"
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Color Correction",
+ "DefaultText": "COLOR CORRECTION",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u8272\u5f69\u6821\u6b63"
+  },
+  {
+   "Language": 2,
+   "Text": "CORRECCI\u00d3N DE COLOR"
+  },
+  {
+   "Language": 3,
+   "Text": "CORRE\u00c7\u00c3O DE COR"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0426\u0412\u0415\u0422\u041e\u0412\u0410\u042f \u041a\u041e\u0420\u0420\u0415\u041a\u0426\u0418\u042f"
+  },
+  {
+   "Language": 5,
+   "Text": "\u8272\u88dc\u6b63"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc0c9\uc0c1 \ubcf4\uc815"
+  },
+  {
+   "Language": 7,
+   "Text": "FARBKORREKTUR"
+  },
+  {
+   "Language": 8,
+   "Text": "CORRECTION DES COULEURS"
+  },
+  {
+   "Language": 9,
+   "Text": "KOREKSI WARNA"
+  },
+  {
+   "Language": 10,
+   "Text": "RENK D\u00dcZELTME"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e01\u0e32\u0e23\u0e41\u0e01\u0e49\u0e44\u0e02\u0e2a\u0e35"
+  },
+  {
+   "Language": 12,
+   "Text": "CH\u1ec8NH S\u1eecA M\u00c0U S\u1eaeC"
+  },
+  {
+   "Language": 13,
+   "Text": "\u062a\u0635\u062d\u064a\u062d \u0627\u0644\u0623\u0644\u0648\u0627\u0646"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0930\u0902\u0917 \u0938\u0941\u0927\u093e\u0930"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bb5\u0ba3\u0bcd\u0ba3 \u0ba4\u0bbf\u0bb0\u0bc1\u0ba4\u0bcd\u0ba4\u0bae\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05ea\u05d9\u05e7\u05d5\u05df \u05e6\u05d1\u05e2"
+  },
+  {
+   "Language": 17,
+   "Text": "CORREZIONE DEL COLORE"
+  },
+  {
+   "Language": 18,
+   "Text": "KOREKCJA KOLORU"
+  },
+  {
+   "Language": 19,
+   "Text": "PEMBETULAN WARNA"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b0\u0999 \u09b8\u0982\u09b6\u09cb\u09a7\u09a8"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u101b\u1031\u102c\u1004\u103a\u1015\u103c\u1004\u103a\u1006\u1004\u103a\u1019\u103e\u102f"
+  },
+  {
+   "Language": 22,
+   "Text": "KOREKCIJA BOJA"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0394\u0399\u039f\u03a1\u0398\u03a9\u03a3\u0397 \u03a7\u03a1\u03a9\u039c\u0391\u03a4\u039f\u03a3"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d15\u0d33\u0d7c \u0d24\u0d3f\u0d30\u0d41\u0d24\u0d4d\u0d24\u0d7d"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0930\u0902\u0917 \u0938\u0941\u0927\u093e\u0930"
+  },
+  {
+   "Language": 26,
+   "Text": "CORECTARE CULOARE"
+  },
+  {
+   "Language": 27,
+   "Text": "COLOR CORRECTION"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041a\u041e\u0420\u0415\u041a\u0426\u0406\u042f \u041a\u041e\u041b\u042c\u041e\u0420\u0423"
+  }
+ ]
+}

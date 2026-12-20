@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_03 (Panicing) (0) (1)",
+ "DefaultText": "WHAT THE FUCK?!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4ed6\u5988\u7684\u662f\u4ec0\u4e48\uff1f\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1\u00bfQU\u00c9 MIERDA?!"
+  },
+  {
+   "Language": 3,
+   "Text": "QUE PORRA?!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0427\u0422\u041e \u0417\u0410 \u0425\u0415\u0420\u041d\u042c?!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u4e00\u4f53\u4f55\u306a\u306e?!"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc528\ubc1c \ubb50\uc57c?!"
+  },
+  {
+   "Language": 7,
+   "Text": "WAS ZUM FICK?!"
+  },
+  {
+   "Language": 8,
+   "Text": "C'EST QUOI ?!"
+  },
+  {
+   "Language": 9,
+   "Text": "APA-APAAN?!"
+  },
+  {
+   "Language": 10,
+   "Text": "NE OLUR?!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e19\u0e35\u0e48\u0e21\u0e31\u0e19\u0e1a\u0e49\u0e32\u0e2d\u0e30\u0e44\u0e23\u0e40\u0e19\u0e35\u0e48\u0e22!"
+  },
+  {
+   "Language": 12,
+   "Text": "C\u00c1I QU\u00c1I G\u00cc?!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0645\u0627 \u0647\u0630\u0647 \u0627\u0644\u0644\u0639\u0646\u0629\u061f!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0915\u094d\u092f\u093e \u092c\u0915\u0935\u093e\u0938 \u0939\u0948?!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b8e\u0ba9\u0bcd\u0ba9 \u0b86\u0b9a\u0bcd\u0b9a\u0bc1?!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05de\u05d4 \u05dc\u05e2\u05d6\u05d0\u05d6\u05dc?!"
+  },
+  {
+   "Language": 17,
+   "Text": "CHE CAZZO?!"
+  },
+  {
+   "Language": 18,
+   "Text": "CO DO KURWA?!"
+  },
+  {
+   "Language": 19,
+   "Text": "APA KEHENDAK?!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0995\u09bf \u09ab\u09be\u0995?!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1018\u102c\u101c\u1032?"
+  },
+  {
+   "Language": 22,
+   "Text": "KOJI KRAGA?!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a4\u0399 \u0393\u0391\u039c\u039f;!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d0e\u0d28\u0d4d\u0d24\u0d3e\u0d23\u0d4d \u0d15\u0d41\u0d34\u0d2a\u0d4d\u0d2a\u0d02?!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0915\u0947 \u0939\u094b?!"
+  },
+  {
+   "Language": 26,
+   "Text": "CE dracu?!"
+  },
+  {
+   "Language": 27,
+   "Text": "ANO BA?!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0429\u041e \u0412 \u0425\u0420\u042f?!"
+  }
+ ]
+}

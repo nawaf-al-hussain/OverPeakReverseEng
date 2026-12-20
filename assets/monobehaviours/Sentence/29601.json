@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_03 (Praising) (0) (1)",
+ "DefaultText": "Thank you.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u8c22\u8c22\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Gracias."
+  },
+  {
+   "Language": 3,
+   "Text": "Obrigado."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0421\u043f\u0430\u0441\u0438\u0431\u043e."
+  },
+  {
+   "Language": 5,
+   "Text": "\u3042\u308a\u304c\u3068\u3046\u3054\u3056\u3044\u307e\u3059\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uac10\uc0ac\ud569\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "Vielen Dank."
+  },
+  {
+   "Language": 8,
+   "Text": "Merci."
+  },
+  {
+   "Language": 9,
+   "Text": "Terima kasih."
+  },
+  {
+   "Language": 10,
+   "Text": "Te\u015fekk\u00fcr ederiz."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e02\u0e2d\u0e1a\u0e04\u0e38\u0e13\u0e04\u0e23\u0e31\u0e1a"
+  },
+  {
+   "Language": 12,
+   "Text": "C\u1ea3m \u01a1n b\u1ea1n."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0634\u0643\u0631\u0627 \u0644\u0643."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0927\u0928\u094d\u092f\u0935\u093e\u0926\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0ba9\u0bcd\u0bb1\u0bbf."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05ea\u05d5\u05d3\u05d4."
+  },
+  {
+   "Language": 17,
+   "Text": "Grazie."
+  },
+  {
+   "Language": 18,
+   "Text": "Dzi\u0119kuj\u0119."
+  },
+  {
+   "Language": 19,
+   "Text": "Terima kasih."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09aa\u09a8\u09be\u0995\u09c7 \u09a7\u09a8\u09cd\u09af\u09ac\u09be\u09a6\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1000\u103b\u1031\u1038\u1007\u1030\u1038\u1010\u1004\u103a\u1015\u102b\u1010\u101a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Hvala."
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a3\u03b1\u03c2 \u03b5\u03c5\u03c7\u03b1\u03c1\u03b9\u03c3\u03c4\u03ce."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d28\u0d4d\u0d26\u0d3f."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0927\u0928\u094d\u092f\u0935\u093e\u0926\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "V\u0103 mul\u021bumim."
+  },
+  {
+   "Language": 27,
+   "Text": "Salamat."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0414\u044f\u043a\u0443\u044e."
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 44845498368
+ },
+ "m_Name": "CrowShake",
+ "target": 1,
+ "amplitude": 10.0,
+ "frequency": 1.5,
+ "duration": 1.5,
+ "blendOverLifetime": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 2.014397144317627,
+    "outSlope": 2.014397144317627,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.49677973985671997,
+    "value": 1.0007116794586182,
+    "inSlope": 0.10533957183361053,
+    "outSlope": 0.10533957183361053,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.08877848088741302
+   },
+   {
+    "time": 1.0,
+    "value": 0.0,
+    "inSlope": -0.8191825747489929,
+    "outSlope": -0.8191825747489929,
+    "weightedMode": 0,
+    "inWeight": 0.12083333730697632,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ }
+}

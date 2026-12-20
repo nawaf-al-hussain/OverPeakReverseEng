@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Display Settings",
+ "DefaultText": "Display",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u663e\u793a"
+  },
+  {
+   "Language": 2,
+   "Text": "Juego"
+  },
+  {
+   "Language": 3,
+   "Text": "Jogo"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0414\u0438\u0441\u043f\u043b\u0435\u0439"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30c7\u30a3\u30b9\u30d7\u30ec\u30a4"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub514\uc2a4\ud50c\ub808\uc774"
+  },
+  {
+   "Language": 7,
+   "Text": "Anzeige"
+  },
+  {
+   "Language": 8,
+   "Text": "Jeu"
+  },
+  {
+   "Language": 9,
+   "Text": "Permainan"
+  },
+  {
+   "Language": 10,
+   "Text": "Ekran"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e01\u0e21"
+  },
+  {
+   "Language": 12,
+   "Text": "Tr\u00f2 ch\u01a1i"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0644\u0639\u0628\u0629"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0921\u093f\u0938\u094d\u092a\u094d\u0932\u0947"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b95\u0bbe\u0b9f\u0bcd\u0b9a\u0bbf"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05ea\u05e6\u05d5\u05d2\u05d4\n\u05de\u05e9\u05d7\u05e7"
+  },
+  {
+   "Language": 17,
+   "Text": "Display"
+  },
+  {
+   "Language": 18,
+   "Text": "Wy\u015bwietlacz\nGra"
+  },
+  {
+   "Language": 19,
+   "Text": "Permainan"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a1\u09bf\u09b8\u09aa\u09cd\u09b2\u09c7"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101b\u102f\u1015\u103a\u1011\u103d\u1000\u103a"
+  },
+  {
+   "Language": 22,
+   "Text": "Zaslon"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a0\u03b1\u03b9\u03c7\u03bd\u03af\u03b4\u03b9"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d21\u0d3f\u0d38\u0d4d\u0d2a\u0d4d\u0d32\u0d47"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092a\u094d\u0930\u0926\u0930\u094d\u0936\u0928"
+  },
+  {
+   "Language": 26,
+   "Text": "Afi\u0219aj"
+  },
+  {
+   "Language": 27,
+   "Text": "Display"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0413\u0440\u0430"
+  }
+ ]
+}

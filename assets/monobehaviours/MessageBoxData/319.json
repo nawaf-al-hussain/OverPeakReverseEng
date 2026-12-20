@@ -1,0 +1,31 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 13824425984
+ },
+ "m_Name": "Redeem_InvalidCode",
+ "Title": {
+  "m_FileID": 0,
+  "m_PathID": 472
+ },
+ "Content": {
+  "m_FileID": 0,
+  "m_PathID": 479
+ },
+ "OnlyOkayButton": 1,
+ "OkayButton": {
+  "m_FileID": 5,
+  "m_PathID": 170
+ },
+ "CancleButton": {
+  "m_FileID": 4,
+  "m_PathID": 28073
+ },
+ "ClickOkayForURL": 0,
+ "URL": ""
+}

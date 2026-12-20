@@ -1,0 +1,38 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4828
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 18538823680
+ },
+ "m_Name": "",
+ "LaserType": 2,
+ "Distance": 50.0,
+ "EyeVeinEffect": 0,
+ "BlurEffect": 0,
+ "BlurIntensity": 0.0,
+ "BlurDuration": 0.0,
+ "BrightEffect": 1,
+ "BrightIntensity": 0.5,
+ "BrightDuration": 0.5,
+ "LoopVFX": {
+  "m_FileID": 0,
+  "m_PathID": 23538
+ },
+ "StartVFX": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "Blowing": 0,
+ "LoopSFX": {
+  "m_FileID": 0,
+  "m_PathID": 21958
+ },
+ "StartSFX": {
+  "m_FileID": 0,
+  "m_PathID": 21962
+ }
+}

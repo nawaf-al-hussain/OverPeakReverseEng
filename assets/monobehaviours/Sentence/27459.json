@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_02 (WhileDriving) (1) (0)",
+ "DefaultText": "OI!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u54ce\u5440\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1OI!"
+  },
+  {
+   "Language": 3,
+   "Text": "OI!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041e\u0439!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30aa\u30fc\u30a4\uff01"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc624\uc774!"
+  },
+  {
+   "Language": 7,
+   "Text": "OI!"
+  },
+  {
+   "Language": 8,
+   "Text": "OI!"
+  },
+  {
+   "Language": 9,
+   "Text": "OI!"
+  },
+  {
+   "Language": 10,
+   "Text": "OI!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e2e\u0e49\u0e22!"
+  },
+  {
+   "Language": 12,
+   "Text": "\u01a0i!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0623\u0648\u064a!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0913\u0906\u0908!"
+  },
+  {
+   "Language": 15,
+   "Text": "OI!"
+  },
+  {
+   "Language": 16,
+   "Text": "OI!"
+  },
+  {
+   "Language": 17,
+   "Text": "OI!"
+  },
+  {
+   "Language": 18,
+   "Text": "OI!"
+  },
+  {
+   "Language": 19,
+   "Text": "OI!"
+  },
+  {
+   "Language": 20,
+   "Text": "OI!"
+  },
+  {
+   "Language": 21,
+   "Text": "OI\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "OI!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039f\u0399!"
+  },
+  {
+   "Language": 24,
+   "Text": "OI!"
+  },
+  {
+   "Language": 25,
+   "Text": "OI!"
+  },
+  {
+   "Language": 26,
+   "Text": "OI!"
+  },
+  {
+   "Language": 27,
+   "Text": "OI!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041e\u0439!"
+  }
+ ]
+}

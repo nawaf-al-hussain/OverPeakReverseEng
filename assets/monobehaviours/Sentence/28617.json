@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Researcher_1 (11)",
+ "DefaultText": "Do you copy?!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4f60\u6284\u4e86\u5417\uff1f\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00bfMe copias?"
+  },
+  {
+   "Language": 3,
+   "Text": "Voc\u00ea copia?!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041a\u043e\u043f\u0438\u0440\u0443\u0435\u0448\u044c?!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30b3\u30d4\u30fc\u3057\u307e\u3059\u304b?!"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub4e4\ub9ac\ub098\uc694?!"
+  },
+  {
+   "Language": 7,
+   "Text": "Kopieren Sie?!"
+  },
+  {
+   "Language": 8,
+   "Text": "Copiez-vous ?!"
+  },
+  {
+   "Language": 9,
+   "Text": "Apakah Anda menyalin?!"
+  },
+  {
+   "Language": 10,
+   "Text": "Kopyal\u0131yor musunuz?!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e25\u0e2d\u0e01\u0e40\u0e25\u0e35\u0e22\u0e19\u0e41\u0e1a\u0e1a\u0e21\u0e31\u0e49\u0e22?!"
+  },
+  {
+   "Language": 12,
+   "Text": "B\u1ea1n c\u00f3 sao ch\u00e9p kh\u00f4ng?!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0647\u0644 \u062a\u0646\u0633\u062e\u061f!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0915\u094d\u092f\u093e \u0906\u092a \u0928\u0915\u0932 \u0915\u0930\u0924\u0947 \u0939\u0948\u0902?!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0ba8\u0b95\u0bb2\u0bc6\u0b9f\u0bc1\u0b95\u0bcd\u0b95\u0bbf\u0bb1\u0bc0\u0bb0\u0bcd\u0b95\u0bb3\u0bbe?!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05ea\u05d4 \u05de\u05e2\u05ea\u05d9\u05e7?!"
+  },
+  {
+   "Language": 17,
+   "Text": "Copi?!"
+  },
+  {
+   "Language": 18,
+   "Text": "Czy kopiujesz?!"
+  },
+  {
+   "Language": 19,
+   "Text": "Adakah anda menyalin?!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09aa\u09a8\u09bf \u0995\u09bf \u0995\u09aa\u09bf \u0995\u09b0\u09c7\u09a8?!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1000\u1031\u102c\u103a\u1015\u102e\u1015\u102b\u101e\u101c\u102c\u1038?!"
+  },
+  {
+   "Language": 22,
+   "Text": "\u010cujete li?!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0391\u03bd\u03c4\u03b9\u03b3\u03c1\u03ac\u03c6\u03b5\u03b9\u03c2;!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d7e \u0d2a\u0d15\u0d7c\u0d24\u0d4d\u0d24\u0d41\u0d15\u0d2f\u0d3e\u0d23\u0d4b?!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u092a\u093e\u0908\u0902 \u092a\u094d\u0930\u0924\u093f\u0932\u093f\u092a\u093f \u0917\u0930\u094d\u0928\u0941\u0939\u0941\u0928\u094d\u091b?!"
+  },
+  {
+   "Language": 26,
+   "Text": "Copiezi?!"
+  },
+  {
+   "Language": 27,
+   "Text": "Nangongopya ka ba?!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u0438 \u043a\u043e\u043f\u0456\u044e\u0454\u0442\u0435?!"
+  }
+ ]
+}

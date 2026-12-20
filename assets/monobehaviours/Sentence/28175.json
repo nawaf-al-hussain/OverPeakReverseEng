@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Import",
+ "DefaultText": "Import",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u8fdb\u53e3"
+  },
+  {
+   "Language": 2,
+   "Text": "Importar"
+  },
+  {
+   "Language": 3,
+   "Text": "Importar"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0418\u043c\u043f\u043e\u0440\u0442"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30a4\u30f3\u30dd\u30fc\u30c8"
+  },
+  {
+   "Language": 6,
+   "Text": "\uac00\uc838\uc624\uae30"
+  },
+  {
+   "Language": 7,
+   "Text": "Importieren"
+  },
+  {
+   "Language": 8,
+   "Text": "Importer"
+  },
+  {
+   "Language": 9,
+   "Text": "Impor"
+  },
+  {
+   "Language": 10,
+   "Text": "\u0130\u00e7e Aktarma"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e19\u0e33\u0e40\u0e02\u0e49\u0e32"
+  },
+  {
+   "Language": 12,
+   "Text": "Nh\u1eadp kh\u1ea9u"
+  },
+  {
+   "Language": 13,
+   "Text": "\u064a\u0633\u062a\u0648\u0631\u062f"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0906\u092f\u093e\u0924"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b87\u0bb1\u0b95\u0bcd\u0b95\u0bc1\u0bae\u0ba4\u0bbf"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d9\u05d9\u05d1\u05d5\u05d0"
+  },
+  {
+   "Language": 17,
+   "Text": "Importa"
+  },
+  {
+   "Language": 18,
+   "Text": "Import"
+  },
+  {
+   "Language": 19,
+   "Text": "Import"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09ae\u09a6\u09be\u09a8\u09bf"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1010\u1004\u103a\u101e\u103d\u1004\u103a\u1038\u1001\u103c\u1004\u103a\u1038\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Uvoz"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0395\u03b9\u03c3\u03b1\u03b3\u03c9\u03b3\u03ae"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d07\u0d31\u0d15\u0d4d\u0d15\u0d41\u0d2e\u0d24\u0d3f"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0906\u092f\u093e\u0924 \u0917\u0930\u094d\u0928\u0941\u0939\u094b\u0938\u094d"
+  },
+  {
+   "Language": 26,
+   "Text": "Import"
+  },
+  {
+   "Language": 27,
+   "Text": "Import"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0406\u043c\u043f\u043e\u0440\u0442"
+  }
+ ]
+}

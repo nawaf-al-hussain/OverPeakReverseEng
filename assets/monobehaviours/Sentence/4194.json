@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "A Moment of Peace (Title)",
+ "DefaultText": "A Moment of Peace",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u7247\u523b\u5b89\u5b81"
+  },
+  {
+   "Language": 2,
+   "Text": "Un momento de paz"
+  },
+  {
+   "Language": 3,
+   "Text": "Um momento de paz"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041c\u0433\u043d\u043e\u0432\u0435\u043d\u0438\u0435 \u043f\u043e\u043a\u043e\u044f"
+  },
+  {
+   "Language": 5,
+   "Text": "\u3072\u3068\u3068\u304d\u306e\u5b89\u3089\u304e"
+  },
+  {
+   "Language": 6,
+   "Text": "\ud3c9\ud654\ub85c\uc6b4 \ud55c\ub54c"
+  },
+  {
+   "Language": 7,
+   "Text": "Ein Moment der Ruhe"
+  },
+  {
+   "Language": 8,
+   "Text": "Un instant de paix"
+  },
+  {
+   "Language": 9,
+   "Text": "Sejenak Damai"
+  },
+  {
+   "Language": 10,
+   "Text": "Bir Anl\u0131k Huzur"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e0a\u0e48\u0e27\u0e07\u0e40\u0e27\u0e25\u0e32\u0e41\u0e2b\u0e48\u0e07\u0e04\u0e27\u0e32\u0e21\u0e2a\u0e07\u0e1a"
+  },
+  {
+   "Language": 12,
+   "Text": "Kho\u1ea3nh kh\u1eafc b\u00ecnh y\u00ean"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0644\u062d\u0638\u0629 \u0647\u062f\u0648\u0621"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0938\u0941\u0915\u0942\u0928 \u0915\u0947 \u0915\u0941\u091b \u092a\u0932"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b92\u0bb0\u0bc1 \u0b95\u0ba3\u0bae\u0bcd \u0b85\u0bae\u0bc8\u0ba4\u0bbf"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e8\u05d2\u05e2 \u05e9\u05dc \u05e9\u05dc\u05d5\u05d5\u05d4"
+  },
+  {
+   "Language": 17,
+   "Text": "Un momento di pace"
+  },
+  {
+   "Language": 18,
+   "Text": "Chwila spokoju"
+  },
+  {
+   "Language": 19,
+   "Text": "Sejenak Kedamaian"
+  },
+  {
+   "Language": 20,
+   "Text": "\u098f\u0995\u099f\u09c1 \u09b6\u09be\u09a8\u09cd\u09a4\u09bf"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1004\u103c\u102d\u1019\u103a\u1038\u1001\u103b\u1019\u103a\u1038\u101e\u1031\u102c\u1001\u100f\u1010\u102c"
+  },
+  {
+   "Language": 22,
+   "Text": "Trenutak mira"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039c\u03b9\u03b1 \u03c3\u03c4\u03b9\u03b3\u03bc\u03ae \u03b3\u03b1\u03bb\u03ae\u03bd\u03b7\u03c2"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d12\u0d30\u0d41 \u0d28\u0d3f\u0d2e\u0d3f\u0d37\u0d02 \u0d36\u0d3e\u0d28\u0d4d\u0d24\u0d3f"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0936\u093e\u0928\u094d\u0924\u093f\u0915\u094b \u090f\u0915 \u092a\u0932"
+  },
+  {
+   "Language": 26,
+   "Text": "Un moment de lini\u0219te"
+  },
+  {
+   "Language": 27,
+   "Text": "Isang Sandali ng Kapayapaan"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041c\u0438\u0442\u044c \u0441\u043f\u043e\u043a\u043e\u044e"
+  }
+ ]
+}

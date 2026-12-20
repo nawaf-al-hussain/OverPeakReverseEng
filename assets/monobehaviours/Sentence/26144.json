@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "WhereStarBridgeHiding_MC (6)",
+ "DefaultText": "Yeah??",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u662f\u5417\uff1f"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00bfS\u00ed?"
+  },
+  {
+   "Language": 3,
+   "Text": "Sim??"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0414\u0430??"
+  },
+  {
+   "Language": 5,
+   "Text": "\u3048\u3048??"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc751??"
+  },
+  {
+   "Language": 7,
+   "Text": "Ja??"
+  },
+  {
+   "Language": 8,
+   "Text": "Ouais ??"
+  },
+  {
+   "Language": 9,
+   "Text": "Ya??"
+  },
+  {
+   "Language": 10,
+   "Text": "Evet??"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e43\u0e0a\u0e48\u0e44\u0e2b\u0e21??"
+  },
+  {
+   "Language": 12,
+   "Text": "V\u00e2ng??"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0646\u0639\u0645\u061f\u061f"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0939\u093e\u0901??"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b86\u0bae\u0bbe??"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05db\u05df??"
+  },
+  {
+   "Language": 17,
+   "Text": "S\u00ec??"
+  },
+  {
+   "Language": 18,
+   "Text": "Tak??"
+  },
+  {
+   "Language": 19,
+   "Text": "Ya??"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b9\u09cd\u09af\u09be\u0981??"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101f\u102f\u1010\u103a\u101c\u102c\u1038??"
+  },
+  {
+   "Language": 22,
+   "Text": "Da??"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039d\u03b1\u03b9??"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d05\u0d24\u0d46??"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0939\u094b ??"
+  },
+  {
+   "Language": 26,
+   "Text": "Da??"
+  },
+  {
+   "Language": 27,
+   "Text": "Oo??"
+  },
+  {
+   "Language": 28,
+   "Text": "Yeah??"
+  }
+ ]
+}

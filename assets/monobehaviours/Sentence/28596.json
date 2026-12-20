@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "WhatWasTheSignal_MC (1)",
+ "DefaultText": "What was it?",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u90a3\u662f\u4ec0\u4e48\uff1f"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00bfQu\u00e9 fue?"
+  },
+  {
+   "Language": 3,
+   "Text": "O que foi?"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0427\u0442\u043e \u044d\u0442\u043e \u0431\u044b\u043b\u043e?"
+  },
+  {
+   "Language": 5,
+   "Text": "\u305d\u308c\u306f\u4f55\u3067\u3057\u305f\u304b?"
+  },
+  {
+   "Language": 6,
+   "Text": "\ubb34\uc5c7\uc774\uc5c8\ub098\uc694?"
+  },
+  {
+   "Language": 7,
+   "Text": "Was war das?"
+  },
+  {
+   "Language": 8,
+   "Text": "Qu'est-ce que c'\u00e9tait ?"
+  },
+  {
+   "Language": 9,
+   "Text": "Apa itu?"
+  },
+  {
+   "Language": 10,
+   "Text": "Neydi bu?"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e21\u0e31\u0e19\u0e04\u0e37\u0e2d\u0e2d\u0e30\u0e44\u0e23?"
+  },
+  {
+   "Language": 12,
+   "Text": "\u0110\u00f3 l\u00e0 g\u00ec?"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0645\u0627\u0630\u0627 \u0643\u0627\u0646 \u0630\u0644\u0643\u061f"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092f\u0939 \u0915\u094d\u092f\u093e \u0925\u093e?"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b85\u0ba4\u0bc1 \u0b8e\u0ba9\u0bcd\u0ba9?"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05de\u05d4 \u05d6\u05d4 \u05d4\u05d9\u05d4?"
+  },
+  {
+   "Language": 17,
+   "Text": "Cos'era?"
+  },
+  {
+   "Language": 18,
+   "Text": "Co to by\u0142o?"
+  },
+  {
+   "Language": 19,
+   "Text": "Apakah itu?"
+  },
+  {
+   "Language": 20,
+   "Text": "\u098f\u099f\u09be \u0995\u09bf \u099b\u09bf\u09b2?"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u1032\u1012\u102b\u1000 \u1018\u102c\u101c\u1032\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "\u0160to je to bilo?"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a4\u03b9 \u03ae\u03c4\u03b1\u03bd;"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d0e\u0d28\u0d4d\u0d24\u0d3e\u0d2f\u0d3f\u0d30\u0d41\u0d28\u0d4d\u0d28\u0d41 \u0d05\u0d24\u0d4d?"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092f\u094b \u0915\u0947 \u0925\u093f\u092f\u094b?"
+  },
+  {
+   "Language": 26,
+   "Text": "Ce a fost?"
+  },
+  {
+   "Language": 27,
+   "Text": "Ano ito?"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0429\u043e \u0446\u0435 \u0431\u0443\u043b\u043e?"
+  }
+ ]
+}

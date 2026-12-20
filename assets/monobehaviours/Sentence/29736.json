@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Doctor3_TalkEnd (9)",
+ "DefaultText": "And again..",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u518d\u6b21.."
+  },
+  {
+   "Language": 2,
+   "Text": "Y de nuevo.."
+  },
+  {
+   "Language": 3,
+   "Text": "E novamente .."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0418 \u0441\u043d\u043e\u0432\u0430.."
+  },
+  {
+   "Language": 5,
+   "Text": "\u305d\u3057\u3066\u307e\u305f.."
+  },
+  {
+   "Language": 6,
+   "Text": "\uadf8\ub9ac\uace0 \ub610.."
+  },
+  {
+   "Language": 7,
+   "Text": "Und noch einmal.."
+  },
+  {
+   "Language": 8,
+   "Text": "Et encore.."
+  },
+  {
+   "Language": 9,
+   "Text": "Dan lagi.."
+  },
+  {
+   "Language": 10,
+   "Text": "Ve yine.."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e41\u0e25\u0e30\u0e2d\u0e35\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07.."
+  },
+  {
+   "Language": 12,
+   "Text": "V\u00e0 m\u1ed9t l\u1ea7n n\u1eefa.."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0648\u0645\u0631\u0629 \u0623\u062e\u0631\u0649.."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0914\u0930 \u092b\u093f\u0930.."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bae\u0bc0\u0ba3\u0bcd\u0b9f\u0bc1\u0bae\u0bcd.."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d5\u05e9\u05d5\u05d1.."
+  },
+  {
+   "Language": 17,
+   "Text": "E ancora.."
+  },
+  {
+   "Language": 18,
+   "Text": "I znowu.."
+  },
+  {
+   "Language": 19,
+   "Text": "Dan sekali lagi.."
+  },
+  {
+   "Language": 20,
+   "Text": "\u098f\u09ac\u0982 \u0986\u09ac\u09be\u09b0.."
+  },
+  {
+   "Language": 21,
+   "Text": "\u1014\u1031\u102c\u1000\u103a\u1010\u1016\u1014\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "I opet.."
+  },
+  {
+   "Language": 23,
+   "Text": "\u039a\u03b1\u03b9 \u03c0\u03ac\u03bb\u03b9.."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d35\u0d40\u0d23\u0d4d\u0d1f\u0d41\u0d02.."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0930 \u092b\u0947\u0930\u093f .."
+  },
+  {
+   "Language": 26,
+   "Text": "\u0218i din nou..."
+  },
+  {
+   "Language": 27,
+   "Text": "At muli.."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0406 \u0437\u043d\u043e\u0432\u0443.."
+  }
+ ]
+}

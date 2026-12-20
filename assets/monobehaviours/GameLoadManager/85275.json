@@ -1,0 +1,250 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 292
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 14243856384
+ },
+ "m_Name": "",
+ "FreeMode": 0,
+ "SaveSlot": 0,
+ "LoadOnStart": 0,
+ "StartUpIntros": [
+  {
+   "Label": "Land Intro",
+   "Key": "Intro_Land",
+   "Positions": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 43677
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 22626
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 29206
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 32878
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 27367
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 38363
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 22583
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 25380
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 43938
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 43500
+    }
+   ]
+  },
+  {
+   "Label": "Shoulder Flight",
+   "Key": "Intro_ShoulderFlight",
+   "Positions": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 39988
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 29076
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 36260
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 43413
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 29167
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 38172
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 29341
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 28448
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 43099
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 23049
+    }
+   ]
+  },
+  {
+   "Label": "Intro Flight",
+   "Key": "Intro_Flight",
+   "Positions": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 34285
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 38052
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 28587
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 32929
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 29232
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 35444
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 28389
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 43001
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 22873
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 34170
+    }
+   ]
+  },
+  {
+   "Label": "Chill",
+   "Key": "Intro_Chill",
+   "Positions": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 39495
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 28668
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 33877
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 36070
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 33106
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 35484
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 35530
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 35461
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 38642
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 29077
+    }
+   ]
+  }
+ ],
+ "IntroToChapterDelay": 2.0,
+ "WaitForConnectedSequences": 1,
+ "PlayIntroInFreeMode": 1,
+ "Chapters": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 85301
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 85647
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 85048
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 85007
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 85287
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 84969
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 85375
+  }
+ ],
+ "ChapterHandoverDelay": 15.0,
+ "ActivateChapterObjects": 1,
+ "FreeModeQuests": [],
+ "FreeModeDifficulty": {
+  "m_FileID": 2,
+  "m_PathID": 4282
+ },
+ "FreeModeQuestDelay": {
+  "x": 25.0,
+  "y": 60.0
+ },
+ "TraversalChallenge": {
+  "m_FileID": 0,
+  "m_PathID": 85168
+ },
+ "State": 0
+}

@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_02 (Praising) (2) (0)",
+ "DefaultText": "You're the GOAT, bro.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4f60\u662f\u5c71\u7f8a\uff0c\u5144\u5f1f\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "T\u00fa eres la CABRA, hermano."
+  },
+  {
+   "Language": 3,
+   "Text": "Voc\u00ea \u00e9 o GOAT, mano."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0422\u044b \u041a\u041e\u0417\u0451\u043b, \u0431\u0440\u0430\u0442\u0430\u043d."
+  },
+  {
+   "Language": 5,
+   "Text": "\u541b\u306f\u30e4\u30ae\u3060\u3088\u3001\u5144\u5f1f\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub2f9\uc2e0\uc740 \uc5fc\uc18c\uc785\ub2c8\ub2e4, \uce5c\uad6c."
+  },
+  {
+   "Language": 7,
+   "Text": "Du bist der ZIEGE, Bruder."
+  },
+  {
+   "Language": 8,
+   "Text": "Vous \u00eates la CH\u00c8VRE, mon fr\u00e8re."
+  },
+  {
+   "Language": 9,
+   "Text": "Kamu KAMBINGnya gan."
+  },
+  {
+   "Language": 10,
+   "Text": "Sen ke\u00e7isin karde\u015fim."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e04\u0e38\u0e13\u0e04\u0e37\u0e2d\u0e41\u0e1e\u0e30\u0e19\u0e30\u0e1e\u0e35\u0e48\u0e0a\u0e32\u0e22"
+  },
+  {
+   "Language": 12,
+   "Text": "B\u1ea1n l\u00e0 D\u00ca, anh b\u1ea1n."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0623\u0646\u062a \u0627\u0644\u0645\u0627\u0639\u0632\u060c \u0648\u0625\u062e\u0648\u0627\u0646\u0647."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0924\u0941\u092e \u092c\u0915\u0930\u0940 \u0939\u094b, \u092d\u093e\u0908\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0ba4\u0bbe\u0ba9\u0bcd \u0b86\u0b9f\u0bc1, \u0b9a\u0b95\u0bcb."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05ea\u05d4 \u05d4\u05e2\u05d6, \u05d0\u05d7\u05d9."
+  },
+  {
+   "Language": 17,
+   "Text": "Tu sei la CAPRA, fratello."
+  },
+  {
+   "Language": 18,
+   "Text": "Jeste\u015b KOZ\u0104, bracie."
+  },
+  {
+   "Language": 19,
+   "Text": "Anda adalah KAMBING, bro."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09aa\u09a8\u09bf \u099b\u09be\u0997\u09b2, \u09ad\u09be\u0987."
+  },
+  {
+   "Language": 21,
+   "Text": "\u1019\u1004\u103a\u1038\u1000 \u1006\u102d\u1010\u103a\u101e\u102c\u1038\u1015\u102b \u1019\u1031\u102c\u1004\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Ti si KOZA, brate."
+  },
+  {
+   "Language": 23,
+   "Text": "\u0395\u03af\u03c3\u03b1\u03b9 \u03bf \u039a\u0391\u03a4\u0391\u0393\u039f\u03a3, \u03b1\u03b4\u03b5\u03c1\u03c6\u03ad."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d33\u0d3e\u0d23\u0d4d \u0d06\u0d1f\u0d4d, \u0d38\u0d39\u0d4b\u0d26\u0d30\u0d3e."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u092a\u093e\u0908\u0902 BOAT \u0939\u0941\u0928\u0941\u0939\u0941\u0928\u094d\u091b, \u092d\u093e\u0907\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Tu e\u0219ti CAPRA, frate."
+  },
+  {
+   "Language": 27,
+   "Text": "Ikaw ang KAMBING, bro."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0422\u0438 \u041a\u041e\u0417\u0410, \u0431\u0440\u0430\u0442\u0435."
+  }
+ ]
+}

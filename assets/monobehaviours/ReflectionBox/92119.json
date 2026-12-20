@@ -1,0 +1,56 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 11652
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 39074136064
+ },
+ "m_Name": "",
+ "boundsCenter": {
+  "x": 0.49755859375,
+  "y": 6.0,
+  "z": 0.0
+ },
+ "boundsSize": {
+  "x": 60.9951171875,
+  "y": 12.0,
+  "z": 40.0
+ },
+ "captureOffset": {
+  "x": 0.0,
+  "y": 4.96221923828125,
+  "z": 0.0
+ },
+ "faceResolution": 128,
+ "nearClip": 0.05000000074505806,
+ "farClip": 200.0,
+ "cullingMask": {
+  "m_Bits": 4294967295
+ },
+ "hideTargetsWhileBaking": 1,
+ "verticalBlurDegrees": 4.0,
+ "horizontalBlurDegrees": 0.5,
+ "blurInLinearSpace": 1,
+ "specularConvolvedMips": 1,
+ "bakedCubemap": {
+  "m_FileID": 3,
+  "m_PathID": 2949
+ },
+ "outputFolder": "Assets/Cubemaps/Baked",
+ "applyMode": 1,
+ "targetRenderers": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 59465
+  }
+ ],
+ "targetMaterials": [
+  {
+   "m_FileID": 3,
+   "m_PathID": 438
+  }
+ ]
+}

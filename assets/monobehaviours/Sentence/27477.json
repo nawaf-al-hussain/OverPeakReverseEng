@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Dap (Title)",
+ "DefaultText": "Dap Up",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5411\u4e0a\u6ed1\u52a8"
+  },
+  {
+   "Language": 2,
+   "Text": "Dap Up"
+  },
+  {
+   "Language": 3,
+   "Text": "Dap Up"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0414\u0430\u043f \u0432\u0432\u0435\u0440\u0445"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30c0\u30c3\u30d7\u30a2\u30c3\u30d7"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub311\uc5c5"
+  },
+  {
+   "Language": 7,
+   "Text": "Dap Up"
+  },
+  {
+   "Language": 8,
+   "Text": "Dap Up"
+  },
+  {
+   "Language": 9,
+   "Text": "Naik"
+  },
+  {
+   "Language": 10,
+   "Text": "G\u00fcncelleme"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2d\u0e31\u0e1e\u0e2d\u0e31\u0e1e"
+  },
+  {
+   "Language": 12,
+   "Text": "\u0110\u00e1p \u1ee9ng"
+  },
+  {
+   "Language": 13,
+   "Text": "\u062f\u0627\u0628 \u0623\u0628"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0921\u0948\u092a \u0905\u092a"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b9f\u0bc7\u0baa\u0bcd \u0b85\u0baa\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "Dap Up"
+  },
+  {
+   "Language": 17,
+   "Text": "Dap Up"
+  },
+  {
+   "Language": 18,
+   "Text": "Dap Up"
+  },
+  {
+   "Language": 19,
+   "Text": "Dap Up"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a1\u09cd\u09af\u09be\u09aa \u0986\u09aa"
+  },
+  {
+   "Language": 21,
+   "Text": "Dap Up"
+  },
+  {
+   "Language": 22,
+   "Text": "Dap Up"
+  },
+  {
+   "Language": 23,
+   "Text": "Dap Up"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d21\u0d3e\u0d2a\u0d4d\u0d2a\u0d4d \u0d05\u0d2a\u0d4d\u0d2a\u0d4d"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0921\u094d\u092f\u093e\u092a \u0905\u092a"
+  },
+  {
+   "Language": 26,
+   "Text": "Dap Up"
+  },
+  {
+   "Language": 27,
+   "Text": "Dap Up"
+  },
+  {
+   "Language": 28,
+   "Text": "Dap Up"
+  }
+ ]
+}

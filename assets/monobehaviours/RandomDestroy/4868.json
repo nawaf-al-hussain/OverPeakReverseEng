@@ -1,0 +1,44 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1646
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 33587986432
+ },
+ "m_Name": "",
+ "Key": "TruckTrailer",
+ "Options": [
+  {
+   "Target": {
+    "m_FileID": 0,
+    "m_PathID": 1872
+   },
+   "Weight": 1
+  },
+  {
+   "Target": {
+    "m_FileID": 0,
+    "m_PathID": 1150
+   },
+   "Weight": 2
+  },
+  {
+   "Target": {
+    "m_FileID": 0,
+    "m_PathID": 756
+   },
+   "Weight": 1
+  },
+  {
+   "Target": {
+    "m_FileID": 0,
+    "m_PathID": 1596
+   },
+   "Weight": 1
+  }
+ ],
+ "SetActiveTheRemaining": 1
+}

@@ -1,0 +1,28 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 15904800768
+ },
+ "m_Name": "Static Method Signal",
+ "m_Time": 383.3204172770182,
+ "methodCalls": [
+  {
+   "methodName": "CreateSequenceHeadBlast",
+   "stringArgument": "",
+   "exposedObjectArgument": {
+    "exposedName": {
+     "id": "-929897368"
+    },
+    "defaultValue": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    }
+   }
+  }
+ ]
+}

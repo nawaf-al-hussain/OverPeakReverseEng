@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Art, Story & Direction",
+ "DefaultText": "Art, Story & Direction",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u827a\u672f\u3001\u6545\u4e8b\u548c\u6307\u5bfc"
+  },
+  {
+   "Language": 2,
+   "Text": "Arte, historia y direcci\u00f3n"
+  },
+  {
+   "Language": 3,
+   "Text": "Arte, hist\u00f3ria e dire\u00e7\u00e3o"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0418\u0441\u043a\u0443\u0441\u0441\u0442\u0432\u043e, \u0441\u044e\u0436\u0435\u0442 \u0438 \u0440\u0435\u0436\u0438\u0441\u0441\u0443\u0440\u0430"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30a2\u30fc\u30c8\u3001\u30b9\u30c8\u30fc\u30ea\u30fc\u3001\u30c7\u30a3\u30ec\u30af\u30b7\u30e7\u30f3"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc608\uc220, \uc2a4\ud1a0\ub9ac \ubc0f \ubc29\ud5a5"
+  },
+  {
+   "Language": 7,
+   "Text": "Kunst, Geschichte und Regie"
+  },
+  {
+   "Language": 8,
+   "Text": "Art, histoire et r\u00e9alisation"
+  },
+  {
+   "Language": 9,
+   "Text": "Seni, Cerita & Arah\nAUDIO"
+  },
+  {
+   "Language": 10,
+   "Text": "Sanat, Hikaye ve Y\u00f6netmenlik"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e28\u0e34\u0e25\u0e1b\u0e30 \u0e40\u0e23\u0e37\u0e48\u0e2d\u0e07\u0e23\u0e32\u0e27 \u0e41\u0e25\u0e30\u0e01\u0e32\u0e23\u0e01\u0e33\u0e01\u0e31\u0e1a"
+  },
+  {
+   "Language": 12,
+   "Text": "Ngh\u1ec7 thu\u1eadt, C\u00e2u chuy\u1ec7n & Ch\u1ec9 \u0111\u1ea1o\n\u00c2M THANH"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u0641\u0646 \u0648\u0627\u0644\u0642\u0635\u0629 \u0648\u0627\u0644\u0625\u062e\u0631\u0627\u062c"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0915\u0932\u093e, \u0915\u0939\u093e\u0928\u0940 \u0914\u0930 \u0928\u093f\u0930\u094d\u0926\u0947\u0936\u0928"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b95\u0bb2\u0bc8, \u0b95\u0ba4\u0bc8 & \u0b87\u0baf\u0b95\u0bcd\u0b95\u0bae\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05de\u05e0\u05d5\u05ea, \u05e1\u05d9\u05e4\u05d5\u05e8 \u05d5\u05d1\u05d9\u05de\u05d5\u05d9"
+  },
+  {
+   "Language": 17,
+   "Text": "Arte, storia e regia"
+  },
+  {
+   "Language": 18,
+   "Text": "Grafika, historia i re\u017cyseria"
+  },
+  {
+   "Language": 19,
+   "Text": "Seni, Cerita & Arah\nAUDIO"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b6\u09bf\u09b2\u09cd\u09aa, \u0997\u09b2\u09cd\u09aa \u0993 \u09aa\u09b0\u09bf\u099a\u09be\u09b2\u09a8\u09be"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u1014\u102f\u1015\u100a\u102c\u104a \u1007\u102c\u1010\u103a\u101c\u1019\u103a\u1038\u1014\u103e\u1004\u1037\u103a \u1026\u1038\u1010\u100a\u103a\u1001\u103b\u1000\u103a"
+  },
+  {
+   "Language": 22,
+   "Text": "Umjetnost, pri\u010da i re\u017eija"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a4\u03ad\u03c7\u03bd\u03b7, \u03b9\u03c3\u03c4\u03bf\u03c1\u03af\u03b1 \u03ba\u03b1\u03b9 \u03c3\u03ba\u03b7\u03bd\u03bf\u03b8\u03b5\u03c3\u03af\u03b1"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d15\u0d32, \u0d15\u0d25, \u0d38\u0d02\u0d35\u0d3f\u0d27\u0d3e\u0d28\u0d02"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0915\u0932\u093e, \u0915\u0925\u093e \u0930 \u0928\u093f\u0930\u094d\u0926\u0947\u0936\u0928"
+  },
+  {
+   "Language": 26,
+   "Text": "Art\u0103, poveste \u0219i regie"
+  },
+  {
+   "Language": 27,
+   "Text": "Sining, Kwento at Direksyon"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041c\u0438\u0441\u0442\u0435\u0446\u0442\u0432\u043e, \u0441\u044e\u0436\u0435\u0442 \u0456 \u0440\u0435\u0436\u0438\u0441\u0443\u0440\u0430"
+  }
+ ]
+}

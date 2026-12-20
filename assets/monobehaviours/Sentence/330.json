@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Graphics Settings",
+ "DefaultText": "Graphics",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u56fe\u5f62"
+  },
+  {
+   "Language": 2,
+   "Text": "Gr\u00e1ficos"
+  },
+  {
+   "Language": 3,
+   "Text": "Gr\u00e1ficos"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0413\u0440\u0430\u0444\u0438\u043a\u0430"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30b0\u30e9\u30d5\u30a3\u30c3\u30af\u30b9"
+  },
+  {
+   "Language": 6,
+   "Text": "\uadf8\ub798\ud53d"
+  },
+  {
+   "Language": 7,
+   "Text": "Grafiken"
+  },
+  {
+   "Language": 8,
+   "Text": "Graphique"
+  },
+  {
+   "Language": 9,
+   "Text": "Grafik"
+  },
+  {
+   "Language": 10,
+   "Text": "Grafik"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e01\u0e23\u0e32\u0e1f\u0e34\u0e01"
+  },
+  {
+   "Language": 12,
+   "Text": "\u0111\u1ed3 h\u1ecda"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u0631\u0633\u0648\u0645\u0627\u062a"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0917\u094d\u0930\u093e\u092b\u093c\u093f\u0915\u094d\u0938"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b95\u0bbf\u0bb0\u0bbe\u0baa\u0bbf\u0b95\u0bcd\u0bb8\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d2\u05e8\u05e4\u05d9\u05e7\u05d4"
+  },
+  {
+   "Language": 17,
+   "Text": "Grafica"
+  },
+  {
+   "Language": 18,
+   "Text": "Grafika"
+  },
+  {
+   "Language": 19,
+   "Text": "Grafik"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0997\u09cd\u09b0\u09be\u09ab\u09bf\u0995\u09cd\u09b8"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1002\u101b\u1015\u103a\u1016\u1005\u103a\u1019\u103b\u102c\u1038"
+  },
+  {
+   "Language": 22,
+   "Text": "Grafika"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0393\u03c1\u03b1\u03c6\u03b9\u03ba\u03ac"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d17\u0d4d\u0d30\u0d3e\u0d2b\u0d3f\u0d15\u0d4d\u0d38\u0d4d"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0917\u094d\u0930\u093e\u092b\u093f\u0915\u094d\u0938"
+  },
+  {
+   "Language": 26,
+   "Text": "Grafic\u0103"
+  },
+  {
+   "Language": 27,
+   "Text": "Graphics"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0413\u0440\u0430\u0444\u0456\u043a\u0430"
+  }
+ ]
+}

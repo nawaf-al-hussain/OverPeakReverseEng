@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "PrismCentral",
+ "DefaultText": "PRISM CENTRAL",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u68f1\u955c\u4e2d\u5fc3"
+  },
+  {
+   "Language": 2,
+   "Text": "PRISMA CENTRAL"
+  },
+  {
+   "Language": 3,
+   "Text": "PRISMA CENTRAL\nT\u00daNEL PRISMA"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041f\u0420\u0418\u0417\u041c\u0410 \u0426\u0415\u041d\u0422\u0420\u0410\u041b\u042c\u041d\u0410\u042f"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30d7\u30ea\u30ba\u30e0\u30bb\u30f3\u30c8\u30e9\u30eb"
+  },
+  {
+   "Language": 6,
+   "Text": "\ud504\ub9ac\uc998 \uc13c\ud2b8\ub7f4"
+  },
+  {
+   "Language": 7,
+   "Text": "PRISM ZENTRALE"
+  },
+  {
+   "Language": 8,
+   "Text": "PRISME CENTRAL"
+  },
+  {
+   "Language": 9,
+   "Text": "PRISM PUSAT\nTEROWONGAN PRISMA"
+  },
+  {
+   "Language": 10,
+   "Text": "PR\u0130ZMA MERKEZ\u0130"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e1b\u0e23\u0e34\u0e0b\u0e36\u0e21\u0e40\u0e0b\u0e47\u0e19\u0e17\u0e23\u0e31\u0e25"
+  },
+  {
+   "Language": 12,
+   "Text": "H\u1ea6M L\u0103ng k\u00ednh"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0628\u0631\u064a\u0632\u0645 \u0633\u0646\u062a\u0631\u0627\u0644"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092a\u094d\u0930\u093f\u091c\u094d\u092e \u0938\u0947\u0902\u091f\u094d\u0930\u0932"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0baa\u0bcd\u0bb0\u0bbf\u0bb8\u0bae\u0bcd \u0b9a\u0bc6\u0ba9\u0bcd\u0b9f\u0bcd\u0bb0\u0bb2\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "PRISM CENTRAL"
+  },
+  {
+   "Language": 17,
+   "Text": "PRISMA CENTRALE"
+  },
+  {
+   "Language": 18,
+   "Text": "PRYZMAT CENTRALNY"
+  },
+  {
+   "Language": 19,
+   "Text": "PRISM CENTRAL"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09aa\u09cd\u09b0\u09bf\u099c\u09ae \u09b8\u09c7\u09a8\u09cd\u099f\u09cd\u09b0\u09be\u09b2"
+  },
+  {
+   "Language": 21,
+   "Text": "PRISM CENTRAL"
+  },
+  {
+   "Language": 22,
+   "Text": "PRIZMA SRED"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a0\u03a1\u0399\u03a3\u039c\u0391 \u039a\u0395\u039d\u03a4\u03a1\u0399\u039a\u039f"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2a\u0d4d\u0d30\u0d3f\u0d38\u0d02 \u0d38\u0d46\u0d7b\u0d1f\u0d4d\u0d30\u0d7d"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092a\u094d\u0930\u093f\u091c\u094d\u092e \u0938\u0947\u0928\u094d\u091f\u094d\u0930\u0932"
+  },
+  {
+   "Language": 26,
+   "Text": "PRISM CENTRAL"
+  },
+  {
+   "Language": 27,
+   "Text": "PRISM CENTRAL"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041f\u0420\u0418\u0417\u041c\u0410 \u0426\u0415\u041d\u0422\u0420"
+  }
+ ]
+}

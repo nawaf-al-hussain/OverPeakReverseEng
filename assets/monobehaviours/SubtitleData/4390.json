@@ -1,0 +1,53 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "Seq5_AfterBeach",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 648
+ },
+ "subtitles": [
+  {
+   "_time": 0.09763779491186142,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4220
+   }
+  },
+  {
+   "_time": 0.27551019191741943,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.375928670167923,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4149
+   }
+  },
+  {
+   "_time": 0.591338574886322,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4448
+   }
+  },
+  {
+   "_time": 0.8131110668182373,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4521
+   }
+  }
+ ]
+}

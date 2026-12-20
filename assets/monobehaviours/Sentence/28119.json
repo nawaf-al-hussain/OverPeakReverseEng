@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Late_Hero_Title",
+ "DefaultText": "They are running out of reasons to wait",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4ed6\u4eec\u5df2\u7ecf\u6ca1\u6709\u7406\u7531\u7b49\u5f85\u4e86"
+  },
+  {
+   "Language": 2,
+   "Text": "Se est\u00e1n quedando sin motivos para esperar"
+  },
+  {
+   "Language": 3,
+   "Text": "Eles est\u00e3o ficando sem motivos para esperar"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0423 \u043d\u0438\u0445 \u0437\u0430\u043a\u0430\u043d\u0447\u0438\u0432\u0430\u044e\u0442\u0441\u044f \u043f\u0440\u0438\u0447\u0438\u043d\u044b \u0436\u0434\u0430\u0442\u044c"
+  },
+  {
+   "Language": 5,
+   "Text": "\u5f85\u3064\u7406\u7531\u304c\u306a\u304f\u306a\u308a\u3064\u3064\u3042\u308b"
+  },
+  {
+   "Language": 6,
+   "Text": "\uae30\ub2e4\ub9b4 \uc774\uc720\uac00 \ubd80\uc871\ud569\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "Ihnen gehen die Gr\u00fcnde zum Warten aus"
+  },
+  {
+   "Language": 8,
+   "Text": "Ils n\u2019ont plus de raisons d\u2019attendre"
+  },
+  {
+   "Language": 9,
+   "Text": "Mereka kehabisan alasan untuk menunggu"
+  },
+  {
+   "Language": 10,
+   "Text": "Beklemek i\u00e7in nedenleri t\u00fckeniyor"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e44\u0e21\u0e48\u0e21\u0e35\u0e40\u0e2b\u0e15\u0e38\u0e1c\u0e25\u0e17\u0e35\u0e48\u0e08\u0e30\u0e23\u0e2d\u0e2d\u0e35\u0e01\u0e15\u0e48\u0e2d\u0e44\u0e1b"
+  },
+  {
+   "Language": 12,
+   "Text": "H\u1ecd kh\u00f4ng c\u00f2n l\u00fd do \u0111\u1ec3 ch\u1edd \u0111\u1ee3i n\u1eefa"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0644\u064a\u0633\u062a \u0644\u062f\u064a\u0647\u0645 \u0623\u0633\u0628\u0627\u0628 \u0644\u0644\u0627\u0646\u062a\u0638\u0627\u0631"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0909\u0928\u0915\u0947 \u092a\u093e\u0938 \u092a\u094d\u0930\u0924\u0940\u0915\u094d\u0937\u093e \u0915\u0930\u0928\u0947 \u0915\u0947 \u0915\u093e\u0930\u0923 \u0916\u093c\u0924\u094d\u092e \u0939\u094b\u0924\u0947 \u091c\u093e \u0930\u0939\u0947 \u0939\u0948\u0902"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b85\u0bb5\u0bb0\u0bcd\u0b95\u0bb3\u0bcd \u0b95\u0bbe\u0ba4\u0bcd\u0ba4\u0bbf\u0bb0\u0bc1\u0baa\u0bcd\u0baa\u0ba4\u0bb1\u0bcd\u0b95\u0bbe\u0ba9 \u0b95\u0bbe\u0bb0\u0ba3\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b87\u0bb2\u0bcd\u0bb2\u0bbe\u0bae\u0bb2\u0bcd \u0baa\u0bcb\u0baf\u0bcd\u0bb5\u0bbf\u0b9f\u0bcd\u0b9f\u0ba9"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e0\u05d2\u05de\u05e8\u05d5\u05ea \u05dc\u05d4\u05dd \u05d4\u05e1\u05d9\u05d1\u05d5\u05ea \u05dc\u05d7\u05db\u05d5\u05ea"
+  },
+  {
+   "Language": 17,
+   "Text": "Stanno esaurendo i motivi per aspettare"
+  },
+  {
+   "Language": 18,
+   "Text": "Nie maj\u0105 ju\u017c powod\u00f3w do czekania"
+  },
+  {
+   "Language": 19,
+   "Text": "Mereka kehabisan sebab untuk menunggu"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a4\u09be\u09a6\u09c7\u09b0 \u0985\u09aa\u09c7\u0995\u09cd\u09b7\u09be \u0995\u09b0\u09be\u09b0 \u0995\u09be\u09b0\u09a3 \u09ab\u09c1\u09b0\u09bf\u09af\u09bc\u09c7 \u09af\u09be\u099a\u09cd\u099b\u09c7"
+  },
+  {
+   "Language": 21,
+   "Text": "\u104e\u1004\u103a\u1038\u1010\u102d\u102f\u1037\u101e\u100a\u103a \u1005\u1031\u102c\u1004\u1037\u103a\u1006\u102d\u102f\u1004\u103a\u1038\u101b\u1014\u103a \u1021\u1000\u103c\u1031\u102c\u1004\u103a\u1038\u1015\u103c\u1001\u103b\u1000\u103a\u1019\u103b\u102c\u1038 \u1019\u1000\u103b\u1014\u103a\u1010\u1031\u102c\u1037\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Ponestaje im razloga za \u010dekanje"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0388\u03c7\u03bf\u03c5\u03bd \u03b5\u03be\u03b1\u03bd\u03c4\u03bb\u03b7\u03b8\u03b5\u03af \u03bf\u03b9 \u03bb\u03cc\u03b3\u03bf\u03b9 \u03bd\u03b1 \u03c0\u03b5\u03c1\u03b9\u03bc\u03ad\u03bd\u03bf\u03c5\u03bd"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d05\u0d35\u0d7c\u0d15\u0d4d\u0d15\u0d4d \u0d15\u0d3e\u0d24\u0d4d\u0d24\u0d3f\u0d30\u0d3f\u0d15\u0d4d\u0d15\u0d3e\u0d28\u0d41\u0d33\u0d4d\u0d33 \u0d15\u0d3e\u0d30\u0d23\u0d19\u0d4d\u0d19\u0d7e \u0d24\u0d40\u0d7c\u0d28\u0d4d\u0d28\u0d41"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u093f\u0928\u0940\u0939\u0930\u0942\u0932\u0947 \u092a\u0930\u094d\u0916\u0928\u0947 \u0915\u093e\u0930\u0923\u0939\u0930\u0942 \u0938\u092e\u093e\u092a\u094d\u0924 \u092d\u0907\u0930\u0939\u0947\u0915\u093e \u091b\u0928\u094d"
+  },
+  {
+   "Language": 26,
+   "Text": "Au r\u0103mas f\u0103r\u0103 motive s\u0103 a\u0219tepte"
+  },
+  {
+   "Language": 27,
+   "Text": "Nauubusan na sila ng dahilan para maghintay"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0423 \u043d\u0438\u0445 \u0437\u0430\u043a\u0456\u043d\u0447\u0443\u044e\u0442\u044c\u0441\u044f \u043f\u0440\u0438\u0447\u0438\u043d\u0438 \u0447\u0435\u043a\u0430\u0442\u0438"
+  }
+ ]
+}

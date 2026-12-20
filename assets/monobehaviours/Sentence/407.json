@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Sharpness (Label)",
+ "DefaultText": "Sharpness",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6e05\u6670\u5ea6"
+  },
+  {
+   "Language": 2,
+   "Text": "Nitidez"
+  },
+  {
+   "Language": 3,
+   "Text": "Nitidez"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0420\u0435\u0437\u043a\u043e\u0441\u0442\u044c"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30b7\u30e3\u30fc\u30d7\u30cd\u30b9"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc120\uba85\ub3c4"
+  },
+  {
+   "Language": 7,
+   "Text": "Sch\u00e4rfe"
+  },
+  {
+   "Language": 8,
+   "Text": "Nettet\u00e9"
+  },
+  {
+   "Language": 9,
+   "Text": "Ketajaman"
+  },
+  {
+   "Language": 10,
+   "Text": "Keskinlik"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e04\u0e27\u0e32\u0e21\u0e04\u0e21\u0e0a\u0e31\u0e14"
+  },
+  {
+   "Language": 12,
+   "Text": "\u0110\u1ed9 s\u1eafc n\u00e9t"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u062d\u062f\u0629"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0915\u0941\u0936\u093e\u0917\u094d\u0930\u0924\u093e"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b95\u0bc2\u0bb0\u0bcd\u0bae\u0bc8"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d7\u05d3\u05d5\u05ea"
+  },
+  {
+   "Language": 17,
+   "Text": "Nitidezza"
+  },
+  {
+   "Language": 18,
+   "Text": "Ostro\u015b\u0107"
+  },
+  {
+   "Language": 19,
+   "Text": "Ketajaman"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a4\u09c0\u0995\u09cd\u09b7\u09cd\u09a3\u09a4\u09be"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1015\u103c\u1010\u103a\u101e\u102c\u1038\u1019\u103e\u102f"
+  },
+  {
+   "Language": 22,
+   "Text": "O\u0161trina"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0395\u03c5\u03ba\u03c1\u03af\u03bd\u03b5\u03b9\u03b1"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2e\u0d42\u0d7c\u0d1a\u0d4d\u0d1a"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u0940\u0915\u094d\u0937\u094d\u0923\u0924\u093e"
+  },
+  {
+   "Language": 26,
+   "Text": "Claritate"
+  },
+  {
+   "Language": 27,
+   "Text": "Sharpness"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0420\u0456\u0437\u043a\u0456\u0441\u0442\u044c"
+  }
+ ]
+}

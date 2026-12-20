@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_02 (Cursing) (1) (0)",
+ "DefaultText": "You don't scare me.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4f60\u522b\u5413\u6211\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "No me asustas."
+  },
+  {
+   "Language": 3,
+   "Text": "Voc\u00ea n\u00e3o me assusta."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0422\u044b \u043c\u0435\u043d\u044f \u043d\u0435 \u043f\u0443\u0433\u0430\u0435\u0448\u044c."
+  },
+  {
+   "Language": 5,
+   "Text": "\u6016\u304f\u306a\u3044\u3088\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub2f9\uc2e0\uc740 \ub098\ub97c \uac81\uc8fc\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "Du machst mir keine Angst."
+  },
+  {
+   "Language": 8,
+   "Text": "Tu ne me fais pas peur."
+  },
+  {
+   "Language": 9,
+   "Text": "Anda tidak membuat saya takut."
+  },
+  {
+   "Language": 10,
+   "Text": "Beni korkutamazs\u0131n."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e04\u0e38\u0e13\u0e44\u0e21\u0e48\u0e17\u0e33\u0e43\u0e2b\u0e49\u0e09\u0e31\u0e19\u0e01\u0e25\u0e31\u0e27\u0e2b\u0e23\u0e2d\u0e01"
+  },
+  {
+   "Language": 12,
+   "Text": "B\u1ea1n \u0111\u1eebng l\u00e0m t\u00f4i s\u1ee3."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0623\u0646\u062a \u0644\u0627 \u062a\u062e\u064a\u0641\u0646\u064a."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0924\u0941\u092e \u092e\u0941\u091d\u0947 \u092e\u0924 \u0921\u0930\u093e\u0913\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b8e\u0ba9\u0bcd\u0ba9\u0bc8 \u0baa\u0baf\u0bae\u0bc1\u0bb1\u0bc1\u0ba4\u0bcd\u0ba4 \u0bb5\u0bc7\u0ba3\u0bcd\u0b9f\u0bbe\u0bae\u0bcd."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05ea\u05d4 \u05dc\u05d0 \u05de\u05e4\u05d7\u05d9\u05d3 \u05d0\u05d5\u05ea\u05d9."
+  },
+  {
+   "Language": 17,
+   "Text": "Non mi spaventi."
+  },
+  {
+   "Language": 18,
+   "Text": "Nie strasz mnie."
+  },
+  {
+   "Language": 19,
+   "Text": "Awak jangan takutkan saya."
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a4\u09c1\u09ae\u09bf \u0986\u09ae\u09be\u0995\u09c7 \u09ad\u09af\u09bc \u09a6\u09c7\u0996\u09be\u0993 \u09a8\u09be\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1019\u1004\u103a\u1038\u1000 \u1004\u102b\u1037\u1000\u102d\u102f \u1019\u1000\u103c\u1031\u102c\u1000\u103a\u1018\u1030\u1038\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Ne pla\u0161i\u0161 me."
+  },
+  {
+   "Language": 23,
+   "Text": "\u0394\u03b5\u03bd \u03bc\u03b5 \u03c4\u03c1\u03bf\u03bc\u03ac\u03b6\u03b5\u03b9\u03c2."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d7e \u0d0e\u0d28\u0d4d\u0d28\u0d46 \u0d2d\u0d2f\u0d2a\u0d4d\u0d2a\u0d46\u0d1f\u0d41\u0d24\u0d4d\u0d24\u0d30\u0d41\u0d24\u0d4d."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u093f\u092e\u0940 \u092e\u0932\u093e\u0908 \u0928\u0921\u0930\u093e\u090a\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Nu m\u0103 sperii."
+  },
+  {
+   "Language": 27,
+   "Text": "Hindi mo ako tinatakot."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0422\u0438 \u043c\u0435\u043d\u0435 \u043d\u0435 \u043b\u044f\u043a\u0430\u0454\u0448."
+  }
+ ]
+}

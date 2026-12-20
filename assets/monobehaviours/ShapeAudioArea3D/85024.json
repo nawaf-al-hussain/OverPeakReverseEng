@@ -1,0 +1,45 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 61
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 41926262784
+ },
+ "m_Name": "",
+ "mainShape": {
+  "points": [
+   {
+    "x": -2663.76416015625,
+    "y": 0.0,
+    "z": 1111.544921875
+   },
+   {
+    "x": -1140.179931640625,
+    "y": 0.0,
+    "z": 1083.651123046875
+   },
+   {
+    "x": -1140.179931640625,
+    "y": 0.0,
+    "z": 1351.242431640625
+   },
+   {
+    "x": -2663.736572265625,
+    "y": 0.0,
+    "z": 1372.9678955078125
+   }
+  ]
+ },
+ "excludeShapes": [],
+ "audioEmitter": {
+  "m_FileID": 0,
+  "m_PathID": 83585
+ },
+ "mode": 1,
+ "updateThreshold": 0.05000000074505806,
+ "useDistanceCulling": 1,
+ "useFlatYCulling": 1
+}

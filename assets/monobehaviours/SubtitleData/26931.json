@@ -1,0 +1,39 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "Male_03 (Praising) (1)",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 2655
+ },
+ "subtitles": [
+  {
+   "_time": 0.043431054800748825,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26649
+   }
+  },
+  {
+   "_time": 0.3865363597869873,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 27197
+   }
+  },
+  {
+   "_time": 0.6583333015441895,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26935
+   }
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 37832622080
+ },
+ "m_Name": "Biplane_Crash",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 29897
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26201
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29841
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26104
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27666
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29510
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26565
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27114
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28500
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26525
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 29355
+ }
+}

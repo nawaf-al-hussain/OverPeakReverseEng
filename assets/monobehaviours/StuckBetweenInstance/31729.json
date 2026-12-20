@@ -1,0 +1,42 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 11681
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1140850688
+ },
+ "m_Name": "",
+ "SpawnedNPC": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "Stones": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 30888
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 30599
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 32049
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 31865
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 31120
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 31634
+  }
+ ]
+}

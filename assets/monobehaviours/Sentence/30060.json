@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "MC_Intro (14)",
+ "DefaultText": "StarBridge is still out there..",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u65af\u5854\u5e03\u91cc\u5947 \u4ecd\u7136\u5728\u90a3\u91cc.."
+  },
+  {
+   "Language": 2,
+   "Text": "StarBridge todav\u00eda est\u00e1 disponible."
+  },
+  {
+   "Language": 3,
+   "Text": "StarBridge ainda est\u00e1 por a\u00ed."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0421\u0442\u0430\u0440\u0431\u0440\u0438\u0434\u0436 \u0432\u0441\u0435 \u0435\u0449\u0435 \u0437\u0434\u0435\u0441\u044c.."
+  },
+  {
+   "Language": 5,
+   "Text": "\u30b9\u30bf\u30fc\u30d6\u30ea\u30c3\u30b8 \u306f\u307e\u3060\u3042\u308a\u307e\u3059\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc2a4\ud0c0\ube0c\ub9ac\uc9c0\ub294 \uc544\uc9c1 \ub098\uc624\ub124\uc694.."
+  },
+  {
+   "Language": 7,
+   "Text": "StarBridge ist immer noch da drau\u00dfen."
+  },
+  {
+   "Language": 8,
+   "Text": "StarBridge est toujours l\u00e0."
+  },
+  {
+   "Language": 9,
+   "Text": "StarBridge masih ada.."
+  },
+  {
+   "Language": 10,
+   "Text": "StarBridge hala orada.."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2a\u0e15\u0e32\u0e23\u0e4c\u0e1a\u0e23\u0e34\u0e14\u0e08\u0e4c \u0e22\u0e31\u0e07\u0e2d\u0e22\u0e39\u0e48.."
+  },
+  {
+   "Language": 12,
+   "Text": "StarBridge v\u1eabn c\u00f2n \u1edf ngo\u00e0i \u0111\u00f3.."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0633\u062a\u0627\u0631 \u0628\u0631\u064a\u062f\u062c \u0644\u0627 \u064a\u0632\u0627\u0644 \u0645\u0648\u062c\u0648\u062f\u064b\u0627.."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0938\u094d\u091f\u093e\u0930\u092c\u094d\u0930\u093f\u091c \u0905\u092d\u0940 \u092d\u0940 \u0909\u092a\u0932\u092c\u094d\u0927 \u0939\u0948.."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bb8\u0bcd\u0b9f\u0bbe\u0bb0\u0bcd\u0baa\u0bbf\u0bb0\u0bbf\u0b9f\u0bcd\u0b9c\u0bcd \u0b87\u0ba9\u0bcd\u0ba9\u0bc1\u0bae\u0bcd \u0bb5\u0bc6\u0bb3\u0bbf\u0baf\u0bc7 \u0b89\u0bb3\u0bcd\u0bb3\u0ba4\u0bc1.."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e1\u05d8\u05d0\u05e8\u05d1\u05e8\u05d9\u05d3\u05d2\u05f3 \u05e2\u05d3\u05d9\u05d9\u05df \u05e9\u05dd \u05d1\u05d7\u05d5\u05e5.."
+  },
+  {
+   "Language": 17,
+   "Text": "StarBridge \u00e8 ancora l\u00e0 fuori.."
+  },
+  {
+   "Language": 18,
+   "Text": "StarBridge nadal tam jest.."
+  },
+  {
+   "Language": 19,
+   "Text": "StarBridge masih di luar sana.."
+  },
+  {
+   "Language": 20,
+   "Text": "StarBridge \u098f\u0996\u09a8\u0993 \u09b8\u09c7\u0996\u09be\u09a8\u09c7 \u0986\u099b\u09c7.."
+  },
+  {
+   "Language": 21,
+   "Text": "StarBridge \u1011\u103d\u1000\u103a\u1014\u1031\u1010\u102f\u1014\u103a\u1038\u1015\u1032.."
+  },
+  {
+   "Language": 22,
+   "Text": "StarBridge je jo\u0161 uvijek tamo.."
+  },
+  {
+   "Language": 23,
+   "Text": "StarBridge \u03b5\u03af\u03bd\u03b1\u03b9 \u03b1\u03ba\u03cc\u03bc\u03b1 \u03b5\u03ba\u03b5\u03af \u03ad\u03be\u03c9.."
+  },
+  {
+   "Language": 24,
+   "Text": "StarBridge \u0d07\u0d2a\u0d4d\u0d2a\u0d4b\u0d34\u0d41\u0d02 \u0d05\u0d35\u0d3f\u0d1f\u0d46\u0d2f\u0d41\u0d23\u0d4d\u0d1f\u0d4d.."
+  },
+  {
+   "Language": 25,
+   "Text": "StarBridge \u0905\u091d\u0948 \u092c\u093e\u0939\u093f\u0930 \u091b\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "StarBridge este \u00eenc\u0103 acolo.."
+  },
+  {
+   "Language": 27,
+   "Text": "StarBridge ay nasa labas pa rin.."
+  },
+  {
+   "Language": 28,
+   "Text": "StarBridge \u0432\u0441\u0435 \u0449\u0435 \u0442\u0430\u043c.."
+  }
+ ]
+}

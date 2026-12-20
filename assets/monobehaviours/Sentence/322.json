@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "COLLECT",
+ "DefaultText": "COLLECT",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6536\u96c6"
+  },
+  {
+   "Language": 2,
+   "Text": "RECOGER"
+  },
+  {
+   "Language": 3,
+   "Text": "COLETAR"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0421\u041e\u0411\u0418\u0420\u0410\u0422\u042c"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30b3\u30ec\u30af\u30c8"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc218\uc9d1"
+  },
+  {
+   "Language": 7,
+   "Text": "SAMMELN"
+  },
+  {
+   "Language": 8,
+   "Text": "COLLECTER\nR\u00c9COMPENSE DE CONNEXION QUOTIDIENNE"
+  },
+  {
+   "Language": 9,
+   "Text": "KUMPULKAN\nHADIAH LOGIN HARIAN"
+  },
+  {
+   "Language": 10,
+   "Text": "TOPLA"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e23\u0e27\u0e1a\u0e23\u0e27\u0e21\n\u0e23\u0e32\u0e07\u0e27\u0e31\u0e25\u0e01\u0e32\u0e23\u0e40\u0e02\u0e49\u0e32\u0e2a\u0e39\u0e48\u0e23\u0e30\u0e1a\u0e1a\u0e23\u0e32\u0e22\u0e27\u0e31\u0e19"
+  },
+  {
+   "Language": 12,
+   "Text": "PH\u1ea6N TH\u01af\u1edeNG \u0110\u0102NG NH\u1eacP H\u00c0NG NG\u00c0Y"
+  },
+  {
+   "Language": 13,
+   "Text": "\u064a\u062c\u0645\u0639"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0938\u0902\u0917\u094d\u0930\u0939"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b9a\u0bc7\u0b95\u0bb0\u0bbf\u0baa\u0bcd\u0baa\u0bc1"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e7\u05d5\u05dc\u05e7\u05d8"
+  },
+  {
+   "Language": 17,
+   "Text": "COLLEZIONE"
+  },
+  {
+   "Language": 18,
+   "Text": "ZBIERZ"
+  },
+  {
+   "Language": 19,
+   "Text": "KUMPUL"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b8\u0982\u0997\u09cd\u09b0\u09b9 \u0995\u09b0\u09c1\u09a8"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1005\u102f\u1006\u1031\u102c\u1004\u103a\u1038\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "PRIKUPLJ"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a3\u03a5\u039b\u039b\u039f\u0393"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d36\u0d47\u0d16\u0d30\u0d02"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0938\u0919\u094d\u0915\u0932\u0928"
+  },
+  {
+   "Language": 26,
+   "Text": "COLECTA"
+  },
+  {
+   "Language": 27,
+   "Text": "COLLECT"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0417\u0411\u0418\u0420\u0410\u0422\u0418"
+  }
+ ]
+}

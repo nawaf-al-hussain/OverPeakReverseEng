@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Crime3 (1)",
+ "DefaultText": "SIT THE FUCK DOWN!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4ed6\u5988\u7684\u5750\u4e0b\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1SI\u00c9NTATE, MIERDA!"
+  },
+  {
+   "Language": 3,
+   "Text": "SENTA-SE, PORRA!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0421\u0418\u0414\u0418\u0422\u0415 \u041d\u0410\u0425\u0415\u0420!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u5ea7\u3063\u3066\u308d\uff01"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub2e5\uccd0!"
+  },
+  {
+   "Language": 7,
+   "Text": "Setz dich verdammt noch mal hin!"
+  },
+  {
+   "Language": 8,
+   "Text": "ASSOYEZ-VOUS !"
+  },
+  {
+   "Language": 9,
+   "Text": "DUDUK!"
+  },
+  {
+   "Language": 10,
+   "Text": "Oturun yere!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e19\u0e31\u0e48\u0e07\u0e25\u0e07\u0e40\u0e25\u0e22!"
+  },
+  {
+   "Language": 12,
+   "Text": "NG\u1ed2I XU\u1ed0NG!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u062c\u0644\u0633!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092c\u0948\u0920\u094b \u092c\u0915\u0935\u093e\u0938!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b95\u0bc0\u0bb4\u0bc7 \u0b89\u0b9f\u0bcd\u0b95\u0bbe\u0bb0\u0bc1\u0b99\u0bcd\u0b95\u0bb3\u0bcd!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e9\u05d1 \u05dc\u05e2\u05d6\u05d0\u05d6\u05dc!"
+  },
+  {
+   "Language": 17,
+   "Text": "SIEDITI CAZZO!"
+  },
+  {
+   "Language": 18,
+   "Text": "SIED\u0179 DO KURWA!"
+  },
+  {
+   "Language": 19,
+   "Text": "DUDUK DIBAWAH!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a8\u09bf\u099a\u09c7 \u09ac\u09b8\u09c1\u09a8!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1011\u102d\u102f\u1004\u103a\u1015\u102b FUCK \u1006\u1004\u103a\u1038\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "SJEDI JEBENO!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039a\u0391\u0398\u0399\u03a3\u0395 \u039a\u0391\u03a4\u03a9!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d26 \u0d2b\u0d15\u0d4d\u0d15\u0d4d \u0d21\u0d4c\u0d7a!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0938\u093f\u091f \u0926 \u092b\u0915 \u0921\u093e\u0909\u0928!"
+  },
+  {
+   "Language": 26,
+   "Text": "A\u0218A\u021aI-V\u0102!"
+  },
+  {
+   "Language": 27,
+   "Text": "MAMUPO KA!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0421\u0406\u0414\u0410\u0419\u0422\u0415 \u041d\u0410\u0425\u041e\u0420!"
+  }
+ ]
+}

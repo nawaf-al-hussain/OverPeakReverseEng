@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_02 (Praising) (1) (1)",
+ "DefaultText": "Stay awesome, OverPeak!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4fdd\u6301\u51fa\u8272\uff0c\u6b27\u5f17\u76ae\u514b\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1Mantente incre\u00edble, OverPeak!"
+  },
+  {
+   "Language": 3,
+   "Text": "Fique incr\u00edvel, OverPeak!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041e\u0441\u0442\u0430\u0432\u0430\u0439\u0441\u044f \u043a\u0440\u0443\u0442\u044b\u043c, \u041e\u0432\u0435\u0440\u043f\u0438\u043a!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u7d20\u6674\u3089\u3057\u3044\u307e\u307e\u3067\u3044\u3066\u304f\u3060\u3055\u3044\u3001\u30aa\u30fc\u30d0\u30fc\u30d4\u30fc\u30af!"
+  },
+  {
+   "Language": 6,
+   "Text": "\uba4b\uc838\uc694, \uc624\ubc84\ud53c\ud06c!"
+  },
+  {
+   "Language": 7,
+   "Text": "Bleib gro\u00dfartig, OverPeak!"
+  },
+  {
+   "Language": 8,
+   "Text": "Restez g\u00e9nial, OverPeak\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "Tetap luar biasa, OverPeak!"
+  },
+  {
+   "Language": 10,
+   "Text": "Harika kal\u0131n, OverPeak!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2a\u0e38\u0e14\u0e22\u0e2d\u0e14\u0e44\u0e1b\u0e40\u0e25\u0e22 \u0e42\u0e2d\u0e40\u0e27\u0e2d\u0e23\u0e4c\u0e1e\u0e35\u0e01!"
+  },
+  {
+   "Language": 12,
+   "Text": "Lu\u00f4n tuy\u1ec7t v\u1eddi, OverPeak!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0628\u0642 \u0631\u0627\u0626\u0639\u064b\u0627\u060c \u0623\u0648\u0641\u0631 \u0628\u064a\u0643!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0905\u0926\u094d\u092d\u0941\u0924 \u092c\u0928\u0947 \u0930\u0939\u0947\u0902, \u0913\u0935\u0930\u092a\u0940\u0915!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b85\u0bb0\u0bc1\u0bae\u0bc8\u0baf\u0bbe\u0b95 \u0b87\u0bb0\u0bc1\u0b99\u0bcd\u0b95\u0bb3\u0bcd, \u0b93\u0bb5\u0bb0\u0bcd\u0baa\u0bc0\u0b95\u0bcd!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05ea\u05d9\u05e9\u05d0\u05e8 \u05de\u05d3\u05d4\u05d9\u05dd, \u05d0\u05d5\u05d1\u05e8\u05e4\u05d9\u05e7!"
+  },
+  {
+   "Language": 17,
+   "Text": "Resta fantastico, OverPeak!"
+  },
+  {
+   "Language": 18,
+   "Text": "B\u0105d\u017a niesamowity, OverPeak!"
+  },
+  {
+   "Language": 19,
+   "Text": "Kekal hebat, OverPeak!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a6\u09c1\u09b0\u09cd\u09a6\u09be\u09a8\u09cd\u09a4 \u09a5\u09be\u0995\u09c1\u09a8, OverPeak!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u1036\u1037\u1019\u1001\u1014\u103a\u1038\u1014\u1031\u1015\u102b\u104a OverPeak\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Ostanite sjajni, OverPeak!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039c\u03b5\u03af\u03bd\u03b5\u03c4\u03b5 \u03c5\u03c0\u03ad\u03c1\u03bf\u03c7\u03bf\u03b9, OverPeak!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d17\u0d02\u0d2d\u0d40\u0d30\u0d2e\u0d3e\u0d2f\u0d3f\u0d30\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d15, OverPeak!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0909\u0924\u094d\u0915\u0943\u0937\u094d\u091f \u0930\u0939\u0928\u0941\u0939\u094b\u0938\u094d, OverPeak!"
+  },
+  {
+   "Language": 26,
+   "Text": "R\u0103m\u00e2i minunat, OverPeak!"
+  },
+  {
+   "Language": 27,
+   "Text": "Manatiling kahanga-hanga, OverPeak!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0417\u0430\u043b\u0438\u0448\u0430\u0439\u0442\u0435\u0441\u044f \u0447\u0443\u0434\u043e\u0432\u0438\u043c\u0438, OverPeak!"
+  }
+ ]
+}

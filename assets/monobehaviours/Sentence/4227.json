@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Retrieve the Scientist (Title)",
+ "DefaultText": "Retrieve the Scientist",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u627e\u56de\u79d1\u5b66\u5bb6"
+  },
+  {
+   "Language": 2,
+   "Text": "Recuperar al cient\u00edfico"
+  },
+  {
+   "Language": 3,
+   "Text": "Recupere o Cientista"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0412\u0435\u0440\u043d\u0443\u0442\u044c \u0443\u0447\u0435\u043d\u043e\u0433\u043e"
+  },
+  {
+   "Language": 5,
+   "Text": "\u79d1\u5b66\u8005\u3092\u53d6\u5f97\u3059\u308b"
+  },
+  {
+   "Language": 6,
+   "Text": "\uacfc\ud559\uc790 \uad6c\ucd9c"
+  },
+  {
+   "Language": 7,
+   "Text": "Holen Sie sich den Wissenschaftler"
+  },
+  {
+   "Language": 8,
+   "Text": "R\u00e9cup\u00e9rer le scientifique"
+  },
+  {
+   "Language": 9,
+   "Text": "Ambil Ilmuwan"
+  },
+  {
+   "Language": 10,
+   "Text": "Bilim Adam\u0131n\u0131 Geri Al\u0131n"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e23\u0e35\u0e22\u0e01\u0e04\u0e49\u0e19\u0e19\u0e31\u0e01\u0e27\u0e34\u0e17\u0e22\u0e32\u0e28\u0e32\u0e2a\u0e15\u0e23\u0e4c"
+  },
+  {
+   "Language": 12,
+   "Text": "Truy xu\u1ea5t Nh\u00e0 khoa h\u1ecdc"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0633\u062a\u0631\u062f\u0627\u062f \u0627\u0644\u0639\u0627\u0644\u0645"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0935\u0948\u091c\u094d\u091e\u093e\u0928\u093f\u0915 \u0915\u094b \u092a\u0941\u0928\u0903 \u092a\u094d\u0930\u093e\u092a\u094d\u0924 \u0915\u0930\u0947\u0902"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bb5\u0bbf\u0b9e\u0bcd\u0b9e\u0bbe\u0ba9\u0bbf\u0baf\u0bc8 \u0bae\u0bc0\u0b9f\u0bcd\u0b9f\u0bc6\u0b9f\u0bc1\u0b95\u0bcd\u0b95\u0bb5\u0bc1\u0bae\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05d7\u05d6\u05e8 \u05d0\u05ea \u05d4\u05de\u05d3\u05e2\u05df"
+  },
+  {
+   "Language": 17,
+   "Text": "Recupera lo scienziato"
+  },
+  {
+   "Language": 18,
+   "Text": "Odzyskaj naukowca"
+  },
+  {
+   "Language": 19,
+   "Text": "Dapatkan Saintis"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09ac\u09bf\u099c\u09cd\u099e\u09be\u09a8\u09c0 \u09aa\u09c1\u09a8\u09b0\u09c1\u09a6\u09cd\u09a7\u09be\u09b0 \u0995\u09b0\u09c1\u09a8"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101e\u102d\u1015\u1039\u1015\u1036\u1015\u100a\u102c\u101b\u103e\u1004\u103a\u1000\u102d\u102f \u1015\u103c\u1014\u103a\u101c\u100a\u103a\u101b\u101a\u1030\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Vratite znanstvenika"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0391\u03bd\u03b1\u03ba\u03c4\u03ae\u03c3\u03c4\u03b5 \u03c4\u03bf\u03bd \u0395\u03c0\u03b9\u03c3\u03c4\u03ae\u03bc\u03bf\u03bd\u03b1"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d36\u0d3e\u0d38\u0d4d\u0d24\u0d4d\u0d30\u0d1c\u0d4d\u0d1e\u0d28\u0d46 \u0d35\u0d40\u0d23\u0d4d\u0d1f\u0d46\u0d1f\u0d41\u0d15\u0d4d\u0d15\u0d41\u0d15"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0935\u0948\u091c\u094d\u091e\u093e\u0928\u093f\u0915 \u092a\u0941\u0928: \u092a\u094d\u0930\u093e\u092a\u094d\u0924 \u0917\u0930\u094d\u0928\u0941\u0939\u094b\u0938\u094d"
+  },
+  {
+   "Language": 26,
+   "Text": "Prelua\u021bi omul de \u0219tiin\u021b\u0103"
+  },
+  {
+   "Language": 27,
+   "Text": "Kunin ang Scientist"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041e\u0442\u0440\u0438\u043c\u0430\u0439\u0442\u0435 \u0432\u0447\u0435\u043d\u043e\u0433\u043e"
+  }
+ ]
+}

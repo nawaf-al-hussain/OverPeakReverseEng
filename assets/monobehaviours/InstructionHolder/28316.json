@@ -1,0 +1,98 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 29494345728
+ },
+ "m_Name": "InstructionHolder",
+ "entries": [
+  {
+   "Key": "Movement",
+   "Data": {
+    "m_FileID": 0,
+    "m_PathID": 28237
+   }
+  },
+  {
+   "Key": "Hover",
+   "Data": {
+    "m_FileID": 0,
+    "m_PathID": 28234
+   }
+  },
+  {
+   "Key": "Flight",
+   "Data": {
+    "m_FileID": 0,
+    "m_PathID": 28233
+   }
+  },
+  {
+   "Key": "Turbo",
+   "Data": {
+    "m_FileID": 0,
+    "m_PathID": 28242
+   }
+  },
+  {
+   "Key": "Combat",
+   "Data": {
+    "m_FileID": 0,
+    "m_PathID": 28239
+   }
+  },
+  {
+   "Key": "Lift",
+   "Data": {
+    "m_FileID": 0,
+    "m_PathID": 28241
+   }
+  },
+  {
+   "Key": "ChargePunch",
+   "Data": {
+    "m_FileID": 0,
+    "m_PathID": 28231
+   }
+  },
+  {
+   "Key": "Laser",
+   "Data": {
+    "m_FileID": 0,
+    "m_PathID": 28236
+   }
+  },
+  {
+   "Key": "LaserSelection",
+   "Data": {
+    "m_FileID": 0,
+    "m_PathID": 28235
+   }
+  },
+  {
+   "Key": "Reputation",
+   "Data": {
+    "m_FileID": 0,
+    "m_PathID": 28240
+   }
+  },
+  {
+   "Key": "CivillianInteraction",
+   "Data": {
+    "m_FileID": 0,
+    "m_PathID": 28232
+   }
+  },
+  {
+   "Key": "NulliteStone",
+   "Data": {
+    "m_FileID": 0,
+    "m_PathID": 28238
+   }
+  }
+ ]
+}

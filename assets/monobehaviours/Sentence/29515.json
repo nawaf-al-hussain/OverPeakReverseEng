@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Doctor_NullemStart (2)",
+ "DefaultText": "It's time to wake up.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u662f\u65f6\u5019\u9192\u6765\u4e86\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Es hora de despertar."
+  },
+  {
+   "Language": 3,
+   "Text": "\u00c9 hora de acordar."
+  },
+  {
+   "Language": 4,
+   "Text": "\u041f\u0440\u0438\u0448\u043b\u043e \u0432\u0440\u0435\u043c\u044f \u043f\u0440\u043e\u0441\u044b\u043f\u0430\u0442\u044c\u0441\u044f."
+  },
+  {
+   "Language": 5,
+   "Text": "\u8d77\u304d\u308b\u6642\u9593\u3067\u3059\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc774\uc81c \uc77c\uc5b4\ub0a0 \uc2dc\uac04\uc774\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "Es ist Zeit aufzuwachen."
+  },
+  {
+   "Language": 8,
+   "Text": "Il est temps de se r\u00e9veiller."
+  },
+  {
+   "Language": 9,
+   "Text": "Saatnya bangun."
+  },
+  {
+   "Language": 10,
+   "Text": "Uyanma zaman\u0131."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e44\u0e14\u0e49\u0e40\u0e27\u0e25\u0e32\u0e15\u0e37\u0e48\u0e19\u0e41\u0e25\u0e49\u0e27"
+  },
+  {
+   "Language": 12,
+   "Text": "\u0110\u00e3 \u0111\u1ebfn l\u00fac th\u1ee9c d\u1eady."
+  },
+  {
+   "Language": 13,
+   "Text": "\u062d\u0627\u0646 \u0648\u0642\u062a \u0627\u0644\u0627\u0633\u062a\u064a\u0642\u0627\u0638."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0905\u092c \u091c\u093e\u0917\u0928\u0947 \u0915\u093e \u0938\u092e\u092f \u0939\u0948\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b8e\u0bb4\u0bc1\u0ba8\u0bcd\u0ba4\u0bbf\u0bb0\u0bc1\u0b95\u0bcd\u0b95 \u0bb5\u0bc7\u0ba3\u0bcd\u0b9f\u0bbf\u0baf \u0ba8\u0bc7\u0bb0\u0bae\u0bcd \u0b87\u0ba4\u0bc1."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05d2\u05d9\u05e2 \u05d4\u05d6\u05de\u05df \u05dc\u05d4\u05ea\u05e2\u05d5\u05e8\u05e8."
+  },
+  {
+   "Language": 17,
+   "Text": "\u00c8 ora di svegliarsi."
+  },
+  {
+   "Language": 18,
+   "Text": "Czas si\u0119 obudzi\u0107."
+  },
+  {
+   "Language": 19,
+   "Text": "Sudah tiba masanya untuk bangun."
+  },
+  {
+   "Language": 20,
+   "Text": "\u098f\u099f\u09be \u099c\u09c7\u0997\u09c7 \u0993\u09a0\u09be\u09b0 \u09b8\u09ae\u09af\u09bc\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1014\u102d\u102f\u1038\u1011\u1001\u103b\u102d\u1014\u103a\u101b\u1031\u102c\u1000\u103a\u1015\u103c\u102e\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Vrijeme je za bu\u0111enje."
+  },
+  {
+   "Language": 23,
+   "Text": "\u0389\u03c1\u03b8\u03b5 \u03b7 \u03ce\u03c1\u03b1 \u03bd\u03b1 \u03be\u03c5\u03c0\u03bd\u03ae\u03c3\u03b5\u03c4\u03b5."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d09\u0d23\u0d30\u0d3e\u0d28\u0d41\u0d33\u0d4d\u0d33 \u0d38\u0d2e\u0d2f\u0d2e\u0d3e\u0d2f\u0d3f."
+  },
+  {
+   "Language": 25,
+   "Text": "\u092f\u094b \u0909\u0920\u094d\u0928\u0947 \u0938\u092e\u092f \u0939\u094b\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "E timpul s\u0103 te treze\u0219ti."
+  },
+  {
+   "Language": 27,
+   "Text": "Oras na para gumising."
+  },
+  {
+   "Language": 28,
+   "Text": "\u041f\u043e\u0440\u0430 \u043f\u0440\u043e\u043a\u0438\u0434\u0430\u0442\u0438\u0441\u044f."
+  }
+ ]
+}

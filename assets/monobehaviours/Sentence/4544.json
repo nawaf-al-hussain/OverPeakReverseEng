@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Male_02 (Struggle) (2) (0)",
+ "DefaultText": "N-No...",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "N-\u53f7..."
+  },
+  {
+   "Language": 2,
+   "Text": "N-No..."
+  },
+  {
+   "Language": 3,
+   "Text": "N-N\u00e3o..."
+  },
+  {
+   "Language": 4,
+   "Text": "\u041d-\u041d\u0435\u0442..."
+  },
+  {
+   "Language": 5,
+   "Text": "\u3093\u3001\u3044\u3084..."
+  },
+  {
+   "Language": 6,
+   "Text": "N-\uc544\ub2c8..."
+  },
+  {
+   "Language": 7,
+   "Text": "N-Nr..."
+  },
+  {
+   "Language": 8,
+   "Text": "N-Non..."
+  },
+  {
+   "Language": 9,
+   "Text": "T-Tidak..."
+  },
+  {
+   "Language": 10,
+   "Text": "N-Hay\u0131r..."
+  },
+  {
+   "Language": 11,
+   "Text": "N-\u0e44\u0e21\u0e48..."
+  },
+  {
+   "Language": 12,
+   "Text": "N-Kh\u00f4ng..."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0646-\u0644\u0627..."
+  },
+  {
+   "Language": 14,
+   "Text": "\u090f\u0928-\u0928\u0902\u092c\u0930...\n\u0915\u0943\u092a\u092f\u093e"
+  },
+  {
+   "Language": 15,
+   "Text": "N-No..."
+  },
+  {
+   "Language": 16,
+   "Text": "N-No..."
+  },
+  {
+   "Language": 17,
+   "Text": "N-No..."
+  },
+  {
+   "Language": 18,
+   "Text": "N-Nie..."
+  },
+  {
+   "Language": 19,
+   "Text": "T-Tidak...\nTolong"
+  },
+  {
+   "Language": 20,
+   "Text": "N-\u09a8\u09be..."
+  },
+  {
+   "Language": 21,
+   "Text": "N-No..."
+  },
+  {
+   "Language": 22,
+   "Text": "N-Br..."
+  },
+  {
+   "Language": 23,
+   "Text": "N-\u038c\u03c7\u03b9..."
+  },
+  {
+   "Language": 24,
+   "Text": "N-No..."
+  },
+  {
+   "Language": 25,
+   "Text": "N-No..."
+  },
+  {
+   "Language": 26,
+   "Text": "N-Nu..."
+  },
+  {
+   "Language": 27,
+   "Text": "N-Hindi..."
+  },
+  {
+   "Language": 28,
+   "Text": "N-No..."
+  }
+ ]
+}

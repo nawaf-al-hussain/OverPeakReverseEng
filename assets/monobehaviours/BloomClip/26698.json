@@ -1,0 +1,16 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 38788923392
+ },
+ "m_Name": "BloomClip(Clone)(Clone)(Clone)(Clone)(Clone)(Clone)",
+ "BloomValue": {
+  "intensity": 1.2000000476837158,
+  "threshold": 0.6499999761581421
+ }
+}

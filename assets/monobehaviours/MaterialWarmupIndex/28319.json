@@ -1,0 +1,31 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10468982784
+ },
+ "m_Name": "Index",
+ "BuildStamp": "2026-09-11T12:05:12.0560959Z",
+ "UnityVersion": "6000.3.20f1",
+ "Scenes": [
+  {
+   "SceneName": "MainMenu",
+   "ScenePath": "Assets/Scenes/MainMenu.unity",
+   "MaterialCount": 345
+  },
+  {
+   "SceneName": "SampleScene",
+   "ScenePath": "Assets/Scenes/SampleScene.unity",
+   "MaterialCount": 475
+  },
+  {
+   "SceneName": "SplashScreen",
+   "ScenePath": "Assets/Scenes/SplashScreen.unity",
+   "MaterialCount": 341
+  }
+ ]
+}

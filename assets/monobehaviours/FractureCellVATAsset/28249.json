@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20434649088
+ },
+ "m_Name": "Brick_1_Fracture_VATAsset",
+ "mesh": {
+  "m_FileID": 0,
+  "m_PathID": 828
+ },
+ "material": {
+  "m_FileID": 0,
+  "m_PathID": 30
+ },
+ "animationTexture": {
+  "m_FileID": 0,
+  "m_PathID": 728
+ },
+ "legacyAnimationClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "cellCount": 72,
+ "frameCount": 46,
+ "fps": 15.0,
+ "duration": 3.0
+}

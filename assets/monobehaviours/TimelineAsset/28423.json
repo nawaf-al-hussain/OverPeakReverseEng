@@ -1,0 +1,93 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 37832622080
+ },
+ "m_Name": "MeteorShower2",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 29329
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27143
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28791
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26177
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29220
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29458
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28478
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29826
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29642
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29516
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27473
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28772
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 30180
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29824
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29619
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29553
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26837
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

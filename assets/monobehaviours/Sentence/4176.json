@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "ReactToNPC_Bad2 (0)",
+ "DefaultText": "Next time...",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4e0b\u6b21..."
+  },
+  {
+   "Language": 2,
+   "Text": "La pr\u00f3xima vez..."
+  },
+  {
+   "Language": 3,
+   "Text": "Da pr\u00f3xima vez..."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0412 \u0441\u043b\u0435\u0434\u0443\u044e\u0449\u0438\u0439 \u0440\u0430\u0437..."
+  },
+  {
+   "Language": 5,
+   "Text": "\u6b21\u56de\u306f..."
+  },
+  {
+   "Language": 6,
+   "Text": "\ub2e4\uc74c\uc5d0\ub294..."
+  },
+  {
+   "Language": 7,
+   "Text": "N\u00e4chstes Mal..."
+  },
+  {
+   "Language": 8,
+   "Text": "La prochaine fois..."
+  },
+  {
+   "Language": 9,
+   "Text": "Lain kali..."
+  },
+  {
+   "Language": 10,
+   "Text": "Bir dahaki sefere..."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e04\u0e23\u0e32\u0e27\u0e2b\u0e19\u0e49\u0e32..."
+  },
+  {
+   "Language": 12,
+   "Text": "L\u1ea7n t\u1edbi..."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0641\u064a \u0627\u0644\u0645\u0631\u0629 \u0627\u0644\u0642\u0627\u062f\u0645\u0629..."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0905\u0917\u0932\u0940 \u092c\u093e\u0930..."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b85\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4 \u0bae\u0bc1\u0bb1\u0bc8..."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d1\u05e4\u05e2\u05dd \u05d4\u05d1\u05d0\u05d4..."
+  },
+  {
+   "Language": 17,
+   "Text": "La prossima volta..."
+  },
+  {
+   "Language": 18,
+   "Text": "Nast\u0119pnym razem..."
+  },
+  {
+   "Language": 19,
+   "Text": "Lain kali..."
+  },
+  {
+   "Language": 20,
+   "Text": "\u09aa\u09b0\u09c7\u09b0 \u09ac\u09be\u09b0..."
+  },
+  {
+   "Language": 21,
+   "Text": "\u1014\u1031\u102c\u1000\u103a\u1010\u1005\u103a\u1000\u103c\u102d\u1019\u103a..."
+  },
+  {
+   "Language": 22,
+   "Text": "Sljede\u0107i put..."
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a4\u03b7\u03bd \u03b5\u03c0\u03cc\u03bc\u03b5\u03bd\u03b7 \u03c6\u03bf\u03c1\u03ac..."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d05\u0d1f\u0d41\u0d24\u0d4d\u0d24 \u0d24\u0d35\u0d23..."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0905\u0930\u094d\u0915\u094b \u092a\u091f\u0915..."
+  },
+  {
+   "Language": 26,
+   "Text": "Data viitoare..."
+  },
+  {
+   "Language": 27,
+   "Text": "Sa susunod..."
+  },
+  {
+   "Language": 28,
+   "Text": "\u041d\u0430\u0441\u0442\u0443\u043f\u043d\u043e\u0433\u043e \u0440\u0430\u0437\u0443..."
+  }
+ ]
+}

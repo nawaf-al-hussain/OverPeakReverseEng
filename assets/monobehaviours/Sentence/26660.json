@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "WhereStarBridgeHiding_MC (8)",
+ "DefaultText": "Keep pushing. You'll find out first.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u7ee7\u7eed\u63a8\u52a8\u3002\u4f60\u4f1a\u5148\u53d1\u73b0\u7684\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Sigue empujando. Lo descubrir\u00e1s primero."
+  },
+  {
+   "Language": 3,
+   "Text": "Continue pressionando. Voc\u00ea descobrir\u00e1 primeiro."
+  },
+  {
+   "Language": 4,
+   "Text": "\u041f\u0440\u043e\u0434\u043e\u043b\u0436\u0430\u0439\u0442\u0435 \u043d\u0430\u0441\u0442\u0430\u0438\u0432\u0430\u0442\u044c. \u0422\u044b \u0443\u0437\u043d\u0430\u0435\u0448\u044c \u043f\u0435\u0440\u0432\u044b\u043c."
+  },
+  {
+   "Language": 5,
+   "Text": "\u62bc\u3057\u7d9a\u3051\u3066\u304f\u3060\u3055\u3044\u3002\u307e\u305a\u306f\u5206\u304b\u308b\u3067\u3057\u3087\u3046\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uacc4\uc18d \ubc00\uc5b4\ubd99\uc5ec\ub77c. \ub2f9\uc2e0\uc774 \uba3c\uc800 \uc54c\uac8c \ub420 \uac83\uc785\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "Weitermachen. Du wirst es zuerst herausfinden."
+  },
+  {
+   "Language": 8,
+   "Text": "Continuez \u00e0 pousser. Vous le d\u00e9couvrirez en premier."
+  },
+  {
+   "Language": 9,
+   "Text": "Teruslah mendorong. Anda akan mengetahuinya terlebih dahulu."
+  },
+  {
+   "Language": 10,
+   "Text": "\u0130tmeye devam edin. \u00d6nce sen \u00f6\u011freneceksin."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e14\u0e31\u0e19\u0e15\u0e48\u0e2d\u0e44\u0e1b\u0e04\u0e23\u0e31\u0e1a \u0e04\u0e38\u0e13\u0e08\u0e30\u0e23\u0e39\u0e49\u0e01\u0e48\u0e2d\u0e19"
+  },
+  {
+   "Language": 12,
+   "Text": "Ti\u1ebfp t\u1ee5c \u0111\u1ea9y. B\u1ea1n s\u1ebd t\u00ecm hi\u1ec3u \u0111\u1ea7u ti\u00ean."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0633\u062a\u0645\u0631 \u0641\u064a \u0627\u0644\u062f\u0641\u0639. \u0633\u062a\u0643\u062a\u0634\u0641 \u0630\u0644\u0643 \u0623\u0648\u0644\u0627\u064b."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0927\u0915\u094d\u0915\u093e \u0932\u0917\u093e\u0924\u0947 \u0930\u0939\u0947\u0902\u0964 \u0906\u092a \u092a\u0939\u0932\u0947 \u092a\u0924\u093e \u0932\u0917\u093e \u0932\u0947\u0902\u0917\u0947."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba4\u0bca\u0b9f\u0bb0\u0bcd\u0ba8\u0bcd\u0ba4\u0bc1 \u0b85\u0bb4\u0bc1\u0ba4\u0bcd\u0ba4\u0bb5\u0bc1\u0bae\u0bcd. \u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0bae\u0bc1\u0ba4\u0bb2\u0bbf\u0bb2\u0bcd \u0b95\u0ba3\u0bcd\u0b9f\u0bc1\u0baa\u0bbf\u0b9f\u0bbf\u0baa\u0bcd\u0baa\u0bc0\u0bb0\u0bcd\u0b95\u0bb3\u0bcd."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05de\u05e9\u05da \u05dc\u05d3\u05d7\u05d5\u05e3. \u05e7\u05d5\u05d3\u05dd \u05db\u05dc \u05ea\u05d2\u05dc\u05d4."
+  },
+  {
+   "Language": 17,
+   "Text": "Continua a spingere. Lo scoprirai prima."
+  },
+  {
+   "Language": 18,
+   "Text": "Naciskaj dalej. Dowiesz si\u0119 pierwszy."
+  },
+  {
+   "Language": 19,
+   "Text": "Teruskan menolak. Anda akan tahu dahulu."
+  },
+  {
+   "Language": 20,
+   "Text": "\u099a\u09be\u09aa \u09a6\u09bf\u09a4\u09c7 \u09a5\u09be\u0995\u09c1\u09a8\u0964 \u0986\u09aa\u09a8\u09bf \u0986\u0997\u09c7 \u0996\u09c1\u0981\u099c\u09c7 \u09aa\u09be\u09ac\u09c7\u09a8."
+  },
+  {
+   "Language": 21,
+   "Text": "\u1006\u1000\u103a\u104d \u1010\u103d\u1014\u103a\u1038\u1021\u102c\u1038\u1015\u1031\u1038\u1015\u102b\u104b \u1019\u1004\u103a\u1038\u1021\u101b\u1004\u103a\u101e\u102d\u101c\u102d\u1019\u1037\u103a\u1019\u101a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Nastavi gurati. Ti \u0107e\u0161 prvi saznati."
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a3\u03c5\u03bd\u03b5\u03c7\u03af\u03c3\u03c4\u03b5 \u03bd\u03b1 \u03c0\u03b9\u03ad\u03b6\u03b5\u03c4\u03b5. \u0398\u03b1 \u03bc\u03ac\u03b8\u03b5\u03b9\u03c2 \u03c0\u03c1\u03ce\u03c4\u03b1."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2a\u0d41\u0d37\u0d4d \u0d1a\u0d46\u0d2f\u0d4d\u0d2f\u0d41\u0d28\u0d4d\u0d28\u0d24\u0d4d \u0d24\u0d41\u0d1f\u0d30\u0d41\u0d15. \u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d7e \u0d06\u0d26\u0d4d\u0d2f\u0d02 \u0d15\u0d23\u0d4d\u0d1f\u0d46\u0d24\u0d4d\u0d24\u0d41\u0d02."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0927\u0915\u094d\u0915\u093e \u0926\u093f\u0928\u0941\u0939\u094b\u0938\u094d\u0964 \u0924\u092a\u093e\u0908\u0902\u0932\u0947 \u092a\u0939\u093f\u0932\u0947 \u092a\u0924\u094d\u0924\u093e \u0932\u0917\u093e\u0909\u0928\u0941\u0939\u0941\u0928\u0947\u091b\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Continua\u021bi s\u0103 \u00eempinge\u021bi. Vei afla mai \u00eent\u00e2i."
+  },
+  {
+   "Language": 27,
+   "Text": "Patuloy na itulak. Malalaman mo muna."
+  },
+  {
+   "Language": 28,
+   "Text": "\u041f\u0440\u043e\u0434\u043e\u0432\u0436\u0443\u0439\u0442\u0435 \u043d\u0430\u0442\u0438\u0441\u043a\u0430\u0442\u0438. \u0422\u0438 \u0434\u0456\u0437\u043d\u0430\u0454\u0448\u0441\u044f \u043f\u0435\u0440\u0448\u0438\u043c."
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 10179
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 18119393280
+ },
+ "m_Name": "",
+ "Health": 100.0,
+ "Fire": {
+  "m_FileID": 0,
+  "m_PathID": 23423
+ },
+ "NormalSmoke": {
+  "m_FileID": 0,
+  "m_PathID": 23443
+ },
+ "BlownSmoke": {
+  "m_FileID": 0,
+  "m_PathID": 23159
+ }
+}

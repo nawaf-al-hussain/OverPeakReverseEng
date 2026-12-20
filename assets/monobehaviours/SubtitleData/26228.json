@@ -1,0 +1,39 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "Female_03 (WhileDriving) (1)",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 2887
+ },
+ "subtitles": [
+  {
+   "_time": 0.06500541418790817,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 26133
+   }
+  },
+  {
+   "_time": 0.17551462352275848,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 29546
+   }
+  },
+  {
+   "_time": 0.5655471086502075,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 30227
+   }
+  }
+ ]
+}

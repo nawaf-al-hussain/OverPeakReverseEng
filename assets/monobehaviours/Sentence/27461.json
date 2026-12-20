@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Thugs (BumpReaction) (Timid) (0) (0)",
+ "DefaultText": "YOU LITTLE BASTARD!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4f60\u4e2a\u5c0f\u6df7\u86cb\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1PEQUE\u00d1O BASTARDO!"
+  },
+  {
+   "Language": 3,
+   "Text": "SEU PEQUENO BASTARDO!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0422\u042b, \u041c\u0410\u041b\u0415\u041d\u042c\u041a\u0418\u0419 \u0423\u0411\u041b\u042e\u0414\u041e\u041a!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u3053\u306e\u91ce\u90ce\uff01"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc774 \uaf2c\ub9c8 \uc0c8\ub07c\uc57c!"
+  },
+  {
+   "Language": 7,
+   "Text": "DU KLEINER BASTARD!"
+  },
+  {
+   "Language": 8,
+   "Text": "PETIT B\u00c2TARD\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "KAMU BAJING KECIL!"
+  },
+  {
+   "Language": 10,
+   "Text": "seni k\u00fc\u00e7\u00fck pi\u00e7!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e44\u0e2d\u0e49\u0e2a\u0e32\u0e23\u0e40\u0e25\u0e27!"
+  },
+  {
+   "Language": 12,
+   "Text": "B\u1ea0N TH\u1eacT NH\u1ece!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0623\u064a\u0647\u0627 \u0627\u0644\u0648\u063a\u062f \u0627\u0644\u0635\u063a\u064a\u0631!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0924\u0941\u092e \u091b\u094b\u091f\u0947 \u0915\u092e\u0940\u0928\u0947 \u0939\u094b!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0baf\u0bc1 \u0bb2\u0bbf\u0b9f\u0bcd\u0b9f\u0bbf\u0bb2\u0bcd \u0baa\u0bbe\u0bb8\u0bcd\u0b9f\u0bb0\u0bcd\u0b9f\u0bcd!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05ea\u05d4 \u05de\u05de\u05d6\u05e8 \u05e7\u05d8\u05df!"
+  },
+  {
+   "Language": 17,
+   "Text": "PICCOLO BASTARDO!"
+  },
+  {
+   "Language": 18,
+   "Text": "TY ma\u0142y draniu!"
+  },
+  {
+   "Language": 19,
+   "Text": "KAU BODOH KECIL!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a4\u09c1\u09ae\u09bf \u099b\u09cb\u099f\u09cd\u099f \u09ac\u09be\u09b8\u09cd\u099f\u09be\u09b0\u09cd\u09a1!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1019\u1004\u103a\u1038\u1000 \u1001\u1015\u103a\u1006\u102d\u102f\u1038\u1006\u102d\u102f\u1038\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "TI MALI GAD!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039c\u0399\u039a\u03a1\u039f \u039a\u0391\u0398\u0391\u03a1\u039c\u0391!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2f\u0d41 \u0d32\u0d3f\u0d31\u0d4d\u0d31\u0d3f\u0d7d \u0d2c\u0d3e\u0d38\u0d4d\u0d31\u0d4d\u0d31\u0d3e\u0d7c\u0d21\u0d4d!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u093f\u092e\u0940 \u0938\u093e\u0928\u094b \u092c\u093e\u0938\u094d\u091f\u0930\u094d\u0921!"
+  },
+  {
+   "Language": 26,
+   "Text": "TU M\u0102CUTUL!"
+  },
+  {
+   "Language": 27,
+   "Text": "MUNTING BASTOS KA!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0422\u0418 \u041c\u0410\u041b\u0415\u041d\u042c\u041a\u0410 \u0421\u0412\u041e\u041b\u041e\u0422\u0410!"
+  }
+ ]
+}

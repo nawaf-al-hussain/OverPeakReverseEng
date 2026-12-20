@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_02 (Panicing) (0) (1)",
+ "DefaultText": "H-HE JUST KILLED SOMEONE!!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4ed6-\u4ed6\u521a\u521a\u6740\u4e86\u4eba\uff01\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1\u00a1Acaba de matar a alguien!!"
+  },
+  {
+   "Language": 3,
+   "Text": "H-ELE ACABOU DE MATAR ALGU\u00c9M!!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u042d-\u041e\u041d \u0422\u041e\u041b\u042c\u041a\u041e \u041a\u041e\u0413\u041e-\u0422\u041e \u0423\u0411\u0418\u041b!!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u3084\u3042\u3001\u305f\u3063\u305f\u4eca\u4eba\u3092\u6bba\u3057\u305f\u3093\u3060\uff01\uff01"
+  },
+  {
+   "Language": 6,
+   "Text": "H-\uadf8\uac00 \ubc29\uae08 \ub204\uad70\uac00\ub97c \uc8fd\uc600\uc5b4\uc694!!"
+  },
+  {
+   "Language": 7,
+   "Text": "H-ER HAT GERADE JEMAND GET\u00d6TET!!"
+  },
+  {
+   "Language": 8,
+   "Text": "H-IL VIENT DE TUER QUELQU'UN !!"
+  },
+  {
+   "Language": 9,
+   "Text": "H-DIA BARU SAJA MEMBUNUH SESEORANG!!"
+  },
+  {
+   "Language": 10,
+   "Text": "H-O AZ \u00d6NCE B\u0130R\u0130N\u0130 \u00d6LD\u00dcRD\u00dc!!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2e-\u0e40\u0e02\u0e32\u0e40\u0e1e\u0e34\u0e48\u0e07\u0e06\u0e48\u0e32\u0e43\u0e04\u0e23\u0e21\u0e32!!"
+  },
+  {
+   "Language": 12,
+   "Text": "H-HE \u0110\u00c3 GI\u1ebeT NG\u01af\u1edcI!!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0647-\u0644\u0642\u062f \u0642\u062a\u0644 \u0644\u0644\u062a\u0648 \u0634\u062e\u0635\u064b\u0627 \u0645\u0627!!"
+  },
+  {
+   "Language": 14,
+   "Text": "H-\u0909\u0938\u0928\u0947 \u0905\u092d\u0940-\u0905\u092d\u0940 \u0915\u093f\u0938\u0940 \u0915\u094b \u092e\u093e\u0930 \u0921\u093e\u0932\u093e!!"
+  },
+  {
+   "Language": 15,
+   "Text": "H-\u0b85\u0bb5\u0bb0\u0bcd \u0b92\u0bb0\u0bc1\u0bb5\u0bb0\u0bc8\u0b95\u0bcd \u0b95\u0bca\u0ba9\u0bcd\u0bb1\u0bbe\u0bb0\u0bcd!!"
+  },
+  {
+   "Language": 16,
+   "Text": "H-\u05d4\u05d5\u05d0 \u05e4\u05e9\u05d5\u05d8 \u05d4\u05e8\u05d2 \u05de\u05d9\u05e9\u05d4\u05d5!!"
+  },
+  {
+   "Language": 17,
+   "Text": "H-HA APPENA UCCISO QUALCUNO!!"
+  },
+  {
+   "Language": 18,
+   "Text": "H-on w\u0142a\u015bnie kogo\u015b zabi\u0142!!"
+  },
+  {
+   "Language": 19,
+   "Text": "H-DIA BARU MEMBUNUH SESEORANG!!"
+  },
+  {
+   "Language": 20,
+   "Text": "H-\u09b8\u09c7 \u09b6\u09c1\u09a7\u09c1 \u0995\u09be\u0989\u0995\u09c7 \u09ae\u09c7\u09b0\u09c7\u099b\u09c7!!"
+  },
+  {
+   "Language": 21,
+   "Text": "H- \u101e\u1030\u1000 \u1010\u1005\u103a\u1005\u102f\u1036\u1010\u1005\u103a\u101a\u1031\u102c\u1000\u103a\u1000\u102d\u102f \u101e\u1010\u103a\u101c\u102d\u102f\u1000\u103a\u101b\u102f\u1036\u1015\u102b\u1015\u1032\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "H-ON JE UPRAVO NEKOGA UBIO!!"
+  },
+  {
+   "Language": 23,
+   "Text": "H-\u039c\u039f\u039b\u0399\u03a3 \u03a3\u039a\u039f\u03a4\u03a9\u03a3\u0395 \u039a\u0391\u03a0\u039f\u0399\u039f\u039d!!"
+  },
+  {
+   "Language": 24,
+   "Text": "H-HE JUST KILLED SOMEONE!!"
+  },
+  {
+   "Language": 25,
+   "Text": "H-HE \u092d\u0930\u094d\u0916\u0930 \u0915\u0938\u0948\u0932\u093e\u0908 \u092e\u093e\u0930\u0947 !!"
+  },
+  {
+   "Language": 26,
+   "Text": "H-EL DOAR A Ucis pe cineva!!"
+  },
+  {
+   "Language": 27,
+   "Text": "H-NAMATAY LANG SYA!!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041d-\u0412\u0406\u041d \u0429\u041e\u0419\u041d\u041e \u041a\u041e\u0413\u041e\u0421\u042c \u0412\u0411\u0418\u0412!!"
+  }
+ ]
+}

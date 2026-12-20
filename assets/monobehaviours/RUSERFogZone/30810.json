@@ -1,0 +1,22 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 8179
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10234101760
+ },
+ "m_Name": "",
+ "Enabled": 1,
+ "shape": 1,
+ "preset": {
+  "m_FileID": 0,
+  "m_PathID": 27971
+ },
+ "weight": 0.30000001192092896,
+ "blendDistance": 100.0,
+ "lerpSpeed": 0.5,
+ "FadeAndDestroy": 0
+}

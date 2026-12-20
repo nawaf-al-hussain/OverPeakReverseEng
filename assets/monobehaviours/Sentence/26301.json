@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Whyalive_Borah (1)",
+ "DefaultText": "What the hell are you talking about?!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4f60\u5230\u5e95\u5728\u8bf4\u4ec0\u4e48\uff1f\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1\u00bfDe qu\u00e9 diablos est\u00e1s hablando?!"
+  },
+  {
+   "Language": 3,
+   "Text": "Do que diabos voc\u00ea est\u00e1 falando?!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041e \u0447\u0435\u043c, \u0447\u0435\u0440\u0442 \u0432\u043e\u0437\u044c\u043c\u0438, \u0442\u044b \u0433\u043e\u0432\u043e\u0440\u0438\u0448\u044c?!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u4e00\u4f53\u4f55\u8a00\u3063\u3066\u308b\u3093\u3067\u3059\u304b\uff1f"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub3c4\ub300\uccb4 \ubb34\uc2a8 \uc18c\ub9ac\ub97c \ud558\ub294 \uac70\uc57c?!"
+  },
+  {
+   "Language": 7,
+   "Text": "Wovon zum Teufel redest du?!"
+  },
+  {
+   "Language": 8,
+   "Text": "De quoi tu parles ?!"
+  },
+  {
+   "Language": 9,
+   "Text": "Apa yang kamu bicarakan?!"
+  },
+  {
+   "Language": 10,
+   "Text": "Sen neden bahsediyorsun?!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e04\u0e38\u0e13\u0e01\u0e33\u0e25\u0e31\u0e07\u0e1e\u0e39\u0e14\u0e16\u0e36\u0e07\u0e1a\u0e49\u0e32\u0e2d\u0e30\u0e44\u0e23!"
+  },
+  {
+   "Language": 12,
+   "Text": "B\u1ea1n \u0111ang n\u00f3i c\u00e1i qu\u00e1i g\u00ec v\u1eady?!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0645\u0627 \u0627\u0644\u0630\u064a \u062a\u062a\u062d\u062f\u062b \u0639\u0646\u0647 \u0628\u062d\u0642 \u0627\u0644\u062c\u062d\u064a\u0645\u061f!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0906\u092a \u0915\u093f\u0938 \u092c\u093e\u0930\u0947 \u092e\u0947\u0902 \u092c\u093e\u0924 \u0915\u0930 \u0930\u0939\u0947 \u0939\u0948\u0902?!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b8e\u0ba9\u0bcd\u0ba9 \u0baa\u0bc7\u0b9a\u0bc1\u0b95\u0bbf\u0bb1\u0bc0\u0bb0\u0bcd\u0b95\u0bb3\u0bcd?!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e2\u05dc \u05de\u05d4 \u05dc\u05e2\u05d6\u05d0\u05d6\u05dc \u05d0\u05ea\u05d4 \u05de\u05d3\u05d1\u05e8?!"
+  },
+  {
+   "Language": 17,
+   "Text": "Di cosa diavolo stai parlando?!"
+  },
+  {
+   "Language": 18,
+   "Text": "O czym ty do cholery m\u00f3wisz?!"
+  },
+  {
+   "Language": 19,
+   "Text": "Apa yang awak cakapkan ni?!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a4\u09c1\u09ae\u09bf \u0995\u09bf\u09b8\u09c7\u09b0 \u0995\u09a5\u09be \u09ac\u09b2\u099b?!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1019\u1004\u103a\u1038\u1018\u102c\u1015\u103c\u1031\u102c\u1014\u1031\u1010\u102c\u101c\u1032?"
+  },
+  {
+   "Language": 22,
+   "Text": "O \u010demu, dovraga, pri\u010da\u0161?!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a4\u03b9 \u03c3\u03c4\u03bf \u03b4\u03b9\u03ac\u03bf\u03bb\u03bf \u03bb\u03b5\u03c2;!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d7e \u0d0e\u0d28\u0d4d\u0d24\u0d3e\u0d23\u0d4d \u0d38\u0d02\u0d38\u0d3e\u0d30\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d28\u0d4d\u0d28\u0d24\u0d4d?!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0924\u092a\u093e\u0908 \u0915\u0947 \u0915\u0941\u0930\u093e \u0917\u0930\u094d\u0926\u0948 \u0939\u0941\u0928\u0941\u0939\u0941\u0928\u094d\u091b?!"
+  },
+  {
+   "Language": 26,
+   "Text": "Despre ce naiba vorbesti?!"
+  },
+  {
+   "Language": 27,
+   "Text": "Anong kalokohan ang pinagsasabi mo?!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041f\u0440\u043e \u0449\u043e, \u0432 \u0431\u0456\u0441\u0430, \u0442\u0438 \u0433\u043e\u0432\u043e\u0440\u0438\u0448?!"
+  }
+ ]
+}

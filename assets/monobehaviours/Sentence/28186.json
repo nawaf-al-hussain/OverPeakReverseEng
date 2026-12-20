@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Only Gameplay",
+ "DefaultText": "Only Gameplay",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4ec5\u9650\u6e38\u620f"
+  },
+  {
+   "Language": 2,
+   "Text": "Solo jugabilidad\nRendimiento"
+  },
+  {
+   "Language": 3,
+   "Text": "Apenas jogabilidade\nDesempenho de"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0422\u043e\u043b\u044c\u043a\u043e \u0433\u0435\u0439\u043c\u043f\u043b\u0435\u0439"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30b2\u30fc\u30e0\u30d7\u30ec\u30a4\u306e\u307f"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc804\uc6a9 \uac8c\uc784 \ud50c\ub808\uc774"
+  },
+  {
+   "Language": 7,
+   "Text": "Nur Gameplay"
+  },
+  {
+   "Language": 8,
+   "Text": "Gameplay uniquement\nPerformances"
+  },
+  {
+   "Language": 9,
+   "Text": "Hanya Gameplaynya\nPerforma"
+  },
+  {
+   "Language": 10,
+   "Text": "Yaln\u0131zca Oynan\u0131\u015f"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e25\u0e48\u0e19\u0e40\u0e01\u0e21\u0e40\u0e17\u0e48\u0e32\u0e19\u0e31\u0e49\u0e19\n\u0e1b\u0e23\u0e30\u0e2a\u0e34\u0e17\u0e18\u0e34\u0e20\u0e32\u0e1e"
+  },
+  {
+   "Language": 12,
+   "Text": "Ch\u1ec9 l\u1ed1i ch\u01a1i\nHi\u1ec7u su\u1ea5t"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0637\u0631\u064a\u0642\u0629 \u0627\u0644\u0644\u0639\u0628 \u0641\u0642\u0637\n\u0623\u062f\u0627\u0621"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0915\u0947\u0935\u0932 \u0917\u0947\u092e\u092a\u094d\u0932\u0947"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bae\u0b9f\u0bcd\u0b9f\u0bc1\u0bae\u0bcd \u0b95\u0bc7\u0bae\u0bcd\u0baa\u0bcd\u0bb3\u0bc7"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05de\u05e9\u05d7\u05e7 \u05d1\u05dc\u05d1\u05d3"
+  },
+  {
+   "Language": 17,
+   "Text": "Solo gameplay"
+  },
+  {
+   "Language": 18,
+   "Text": "Tylko rozgrywka"
+  },
+  {
+   "Language": 19,
+   "Text": "Sahaja Permainan\nPrestasi"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b6\u09c1\u09a7\u09c1\u09ae\u09be\u09a4\u09cd\u09b0 \u0997\u09c7\u09ae\u09aa\u09cd\u09b2\u09c7"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1002\u102d\u1019\u103a\u1038\u1000\u1005\u102c\u1038\u1001\u103c\u1004\u103a\u1038\u101e\u102c"
+  },
+  {
+   "Language": 22,
+   "Text": "Samo igrivost"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039c\u03cc\u03bd\u03bf \u03c0\u03b1\u03b9\u03c7\u03bd\u03af\u03b4\u03b9"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d17\u0d46\u0d2f\u0d3f\u0d02\u0d2a\u0d4d\u0d32\u0d47 \u0d2e\u0d3e\u0d24\u0d4d\u0d30\u0d02"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092e\u093e\u0924\u094d\u0930 \u0917\u0947\u092e\u092a\u094d\u0932\u0947"
+  },
+  {
+   "Language": 26,
+   "Text": "Doar joc"
+  },
+  {
+   "Language": 27,
+   "Text": "Tanging Gameplay\nPagganap ng"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0422\u0456\u043b\u044c\u043a\u0438 \u0433\u0435\u0439\u043c\u043f\u043b\u0435\u0439"
+  }
+ ]
+}

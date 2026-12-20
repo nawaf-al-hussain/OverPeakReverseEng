@@ -1,0 +1,39 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "Seq3B_Talk",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 641
+ },
+ "subtitles": [
+  {
+   "_time": 0.03863298520445824,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4531
+   }
+  },
+  {
+   "_time": 0.39008262753486633,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.5052005648612976,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4469
+   }
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Guest",
+ "DefaultText": "Guest",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u8bbf\u5ba2"
+  },
+  {
+   "Language": 2,
+   "Text": "Invitado"
+  },
+  {
+   "Language": 3,
+   "Text": "Convidado"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0413\u043e\u0441\u0442\u044c"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30b2\u30b9\u30c8"
+  },
+  {
+   "Language": 6,
+   "Text": "\uac8c\uc2a4\ud2b8"
+  },
+  {
+   "Language": 7,
+   "Text": "Gast"
+  },
+  {
+   "Language": 8,
+   "Text": "Invit\u00e9"
+  },
+  {
+   "Language": 9,
+   "Text": "Tamu"
+  },
+  {
+   "Language": 10,
+   "Text": "Misafir"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e41\u0e02\u0e01"
+  },
+  {
+   "Language": 12,
+   "Text": "Kh\u00e1ch"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0636\u064a\u0641"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0905\u0924\u093f\u0925\u093f"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bb5\u0bbf\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bbf\u0ba9\u0bb0\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d0\u05d5\u05e8\u05d7"
+  },
+  {
+   "Language": 17,
+   "Text": "Ospite"
+  },
+  {
+   "Language": 18,
+   "Text": "Go\u015b\u0107"
+  },
+  {
+   "Language": 19,
+   "Text": "Tetamu"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0985\u09a4\u09bf\u09a5\u09bf"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1027\u100a\u1037\u103a\u101e\u100a\u103a"
+  },
+  {
+   "Language": 22,
+   "Text": "Gost"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0395\u03c0\u03b9\u03c3\u03ba\u03ad\u03c0\u03c4\u03b7\u03c2"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d05\u0d24\u0d3f\u0d25\u0d3f"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0905\u0924\u093f\u0925\u093f"
+  },
+  {
+   "Language": 26,
+   "Text": "Invitat"
+  },
+  {
+   "Language": 27,
+   "Text": "Panauhin"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0413\u0456\u0441\u0442\u044c"
+  }
+ ]
+}

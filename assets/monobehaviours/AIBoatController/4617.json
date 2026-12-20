@@ -1,0 +1,59 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1118
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20199768064
+ },
+ "m_Name": "",
+ "COM": {
+  "x": 0.0,
+  "y": -0.007499999832361937,
+  "z": -0.009999999776482582
+ },
+ "path": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "arrivalDistance": 10.0,
+ "smoothCornerRadius": 30.0,
+ "forwardForce": 15.0,
+ "maxSpeed": 20.0,
+ "turnSpeed": 10.0,
+ "obstacleLayers": {
+  "id": "Vehicle"
+ },
+ "boxSize": {
+  "x": 4.0,
+  "y": 2.0,
+  "z": 4.0
+ },
+ "boxHeight": 1.0,
+ "detectionDistance": 20.0,
+ "evasionTime": 2.5,
+ "obstacleDetected": 0,
+ "EngineSource": {
+  "m_FileID": 0,
+  "m_PathID": 3712
+ },
+ "EnginePitchLimit": {
+  "x": 0.75,
+  "y": 0.800000011920929
+ },
+ "EngineVolumeLimit": {
+  "x": 0.44999998807907104,
+  "y": 0.699999988079071
+ },
+ "yOffset": 0.20000000298023224,
+ "waveHeight": 0.30000001192092896,
+ "waveFrequency": 1.5,
+ "floatStrength": 15.0,
+ "swayPitchAngle": 5.0,
+ "swayRollAngle": 8.0,
+ "swayFrequency": 1.2000000476837158,
+ "uprightForce": 15.0,
+ "angularDamping": 6.0
+}

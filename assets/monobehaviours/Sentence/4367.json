@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Shuffle",
+ "DefaultText": "Shuffle",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u968f\u673a\u64ad\u653e"
+  },
+  {
+   "Language": 2,
+   "Text": "Mezclar"
+  },
+  {
+   "Language": 3,
+   "Text": "Embaralhamento"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041f\u0435\u0440\u0435\u043c\u0435\u0448\u0430\u0442\u044c"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30b7\u30e3\u30c3\u30d5\u30eb"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc154\ud50c"
+  },
+  {
+   "Language": 7,
+   "Text": "Mischen"
+  },
+  {
+   "Language": 8,
+   "Text": "Lecture al\u00e9atoire"
+  },
+  {
+   "Language": 9,
+   "Text": "Acak"
+  },
+  {
+   "Language": 10,
+   "Text": "Kar\u0131\u015ft\u0131r"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2a\u0e31\u0e1a\u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19"
+  },
+  {
+   "Language": 12,
+   "Text": "Tr\u1ed9n b\u00e0i"
+  },
+  {
+   "Language": 13,
+   "Text": "\u062e\u0644\u0637 \u0648\u0631\u0642 \u0627\u0644\u0644\u0639\u0628"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0936\u092b\u093c\u0932"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bb7\u0b83\u0baa\u0bbf\u0bb3\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e2\u05e8\u05d1\u05d5\u05d1"
+  },
+  {
+   "Language": 17,
+   "Text": "Riproduzione casuale"
+  },
+  {
+   "Language": 18,
+   "Text": "Losowe"
+  },
+  {
+   "Language": 19,
+   "Text": "Kocok"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b9\u09be\u09a4\u09ac\u09a6\u09b2"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1019\u103d\u103e\u1031\u1014\u103e\u1031\u102c\u1000\u103a\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Nasumi\u010dno"
+  },
+  {
+   "Language": 23,
+   "Text": "\u0391\u03bd\u03b1\u03ba\u03ac\u03c4\u03b5\u03bc\u03b1"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d37\u0d2b\u0d3f\u0d7e"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092b\u0947\u0930\u092c\u0926\u0932"
+  },
+  {
+   "Language": 26,
+   "Text": "Amestec\u0103"
+  },
+  {
+   "Language": 27,
+   "Text": "Balasahin\nAng"
+  },
+  {
+   "Language": 28,
+   "Text": "Shuffle"
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Doctor_NullemStart (8)",
+ "DefaultText": "ARISE, MY MONSTER!",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5d1b\u8d77\uff0c\u6211\u7684\u602a\u7269\uff01"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00a1LEV\u00c1NTATE, MI MONSTRUO!"
+  },
+  {
+   "Language": 3,
+   "Text": "LEVANTA-SE, MEU MONSTRO!"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041f\u041e\u0414\u041d\u0418\u041c\u0410\u0419\u0421\u042f, \u041c\u041e\u0419 \u041c\u041e\u041d\u0421\u0422\u0420!"
+  },
+  {
+   "Language": 5,
+   "Text": "\u7acb\u3061\u4e0a\u304c\u308c\u3001\u6211\u304c\u602a\u7269\u3088\uff01"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc77c\uc5b4\ub098\ub77c, \ub098\uc758 \uad34\ubb3c\uc774\uc5ec!"
+  },
+  {
+   "Language": 7,
+   "Text": "STEHE AUF, MEIN MONSTER!"
+  },
+  {
+   "Language": 8,
+   "Text": "LEVEZ-VOUS, MON MONSTRE\u00a0!"
+  },
+  {
+   "Language": 9,
+   "Text": "BANGKIT, MONSTERKU!"
+  },
+  {
+   "Language": 10,
+   "Text": "KALKIN, CANAVARIM!"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e25\u0e38\u0e01\u0e02\u0e36\u0e49\u0e19\u0e21\u0e32 \u0e2a\u0e31\u0e15\u0e27\u0e4c\u0e1b\u0e23\u0e30\u0e2b\u0e25\u0e32\u0e14\u0e02\u0e2d\u0e07\u0e09\u0e31\u0e19!"
+  },
+  {
+   "Language": 12,
+   "Text": "TR\u1ede L\u1ea0I, QU\u00c1I V\u1eacT C\u1ee6A T\u00d4I!"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0646\u0647\u0636 \u064a\u0627 \u0648\u062d\u0634\u064a!"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0909\u0920\u094b, \u092e\u0947\u0930\u0947 \u0930\u093e\u0915\u094d\u0937\u0938!"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b8e\u0bb4\u0bc1\u0b95, \u0b8e\u0ba9\u0bcd \u0b85\u0b9a\u0bc1\u0bb0\u0ba9\u0bc7!"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e7\u05d5\u05dd, \u05d4\u05de\u05e4\u05dc\u05e6\u05ea \u05e9\u05dc\u05d9!"
+  },
+  {
+   "Language": 17,
+   "Text": "ALZATI, MIO MOSTRO!"
+  },
+  {
+   "Language": 18,
+   "Text": "Powsta\u0144, m\u00f3j potworze!"
+  },
+  {
+   "Language": 19,
+   "Text": "BANGKITLAH, RAKASAKU!"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0989\u09a0\u09cb, \u0986\u09ae\u09be\u09b0 \u09ae\u09a8\u09b8\u09cd\u099f\u09be\u09b0!"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1015\u1031\u102b\u103a\u101c\u102c\u1010\u101a\u103a\u104a \u1004\u102b\u1037\u101b\u1032\u1037\u1018\u102e\u101c\u1030\u1038\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "USTANI, \u010cUDOVI\u0160TE MOJE!"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a3\u03a5\u03a1\u03a4\u0397\u03a3\u0395, \u03a4\u0395\u03a1\u0391\u03a3 \u039c\u039f\u03a5!"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d09\u0d26\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d28\u0d4d\u0d28\u0d41, \u0d0e\u0d7b\u0d4d\u0d31\u0d46 \u0d30\u0d3e\u0d15\u0d4d\u0d37\u0d38\u0d7b!"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0909\u0920, \u092e\u0947\u0930\u094b \u0930\u093e\u0915\u094d\u0937\u0938!"
+  },
+  {
+   "Language": 26,
+   "Text": "RISC\u0102-TE, MONSTRUUL MEU!"
+  },
+  {
+   "Language": 27,
+   "Text": "BUMONG, AKING MONSTER!"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0412\u0421\u0422\u0410\u0412\u0410\u0419, \u041c\u041e\u0419 \u041c\u041e\u041d\u0421\u0422\u0420\u0415!"
+  }
+ ]
+}

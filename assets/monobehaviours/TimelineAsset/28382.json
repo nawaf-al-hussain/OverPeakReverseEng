@@ -1,0 +1,77 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 37832622080
+ },
+ "m_Name": "MonsterStart",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 26532
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28726
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26624
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28734
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26902
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26559
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29860
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27357
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26235
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27266
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29241
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29577
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29390
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

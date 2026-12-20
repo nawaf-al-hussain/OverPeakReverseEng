@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Seq6_StartSkellyBoss (0)",
+ "DefaultText": "That\u2019s the same guy I killed...",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u8fd9\u5c31\u662f\u6211\u6740\u7684\u90a3\u4e2a\u4eba\u2026\u2026"
+  },
+  {
+   "Language": 2,
+   "Text": "Ese es el mismo tipo que mat\u00e9..."
+  },
+  {
+   "Language": 3,
+   "Text": "Esse \u00e9 o mesmo cara que eu matei..."
+  },
+  {
+   "Language": 4,
+   "Text": "\u042d\u0442\u043e \u0442\u043e\u0442 \u0441\u0430\u043c\u044b\u0439 \u043f\u0430\u0440\u0435\u043d\u044c, \u043a\u043e\u0442\u043e\u0440\u043e\u0433\u043e \u044f \u0443\u0431\u0438\u043b..."
+  },
+  {
+   "Language": 5,
+   "Text": "\u3042\u308c\u306f\u79c1\u304c\u6bba\u3057\u305f\u5974\u3068\u540c\u3058\u3060\u2026"
+  },
+  {
+   "Language": 6,
+   "Text": "\uadf8 \uc0ac\ub78c\uc740 \ub0b4\uac00 \uc8fd\uc778 \ubc14\ub85c \uadf8 \uc0ac\ub78c\uc774\uc57c..."
+  },
+  {
+   "Language": 7,
+   "Text": "Das ist derselbe Typ, den ich get\u00f6tet habe ..."
+  },
+  {
+   "Language": 8,
+   "Text": "C'est le m\u00eame gars que j'ai tu\u00e9..."
+  },
+  {
+   "Language": 9,
+   "Text": "Itu orang yang sama yang saya bunuh..."
+  },
+  {
+   "Language": 10,
+   "Text": "Bu \u00f6ld\u00fcrd\u00fc\u011f\u00fcm adam\u0131n ayn\u0131s\u0131..."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e19\u0e31\u0e48\u0e19\u0e04\u0e37\u0e2d\u0e1c\u0e39\u0e49\u0e0a\u0e32\u0e22\u0e04\u0e19\u0e40\u0e14\u0e35\u0e22\u0e27\u0e01\u0e31\u0e1a\u0e17\u0e35\u0e48\u0e09\u0e31\u0e19\u0e06\u0e48\u0e32..."
+  },
+  {
+   "Language": 12,
+   "Text": "\u0110\u00f3 ch\u00ednh l\u00e0 k\u1ebb m\u00e0 t\u00f4i \u0111\u00e3 gi\u1ebft..."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0647\u0630\u0627 \u0647\u0648 \u0646\u0641\u0633 \u0627\u0644\u0631\u062c\u0644 \u0627\u0644\u0630\u064a \u0642\u062a\u0644\u062a\u0647..."
+  },
+  {
+   "Language": 14,
+   "Text": "\u092f\u0939 \u0935\u0939\u0940 \u0906\u0926\u092e\u0940 \u0939\u0948 \u091c\u093f\u0938\u0947 \u092e\u0948\u0902\u0928\u0947 \u092e\u093e\u0930\u093e \u0925\u093e..."
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba8\u0bbe\u0ba9\u0bcd \u0b95\u0bca\u0ba9\u0bcd\u0bb1 \u0b85\u0ba4\u0bc7 \u0baa\u0bc8\u0baf\u0ba9\u0bc8\u0ba4\u0bcd\u0ba4\u0bbe\u0ba9\u0bcd..."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d6\u05d4 \u05d0\u05d5\u05ea\u05d5 \u05d1\u05d7\u05d5\u05e8 \u05e9\u05d4\u05e8\u05d2\u05ea\u05d9..."
+  },
+  {
+   "Language": 17,
+   "Text": "\u00c8 lo stesso ragazzo che ho ucciso..."
+  },
+  {
+   "Language": 18,
+   "Text": "To ten sam facet, kt\u00f3rego zabi\u0142em..."
+  },
+  {
+   "Language": 19,
+   "Text": "Itulah lelaki yang sama yang saya bunuh..."
+  },
+  {
+   "Language": 20,
+   "Text": "\u098f\u099f\u09be \u09b8\u09c7\u0987 \u098f\u0995\u0987 \u09b2\u09cb\u0995 \u09af\u09be\u0995\u09c7 \u0986\u09ae\u09bf \u09ae\u09c7\u09b0\u09c7\u099b\u09bf..."
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u1032\u1012\u102b \u1004\u102b\u101e\u1010\u103a\u1001\u1032\u1037\u1010\u1032\u1037\u101c\u1030\u1015\u1032..."
+  },
+  {
+   "Language": 22,
+   "Text": "To je isti tip kojeg sam ubio..."
+  },
+  {
+   "Language": 23,
+   "Text": "\u0395\u03af\u03bd\u03b1\u03b9 \u03bf \u03af\u03b4\u03b9\u03bf\u03c2 \u03c4\u03cd\u03c0\u03bf\u03c2 \u03c0\u03bf\u03c5 \u03c3\u03ba\u03cc\u03c4\u03c9\u03c3\u03b1..."
+  },
+  {
+   "Language": 24,
+   "Text": "That\u2019s the same guy I killed..."
+  },
+  {
+   "Language": 25,
+   "Text": "\u092e\u0948\u0932\u0947 \u092e\u093e\u0930\u0947\u0915\u094b \u0909\u0939\u0940 \u0915\u0947\u091f\u093e \u0939\u094b..."
+  },
+  {
+   "Language": 26,
+   "Text": "Este acela\u0219i tip pe care l-am ucis..."
+  },
+  {
+   "Language": 27,
+   "Text": "Iyan din ang lalaking pinatay ko..."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0426\u0435 \u0442\u043e\u0439 \u0441\u0430\u043c\u0438\u0439 \u0445\u043b\u043e\u043f\u0435\u0446\u044c, \u044f\u043a\u043e\u0433\u043e \u044f \u0432\u0431\u0438\u0432..."
+  }
+ ]
+}

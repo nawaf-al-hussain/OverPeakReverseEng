@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Ads_Offline (Content)",
+ "DefaultText": "You need an internet connection to watch this ad.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u9700\u8981\u8fde\u63a5\u4e92\u8054\u7f51\u624d\u80fd\u89c2\u770b\u6b64\u5e7f\u544a\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Necesitas conexi\u00f3n a internet para ver este anuncio."
+  },
+  {
+   "Language": 3,
+   "Text": "Voc\u00ea precisa de uma conex\u00e3o com a internet para assistir a este an\u00fancio."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0414\u043b\u044f \u043f\u0440\u043e\u0441\u043c\u043e\u0442\u0440\u0430 \u044d\u0442\u043e\u0439 \u0440\u0435\u043a\u043b\u0430\u043c\u044b \u043d\u0443\u0436\u043d\u043e \u043f\u043e\u0434\u043a\u043b\u044e\u0447\u0435\u043d\u0438\u0435 \u043a \u0438\u043d\u0442\u0435\u0440\u043d\u0435\u0442\u0443."
+  },
+  {
+   "Language": 5,
+   "Text": "\u3053\u306e\u5e83\u544a\u306e\u8996\u8074\u306b\u306f\u30a4\u30f3\u30bf\u30fc\u30cd\u30c3\u30c8\u63a5\u7d9a\u304c\u5fc5\u8981\u3067\u3059\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc774 \uad11\uace0\ub97c \uc2dc\uccad\ud558\ub824\uba74 \uc778\ud130\ub137 \uc5f0\uacb0\uc774 \ud544\uc694\ud569\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "Du brauchst eine Internetverbindung, um dieses Werbevideo anzusehen."
+  },
+  {
+   "Language": 8,
+   "Text": "Une connexion Internet est n\u00e9cessaire pour regarder cette publicit\u00e9."
+  },
+  {
+   "Language": 9,
+   "Text": "Kamu perlu koneksi internet untuk menonton iklan ini."
+  },
+  {
+   "Language": 10,
+   "Text": "Bu reklam\u0131 izlemek i\u00e7in internet ba\u011flant\u0131s\u0131 gerekiyor."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e15\u0e49\u0e2d\u0e07\u0e40\u0e0a\u0e37\u0e48\u0e2d\u0e21\u0e15\u0e48\u0e2d\u0e2d\u0e34\u0e19\u0e40\u0e17\u0e2d\u0e23\u0e4c\u0e40\u0e19\u0e47\u0e15\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e14\u0e39\u0e42\u0e06\u0e29\u0e13\u0e32\u0e19\u0e35\u0e49"
+  },
+  {
+   "Language": 12,
+   "Text": "B\u1ea1n c\u1ea7n k\u1ebft n\u1ed1i internet \u0111\u1ec3 xem qu\u1ea3ng c\u00e1o n\u00e0y."
+  },
+  {
+   "Language": 13,
+   "Text": "\u062a\u062d\u062a\u0627\u062c \u0625\u0644\u0649 \u0627\u062a\u0635\u0627\u0644 \u0628\u0627\u0644\u0625\u0646\u062a\u0631\u0646\u062a \u0644\u0645\u0634\u0627\u0647\u062f\u0629 \u0647\u0630\u0627 \u0627\u0644\u0625\u0639\u0644\u0627\u0646."
+  },
+  {
+   "Language": 14,
+   "Text": "\u092f\u0939 \u0935\u093f\u091c\u094d\u091e\u093e\u092a\u0928 \u0926\u0947\u0916\u0928\u0947 \u0915\u0947 \u0932\u093f\u090f \u0907\u0902\u091f\u0930\u0928\u0947\u091f \u0915\u0928\u0947\u0915\u094d\u0936\u0928 \u091a\u093e\u0939\u093f\u090f\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b87\u0ba8\u0bcd\u0ba4 \u0bb5\u0bbf\u0bb3\u0bae\u0bcd\u0baa\u0bb0\u0ba4\u0bcd\u0ba4\u0bc8\u0baa\u0bcd \u0baa\u0bbe\u0bb0\u0bcd\u0b95\u0bcd\u0b95 \u0b87\u0ba3\u0bc8\u0baf \u0b87\u0ba3\u0bc8\u0baa\u0bcd\u0baa\u0bc1 \u0ba4\u0bc7\u0bb5\u0bc8."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e0\u05d3\u05e8\u05e9 \u05d7\u05d9\u05d1\u05d5\u05e8 \u05dc\u05d0\u05d9\u05e0\u05d8\u05e8\u05e0\u05d8 \u05db\u05d3\u05d9 \u05dc\u05e6\u05e4\u05d5\u05ea \u05d1\u05e4\u05e8\u05e1\u05d5\u05de\u05ea \u05d4\u05d6\u05d5."
+  },
+  {
+   "Language": 17,
+   "Text": "Serve una connessione a Internet per guardare questo annuncio."
+  },
+  {
+   "Language": 18,
+   "Text": "Do obejrzenia tej reklamy potrzebne jest po\u0142\u0105czenie z internetem."
+  },
+  {
+   "Language": 19,
+   "Text": "Anda memerlukan sambungan internet untuk menonton iklan ini."
+  },
+  {
+   "Language": 20,
+   "Text": "\u098f\u0987 \u09ac\u09bf\u099c\u09cd\u099e\u09be\u09aa\u09a8 \u09a6\u09c7\u0996\u09a4\u09c7 \u0987\u09a8\u09cd\u099f\u09be\u09b0\u09a8\u09c7\u099f \u09b8\u0982\u09af\u09cb\u0997 \u09aa\u09cd\u09b0\u09af\u09bc\u09cb\u099c\u09a8\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1024\u1000\u103c\u1031\u102c\u103a\u1004\u103c\u102c\u1000\u102d\u102f\u1000\u103c\u100a\u1037\u103a\u101b\u1014\u103a \u1021\u1004\u103a\u1010\u102c\u1014\u1000\u103a\u1001\u103b\u102d\u1010\u103a\u1006\u1000\u103a\u1019\u103e\u102f \u101c\u102d\u102f\u1021\u1015\u103a\u101e\u100a\u103a\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Za gledanje ovog oglasa potrebna je internetska veza."
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a7\u03c1\u03b5\u03b9\u03ac\u03b6\u03b5\u03c3\u03b1\u03b9 \u03c3\u03cd\u03bd\u03b4\u03b5\u03c3\u03b7 \u03c3\u03c4\u03bf \u03b4\u03b9\u03b1\u03b4\u03af\u03ba\u03c4\u03c5\u03bf \u03b3\u03b9\u03b1 \u03bd\u03b1 \u03b4\u03b5\u03b9\u03c2 \u03b1\u03c5\u03c4\u03ae \u03c4\u03b7 \u03b4\u03b9\u03b1\u03c6\u03ae\u03bc\u03b9\u03c3\u03b7."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d08 \u0d2a\u0d30\u0d38\u0d4d\u0d2f\u0d02 \u0d15\u0d3e\u0d23\u0d3e\u0d7b \u0d07\u0d28\u0d4d\u0d31\u0d7c\u0d28\u0d46\u0d31\u0d4d\u0d31\u0d4d \u0d15\u0d23\u0d15\u0d4d\u0d37\u0d7b \u0d35\u0d47\u0d23\u0d02."
+  },
+  {
+   "Language": 25,
+   "Text": "\u092f\u094b \u0935\u093f\u091c\u094d\u091e\u093e\u092a\u0928 \u0939\u0947\u0930\u094d\u0928 \u0907\u0928\u094d\u091f\u0930\u0928\u0947\u091f \u091c\u0921\u093e\u0928 \u091a\u093e\u0939\u093f\u0928\u094d\u091b\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Ai nevoie de o conexiune la internet pentru a urm\u0103ri aceast\u0103 reclam\u0103."
+  },
+  {
+   "Language": 27,
+   "Text": "Kailangan ng koneksyon sa internet para mapanood ang ad na ito."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0414\u043b\u044f \u043f\u0435\u0440\u0435\u0433\u043b\u044f\u0434\u0443 \u0446\u0456\u0454\u0457 \u0440\u0435\u043a\u043b\u0430\u043c\u0438 \u043f\u043e\u0442\u0440\u0456\u0431\u043d\u0435 \u0437\u2019\u0454\u0434\u043d\u0430\u043d\u043d\u044f \u0437 \u0456\u043d\u0442\u0435\u0440\u043d\u0435\u0442\u043e\u043c."
+  }
+ ]
+}

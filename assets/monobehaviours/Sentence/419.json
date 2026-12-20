@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Population Density (Label)",
+ "DefaultText": "Population Density",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u4eba\u53e3\u5bc6\u5ea6"
+  },
+  {
+   "Language": 2,
+   "Text": "Densidad de poblaci\u00f3n"
+  },
+  {
+   "Language": 3,
+   "Text": "Densidade Populacional"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041f\u043b\u043e\u0442\u043d\u043e\u0441\u0442\u044c \u043d\u0430\u0441\u0435\u043b\u0435\u043d\u0438\u044f"
+  },
+  {
+   "Language": 5,
+   "Text": "\u4eba\u53e3\u5bc6\u5ea6"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc778\uad6c\ubc00\ub3c4"
+  },
+  {
+   "Language": 7,
+   "Text": "Bev\u00f6lkerungsdichte"
+  },
+  {
+   "Language": 8,
+   "Text": "Densit\u00e9 de la population"
+  },
+  {
+   "Language": 9,
+   "Text": "Kepadatan Penduduk"
+  },
+  {
+   "Language": 10,
+   "Text": "N\u00fcfus Yo\u011funlu\u011fu"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e04\u0e27\u0e32\u0e21\u0e2b\u0e19\u0e32\u0e41\u0e19\u0e48\u0e19\u0e02\u0e2d\u0e07\u0e1b\u0e23\u0e30\u0e0a\u0e32\u0e01\u0e23"
+  },
+  {
+   "Language": 12,
+   "Text": "M\u1eadt \u0111\u1ed9 d\u00e2n s\u1ed1"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u0643\u062b\u0627\u0641\u0629 \u0627\u0644\u0633\u0643\u0627\u0646\u064a\u0629"
+  },
+  {
+   "Language": 14,
+   "Text": "\u091c\u0928\u0938\u0902\u0916\u094d\u092f\u093e \u0918\u0928\u0924\u094d\u0935"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bae\u0b95\u0bcd\u0b95\u0bb3\u0bcd \u0ba4\u0bca\u0b95\u0bc8 \u0b85\u0b9f\u0bb0\u0bcd\u0ba4\u0bcd\u0ba4\u0bbf"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e6\u05e4\u05d9\u05e4\u05d5\u05ea \u05d0\u05d5\u05db\u05dc\u05d5\u05e1\u05d9\u05df"
+  },
+  {
+   "Language": 17,
+   "Text": "Densit\u00e0 di popolazione"
+  },
+  {
+   "Language": 18,
+   "Text": "G\u0119sto\u015b\u0107 zaludnienia"
+  },
+  {
+   "Language": 19,
+   "Text": "Kepadatan Penduduk"
+  },
+  {
+   "Language": 20,
+   "Text": "\u099c\u09a8\u09b8\u0982\u0996\u09cd\u09af\u09be\u09b0 \u0998\u09a8\u09a4\u09cd\u09ac"
+  },
+  {
+   "Language": 21,
+   "Text": "\u101c\u1030\u1026\u1038\u101b\u1031\u101e\u102d\u1015\u103a\u101e\u100a\u103a\u1038\u1006"
+  },
+  {
+   "Language": 22,
+   "Text": "Gusto\u0107a naseljenosti"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a0\u03c5\u03ba\u03bd\u03cc\u03c4\u03b7\u03c4\u03b1 \u03c0\u03bb\u03b7\u03b8\u03c5\u03c3\u03bc\u03bf\u03cd"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d1c\u0d28\u0d38\u0d3e\u0d28\u0d4d\u0d26\u0d4d\u0d30\u0d24"
+  },
+  {
+   "Language": 25,
+   "Text": "\u091c\u0928\u0938\u0902\u0916\u094d\u092f\u093e \u0918\u0928\u0924\u094d\u0935"
+  },
+  {
+   "Language": 26,
+   "Text": "Densitatea popula\u021biei"
+  },
+  {
+   "Language": 27,
+   "Text": "Densidad ng Populasyon"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0429\u0456\u043b\u044c\u043d\u0456\u0441\u0442\u044c \u043d\u0430\u0441\u0435\u043b\u0435\u043d\u043d\u044f"
+  }
+ ]
+}

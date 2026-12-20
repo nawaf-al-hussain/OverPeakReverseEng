@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "No Announcement",
+ "DefaultText": "No Announcement",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6682\u65e0\u516c\u544a"
+  },
+  {
+   "Language": 2,
+   "Text": "Sin anuncio"
+  },
+  {
+   "Language": 3,
+   "Text": "Sem an\u00fancio"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0411\u0435\u0437 \u043e\u0431\u044a\u044f\u0432\u043b\u0435\u043d\u0438\u044f"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30a2\u30ca\u30a6\u30f3\u30b9\u306a\u3057"
+  },
+  {
+   "Language": 6,
+   "Text": "\ubc1c\ud45c \uc5c6\uc74c"
+  },
+  {
+   "Language": 7,
+   "Text": "Keine Ank\u00fcndigung"
+  },
+  {
+   "Language": 8,
+   "Text": "Aucune annonce"
+  },
+  {
+   "Language": 9,
+   "Text": "Tidak Ada Pengumuman"
+  },
+  {
+   "Language": 10,
+   "Text": "Duyuru Yok"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e44\u0e21\u0e48\u0e21\u0e35\u0e1b\u0e23\u0e30\u0e01\u0e32\u0e28"
+  },
+  {
+   "Language": 12,
+   "Text": "Kh\u00f4ng c\u00f3 th\u00f4ng b\u00e1o"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0644\u0627 \u064a\u0648\u062c\u062f \u0625\u0639\u0644\u0627\u0646"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0915\u094b\u0908 \u0918\u094b\u0937\u0923\u093e \u0928\u0939\u0940\u0902"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b85\u0bb1\u0bbf\u0bb5\u0bbf\u0baa\u0bcd\u0baa\u0bc1 \u0b87\u0bb2\u0bcd\u0bb2\u0bc8"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05dc\u05dc\u05d0 \u05d4\u05d5\u05d3\u05e2\u05d4"
+  },
+  {
+   "Language": 17,
+   "Text": "Nessun annuncio"
+  },
+  {
+   "Language": 18,
+   "Text": "Brak og\u0142oszenia"
+  },
+  {
+   "Language": 19,
+   "Text": "Tiada Pengumuman"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0995\u09cb\u09a8 \u0998\u09cb\u09b7\u09a3\u09be \u09a8\u09c7\u0987"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1000\u103c\u1031\u1004\u103c\u102c\u1001\u103b\u1000\u103a\u1019\u101b\u103e\u102d\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Bez najave"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039a\u03b1\u03bc\u03af\u03b1 \u03b1\u03bd\u03b1\u03ba\u03bf\u03af\u03bd\u03c9\u03c3\u03b7"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d2a\u0d4d\u0d30\u0d16\u0d4d\u0d2f\u0d3e\u0d2a\u0d28\u0d2e\u0d3f\u0d32\u0d4d\u0d32"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0915\u0941\u0928\u0948 \u0918\u094b\u0937\u0923\u093e \u091b\u0948\u0928"
+  },
+  {
+   "Language": 26,
+   "Text": "Nici un anun\u021b"
+  },
+  {
+   "Language": 27,
+   "Text": "Walang Anunsyo"
+  },
+  {
+   "Language": 28,
+   "Text": "\u041d\u0435\u043c\u0430\u0454 \u043e\u0433\u043e\u043b\u043e\u0448\u0435\u043d\u044c"
+  }
+ ]
+}

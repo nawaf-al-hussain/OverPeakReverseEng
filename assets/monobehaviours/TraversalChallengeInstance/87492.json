@@ -1,0 +1,132 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 20944
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 16055795712
+ },
+ "m_Name": "",
+ "Checkpoints": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 27564
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 30131
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27286
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 35333
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 27419
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 34961
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 30027
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 33878
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29926
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29174
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 22876
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 24990
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 37789
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 40137
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 29858
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 32603
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 23839
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 34295
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 37968
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 43376
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 34427
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 38647
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 25773
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 25376
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 33192
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 34251
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 22628
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 28610
+  }
+ ],
+ "InitialPosition": {
+  "m_FileID": 0,
+  "m_PathID": 32266
+ },
+ "Time": 75,
+ "isLocked": 1
+}

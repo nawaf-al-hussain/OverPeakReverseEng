@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "THE RIPPER",
+ "DefaultText": "THE RIPPER",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5f00\u819b\u624b"
+  },
+  {
+   "Language": 2,
+   "Text": "EL DEStripador"
+  },
+  {
+   "Language": 3,
+   "Text": "O Estripador"
+  },
+  {
+   "Language": 4,
+   "Text": "\u041f\u041e\u0422\u0420\u041e\u0428\u0418\u0422\u0415\u041b\u042c"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30b6\u30fb\u30ea\u30c3\u30d1\u30fc"
+  },
+  {
+   "Language": 6,
+   "Text": "\ub354 \ub9ac\ud37c"
+  },
+  {
+   "Language": 7,
+   "Text": "DER RIPPER"
+  },
+  {
+   "Language": 8,
+   "Text": "L'\u00c9VENTREUR"
+  },
+  {
+   "Language": 9,
+   "Text": "RIPPER"
+  },
+  {
+   "Language": 10,
+   "Text": "RIPPER"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e14\u0e2d\u0e30\u0e23\u0e34\u0e1b\u0e40\u0e1b\u0e2d\u0e23\u0e4c"
+  },
+  {
+   "Language": 12,
+   "Text": "M\u00c1Y X\u00c9T"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u062e\u0627\u0631\u0642"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0926 \u0930\u093f\u092a\u0930"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0ba4\u0bbf \u0bb0\u0bbf\u0baa\u0bcd\u0baa\u0bb0\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d4\u05de\u05e8\u05d8\u05e9"
+  },
+  {
+   "Language": 17,
+   "Text": "LO SQUARTATORE"
+  },
+  {
+   "Language": 18,
+   "Text": "ZRYWACZ"
+  },
+  {
+   "Language": 19,
+   "Text": "THE RIPER"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09a6\u09cd\u09af \u09b0\u09bf\u09aa\u09be\u09b0"
+  },
+  {
+   "Language": 21,
+   "Text": "THE RIPPER"
+  },
+  {
+   "Language": 22,
+   "Text": "RIJEKAC"
+  },
+  {
+   "Language": 23,
+   "Text": "\u039f \u039e\u03a5\u03a1\u0399\u03a3\u03a4\u0399\u039a\u039f\u03a3"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d26\u0d3f \u0d31\u0d3f\u0d2a\u0d4d\u0d2a\u0d7c"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0926 \u0930\u093f\u092a\u0930"
+  },
+  {
+   "Language": 26,
+   "Text": "RIPPERUL"
+  },
+  {
+   "Language": 27,
+   "Text": "ANG RIPPER"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0420\u041e\u0417\u0428\u0418\u041b\u042c\u041d\u0418\u041a"
+  }
+ ]
+}

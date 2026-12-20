@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Ultra",
+ "DefaultText": "Ultra",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u8d85"
+  },
+  {
+   "Language": 2,
+   "Text": "Ultra"
+  },
+  {
+   "Language": 3,
+   "Text": "Ultra"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0423\u043b\u044c\u0442\u0440\u0430"
+  },
+  {
+   "Language": 5,
+   "Text": "\u30a6\u30eb\u30c8\u30e9"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc6b8\ud2b8\ub77c"
+  },
+  {
+   "Language": 7,
+   "Text": "Ultra"
+  },
+  {
+   "Language": 8,
+   "Text": "Ultra"
+  },
+  {
+   "Language": 9,
+   "Text": "Ultra\nKinerja Ultra"
+  },
+  {
+   "Language": 10,
+   "Text": "Ultra"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2d\u0e31\u0e25\u0e15\u0e23\u0e49\u0e32"
+  },
+  {
+   "Language": 12,
+   "Text": "si\u00eau"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u062a\u0631\u0627"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0905\u0932\u094d\u091f\u094d\u0930\u093e"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b85\u0bb2\u0bcd\u0b9f\u0bcd\u0bb0\u0bbe"
+  },
+  {
+   "Language": 16,
+   "Text": "Ultra"
+  },
+  {
+   "Language": 17,
+   "Text": "Ultra"
+  },
+  {
+   "Language": 18,
+   "Text": "Ultra"
+  },
+  {
+   "Language": 19,
+   "Text": "Ultra\nPrestasi Ultra"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0986\u09b2\u09cd\u099f\u09cd\u09b0\u09be"
+  },
+  {
+   "Language": 21,
+   "Text": "Ultra"
+  },
+  {
+   "Language": 22,
+   "Text": "Ultra"
+  },
+  {
+   "Language": 23,
+   "Text": "Ultra"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d05\u0d7e\u0d1f\u0d4d\u0d30\u0d3e"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0905\u0932\u094d\u091f\u094d\u0930\u093e"
+  },
+  {
+   "Language": 26,
+   "Text": "Ultra"
+  },
+  {
+   "Language": 27,
+   "Text": "Ultra"
+  },
+  {
+   "Language": 28,
+   "Text": "Ultra"
+  }
+ ]
+}

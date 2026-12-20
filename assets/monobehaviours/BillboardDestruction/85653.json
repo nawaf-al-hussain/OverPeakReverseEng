@@ -1,0 +1,28 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2288
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 26021462016
+ },
+ "m_Name": "",
+ "sourceCollider": {
+  "m_FileID": 0,
+  "m_PathID": 76740
+ },
+ "holeVFX": {
+  "category": "Destruction",
+  "id": "Props",
+  "index": 27
+ },
+ "holeSize": {
+  "x": 4.0,
+  "y": 4.0
+ },
+ "holeSizeIsWorldSpace": 1,
+ "crackRadius": 20.0,
+ "crackRotationOffset": 0.0
+}

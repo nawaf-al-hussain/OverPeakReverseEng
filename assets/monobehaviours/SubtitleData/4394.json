@@ -1,0 +1,39 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "Seq6A_BeforeSkellyStart",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 590
+ },
+ "subtitles": [
+  {
+   "_time": 0.1428571492433548,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4551
+   }
+  },
+  {
+   "_time": 0.5506874918937683,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.6824443936347961,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4458
+   }
+  }
+ ]
+}

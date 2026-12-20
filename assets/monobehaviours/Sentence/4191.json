@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Seq5_AfterHelichaseEnd (0)",
+ "DefaultText": "Starbridge isn\u2019t getting away that easy.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u65af\u5854\u5e03\u91cc\u5947 \u5e76\u6ca1\u6709\u90a3\u4e48\u5bb9\u6613\u9003\u8131\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Starbridge no se va a escapar tan f\u00e1cilmente."
+  },
+  {
+   "Language": 3,
+   "Text": "Starbridge n\u00e3o vai escapar t\u00e3o facilmente."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0421\u0442\u0430\u0440\u0431\u0440\u0438\u0434\u0436 \u0442\u0430\u043a \u043f\u0440\u043e\u0441\u0442\u043e \u043d\u0435 \u0443\u0439\u0442\u0438."
+  },
+  {
+   "Language": 5,
+   "Text": "\u30b9\u30bf\u30fc\u30d6\u30ea\u30c3\u30b8 \u306f\u305d\u3046\u7c21\u5358\u306b\u306f\u9003\u3052\u3089\u308c\u307e\u305b\u3093\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc2a4\ud0c0\ube0c\ub9ac\uc9c0\ub294 \uadf8\ub807\uac8c \uc27d\uac8c \ubc97\uc5b4\ub098\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "Starbridge kommt nicht so leicht davon."
+  },
+  {
+   "Language": 8,
+   "Text": "Starbridge ne s\u2019en sort pas aussi facilement."
+  },
+  {
+   "Language": 9,
+   "Text": "Starbridge tidak semudah itu."
+  },
+  {
+   "Language": 10,
+   "Text": "Starbridge o kadar kolay ka\u00e7m\u0131yor."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2a\u0e15\u0e32\u0e23\u0e4c\u0e1a\u0e23\u0e34\u0e14\u0e08\u0e4c \u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e2b\u0e32\u0e22\u0e44\u0e1b\u0e07\u0e48\u0e32\u0e22\u0e46"
+  },
+  {
+   "Language": 12,
+   "Text": "Starbridge kh\u00f4ng d\u1ec5 d\u00e0ng tho\u00e1t kh\u1ecfi nh\u01b0 v\u1eady."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0633\u062a\u0627\u0631 \u0628\u0631\u064a\u062f\u062c \u0644\u0627 \u064a\u0641\u0644\u062a \u0628\u0647\u0630\u0647 \u0627\u0644\u0633\u0647\u0648\u0644\u0629."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0938\u094d\u091f\u093e\u0930\u092c\u094d\u0930\u093f\u091c \u0938\u0947 \u091b\u0941\u091f\u0915\u093e\u0930\u093e \u092a\u093e\u0928\u093e \u0907\u0924\u0928\u093e \u0906\u0938\u093e\u0928 \u0928\u0939\u0940\u0902 \u0939\u0948\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bb8\u0bcd\u0b9f\u0bbe\u0bb0\u0bcd\u0baa\u0bbf\u0bb0\u0bbf\u0b9f\u0bcd\u0b9c\u0bcd \u0b85\u0bb5\u0bcd\u0bb5\u0bb3\u0bb5\u0bc1 \u0b8e\u0bb3\u0bbf\u0ba4\u0bbe\u0b95 \u0bb5\u0bc6\u0bb3\u0bbf\u0baf\u0bc7\u0bb1\u0bb5\u0bbf\u0bb2\u0bcd\u0bb2\u0bc8."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05e1\u05d8\u05d0\u05e8\u05d1\u05e8\u05d9\u05d3\u05d2\u05f3 \u05dc\u05d0 \u05d9\u05d5\u05e6\u05d0 \u05db\u05dc \u05db\u05da \u05d1\u05e7\u05dc\u05d5\u05ea."
+  },
+  {
+   "Language": 17,
+   "Text": "Starbridge non se la cava cos\u00ec facilmente."
+  },
+  {
+   "Language": 18,
+   "Text": "Starbridge nie da si\u0119 tak \u0142atwo uciec."
+  },
+  {
+   "Language": 19,
+   "Text": "Starbridge tidak semudah itu melarikan diri."
+  },
+  {
+   "Language": 20,
+   "Text": "Starbridge \u098f\u09a4 \u09b8\u09b9\u099c\u09c7 \u09a6\u09c2\u09b0\u09c7 \u09af\u09be\u099a\u09cd\u099b\u09c7 \u09a8\u09be\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "Starbridge \u101e\u100a\u103a \u101c\u103d\u101a\u103a\u101c\u103d\u101a\u103a\u1014\u103e\u1004\u1037\u103a \u101b\u102f\u1014\u103a\u1038\u1019\u1011\u103d\u1000\u103a\u1014\u102d\u102f\u1004\u103a\u1015\u102b\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Starbridge ne bje\u017ei tako lako."
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a4\u03bf Starbridge \u03b4\u03b5\u03bd \u03be\u03b5\u03c6\u03b5\u03cd\u03b3\u03b5\u03b9 \u03c4\u03cc\u03c3\u03bf \u03b5\u03cd\u03ba\u03bf\u03bb\u03b1."
+  },
+  {
+   "Language": 24,
+   "Text": "Starbridge \u0d05\u0d24\u0d4d\u0d30 \u0d0e\u0d33\u0d41\u0d2a\u0d4d\u0d2a\u0d2e\u0d32\u0d4d\u0d32."
+  },
+  {
+   "Language": 25,
+   "Text": "Starbridge \u0924\u094d\u092f\u0924\u093f \u0938\u091c\u093f\u0932\u094b \u091b\u0948\u0928\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Starbridge nu scap\u0103 at\u00e2t de u\u0219or."
+  },
+  {
+   "Language": 27,
+   "Text": "Starbridge ay hindi gaanong nakakaalis."
+  },
+  {
+   "Language": 28,
+   "Text": "Starbridge \u043d\u0435 \u0432\u0438\u0439\u0434\u0435 \u0442\u0430\u043a \u043b\u0435\u0433\u043a\u043e."
+  }
+ ]
+}

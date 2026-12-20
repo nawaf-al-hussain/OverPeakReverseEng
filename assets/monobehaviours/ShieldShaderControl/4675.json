@@ -1,0 +1,31 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1090
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10687086592
+ },
+ "m_Name": "",
+ "targetRenderer": {
+  "m_FileID": 0,
+  "m_PathID": 3338
+ },
+ "target": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "localPositionOffset": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "disableGameObjectAfterRipple": 0,
+ "shake": {
+  "category": "Effects",
+  "id": "Miscs",
+  "index": 0
+ }
+}

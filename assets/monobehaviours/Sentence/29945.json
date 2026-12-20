@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Female_01 (Struggle) (2) (0)",
+ "DefaultText": "Mercy...",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u6148\u60b2..."
+  },
+  {
+   "Language": 2,
+   "Text": "Misericordia..."
+  },
+  {
+   "Language": 3,
+   "Text": "Miseric\u00f3rdia..."
+  },
+  {
+   "Language": 4,
+   "Text": "\u041c\u0438\u043b\u043e\u0441\u0435\u0440\u0434\u0438\u0435..."
+  },
+  {
+   "Language": 5,
+   "Text": "\u6148\u60b2..."
+  },
+  {
+   "Language": 6,
+   "Text": "\uba54\ub974\uc2dc..."
+  },
+  {
+   "Language": 7,
+   "Text": "Gnade..."
+  },
+  {
+   "Language": 8,
+   "Text": "Mis\u00e9ricorde..."
+  },
+  {
+   "Language": 9,
+   "Text": "Rahmat..."
+  },
+  {
+   "Language": 10,
+   "Text": "Merhamet..."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e40\u0e21\u0e15\u0e15\u0e32..."
+  },
+  {
+   "Language": 12,
+   "Text": "L\u00f2ng th\u01b0\u01a1ng x\u00f3t..."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u0631\u062d\u0645\u0629..."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0926\u092f\u093e...\n\u0915\u0943\u092a\u092f\u093e"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b95\u0bb0\u0bc1\u0ba3\u0bc8..."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05de\u05e8\u05e1\u05d9..."
+  },
+  {
+   "Language": 17,
+   "Text": "Misericordia..."
+  },
+  {
+   "Language": 18,
+   "Text": "Mi\u0142osierdzie..."
+  },
+  {
+   "Language": 19,
+   "Text": "Rahmat...\nTolong"
+  },
+  {
+   "Language": 20,
+   "Text": "\u0995\u09b0\u09c1\u09a3\u09be..."
+  },
+  {
+   "Language": 21,
+   "Text": "\u1000\u101b\u102f\u100f\u102c..."
+  },
+  {
+   "Language": 22,
+   "Text": "Milost..."
+  },
+  {
+   "Language": 23,
+   "Text": "\u0388\u03bb\u03b5\u03bf\u03c2..."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d15\u0d30\u0d41\u0d23..."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0926\u092f\u093e..."
+  },
+  {
+   "Language": 26,
+   "Text": "mila..."
+  },
+  {
+   "Language": 27,
+   "Text": "Awa..."
+  },
+  {
+   "Language": 28,
+   "Text": "\u041c\u0438\u043b\u043e\u0441\u0435\u0440\u0434\u044f..."
+  }
+ ]
+}

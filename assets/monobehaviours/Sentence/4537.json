@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "QuestStart4 (0)",
+ "DefaultText": "Something's up.",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u51fa\u4e8b\u4e86\u3002"
+  },
+  {
+   "Language": 2,
+   "Text": "Algo pasa."
+  },
+  {
+   "Language": 3,
+   "Text": "Algo est\u00e1 acontecendo."
+  },
+  {
+   "Language": 4,
+   "Text": "\u0427\u0442\u043e-\u0442\u043e \u043d\u0435 \u0442\u0430\u043a."
+  },
+  {
+   "Language": 5,
+   "Text": "\u4f55\u304b\u554f\u984c\u304c\u3042\u308a\u307e\u3059\u3002"
+  },
+  {
+   "Language": 6,
+   "Text": "\ubb38\uc81c\uac00 \ubc1c\uc0dd\ud588\uc2b5\ub2c8\ub2e4."
+  },
+  {
+   "Language": 7,
+   "Text": "Etwas ist im Gange."
+  },
+  {
+   "Language": 8,
+   "Text": "Quelque chose ne va pas."
+  },
+  {
+   "Language": 9,
+   "Text": "Ada yang terjadi."
+  },
+  {
+   "Language": 10,
+   "Text": "Bir \u015feyler ters gidiyor."
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e21\u0e35\u0e1a\u0e32\u0e07\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e40\u0e01\u0e34\u0e14\u0e02\u0e36\u0e49\u0e19"
+  },
+  {
+   "Language": 12,
+   "Text": "C\u00f3 chuy\u1ec7n g\u00ec \u0111\u00f3 x\u1ea3y ra."
+  },
+  {
+   "Language": 13,
+   "Text": "\u0647\u0646\u0627\u0643 \u0634\u064a\u0621 \u0645\u0627."
+  },
+  {
+   "Language": 14,
+   "Text": "\u0915\u0941\u091b \u0917\u0921\u093c\u092c\u0921\u093c \u0939\u0948\u0964"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b8f\u0ba4\u0bcb \u0b87\u0bb0\u0bc1\u0b95\u0bcd\u0b95\u0bbf\u0bb1\u0ba4\u0bc1."
+  },
+  {
+   "Language": 16,
+   "Text": "\u05de\u05e9\u05d4\u05d5 \u05e7\u05d5\u05e8\u05d4."
+  },
+  {
+   "Language": 17,
+   "Text": "Qualcosa non va."
+  },
+  {
+   "Language": 18,
+   "Text": "Co\u015b jest na rzeczy."
+  },
+  {
+   "Language": 19,
+   "Text": "Ada masalah."
+  },
+  {
+   "Language": 20,
+   "Text": "\u0995\u09bf\u099b\u09c1 \u09b9\u099a\u09cd\u099b\u09c7\u0964"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1010\u1005\u103a\u1001\u102f\u1001\u102f\u1016\u103c\u1005\u103a\u1014\u1031\u1015\u103c\u102e\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "Ne\u0161to se doga\u0111a."
+  },
+  {
+   "Language": 23,
+   "Text": "\u039a\u03ac\u03c4\u03b9 \u03c4\u03c1\u03ad\u03c7\u03b5\u03b9."
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d0e\u0d28\u0d4d\u0d24\u0d4b \u0d2a\u0d4d\u0d30\u0d36\u0d4d\u200c\u0d28\u0d2e\u0d41\u0d23\u0d4d\u0d1f\u0d4d."
+  },
+  {
+   "Language": 25,
+   "Text": "\u0915\u0947\u0939\u0940 \u092d\u092f\u094b\u0964"
+  },
+  {
+   "Language": 26,
+   "Text": "Sa \u00eent\u00e2mplat ceva."
+  },
+  {
+   "Language": 27,
+   "Text": "May nangyayari."
+  },
+  {
+   "Language": 28,
+   "Text": "\u0429\u043e\u0441\u044c \u0441\u0442\u0430\u043b\u043e\u0441\u044f."
+  }
+ ]
+}

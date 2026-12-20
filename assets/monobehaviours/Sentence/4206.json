@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Seq9AfterAlieninvasionStart (1)",
+ "DefaultText": "it\u2019s coming from above?",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u662f\u4ece\u4e0a\u9762\u6765\u7684\u5417\uff1f"
+  },
+  {
+   "Language": 2,
+   "Text": "\u00bfviene de arriba?"
+  },
+  {
+   "Language": 3,
+   "Text": "est\u00e1 vindo de cima?"
+  },
+  {
+   "Language": 4,
+   "Text": "\u044d\u0442\u043e \u0438\u0434\u0435\u0442 \u0441\u0432\u0435\u0440\u0445\u0443?"
+  },
+  {
+   "Language": 5,
+   "Text": "\u4e0a\u304b\u3089\u6765\u308b\u306e\uff1f"
+  },
+  {
+   "Language": 6,
+   "Text": "\uc704\uc5d0\uc11c \uc624\ub294 \uac74\uac00\uc694?"
+  },
+  {
+   "Language": 7,
+   "Text": "kommt es von oben?"
+  },
+  {
+   "Language": 8,
+   "Text": "\u00e7a vient d\u2019en haut ?"
+  },
+  {
+   "Language": 9,
+   "Text": "itu datang dari atas?"
+  },
+  {
+   "Language": 10,
+   "Text": "yukar\u0131dan m\u0131 geliyor?"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e21\u0e32\u0e08\u0e32\u0e01\u0e14\u0e49\u0e32\u0e19\u0e1a\u0e19\u0e40\u0e2b\u0e23\u0e2d?"
+  },
+  {
+   "Language": 12,
+   "Text": "n\u00f3 \u0111\u1ebfn t\u1eeb ph\u00eda tr\u00ean?"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0647\u0644 \u0647\u0648 \u0642\u0627\u062f\u0645 \u0645\u0646 \u0627\u0644\u0623\u0639\u0644\u0649\u061f"
+  },
+  {
+   "Language": 14,
+   "Text": "\u092f\u0939 \u090a\u092a\u0930 \u0938\u0947 \u0906 \u0930\u0939\u093e \u0939\u0948?"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0bae\u0bc7\u0bb2\u0bc7 \u0b87\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bc1 \u0bb5\u0bb0\u0bc1\u0b95\u0bbf\u0bb1\u0ba4\u0bbe?"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d6\u05d4 \u05de\u05d2\u05d9\u05e2 \u05de\u05dc\u05de\u05e2\u05dc\u05d4?"
+  },
+  {
+   "Language": 17,
+   "Text": "viene dall'alto?"
+  },
+  {
+   "Language": 18,
+   "Text": "dochodzi z g\u00f3ry?"
+  },
+  {
+   "Language": 19,
+   "Text": "ia datang dari atas?"
+  },
+  {
+   "Language": 20,
+   "Text": "\u098f\u099f\u09be \u0989\u09aa\u09b0 \u09a5\u09c7\u0995\u09c7 \u0986\u09b8\u099b\u09c7?"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1021\u1032\u1012\u102b\u1000 \u1021\u1015\u1031\u102b\u103a\u1000 \u101c\u102c\u1010\u102c\u101c\u102c\u1038\u104b"
+  },
+  {
+   "Language": 22,
+   "Text": "dolazi odozgo?"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03ad\u03c1\u03c7\u03b5\u03c4\u03b1\u03b9 \u03b1\u03c0\u03cc \u03c8\u03b7\u03bb\u03ac;"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d07\u0d24\u0d4d \u0d2e\u0d41\u0d15\u0d33\u0d3f\u0d7d \u0d28\u0d3f\u0d28\u0d4d\u0d28\u0d4d \u0d35\u0d30\u0d41\u0d28\u0d4d\u0d28\u0d41\u0d23\u0d4d\u0d1f\u0d4b?"
+  },
+  {
+   "Language": 25,
+   "Text": "\u092f\u094b \u092e\u093e\u0925\u093f\u092c\u093e\u091f \u0906\u0909\u0901\u0926\u0948\u091b?"
+  },
+  {
+   "Language": 26,
+   "Text": "vine de sus?"
+  },
+  {
+   "Language": 27,
+   "Text": "ito ay nagmumula sa itaas?"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0446\u0435 \u043d\u0430\u0434\u0445\u043e\u0434\u0438\u0442\u044c \u0437\u0432\u0435\u0440\u0445\u0443?"
+  }
+ ]
+}

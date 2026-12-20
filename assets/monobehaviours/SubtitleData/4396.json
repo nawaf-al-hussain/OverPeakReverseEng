@@ -1,0 +1,53 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20786970624
+ },
+ "m_Name": "Seq6_StartSkellyBoss",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 577
+ },
+ "subtitles": [
+  {
+   "_time": 0.04109916463494301,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4489
+   }
+  },
+  {
+   "_time": 0.2734026610851288,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4142
+   }
+  },
+  {
+   "_time": 0.43982169032096863,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4236
+   }
+  },
+  {
+   "_time": 0.6784050464630127,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "_time": 0.7876567840576172,
+   "_subtitle": {
+    "m_FileID": 0,
+    "m_PathID": 4168
+   }
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "JFieldway (Name)",
+ "DefaultText": "J Fieldway",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "J \u573a\u9053"
+  },
+  {
+   "Language": 2,
+   "Text": "J Campo"
+  },
+  {
+   "Language": 3,
+   "Text": "J Campo"
+  },
+  {
+   "Language": 4,
+   "Text": "J \u0424\u0438\u043b\u0434\u0432\u0435\u0439"
+  },
+  {
+   "Language": 5,
+   "Text": "J \u30d5\u30a3\u30fc\u30eb\u30c9\u30a6\u30a7\u30a4"
+  },
+  {
+   "Language": 6,
+   "Text": "J \ud544\ub4dc\uc6e8\uc774"
+  },
+  {
+   "Language": 7,
+   "Text": "J Fieldway"
+  },
+  {
+   "Language": 8,
+   "Text": "J Fieldway"
+  },
+  {
+   "Language": 9,
+   "Text": "J"
+  },
+  {
+   "Language": 10,
+   "Text": "J Saha Yolu"
+  },
+  {
+   "Language": 11,
+   "Text": "J \u0e1f\u0e34\u0e25\u0e14\u0e4c\u0e40\u0e27\u0e22\u0e4c"
+  },
+  {
+   "Language": 12,
+   "Text": "J"
+  },
+  {
+   "Language": 13,
+   "Text": "J \u0641\u064a\u0644\u062f\u0648\u0627\u064a"
+  },
+  {
+   "Language": 14,
+   "Text": "\u091c\u0947 \u092b\u0940\u0932\u094d\u0921\u0935\u0947"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b9c\u0bc7 \u0b83\u0baa\u0bc0\u0bb2\u0bcd\u0b9f\u0bcd\u0bb5\u0bc7"
+  },
+  {
+   "Language": 16,
+   "Text": "J Fieldway"
+  },
+  {
+   "Language": 17,
+   "Text": "J Campo"
+  },
+  {
+   "Language": 18,
+   "Text": "J Droga polna"
+  },
+  {
+   "Language": 19,
+   "Text": "J Fieldway"
+  },
+  {
+   "Language": 20,
+   "Text": "\u099c\u09c7 \u09ab\u09bf\u09b2\u09cd\u09a1\u0993\u09af\u09bc\u09c7"
+  },
+  {
+   "Language": 21,
+   "Text": "J Fieldway"
+  },
+  {
+   "Language": 22,
+   "Text": "J Fieldway"
+  },
+  {
+   "Language": 23,
+   "Text": "J Fieldway"
+  },
+  {
+   "Language": 24,
+   "Text": "J \u0d2b\u0d40\u0d7d\u0d21\u0d4d\u0d35\u0d47"
+  },
+  {
+   "Language": 25,
+   "Text": "\u091c\u0947 \u092b\u093f\u0932\u094d\u0921\u0935\u0947"
+  },
+  {
+   "Language": 26,
+   "Text": "J Fieldway"
+  },
+  {
+   "Language": 27,
+   "Text": "J Fieldway"
+  },
+  {
+   "Language": 28,
+   "Text": "J Fieldway"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 299
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 27296530432
+ },
+ "m_Name": "",
+ "Sky": {
+  "m_FileID": 0,
+  "m_PathID": 87071
+ },
+ "DirectionalLight": {
+  "m_FileID": 0,
+  "m_PathID": 83633
+ },
+ "SkyClouds": {
+  "CloudMesh": {
+   "m_FileID": 0,
+   "m_PathID": 46701
+  },
+  "UpdateSunDir": 1,
+  "UpdateOffset": 1,
+  "LightningSupport": 1,
+  "OffsetScale": -9.999999747378752e-05,
+  "TopCloudCoverage": 0.3569999933242798,
+  "HorizonCloudCoverage": 0.5590000152587891
+ },
+ "AtmosphereClouds": {
+  "CloudMesh": {
+   "m_FileID": 0,
+   "m_PathID": 44099
+  },
+  "UpdateSunDir": 0,
+  "UpdateOffset": 0,
+  "LightningSupport": 1,
+  "OffsetScale": 0.0010000000474974513,
+  "TopCloudCoverage": 0.3569999933242798,
+  "HorizonCloudCoverage": 0.0
+ },
+ "CloudMaxHeight": 400.0,
+ "CloudBlendMargin": 200.0
+}

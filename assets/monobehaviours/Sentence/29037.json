@@ -1,0 +1,127 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23186112512
+ },
+ "m_Name": "Health (Title)",
+ "DefaultText": "Health",
+ "Translations": [
+  {
+   "Language": 1,
+   "Text": "\u5065\u5eb7"
+  },
+  {
+   "Language": 2,
+   "Text": "Salud"
+  },
+  {
+   "Language": 3,
+   "Text": "Sa\u00fade"
+  },
+  {
+   "Language": 4,
+   "Text": "\u0417\u0434\u043e\u0440\u043e\u0432\u044c\u0435"
+  },
+  {
+   "Language": 5,
+   "Text": "\u5065\u5eb7"
+  },
+  {
+   "Language": 6,
+   "Text": "\uac74\uac15"
+  },
+  {
+   "Language": 7,
+   "Text": "Gesundheit"
+  },
+  {
+   "Language": 8,
+   "Text": "Sant\u00e9"
+  },
+  {
+   "Language": 9,
+   "Text": "Kesehatan"
+  },
+  {
+   "Language": 10,
+   "Text": "Sa\u011fl\u0131k"
+  },
+  {
+   "Language": 11,
+   "Text": "\u0e2a\u0e38\u0e02\u0e20\u0e32\u0e1e"
+  },
+  {
+   "Language": 12,
+   "Text": "S\u1ee9c kh\u1ecfe"
+  },
+  {
+   "Language": 13,
+   "Text": "\u0627\u0644\u0635\u062d\u0629"
+  },
+  {
+   "Language": 14,
+   "Text": "\u0938\u094d\u0935\u093e\u0938\u094d\u0925\u094d\u092f"
+  },
+  {
+   "Language": 15,
+   "Text": "\u0b89\u0b9f\u0bb2\u0bcd\u0ba8\u0bb2\u0bae\u0bcd"
+  },
+  {
+   "Language": 16,
+   "Text": "\u05d1\u05e8\u05d9\u05d0\u05d5\u05ea"
+  },
+  {
+   "Language": 17,
+   "Text": "Salute"
+  },
+  {
+   "Language": 18,
+   "Text": "Zdrowie"
+  },
+  {
+   "Language": 19,
+   "Text": "Kesihatan"
+  },
+  {
+   "Language": 20,
+   "Text": "\u09b8\u09cd\u09ac\u09be\u09b8\u09cd\u09a5\u09cd\u09af"
+  },
+  {
+   "Language": 21,
+   "Text": "\u1000\u103b\u1014\u103a\u1038\u1019\u102c\u101b\u1031\u1038"
+  },
+  {
+   "Language": 22,
+   "Text": "Zdravlje"
+  },
+  {
+   "Language": 23,
+   "Text": "\u03a5\u03b3\u03b5\u03af\u03b1"
+  },
+  {
+   "Language": 24,
+   "Text": "\u0d06\u0d30\u0d4b\u0d17\u0d4d\u0d2f\u0d02"
+  },
+  {
+   "Language": 25,
+   "Text": "\u0938\u094d\u0935\u093e\u0938\u094d\u0925\u094d\u092f"
+  },
+  {
+   "Language": 26,
+   "Text": "S\u0103n\u0103tate"
+  },
+  {
+   "Language": 27,
+   "Text": "Kalusugan"
+  },
+  {
+   "Language": 28,
+   "Text": "\u0417\u0434\u043e\u0440\u043e\u0432'\u044f"
+  }
+ ]
+}

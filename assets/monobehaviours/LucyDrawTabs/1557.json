@@ -1,0 +1,68 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 115
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 25954353152
+ },
+ "m_Name": "",
+ "Tabs": [
+  {
+   "Button": {
+    "m_FileID": 0,
+    "m_PathID": 2039
+   },
+   "SelectedColor": {
+    "r": 0.0,
+    "g": 0.6823529601097107,
+    "b": 1.0,
+    "a": 1.0
+   },
+   "Board": {
+    "m_FileID": 0,
+    "m_PathID": 1754
+   }
+  },
+  {
+   "Button": {
+    "m_FileID": 0,
+    "m_PathID": 1552
+   },
+   "SelectedColor": {
+    "r": 1.0,
+    "g": 0.7764706015586853,
+    "b": 0.0,
+    "a": 1.0
+   },
+   "Board": {
+    "m_FileID": 0,
+    "m_PathID": 1692
+   }
+  }
+ ],
+ "DefaultTab": 0,
+ "IdleColor": {
+  "r": 1.0,
+  "g": 1.0,
+  "b": 1.0,
+  "a": 1.0
+ },
+ "BackButton": {
+  "m_FileID": 0,
+  "m_PathID": 443
+ },
+ "PopupParent": {
+  "m_FileID": 0,
+  "m_PathID": 1198
+ },
+ "PromoteGrandPrize": 1,
+ "PromotionQueuePriority": 50,
+ "RewardedAd": {
+  "m_FileID": 0,
+  "m_PathID": 1566
+ },
+ "Placement": "LuckyDraw1"
+}

@@ -1,0 +1,63 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 19140
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 9160359936
+ },
+ "m_Name": "",
+ "QuestType": 0,
+ "AutoStart": 1,
+ "Difficulty": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "QuestMarker": {
+  "m_FileID": 0,
+  "m_PathID": 86002
+ },
+ "Root": {
+  "m_FileID": 0,
+  "m_PathID": 39286
+ },
+ "Timeline": {
+  "m_FileID": 0,
+  "m_PathID": 84940
+ },
+ "MinMaxSpeed": {
+  "x": 0.5,
+  "y": 3.0
+ },
+ "MinMaxDistance": {
+  "x": 100.0,
+  "y": 60.0
+ },
+ "cutsceneSpeed": 0.10000000149011612,
+ "failOnRootDestroy": 0,
+ "TimeOutTimer": 7.0,
+ "TimeOutDistance": 120.0,
+ "meterColor": "<color=red>",
+ "outOfRangeColor": {
+  "r": 1.0,
+  "g": 0.0,
+  "b": 0.0,
+  "a": 1.0
+ },
+ "MinMaxPulseSpeed": {
+  "x": 6.0,
+  "y": 20.0
+ },
+ "questBarPrefab": {
+  "m_FileID": 2,
+  "m_PathID": 1573
+ },
+ "giveRewards": 0,
+ "markerOffset": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": -10.0
+ }
+}

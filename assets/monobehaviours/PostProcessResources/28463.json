@@ -1,0 +1,462 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 8539602944
+ },
+ "m_Name": "PostProcessResources",
+ "blueNoise64": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 579
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 568
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 644
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 564
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 597
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 643
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 611
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 566
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 673
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 600
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 652
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 610
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 636
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 593
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 702
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 557
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 537
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 667
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 607
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 602
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 595
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 662
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 692
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 668
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 561
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 700
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 524
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 666
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 523
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 649
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 529
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 594
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 625
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 661
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 559
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 525
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 563
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 549
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 635
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 582
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 546
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 678
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 657
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 601
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 539
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 663
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 628
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 534
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 653
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 570
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 687
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 684
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 682
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 677
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 633
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 585
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 599
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 694
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 621
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 688
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 573
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 531
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 640
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 576
+  }
+ ],
+ "blueNoise256": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 587
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 528
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 548
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 669
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 660
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 650
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 637
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 598
+  }
+ ],
+ "smaaLuts": {
+  "area": {
+   "m_FileID": 0,
+   "m_PathID": 604
+  },
+  "search": {
+   "m_FileID": 0,
+   "m_PathID": 689
+  }
+ },
+ "shaders": {
+  "bloom": {
+   "m_FileID": 0,
+   "m_PathID": 1247
+  },
+  "copy": {
+   "m_FileID": 0,
+   "m_PathID": 1257
+  },
+  "copyStd": {
+   "m_FileID": 0,
+   "m_PathID": 1149
+  },
+  "copyStdFromTexArray": {
+   "m_FileID": 0,
+   "m_PathID": 1086
+  },
+  "copyStdFromDoubleWide": {
+   "m_FileID": 0,
+   "m_PathID": 1274
+  },
+  "discardAlpha": {
+   "m_FileID": 0,
+   "m_PathID": 1160
+  },
+  "depthOfField": {
+   "m_FileID": 0,
+   "m_PathID": 1098
+  },
+  "finalPass": {
+   "m_FileID": 0,
+   "m_PathID": 1286
+  },
+  "grainBaker": {
+   "m_FileID": 0,
+   "m_PathID": 1096
+  },
+  "motionBlur": {
+   "m_FileID": 0,
+   "m_PathID": 1123
+  },
+  "temporalAntialiasing": {
+   "m_FileID": 0,
+   "m_PathID": 1154
+  },
+  "subpixelMorphologicalAntialiasing": {
+   "m_FileID": 0,
+   "m_PathID": 1197
+  },
+  "texture2dLerp": {
+   "m_FileID": 0,
+   "m_PathID": 1130
+  },
+  "uber": {
+   "m_FileID": 0,
+   "m_PathID": 1132
+  },
+  "lut2DBaker": {
+   "m_FileID": 0,
+   "m_PathID": 1192
+  },
+  "lightMeter": {
+   "m_FileID": 0,
+   "m_PathID": 1238
+  },
+  "gammaHistogram": {
+   "m_FileID": 0,
+   "m_PathID": 1287
+  },
+  "waveform": {
+   "m_FileID": 0,
+   "m_PathID": 1128
+  },
+  "vectorscope": {
+   "m_FileID": 0,
+   "m_PathID": 1228
+  },
+  "debugOverlays": {
+   "m_FileID": 0,
+   "m_PathID": 1242
+  },
+  "deferredFog": {
+   "m_FileID": 0,
+   "m_PathID": 1141
+  },
+  "scalableAO": {
+   "m_FileID": 0,
+   "m_PathID": 1263
+  },
+  "multiScaleAO": {
+   "m_FileID": 0,
+   "m_PathID": 1174
+  },
+  "screenSpaceReflections": {
+   "m_FileID": 0,
+   "m_PathID": 1288
+  }
+ },
+ "computeShaders": {
+  "autoExposure": {
+   "m_FileID": 0,
+   "m_PathID": 1304
+  },
+  "exposureHistogram": {
+   "m_FileID": 0,
+   "m_PathID": 1327
+  },
+  "lut3DBaker": {
+   "m_FileID": 0,
+   "m_PathID": 1309
+  },
+  "texture3dLerp": {
+   "m_FileID": 0,
+   "m_PathID": 1303
+  },
+  "gammaHistogram": {
+   "m_FileID": 0,
+   "m_PathID": 1301
+  },
+  "waveform": {
+   "m_FileID": 0,
+   "m_PathID": 1328
+  },
+  "vectorscope": {
+   "m_FileID": 0,
+   "m_PathID": 1344
+  },
+  "multiScaleAODownsample1": {
+   "m_FileID": 0,
+   "m_PathID": 1313
+  },
+  "multiScaleAODownsample2": {
+   "m_FileID": 0,
+   "m_PathID": 1346
+  },
+  "multiScaleAORender": {
+   "m_FileID": 0,
+   "m_PathID": 1305
+  },
+  "multiScaleAOUpsample": {
+   "m_FileID": 0,
+   "m_PathID": 1318
+  },
+  "gaussianDownsample": {
+   "m_FileID": 0,
+   "m_PathID": 1324
+  }
+ }
+}

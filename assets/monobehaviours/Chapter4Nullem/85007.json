@@ -1,0 +1,152 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 39
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 46154121216
+ },
+ "m_Name": "",
+ "ChapterName": "Chapter 4",
+ "ChapterIndex": 4,
+ "AutoStart": 1,
+ "UseSave": 1,
+ "UseProgression": 1,
+ "Progression": [
+  {
+   "QuestType": 3,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 0,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 5,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 4,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 2,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 3,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 1,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 0,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 1,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 5,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 0,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 4,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 0,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 3,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  },
+  {
+   "QuestType": 2,
+   "RequiredCount": 1,
+   "CountFailed": 0
+  }
+ ],
+ "ProgressionOnChapterStart": 0,
+ "AutoRequestQuests": 1,
+ "ProgressionDifficulty": {
+  "m_FileID": 2,
+  "m_PathID": 4278
+ },
+ "RequestDelay": 12.0,
+ "ShowProgressionOnHUD": 1,
+ "ProgressionIconUnrevealed": {
+  "m_FileID": 2,
+  "m_PathID": 728
+ },
+ "ProgressionIconRevealed": {
+  "m_FileID": 2,
+  "m_PathID": 699
+ },
+ "ActiveStep": 0,
+ "NullemStartKey": "Seq7",
+ "NullemRegion": {
+  "m_FileID": 0,
+  "m_PathID": 88893
+ },
+ "NullemParent": {
+  "m_FileID": 0,
+  "m_PathID": 17466
+ },
+ "NullemBoss": {
+  "m_FileID": 0,
+  "m_PathID": 91226
+ },
+ "crimes": {
+  "m_FileID": 2,
+  "m_PathID": 4301
+ },
+ "toMoai": {
+  "m_FileID": 2,
+  "m_PathID": 4306
+ },
+ "defeatNullem": {
+  "m_FileID": 2,
+  "m_PathID": 4304
+ },
+ "beforeNullem": {
+  "m_FileID": 2,
+  "m_PathID": 4398
+ },
+ "nullemIntro": {
+  "m_FileID": 2,
+  "m_PathID": 4399
+ },
+ "nullemStone": {
+  "m_FileID": 2,
+  "m_PathID": 4400
+ },
+ "aboutMira": {
+  "m_FileID": 2,
+  "m_PathID": 4404
+ }
+}

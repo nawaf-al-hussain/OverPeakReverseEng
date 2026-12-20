@@ -1,0 +1,49 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 289
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 16525557760
+ },
+ "m_Name": "",
+ "JoystickBase": {
+  "m_FileID": 0,
+  "m_PathID": 84639
+ },
+ "BaseSmooth": 20.0,
+ "StickSmooth": 17.0,
+ "LockImage": {
+  "m_FileID": 0,
+  "m_PathID": 85294
+ },
+ "LockColor": {
+  "r": 1.0,
+  "g": 0.0,
+  "b": 0.0,
+  "a": 0.6980392336845398
+ },
+ "UnlockColor": {
+  "r": 1.0,
+  "g": 1.0,
+  "b": 1.0,
+  "a": 0.20000000298023224
+ },
+ "LockedGroup": {
+  "m_FileID": 0,
+  "m_PathID": 84916
+ },
+ "UnlockedGroup": {
+  "m_FileID": 0,
+  "m_PathID": 84928
+ },
+ "FadeOnRelease": 1,
+ "Fader": {
+  "m_FileID": 0,
+  "m_PathID": 84915
+ },
+ "FadeSpeed": 200.0,
+ "range": 0.5
+}

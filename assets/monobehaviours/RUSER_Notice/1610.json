@@ -1,0 +1,74 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 138
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 6777995264
+ },
+ "m_Name": "",
+ "feedUrl": "https://api.rusergames.com/request/api/fetch_notice.php",
+ "cooldown": 60,
+ "cooldownInterval": 120,
+ "popupPriority": 40,
+ "popupFetchGrace": 8.0,
+ "useMenuScreen": 1,
+ "show": 0,
+ "canvas": {
+  "m_FileID": 0,
+  "m_PathID": 324
+ },
+ "Announcement": {
+  "m_FileID": 0,
+  "m_PathID": 343
+ },
+ "noAnnouncement": {
+  "m_FileID": 0,
+  "m_PathID": 288
+ },
+ "refresh": {
+  "m_FileID": 0,
+  "m_PathID": 1960
+ },
+ "closeButtons": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 2025
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2057
+  }
+ ],
+ "titleText": {
+  "m_FileID": 0,
+  "m_PathID": 1998
+ },
+ "contentText": {
+  "m_FileID": 0,
+  "m_PathID": 2011
+ },
+ "timeText": {
+  "m_FileID": 0,
+  "m_PathID": 1945
+ },
+ "mediaImage": {
+  "m_FileID": 0,
+  "m_PathID": 1975
+ },
+ "actionButton": {
+  "m_FileID": 0,
+  "m_PathID": 286
+ },
+ "actionButtonText": {
+  "m_FileID": 0,
+  "m_PathID": 1977
+ },
+ "hideWhenShow": [],
+ "debugBoard": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}
