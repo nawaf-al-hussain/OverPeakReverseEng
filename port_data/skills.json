@@ -1,0 +1,921 @@
+{
+ "_provenance": "Serialized SkillData/SkillGroupData ScriptableObjects (assets/monobehaviours/). Level costs and effect-suffix tails are serialized values; Title/Description PPtrs reference scene/text objects outside the MB dump and are kept for later resolution. Static [D] skill constants (CHARGE_PUNCH=40 energy etc.) live in port_data/gameplay_constants.json; runtime ladders in port_data/skill_ladders.json.",
+ "skill_count": 18,
+ "group_count": 4,
+ "skills": [
+  {
+   "_src": {
+    "path_id": null,
+    "script": "SkillData"
+   },
+   "unique_id": "_charge_punch",
+   "title_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 29854
+   },
+   "icon_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 2983
+   },
+   "preview_video_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 3097
+   },
+   "levels": [
+    {
+     "cost": 1200,
+     "tail": " 5%",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 26273
+     }
+    },
+    {
+     "cost": 2000,
+     "tail": " 10%",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 26273
+     }
+    },
+    {
+     "cost": 3200,
+     "tail": " 15%",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 26273
+     }
+    },
+    {
+     "cost": 4800,
+     "tail": " 20%",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 26273
+     }
+    },
+    {
+     "cost": 7000,
+     "tail": " 25%",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 26273
+     }
+    }
+   ]
+  },
+  {
+   "_src": {
+    "path_id": null,
+    "script": "SkillData"
+   },
+   "unique_id": "_dap",
+   "title_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 27477
+   },
+   "icon_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 2995
+   },
+   "preview_video_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 3090
+   },
+   "levels": [
+    {
+     "cost": 600,
+     "tail": "",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 26126
+     }
+    }
+   ]
+  },
+  {
+   "_src": {
+    "path_id": null,
+    "script": "SkillData"
+   },
+   "unique_id": "_dap_hug",
+   "title_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 27478
+   },
+   "icon_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 2985
+   },
+   "preview_video_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 3086
+   },
+   "levels": [
+    {
+     "cost": 900,
+     "tail": "",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 27565
+     }
+    }
+   ]
+  },
+  {
+   "_src": {
+    "path_id": null,
+    "script": "SkillData"
+   },
+   "unique_id": "_fire_blow",
+   "title_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 26864
+   },
+   "icon_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 3059
+   },
+   "preview_video_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 3083
+   },
+   "levels": [
+    {
+     "cost": 2600,
+     "tail": "",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 28562
+     }
+    },
+    {
+     "cost": 1400,
+     "tail": " 5%",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 27349
+     }
+    },
+    {
+     "cost": 2100,
+     "tail": " 10%",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 27349
+     }
+    },
+    {
+     "cost": 3000,
+     "tail": " 15%",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 27349
+     }
+    },
+    {
+     "cost": 4200,
+     "tail": " 20%",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 27349
+     }
+    },
+    {
+     "cost": 5700,
+     "tail": " 25%",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 27349
+     }
+    }
+   ]
+  },
+  {
+   "_src": {
+    "path_id": null,
+    "script": "SkillData"
+   },
+   "unique_id": "_flight",
+   "title_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 27757
+   },
+   "icon_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 3062
+   },
+   "preview_video_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 3101
+   },
+   "levels": [
+    {
+     "cost": 1400,
+     "tail": " 5%",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 29649
+     }
+    },
+    {
+     "cost": 2600,
+     "tail": " 10%",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 29649
+     }
+    },
+    {
+     "cost": 4200,
+     "tail": " 15%",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 29649
+     }
+    },
+    {
+     "cost": 6200,
+     "tail": " 20%",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 29649
+     }
+    },
+    {
+     "cost": 8600,
+     "tail": " 25%",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 29649
+     }
+    }
+   ]
+  },
+  {
+   "_src": {
+    "path_id": null,
+    "script": "SkillData"
+   },
+   "unique_id": "_force_blow",
+   "title_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 29825
+   },
+   "icon_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 3060
+   },
+   "preview_video_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 3102
+   },
+   "levels": [
+    {
+     "cost": 2000,
+     "tail": "",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 28563
+     }
+    },
+    {
+     "cost": 1300,
+     "tail": " 5%",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 27350
+     }
+    },
+    {
+     "cost": 1900,
+     "tail": " 10%",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 27350
+     }
+    },
+    {
+     "cost": 2800,
+     "tail": " 15%",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 27350
+     }
+    },
+    {
+     "cost": 3900,
+     "tail": " 20%",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 27350
+     }
+    },
+    {
+     "cost": 5300,
+     "tail": " 25%",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 27350
+     }
+    }
+   ]
+  },
+  {
+   "_src": {
+    "path_id": null,
+    "script": "SkillData"
+   },
+   "unique_id": "_head_blast",
+   "title_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 26798
+   },
+   "icon_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 2990
+   },
+   "preview_video_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 3103
+   },
+   "levels": [
+    {
+     "cost": 1300,
+     "tail": "",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 29349
+     }
+    }
+   ]
+  },
+  {
+   "_src": {
+    "path_id": null,
+    "script": "SkillData"
+   },
+   "unique_id": "_head_slice",
+   "title_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 26799
+   },
+   "icon_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 3057
+   },
+   "preview_video_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 3106
+   },
+   "levels": [
+    {
+     "cost": 1700,
+     "tail": "",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 28603
+     }
+    }
+   ]
+  },
+  {
+   "_src": {
+    "path_id": null,
+    "script": "SkillData"
+   },
+   "unique_id": "_head_smash",
+   "title_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 26800
+   },
+   "icon_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 2994
+   },
+   "preview_video_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 3099
+   },
+   "levels": [
+    {
+     "cost": 900,
+     "tail": "",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 28595
+     }
+    }
+   ]
+  },
+  {
+   "_src": {
+    "path_id": null,
+    "script": "SkillData"
+   },
+   "unique_id": "_health",
+   "title_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 29037
+   },
+   "icon_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 2993
+   },
+   "preview_video_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 3094
+   },
+   "levels": [
+    {
+     "cost": 900,
+     "tail": " 5%",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 29855
+     }
+    },
+    {
+     "cost": 1700,
+     "tail": " 10%",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 29855
+     }
+    },
+    {
+     "cost": 2900,
+     "tail": " 15%",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 29855
+     }
+    },
+    {
+     "cost": 4600,
+     "tail": " 20%",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 29855
+     }
+    },
+    {
+     "cost": 6900,
+     "tail": " 25%",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 29855
+     }
+    }
+   ]
+  },
+  {
+   "_src": {
+    "path_id": null,
+    "script": "SkillData"
+   },
+   "unique_id": "_high_five",
+   "title_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 27479
+   },
+   "icon_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 2987
+   },
+   "preview_video_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 3092
+   },
+   "levels": [
+    {
+     "cost": 1300,
+     "tail": "",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 30157
+     }
+    }
+   ]
+  },
+  {
+   "_src": {
+    "path_id": null,
+    "script": "SkillData"
+   },
+   "unique_id": "_hug",
+   "title_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 27480
+   },
+   "icon_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 3058
+   },
+   "preview_video_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 3100
+   },
+   "levels": [
+    {
+     "cost": 1700,
+     "tail": "",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 27807
+     }
+    }
+   ]
+  },
+  {
+   "_src": {
+    "path_id": null,
+    "script": "SkillData"
+   },
+   "unique_id": "_ice_beam",
+   "title_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 26865
+   },
+   "icon_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 2989
+   },
+   "preview_video_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 3079
+   },
+   "levels": [
+    {
+     "cost": 3400,
+     "tail": "",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 27162
+     }
+    },
+    {
+     "cost": 1500,
+     "tail": " 5%",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 26743
+     }
+    },
+    {
+     "cost": 2200,
+     "tail": " 10%",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 26743
+     }
+    },
+    {
+     "cost": 3200,
+     "tail": " 15%",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 26743
+     }
+    },
+    {
+     "cost": 4500,
+     "tail": " 20%",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 26743
+     }
+    },
+    {
+     "cost": 6100,
+     "tail": " 25%",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 26743
+     }
+    }
+   ]
+  },
+  {
+   "_src": {
+    "path_id": null,
+    "script": "SkillData"
+   },
+   "unique_id": "_melee",
+   "title_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 29396
+   },
+   "icon_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 2988
+   },
+   "preview_video_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 3098
+   },
+   "levels": [
+    {
+     "cost": 600,
+     "tail": " 10%",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 29891
+     }
+    },
+    {
+     "cost": 1200,
+     "tail": " 20%",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 29891
+     }
+    },
+    {
+     "cost": 2200,
+     "tail": " 30%",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 29891
+     }
+    },
+    {
+     "cost": 3600,
+     "tail": " 40%",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 29891
+     }
+    },
+    {
+     "cost": 5400,
+     "tail": " 50%",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 29891
+     }
+    }
+   ]
+  },
+  {
+   "_src": {
+    "path_id": null,
+    "script": "SkillData"
+   },
+   "unique_id": "_smash",
+   "title_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 26801
+   },
+   "icon_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 3056
+   },
+   "preview_video_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 3087
+   },
+   "levels": [
+    {
+     "cost": 600,
+     "tail": "",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 28902
+     }
+    }
+   ]
+  },
+  {
+   "_src": {
+    "path_id": null,
+    "script": "SkillData"
+   },
+   "unique_id": "_thermal_beam",
+   "title_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 26866
+   },
+   "icon_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 2991
+   },
+   "preview_video_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 3093
+   },
+   "levels": [
+    {
+     "cost": 0,
+     "tail": "",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 28564
+     }
+    },
+    {
+     "cost": 1200,
+     "tail": " 5%",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 27351
+     }
+    },
+    {
+     "cost": 1800,
+     "tail": " 10%",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 27351
+     }
+    },
+    {
+     "cost": 2600,
+     "tail": " 15%",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 27351
+     }
+    },
+    {
+     "cost": 3600,
+     "tail": " 20%",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 27351
+     }
+    },
+    {
+     "cost": 4900,
+     "tail": " 25%",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 27351
+     }
+    }
+   ]
+  },
+  {
+   "_src": {
+    "path_id": null,
+    "script": "SkillData"
+   },
+   "unique_id": "_torso_blast",
+   "title_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 26802
+   },
+   "icon_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 2992
+   },
+   "preview_video_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 3084
+   },
+   "levels": [
+    {
+     "cost": 2200,
+     "tail": "",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 30168
+     }
+    }
+   ]
+  },
+  {
+   "_src": {
+    "path_id": null,
+    "script": "SkillData"
+   },
+   "unique_id": "_torso_slice",
+   "title_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 26803
+   },
+   "icon_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 3061
+   },
+   "preview_video_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 3089
+   },
+   "levels": [
+    {
+     "cost": 2800,
+     "tail": "",
+     "description_ptr": {
+      "m_FileID": 0,
+      "m_PathID": 28479
+     }
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "_src": {
+    "path_id": null,
+    "script": "SkillGroupData"
+   },
+   "group_title_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 29334
+   },
+   "skills": [
+    {
+     "path_id": 28213
+    },
+    {
+     "path_id": 28211
+    },
+    {
+     "path_id": 28212
+    },
+    {
+     "path_id": 28209
+    }
+   ]
+  },
+  {
+   "_src": {
+    "path_id": null,
+    "script": "SkillGroupData"
+   },
+   "group_title_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 26591
+   },
+   "skills": [
+    {
+     "path_id": 28215
+    },
+    {
+     "path_id": 28216
+    },
+    {
+     "path_id": 28217
+    },
+    {
+     "path_id": 28218
+    },
+    {
+     "path_id": 28219
+    },
+    {
+     "path_id": 28220
+    }
+   ]
+  },
+  {
+   "_src": {
+    "path_id": null,
+    "script": "SkillGroupData"
+   },
+   "group_title_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 29190
+   },
+   "skills": [
+    {
+     "path_id": 28222
+    },
+    {
+     "path_id": 28223
+    },
+    {
+     "path_id": 28224
+    },
+    {
+     "path_id": 28225
+    }
+   ]
+  },
+  {
+   "_src": {
+    "path_id": null,
+    "script": "SkillGroupData"
+   },
+   "group_title_ptr": {
+    "m_FileID": 0,
+    "m_PathID": 29335
+   },
+   "skills": [
+    {
+     "path_id": 28230
+    },
+    {
+     "path_id": 28227
+    },
+    {
+     "path_id": 28228
+    },
+    {
+     "path_id": 28226
+    }
+   ]
+  }
+ ]
+}

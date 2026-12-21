@@ -1,0 +1,462 @@
+{
+ "reconciliation": {
+  "audio": {
+   "sources": 750,
+   "indexed": 750,
+   "web_files": 750,
+   "documented_skips": [],
+   "match": true
+  },
+  "meshes": {
+   "sources": 592,
+   "indexed": 568,
+   "web_files": 568,
+   "documented_skips": [
+    "cs_arm_fk.obj",
+    "cs_calf_fk.obj",
+    "cs_circle.001.obj",
+    "cs_circle.obj",
+    "cs_circle_025.obj",
+    "cs_foot.001.obj",
+    "cs_foot.002.obj",
+    "cs_foot.obj",
+    "cs_foot_01.obj",
+    "cs_foot_roll.obj",
+    "cs_forearm_fk.obj",
+    "cs_hand.obj",
+    "cs_head.obj",
+    "cs_hips.obj",
+    "cs_master.obj",
+    "cs_neck.obj",
+    "cs_shoulder_left.obj",
+    "cs_shoulder_right.obj",
+    "cs_sphere.obj",
+    "cs_sphere_012.obj",
+    "cs_square.obj",
+    "cs_square_2.obj",
+    "cs_thigh_fk.obj",
+    "cs_toe.obj"
+   ],
+   "match": true
+  },
+  "rusrtex_pack": {
+   "sources": 437,
+   "indexed": 437,
+   "web_files": 437,
+   "documented_skips": [],
+   "match": true
+  },
+  "sprites": {
+   "sources": 283,
+   "indexed": 283,
+   "web_files": 283,
+   "documented_skips": [],
+   "match": true
+  },
+  "textures": {
+   "sources": 386,
+   "indexed": 386,
+   "web_files": 386,
+   "documented_skips": [],
+   "match": true
+  }
+ },
+ "spot_checks": {
+  "meshes": [
+   {
+    "dst": "meshes/Bounds Boundary Mesh.glb",
+    "meshes": 1,
+    "materials": 0
+   },
+   {
+    "dst": "meshes/BuildingFOUR_LOD1.glb",
+    "meshes": 1,
+    "materials": 1
+   },
+   {
+    "dst": "meshes/BuildingFIFTEEN_LOD0.glb",
+    "meshes": 1,
+    "materials": 1
+   },
+   {
+    "dst": "meshes/Nullite_Fracture_MergedMesh.glb",
+    "meshes": 1,
+    "materials": 1
+   },
+   {
+    "dst": "meshes/Church_LOD1.glb",
+    "meshes": 1,
+    "materials": 1
+   },
+   {
+    "dst": "meshes/Lab_Corridor_Destroyed.glb",
+    "meshes": 1,
+    "materials": 1
+   },
+   {
+    "dst": "meshes/GasStation.glb",
+    "meshes": 1,
+    "materials": 1
+   },
+   {
+    "dst": "meshes/Doctor_LOD2.glb",
+    "meshes": 1,
+    "materials": 1
+   },
+   {
+    "dst": "meshes/Asteroid4_LOD1.glb",
+    "meshes": 1,
+    "materials": 1
+   },
+   {
+    "dst": "meshes/Cape_01.glb",
+    "meshes": 1,
+    "materials": 1
+   },
+   {
+    "dst": "meshes/SWAT_LOD1.glb",
+    "meshes": 1,
+    "materials": 1
+   },
+   {
+    "dst": "meshes/PrismNewsGlobe.glb",
+    "meshes": 1,
+    "materials": 1
+   }
+  ],
+  "audio": [
+   {
+    "dst": "audio/hugepunch3.wav.ogg",
+    "seconds": 1.16
+   },
+   {
+    "dst": "audio/Player_Footstep_Sand_05.wav.ogg",
+    "seconds": 1.01
+   },
+   {
+    "dst": "audio/M02_Cursing_01.wav.ogg",
+    "seconds": 4.24
+   },
+   {
+    "dst": "audio/ReactToNPC_Bad4.wav.ogg",
+    "seconds": 5.36
+   },
+   {
+    "dst": "audio/Metal_Bullet_Impacts.wav.ogg",
+    "seconds": 4.0
+   },
+   {
+    "dst": "audio/Player_Footstep_Dirt_06.wav.ogg",
+    "seconds": 0.41
+   },
+   {
+    "dst": "audio/GlassCrack.wav.ogg",
+    "seconds": 0.52
+   },
+   {
+    "dst": "audio/Blood_Hit_1.wav.ogg",
+    "seconds": 0.78
+   }
+  ],
+  "textures": [
+   {
+    "dst": "textures/Billboard_D.webp",
+    "size": [
+     512,
+     512
+    ],
+    "mode": "RGBA"
+   },
+   {
+    "dst": "textures/LDR_LLL1_44.webp",
+    "size": [
+     64,
+     64
+    ],
+    "mode": "RGBA"
+   },
+   {
+    "dst": "textures/MoonTexture.webp",
+    "size": [
+     256,
+     256
+    ],
+    "mode": "RGBA"
+   },
+   {
+    "dst": "textures/LDR_LLL1_23.webp",
+    "size": [
+     64,
+     64
+    ],
+    "mode": "RGBA"
+   },
+   {
+    "dst": "textures/LDR_LLL1_51.webp",
+    "size": [
+     64,
+     64
+    ],
+    "mode": "RGBA"
+   },
+   {
+    "dst": "textures/LightHouseTerrainSplat.webp",
+    "size": [
+     256,
+     256
+    ],
+    "mode": "RGB"
+   },
+   {
+    "dst": "textures/Seagull Texture.webp",
+    "size": [
+     252,
+     25
+    ],
+    "mode": "RGB"
+   },
+   {
+    "dst": "textures/FieldofView.webp",
+    "size": [
+     512,
+     288
+    ],
+    "mode": "RGB"
+   },
+   {
+    "dst": "textures/Suits.webp",
+    "size": [
+     64,
+     64
+    ],
+    "mode": "RGBA"
+   },
+   {
+    "dst": "textures/Frame (13).webp",
+    "size": [
+     256,
+     64
+    ],
+    "mode": "RGBA"
+   },
+   {
+    "dst": "textures/GlowRays.webp",
+    "size": [
+     256,
+     256
+    ],
+    "mode": "RGBA"
+   },
+   {
+    "dst": "textures/Gear.webp",
+    "size": [
+     128,
+     128
+    ],
+    "mode": "RGBA"
+   }
+  ],
+  "rusrtex_pack": [
+   {
+    "dst": "rusrtex_pack/Aeroplane_D.webp",
+    "size": [
+     1024,
+     1024
+    ],
+    "mode": "RGBA"
+   },
+   {
+    "dst": "rusrtex_pack/DistantTraffic.webp",
+    "size": [
+     256,
+     512
+    ],
+    "mode": "RGBA"
+   },
+   {
+    "dst": "rusrtex_pack/GraveMud_N.webp",
+    "size": [
+     512,
+     512
+    ],
+    "mode": "RGBA"
+   },
+   {
+    "dst": "rusrtex_pack/DeckChair_D.webp",
+    "size": [
+     256,
+     256
+    ],
+    "mode": "RGBA"
+   },
+   {
+    "dst": "rusrtex_pack/Chicksy_D.webp",
+    "size": [
+     1024,
+     1024
+    ],
+    "mode": "RGBA"
+   },
+   {
+    "dst": "rusrtex_pack/Noisetile02.webp",
+    "size": [
+     512,
+     512
+    ],
+    "mode": "RGB"
+   },
+   {
+    "dst": "rusrtex_pack/HighNeckCape.webp",
+    "size": [
+     256,
+     512
+    ],
+    "mode": "RGBA"
+   },
+   {
+    "dst": "rusrtex_pack/Normals2.webp",
+    "size": [
+     128,
+     128
+    ],
+    "mode": "RGBA"
+   },
+   {
+    "dst": "rusrtex_pack/Smoke_Oil.webp",
+    "size": [
+     256,
+     256
+    ],
+    "mode": "RGBA"
+   },
+   {
+    "dst": "rusrtex_pack/Peaky_Casual.webp",
+    "size": [
+     1024,
+     512
+    ],
+    "mode": "RGBA"
+   },
+   {
+    "dst": "rusrtex_pack/Doctor.webp",
+    "size": [
+     512,
+     256
+    ],
+    "mode": "RGBA"
+   },
+   {
+    "dst": "rusrtex_pack/MR_N.webp",
+    "size": [
+     256,
+     256
+    ],
+    "mode": "RGBA"
+   }
+  ],
+  "sprites": [
+   {
+    "dst": "sprites/TraversalChallenge.webp",
+    "size": [
+     512,
+     288
+    ],
+    "mode": "RGB"
+   },
+   {
+    "dst": "sprites/radar_waypoint.webp",
+    "size": [
+     72,
+     96
+    ],
+    "mode": "RGBA"
+   },
+   {
+    "dst": "sprites/Reload.webp",
+    "size": [
+     64,
+     64
+    ],
+    "mode": "RGBA"
+   },
+   {
+    "dst": "sprites/PrismHills.webp",
+    "size": [
+     1024,
+     512
+    ],
+    "mode": "RGB"
+   },
+   {
+    "dst": "sprites/Radial Shine.webp",
+    "size": [
+     512,
+     512
+    ],
+    "mode": "RGBA"
+   },
+   {
+    "dst": "sprites/Weather.webp",
+    "size": [
+     64,
+     64
+    ],
+    "mode": "RGBA"
+   },
+   {
+    "dst": "sprites/Frame (23).webp",
+    "size": [
+     234,
+     53
+    ],
+    "mode": "RGBA"
+   },
+   {
+    "dst": "sprites/Starmap.webp",
+    "size": [
+     1024,
+     1024
+    ],
+    "mode": "RGB"
+   },
+   {
+    "dst": "sprites/d4p5ydm-dc546360-e314-4eb3-876a-b216bbf509ea.webp",
+    "size": [
+     1024,
+     1024
+    ],
+    "mode": "RGB"
+   },
+   {
+    "dst": "sprites/rysendawn.webp",
+    "size": [
+     128,
+     128
+    ],
+    "mode": "RGBA"
+   },
+   {
+    "dst": "sprites/Icons_20.webp",
+    "size": [
+     120,
+     149
+    ],
+    "mode": "RGBA"
+   },
+   {
+    "dst": "sprites/news.webp",
+    "size": [
+     64,
+     64
+    ],
+    "mode": "RGBA"
+   }
+  ]
+ },
+ "_summary": {
+  "bytes_src": 960216971,
+  "bytes_web": 141184263,
+  "entries": 2424,
+  "generated_utc": "2026-12-21T03:23:30Z"
+ }
+}

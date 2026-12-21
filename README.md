@@ -34,20 +34,36 @@ documented delta).
    FractureCellVAT textures** (format 20 = RGBAFloat — vertex animation,
    width=cellCount, height=frameCount×2, verified 46/46 against their
    serialized assets; docs/ASSETS.md).
-7. **Browser-port kit** (docs/BROWSER_PORT.md, port_data/): stack
-   recommendation, dump.cs→TS module mapping, `convert_to_web.py`
-   (OBJ→GLB, WAV→OGG, PNG→WebP; subset measured 81 MB→12 MB).
+7. **Browser-port kit** (docs/BROWSER_PORT.md, port_data/, assets/web/):
+   stack recommendation, dump.cs→TS module mapping, and a full web conversion —
+   2,424 assets, 915 MB → 134 MB (568 GLB meshes, 750 OGG clips, 1,106 WebP
+   textures/sprites incl. the decrypted RUSRTEX1 pack), with
+   `assets_index.json`, `verify_report.json` (1:1 reconciliation + format
+   spot checks) and a dependency-free static browser (`assets/web/index.html`).
+8. **Skill economy distilled** (port_data/skills.json): 18 skills / 4 groups /
+   54 upgrade levels — full cost ladders with effect-suffix tails
+   (e.g. `_charge_punch` 1200→7000 across +5%/…/+25%), 156,400 coins total;
+   see docs/PORT_DATA.md.
 
 ## Layout
 
-- `docs/` — APK_RECON, ASSETS, ANIMATIONS, GAMEPLAY_LOGIC, FILE_FORMATS
+- `docs/` — APK_RECON, ASSETS, ANIMATIONS, GAMEPLAY_LOGIC, FILE_FORMATS,
+  BROWSER_PORT, PORT_DATA
 - `code/il2cpp_dump/` — dump.cs, script.json.gz, stringliteral.json,
   il2cpp.h.gz, rva_map.json, DummyDlls
-- `asm/` — capstone disassemblies (TextureBundleCipher chain)
-- `assets/monobehaviours/TextureBundleBindings.json` — the parsed SO
-- `assets/extract/` — extraction outputs + inventories (not committed; sizes)
-- `scripts/` — extractors (`op_extract_all.py`, `op_controllers.py`,
-  `disasm_one.py`)
+- `asm/` — capstone disassemblies (TextureBundleCipher chain, cctors)
+- `assets/monobehaviours/` — per-class typetree dumps (~15k JSONs, committed)
+  + TextureBundleBindings.json
+- `assets/extract/` — extraction outputs + inventories (committed: meshes,
+  audio, textures, rusrtex_pack PNGs, sprites, VAT bins, controllers JSON)
+- `assets/web/` — web conversion kit (GLB/OGG/WebP + index + verify report +
+  static browser)
+- `port_data/` — port-ready constants: gameplay_constants, damage_constants
+  (+ summary), skill_ladders, skills, texture_pack, asset_manifest,
+  animation_controllers
+- `scripts/` — extractors, cipher solvers, typetree pass, port-kit pipeline
+  (`convert_to_web.py`, `op_portdata_skills.py`, `make_web_viewer.py`,
+  `verify_web_kit.py`)
 - `logs/progress.log` — full session narrative
 
 ## Reproduction
@@ -59,18 +75,30 @@ dotnet Il2CppDumper.dll merged/lib/arm64-v8a/libil2cpp.so \
   merged/assets/bin/Data/Managed/Metadata/global-metadata.dat out/
 python3 scripts/op_extract_all.py     # textures/audio/meshes/clips/scripts
 python3 scripts/op_controllers.py      # animator state machines
+python3 scripts/extract_monobehaviours.py   # typetree pass (needs DummyDlls)
+# port kit (runs on the committed extraction, no APK needed):
+python3 scripts/op_rusrtex_decrypt.py && python3 scripts/op_rusrtex_extract.py
+python3 scripts/convert_to_web.py      # full GLB/OGG/WebP kit -> assets/web/
+python3 scripts/verify_web_kit.py      # reconciliation + format spot checks
+python3 scripts/make_web_viewer.py     # assets/web/index.html
+python3 scripts/op_portdata_skills.py  # port_data/skills.json
 ```
 
 ## Limitations
 
-- RUSRTEX1 payload decryption blocked on runtime-only KeyMask/CheckPlain
-  (needs emulator+frida or il2cpp FieldInfo data recovery) — the 475-texture
-  manifest and cipher math are complete.
-- 75 DXT1 flipbook textures undecoded (odd widths; decoder limitation).
-- Per-attack damage numbers not yet extracted (MonoBehaviour typetree pass
-  pending).
-- Analyzed v0.6 (APKPure latest), not Google Play 0.72.
+- Analyzed v0.6 (APKPure latest), not Google Play 0.72 — acquisition route
+  needs a Google account; delta documented in APK_RECON.
+- Skill Title/Description PPtrs reference scene objects outside the
+  MonoBehaviour dump (kept verbatim in skills.json for later resolution).
+- 24 `cs_*` OBJ rig helpers are empty-vertex placeholders (no GLB; enumerated
+  in assets/web/verify_report.json). 32 RUSRTEX1 textures share names with
+  others (437 unique PNGs of 469).
+- 32 pack textures resolve to 6 cubemap manifest names without a flat PNG
+  (LiquidRef/Night/… — cubemaps, see FILE_FORMATS.md).
+- VAT textures ship as raw float32 `.bin` + previews (format 20 RGBAFloat is
+  not web-native); the FractureCellVAT shader must interpret them (layout in
+  ASSETS.md).
 
 ## LFS
 
-None needed (all committed artifacts < 40 MB).
+None used — large extraction outputs are committed as plain git blobs.

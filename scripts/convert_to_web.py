@@ -2,118 +2,129 @@
 """convert_to_web.py — OverPeak asset pipeline: extracted assets → web-ready.
 
   meshes  OBJ  → GLB    (trimesh, Y-up preserved from Unity extraction)
-  audio   WAV  → OGG    (ffmpeg, -q 4; keep WAV with --keep-audio)
+  audio   WAV  → OGG    (ffmpeg, libvorbis -q 4; keep WAV with --keep-audio)
   texture PNG  → WebP   (Pillow; lossless for alpha/normal/emissive names,
                          quality 85 lossy otherwise; --keep-png to skip)
 
 Output layout mirrors assets/extract into web/:
-  web/meshes/*.glb  web/audio/*.ogg  web/textures/*.webp  web/pack/*.webp
-  web/assets_index.json  {type: {src: {web, bytes_src, bytes_web}}}
+  web/meshes/*.glb  web/audio/*.ogg  web/textures/*.webp
+  web/rusrtex_pack/*.webp  web/sprites/*.webp  web/assets_index.json
+
+assets_index.json: {subdir: {src_filename: {web, bytes_src, bytes_web}}}.
+A full run (--limit 0, default) REBUILDS the index from scratch and skips
+re-converting outputs that already exist (resume); --limit N keeps the
+legacy subset-merge behaviour.
 
 Usage:
   python3 convert_to_web.py [--src assets/extract] [--out web]
-      [--types meshes,audio,textures,pack] [--limit N] [--keep-png] [--keep-audio]
+      [--types meshes,audio,textures,rusrtex_pack,sprites]
+      [--limit N] [--keep-png] [--keep-audio]
 
 The browser loads GLB (three.js GLTFLoader), OGG (WebAudio decodeAudioData),
 WebP/PNG (TextureLoader / ImageBitmapLoader) natively — no further tooling.
 """
-import argparse, json, os, shutil, subprocess, sys
+import argparse
+import json
+import os
+import shutil
+import subprocess
+import sys
+import time
+from concurrent.futures import ProcessPoolExecutor
 
 EX_DEFAULT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'assets/extract')
 
 LOSSLESS_HINTS = ('normal', 'mask', 'emission', 'emissive', 'alpha', 'outline')
 
-def convert_meshes(src, out, index, limit):
-    import trimesh
-    src_d = os.path.join(src, 'meshes'); out_d = os.path.join(out, 'meshes')
-    if not os.path.isdir(src_d):
-        return
-    os.makedirs(out_d, exist_ok=True)
-    files = sorted(f for f in os.listdir(src_d) if f.lower().endswith('.obj'))[:limit or None]
-    for i, fn in enumerate(files):
-        try:
-            m = trimesh.load(os.path.join(src_d, fn), force='mesh')
+# type -> (source subdir, output subdir, source extension, output extension)
+TYPE_DIRS = {
+    'meshes': ('meshes', 'meshes', '.obj', '.glb'),
+    'audio': ('audio', 'audio', '.wav', '.ogg'),
+    'textures': ('textures', 'textures', '.png', '.webp'),
+    'rusrtex_pack': ('rusrtex_pack', 'rusrtex_pack', '.png', '.webp'),
+    'sprites': ('sprites', 'sprites', '.png', '.webp'),
+}
+
+
+def _convert_one(t, src_path, dst_path, keep_png=False, keep_audio=False):
+    """Convert one file; returns (ok, err, bytes_out)."""
+    try:
+        if t == 'meshes':
+            import trimesh
+            m = trimesh.load(src_path, force='mesh')
             if m.is_empty or len(m.vertices) == 0:
-                continue
-            glb = os.path.join(out_d, fn[:-4] + '.glb')
-            m.export(glb)
-            index.setdefault('meshes', {})[fn] = {
-                'web': f'meshes/{fn[:-4]}.glb',
-                'bytes_src': os.path.getsize(os.path.join(src_d, fn)),
-                'bytes_web': os.path.getsize(glb),
-            }
-        except Exception as e:
-            print(f'  mesh fail {fn}: {e}', file=sys.stderr)
-        if (i + 1) % 100 == 0:
-            print(f'  meshes {i + 1}/{len(files)}')
-
-def convert_audio(src, out, index, limit, keep):
-    src_d = os.path.join(src, 'audio'); out_d = os.path.join(out, 'audio')
-    if not os.path.isdir(src_d):
-        return
-    os.makedirs(out_d, exist_ok=True)
-    files = sorted(f for f in os.listdir(src_d) if f.lower().endswith('.wav'))[:limit or None]
-    for i, fn in enumerate(files):
-        dst = os.path.join(out_d, fn[:-4] + '.ogg')
-        if keep:
-            shutil.copyfile(os.path.join(src_d, fn), os.path.join(out_d, fn))
-            index.setdefault('audio', {})[fn] = {'web': f'audio/{fn}',
-                                                 'bytes_src': os.path.getsize(os.path.join(src_d, fn)),
-                                                 'bytes_web': os.path.getsize(os.path.join(src_d, fn))}
-            continue
-        try:
-            subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i',
-                            os.path.join(src_d, fn), '-c:a', 'libvorbis', '-q:a', '4', dst],
-                           check=True)
-            index.setdefault('audio', {})[fn] = {
-                'web': f'audio/{fn[:-4]}.ogg',
-                'bytes_src': os.path.getsize(os.path.join(src_d, fn)),
-                'bytes_web': os.path.getsize(dst),
-            }
-        except Exception as e:
-            print(f'  audio fail {fn}: {e}', file=sys.stderr)
-        if (i + 1) % 200 == 0:
-            print(f'  audio {i + 1}/{len(files)}')
-
-def convert_textures(src, out, index, limit, keep, sub):
-    src_d = os.path.join(src, sub); out_d = os.path.join(out, 'pack' if sub == 'rusrtex_pack' else sub)
-    if not os.path.isdir(src_d):
-        return
-    os.makedirs(out_d, exist_ok=True)
-    from PIL import Image
-    files = sorted(f for f in os.listdir(src_d) if f.lower().endswith('.png')
-                   and not f.endswith('contact_sheet.png'))[:limit or None]
-    for i, fn in enumerate(files):
-        dst = os.path.join(out_d, fn[:-4] + '.webp')
-        if keep:
-            shutil.copyfile(os.path.join(src_d, fn), os.path.join(out_d, fn))
-            web = f'{os.path.basename(out_d)}/{fn}'
+                return False, 'empty mesh', 0
+            m.export(dst_path)
+        elif t == 'audio':
+            if keep_audio:
+                shutil.copyfile(src_path, dst_path)
+            else:
+                subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', src_path,
+                                '-c:a', 'libvorbis', '-q:a', '4', dst_path], check=True)
         else:
-            low = fn.lower()
-            lossless = any(h in low for h in LOSSLESS_HINTS)
-            try:
-                im = Image.open(os.path.join(src_d, fn))
-                if lossless:
-                    im.save(dst, 'WEBP', lossless=True)
-                else:
-                    im.save(dst, 'WEBP', quality=85, method=4)
-                web = f'{os.path.basename(out_d)}/{fn[:-4]}.webp'
-            except Exception as e:
-                print(f'  tex fail {fn}: {e}', file=sys.stderr)
+            from PIL import Image
+            im = Image.open(src_path)
+            low = os.path.basename(src_path).lower()
+            if keep_png:
+                shutil.copyfile(src_path, dst_path)
+            elif any(h in low for h in LOSSLESS_HINTS):
+                im.save(dst_path, 'WEBP', lossless=True)
+            else:
+                im.save(dst_path, 'WEBP', quality=85, method=4)
+        return True, None, os.path.getsize(dst_path)
+    except Exception as e:
+        return False, f'{type(e).__name__}: {e}'[:200], 0
+
+
+def convert_type(t, src, out, index, limit, keep_png, keep_audio):
+    sub_src, sub_out, ext, oext = TYPE_DIRS[t]
+    src_d = os.path.join(src, sub_src)
+    out_d = os.path.join(out, sub_out)
+    if not os.path.isdir(src_d):
+        print(f'  {sub_src}: missing source dir')
+        return
+    os.makedirs(out_d, exist_ok=True)
+    files = sorted(f for f in os.listdir(src_d)
+                   if f.lower().endswith(ext) and f != 'contact_sheet.png')[:limit or None]
+    sec = index.setdefault(sub_src, {})
+    n_ok = n_skip = 0
+    with ProcessPoolExecutor(max_workers=4) as pool:
+        jobs, results = [], []
+        for fn in files:
+            dst = os.path.join(out_d, fn[:-len(ext)] + oext)
+            if (os.path.exists(dst) and os.path.getsize(dst) > 0
+                    and not (keep_png or keep_audio)):
+                jobs.append(None)
+                sec[fn] = {'web': f'{sub_out}/{fn[:-len(ext)]}{oext}',
+                           'bytes_src': os.path.getsize(os.path.join(src_d, fn)),
+                           'bytes_web': os.path.getsize(dst), 'resumed': True}
+                n_skip += 1
+            else:
+                jobs.append((fn, os.path.join(src_d, fn), dst))
+        results = [None if j is None else pool.submit(_convert_one, t, j[1], j[2],
+                                                      keep_png, keep_audio) for j in jobs]
+        for i, r in enumerate(results):
+            if r is None:
+                n_ok += 1
                 continue
-        index.setdefault(sub, {})[fn] = {
-            'web': web,
-            'bytes_src': os.path.getsize(os.path.join(src_d, fn)),
-            'bytes_web': os.path.getsize(os.path.join(out_d, os.path.basename(web))),
-        }
-        if (i + 1) % 100 == 0:
-            print(f'  {sub} {i + 1}/{len(files)}')
+            fn, sp, dp = jobs[i]
+            ok, err, nb = r.result()
+            if ok:
+                sec[fn] = {'web': f'{sub_out}/{os.path.basename(dp)}',
+                           'bytes_src': os.path.getsize(sp), 'bytes_web': nb}
+                n_ok += 1
+            else:
+                print(f'  {sub_src} fail {fn}: {err}', file=sys.stderr)
+            if (i + 1) % 100 == 0:
+                print(f'  {sub_src} {i + 1}/{len(files)}')
+    print(f'  {sub_src}: {n_ok} ok ({n_skip} resumed), {len(files) - n_ok} failed')
+
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--src', default=EX_DEFAULT)
     ap.add_argument('--out', default=None)
-    ap.add_argument('--types', default='meshes,audio,textures,rusrtex_pack')
+    ap.add_argument('--types', default='meshes,audio,textures,rusrtex_pack,sprites')
     ap.add_argument('--limit', type=int, default=0)
     ap.add_argument('--keep-png', action='store_true')
     ap.add_argument('--keep-audio', action='store_true')
@@ -121,21 +132,25 @@ def main():
     out = a.out or os.path.join(os.path.dirname(a.src.rstrip('/')), 'web')
     os.makedirs(out, exist_ok=True)
     idx_path = os.path.join(out, 'assets_index.json')
-    index = json.load(open(idx_path)) if os.path.exists(idx_path) else {}
-    types = [t.strip() for t in a.types.split(',') if t.strip()]
-    if 'meshes' in types:
-        convert_meshes(a.src, out, index, a.limit)
-    if 'audio' in types:
-        convert_audio(a.src, out, index, a.limit, a.keep_audio)
-    if 'textures' in types:
-        convert_textures(a.src, out, index, a.limit, a.keep_png, 'textures')
-    if 'rusrtex_pack' in types:
-        convert_textures(a.src, out, index, a.limit, a.keep_png, 'rusrtex_pack')
-    json.dump(index, open(idx_path, 'w'), indent=1)
-    tot_s = sum(v['bytes_src'] for g in index.values() for v in g.values())
-    tot_w = sum(v['bytes_web'] for g in index.values() for v in g.values())
-    print(f'assets_index.json: {sum(len(g) for g in index.values())} entries, '
-          f'{tot_s >> 20} MB src -> {tot_w >> 20} MB web ({out})')
+    index = json.load(open(idx_path)) if (os.path.exists(idx_path) and a.limit) else {}
+    if not a.limit:
+        index.clear()  # full run rebuilds the index from scratch
+    types = [t.strip() for t in a.types.split(',') if t.strip() and t in TYPE_DIRS]
+    for t in types:
+        convert_type(t, a.src, out, index, a.limit, a.keep_png, a.keep_audio)
+    secs = [s for s in index.values() if isinstance(s, dict)]
+    index['_summary'] = {
+        'generated_utc': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()),
+        'entries': sum(len(s) for s in secs),
+        'bytes_src': sum(e['bytes_src'] for s in secs for e in s.values()),
+        'bytes_web': sum(e['bytes_web'] for s in secs for e in s.values()),
+    }
+    with open(idx_path, 'w') as f:
+        json.dump(index, f, indent=1, sort_keys=True)
+    s = index['_summary']
+    print(f'assets_index.json: {s["entries"]} entries, '
+          f'{s["bytes_src"] >> 20} MB src -> {s["bytes_web"] >> 20} MB web ({out})')
+
 
 if __name__ == '__main__':
     main()
