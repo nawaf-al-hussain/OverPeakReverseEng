@@ -102,3 +102,12 @@ python3 scripts/op_portdata_skills.py  # port_data/skills.json
 ## LFS
 
 None used — large extraction outputs are committed as plain git blobs.
+
+
+## Build history — viewer (v2, 2026-12-26)
+
+1. **v0.6 baseline (recon, 2026-12-20/21)** — this repo's five recon sessions: Unity 6000.3.20f1 / IL2CPP v39 dumped, RUSRTEX1 texture pack fully broken (ChaCha20-variant + KeyMask oracle, 469/469 textures), PeakController controller graph parsed (10 layers / 230 states / 195 transitions), 16,102 MonoBehaviours typetree-passed, full asset extraction + web kit (568 GLB meshes).
+2. **v1 (export, 2026-12-26)** — player rig `MC_Rig_Redesign` (Avatar `MC_Rig_RedesignAvatar`, 65 joints, 4 skinned meshes) + 99 unique clips of PeakController's 105 bound references exported end-to-end by `unity-asset-reader@2.1.0` + `unity-asset-reader-animation@2.0.1` (`sceneToGltf()`); Khronos validator 0 errors; render-sanity screenshots green. GLB sha256 `fefbeda9…711d35`.
+3. **v2 (root motion + textures + deploy, 2026-12-26)** — the v16 RootT=COM recipe re-derived for this build: body anchor = **upper-legs midpoint** (Idle RootT.y·hs vs pelvis height: 0.6 mm agreement), `m_Scale` = 1.2363975, d_body from the GLB rest hierarchy; root translation baked into all 99 clips (validator 0 errors). Foot validation: Idle planted +5…+13 mm, walk2 −1 mm (6 cm swing), HeroLand impact −4.8 cm, Hover +16–21 cm; side views + series in the workspace. IK goals re-extracted fresh: 3 keys/clip (static targets), goal tracking 8–31 cm on ground clips vs FK 5–25 mm — **two-bone pass ships disabled by evidence**. Textures: 314/501 shipped models textured via the game's own `Material/_MainTex` bindings + the RUSRTEX1 binding manifest (Material PPtr → texture id); hero parts bound by name evidence (OP_Suit2 / HeroCape_D / Hair_D / Mc_Skin1). The hero's cape is cloth-simulated in-game (ClothCollider) — clips carry no cape motion; viewer ships it behind a `cape*` toggle. Live: gh-pages @ 5cedf22, build v2-e5d00b07; publish gate (validator + size + fetch-list 831 files) passed; post-deploy live check 0 console errors.
+
+Research/educational. OverPeak: Action Game © R-USER Games.
