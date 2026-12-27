@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OverPeak Reverse Engineering — Flight & Vehicle Mechanics (recreation)</title>
+<style>
+:root{--bg:#0b0e14;--panel:#11151f;--line:#232a3a;--txt:#cdd6f4;--dim:#7b879e;--acc:#f5c542;--acc2:#7ee787;--blue:#79b8ff;--red:#ff7b72}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--txt);font:14px/1.45 system-ui,sans-serif}
+header{padding:14px 18px;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:10px;align-items:baseline}
+h1{font-size:clamp(1.05rem,3.5vw,1.5rem);margin:0}
+.badge{font:600 11px system-ui;color:var(--red);border:1px solid var(--red);border-radius:10px;padding:4px 9px}
+main{max-width:1180px;margin:0 auto;padding:14px 16px 40px}
+a{color:var(--blue);text-decoration:none}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:14px;align-items:start}
+@media(max-width:840px){.grid2{grid-template-columns:1fr}}
+.vp{position:relative;background:#0d1118;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+canvas{display:block;width:100%;height:auto;touch-action:none}
+.hud{position:absolute;left:10px;top:8px;font:11px ui-monospace,monospace;color:var(--dim);background:rgba(11,14,20,.55);padding:3px 8px;border-radius:6px}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+button{background:#151a26;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:6px 12px;cursor:pointer;font-size:13px}
+button:hover{border-color:var(--acc)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px}
+.panel h2{font-size:13px;color:var(--dim);margin:2px 0 8px}
+.clip{padding:6px 10px;border-bottom:1px solid #1a2030;cursor:pointer;font-size:13px}
+.clip:hover{background:#131a28}.clip.cur{background:#1a2233;outline:1px solid var(--acc)}
+table{width:100%;border-collapse:collapse;font-size:12.5px;margin:8px 0}
+td,th{border:1px solid var(--line);padding:5px 8px;text-align:left}
+th{color:var(--dim);font-weight:600}
+.wrap{overflow-x:auto}
+.note{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px;color:var(--dim);font-size:12px;margin:14px 0}
+.note b{color:var(--txt)}.note code{color:var(--blue)}
+.rec{color:var(--red);font-weight:600}
+.meter{height:14px;background:#0d1118;border:1px solid var(--line);border-radius:7px;overflow:hidden;margin:6px 0}
+.meter>div{height:100%;background:linear-gradient(90deg,var(--acc2),var(--blue));width:0%}
+</style>
+</head>
+<body>
+<header>
+  <h1>OverPeak — Flight & Vehicle Mechanics</h1>
+  <span class="badge">RECREATION · approximated behavior from extracted data</span>
+  <a href="./index.html" style="align-self:center">← viewer</a>
+  <a href="./combat.html" style="align-self:center">combat ↗</a>
+</header>
+<main>
+  <div class="note">
+    <b>What this page is.</b> Animations are the game's own extracted clips (hero rig, baked root motion).
+    The <span class="rec">boost meter and lift/throw chain are recreations</span> from extracted constants and the
+    animator state graph (<code>Air.Flight.*</code>, <code>HandFrontFlight/{D,F,L,R,U}</code>, <code>Superhero Flight/Fastmove/Lean</code>,
+    <code>OneShotAdditive.CarLift_Impact</code>, <code>SecondaryAdditive.*</code>); they are not the game's code.
+    <b>Extracted flight/vehicle constants</b> ([D] = disassembly-derived): flight boost ladder
+    <code>FLIGHT_BOOST_LEVEL=[50,45,40,35,30,25]</code>, laser energy ladder <code>[60,55,50,45,35,30]</code>,
+    <code>GRAVITY=20</code>, lift-target enums, car states (<code>CarLift</code>, <code>ThrowingCar</code>, <code>CarLift_Impact_Fixed</code>),
+    Nullem throw <code>throwForce 45</code>. The in-game aeroplane is a destructible prop — its model ships in the
+    model browser (<code>Aeroplane</code>, textured from <code>Aeroplane_D</code>) with 5 destroyed-state variants.
+  </div>
+  <div class="grid2">
+    <div>
+      <div class="vp"><canvas id="cv" width="840" height="560"></canvas><div class="hud" id="hud">loading…</div></div>
+      <div class="toolbar">
+        <button id="bLift">▶ vehicle chain (CarLift → ThrowingCar)</button>
+        <button id="bHover">hover hold</button>
+        <button id="bReset">↺ reset</button>
+        <label style="color:var(--dim);font-size:12px">speed <input type="range" id="speed" min="0.3" max="2" step="0.05" value="1"><span id="speedV">1.00×</span></label>
+      </div>
+      <div class="note" style="margin:10px 0">
+        <b>Boost meter</b> <span class="rec">[recreation]</span> — hold to boost: each
+        <code>FLIGHT_BOOST_LEVEL</code> step costs <code>50→25</code> energy per the extracted ladder
+        ([D]); the character rises on the boost arc (clip <code>Boost</code>, root motion baked) then holds
+        <code>Hover</code>.
+        <div class="meter"><div id="boostBar"></div></div>
+        <div class="toolbar" style="margin:0">
+          <button id="bBoost">✈ hold to boost</button>
+          <span style="color:var(--dim);font-size:12px" id="boostLbl">level 0 · energy 100/100</span>
+        </div>
+      </div>
+    </div>
+    <div class="panel">
+      <h2>Flight & lift clips (single)</h2>
+      <div id="clipList"></div>
+    </div>
+  </div>
+  <div class="wrap">
+  <table>
+    <tr><th>Family</th><th>Clips (extracted, in the GLB)</th><th>Game constant ties (extracted)</th></tr>
+    <tr><td>Flight core</td><td>Hover, Boost, SK_Male_Body_Hero_FlyDown…(2), SKM_Manny|Fly_Brake, BrakeToBack, WallHit, 1_Fly_Fixed, SKM_Manny_Fly_Max_Forward</td><td><code>Air.Flight.{Flight, FlyStart, Brake, Turn180_L/R, WallHit}</code>, <code>Air.Hover</code>, <code>LandBoost</code></td></tr>
+    <tr><td>Directional lean</td><td>F / B / R / L / U / D / I (×2 sets), Lean_L, Lean_R</td><td><code>HandFrontFlight/{D,F,L,R,U}</code>, <code>Superhero Flight/Fastmove/Lean/{U,D}</code> (additive layers)</td></tr>
+    <tr><td>Air combat</td><td>AirAttackCombo_1..5 (+ v2 variants), Hitfly</td><td>laser energy ladder 60→30; laser types Normal/Air/Fire/Freeze/Poison</td></tr>
+    <tr><td>Vehicle ops</td><td>CarLift, FlyGrab, ThrowingCar, CarLift_Impact_Fixed, Lift_NPC_Smash, Evil_Lift, P_Evil_Lift_End, Armature_Good_Lift1Start, Lift_P_G_Kill</td><td><code>OneShotAdditive.CarLift_Impact</code>, <code>SecondaryAdditive.*</code>, lift-target enums</td></tr>
+    <tr><td>Recovery</td><td>HeroLand, HeavyLand_A, LandingCrash 1, Dead.LoseControl</td><td><code>GRAVITY=20</code> (game's own value, not 9.81)</td></tr>
+  </table>
+  </div>
+</main>
+<script type="importmap">
+{"imports":{"three":"./vendor/three.module.js","srgb-linear":"./vendor/three.module.js","three/addons/loaders/GLTFLoader.js":"./vendor/GLTFLoader.js"}}
+</script>
+<script type="module">
+import * as THREE from "three";
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+
+const canvas = document.getElementById("cv");
+const renderer = new THREE.WebGLRenderer({canvas, antialias: true});
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+const scene = new THREE.Scene(); scene.background = new THREE.Color(0x0d1118);
+const cam = new THREE.PerspectiveCamera(42, 1.5, 0.01, 4000);
+scene.add(new THREE.GridHelper(6, 24, 0x2a3348, 0x1a2233));
+scene.add(new THREE.HemisphereLight(0xffffff, 0x1a2233, 1.35));
+const dl = new THREE.DirectionalLight(0xffffff, 1.6); dl.position.set(2.5, 6, 4); scene.add(dl);
+function resize(){ const w = canvas.clientWidth || 600, h = Math.round(w * 0.66);
+  if (canvas.width !== Math.round(w * renderer.getPixelRatio())) { canvas.width = Math.round(w * renderer.getPixelRatio()); canvas.height = Math.round(h * renderer.getPixelRatio()); renderer.setSize(w, h, false); } }
+
+let theta = 0.6, phi = 1.2, radius = 3.2, target = new THREE.Vector3(0, 0.9, 0);
+function applyCam(){ cam.position.set(target.x + radius*Math.sin(phi)*Math.sin(theta), target.y + radius*Math.cos(phi), target.z + radius*Math.sin(phi)*Math.cos(theta)); cam.lookAt(target); }
+applyCam();
+let drag = null;
+canvas.addEventListener("pointerdown", e => drag = {x: e.clientX, y: e.clientY});
+addEventListener("pointermove", e => { if(!drag) return; theta -= (e.clientX-drag.x)*0.008; phi = Math.min(1.5, Math.max(0.2, phi-(e.clientY-drag.y)*0.006)); drag = {x:e.clientX, y:e.clientY}; applyCam(); });
+addEventListener("pointerup", () => drag = null);
+canvas.addEventListener("wheel", e => { e.preventDefault(); radius = Math.min(30, Math.max(0.4, radius*(e.deltaY>0?1.12:0.89))); applyCam(); }, {passive:false});
+
+const SINGLE = ["Hover","Boost","1_Fly_Fixed","SKM_Manny_Fly_Max_Forward","SK_Male_Body_Hero_FlyDown_SK_Male_Body_Fixed (2)","SKM_Manny|Fly_Brake","BrakeToBack","WallHit","Lean_L","Lean_R","F","B","R","L","U","D","I","GlideWindAdd","LandBoost","HeroLand","HeavyLand_A","LandingCrash 1","CarLift","FlyGrab","ThrowingCar","CarLift_Impact_Fixed","Lift_NPC_Smash","Evil_Lift","P_Evil_Lift_End","Armature_Good_Lift1Start","Lift_P_G_Kill","Hitfly"];
+const CHAIN = ["CarLift", "ThrowingCar"];
+let mixer = null, actions = {}, cur = null, chainIdx = -1, speed = 1;
+const hud = document.getElementById("hud");
+let PT = {};
+try { PT = (await (await fetch("./assets/data.json")).json()).playerTextures ?? {}; } catch {}
+
+new GLTFLoader().load("./assets/overpeak-animations.glb", g => {
+  const model = g.scene; scene.add(model);
+  const bb = new THREE.Box3().setFromObject(model);
+  const size = bb.getSize(new THREE.Vector3()), bc = bb.getCenter(new THREE.Vector3());
+  const psc = 1.7 / Math.max(size.x, size.y, size.z, 1e-9);
+  model.scale.multiplyScalar(psc);
+  model.position.set(-bc.x*psc, -bb.min.y*psc, -bc.z*psc);
+  model.traverse(o => { if (o.isMesh && PT[o.name]) { (Array.isArray(o.material)?o.material:[o.material]).forEach(mm => { new THREE.TextureLoader().load(PT[o.name], tex => { tex.colorSpace = THREE.SRGBColorSpace; tex.flipY = true; mm.map = tex; mm.color.set(0xffffff); mm.needsUpdate = true; }); }); } });
+  mixer = new THREE.AnimationMixer(model);
+  g.animations.forEach(a => actions[a.name] = mixer.clipAction(a));
+  hud.textContent = `mesh ok — ${g.animations.length} clips`;
+  const list = document.getElementById("clipList");
+  SINGLE.filter(n => actions[n]).forEach(n => {
+    const d = document.createElement("div"); d.className = "clip"; d.textContent = n;
+    d.onclick = () => playOne(n);
+    list.appendChild(d);
+  });
+  document.getElementById("bLift").onclick = playChain;
+  document.getElementById("bHover").onclick = () => playOne("Hover");
+  document.getElementById("bReset").onclick = () => { chainIdx = -1; if (cur) cur.stop(); hud.textContent = "reset"; };
+}, undefined, () => { hud.textContent = "ERROR loading model"; });
+
+function playOne(name){
+  chainIdx = -1;
+  if (!actions[name]) return;
+  if (cur) cur.stop();
+  cur = actions[name]; cur.reset(); cur.setLoop(THREE.LoopOnce); cur.clampWhenFinished = true;
+  cur.timeScale = speed; cur.play();
+  hud.textContent = name + " · " + (cur.getClip().duration).toFixed(2) + "s";
+}
+function playChain(){ chainIdx = 0; stepChain(); }
+function stepChain(){
+  const name = CHAIN[chainIdx];
+  if (!name || !actions[name]) { chainIdx = -1; return; }
+  if (cur) cur.stop();
+  cur = actions[name]; cur.reset(); cur.setLoop(THREE.LoopOnce); cur.clampWhenFinished = true;
+  cur.timeScale = speed; cur.play();
+  hud.textContent = `chain ${chainIdx+1}/${CHAIN.length}: ${name}`;
+  mixer.removeEventListener("finished", onFinished);
+  mixer.addEventListener("finished", onFinished);
+}
+function onFinished(){
+  mixer.removeEventListener("finished", onFinished);
+  if (chainIdx >= 0 && chainIdx < CHAIN.length - 1) { chainIdx++; stepChain(); }
+  else { chainIdx = -1; if (cur) { cur.stop(); playOne("Hover"); } }
+}
+document.getElementById("speed").oninput = e => { speed = +e.target.value; document.getElementById("speedV").textContent = speed.toFixed(2)+"×"; if (cur) cur.timeScale = speed; };
+
+/* boost meter recreation */
+let energy = 100, boosting = false;
+const LADDER = [50, 45, 40, 35, 30, 25];
+const bar = document.getElementById("boostBar"), lbl = document.getElementById("boostLbl");
+const bBoost = document.getElementById("bBoost");
+bBoost.addEventListener("pointerdown", () => { if (energy >= LADDER[LADDER.length - 1]) { boosting = true; } });
+addEventListener("pointerup", () => {
+  if (!boosting) return;
+  boosting = false;
+  playOne("Boost");
+  setTimeout(() => playOne("Hover"), 1100 / speed);
+});
+setInterval(() => {
+  if (boosting) {
+    const level = Math.min(LADDER.filter(c => energy >= c).length, LADDER.length);
+    energy = Math.max(0, energy - LADDER[Math.max(level - 1, 0)] * 0.08);
+    playOne("Boost");
+  } else {
+    energy = Math.min(100, energy + 10 * 0.05);
+  }
+  const level = LADDER.filter(c => energy >= c).length;
+  bar.style.width = energy + "%";
+  lbl.textContent = `level ${level} · energy ${Math.round(energy)}/100`;
+}, 50);
+
+const clock = new THREE.Clock();
+function frame(){ requestAnimationFrame(frame); resize(); mixer?.update(clock.getDelta()); renderer.render(scene, cam); }
+frame();
+</script>
+</body>
+</html>

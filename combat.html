@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OverPeak Reverse Engineering — Combat Mechanics (recreation)</title>
+<style>
+:root{--bg:#0b0e14;--panel:#11151f;--line:#232a3a;--txt:#cdd6f4;--dim:#7b879e;--acc:#f5c542;--acc2:#7ee787;--blue:#79b8ff;--red:#ff7b72}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--txt);font:14px/1.45 system-ui,sans-serif}
+header{padding:14px 18px;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:10px;align-items:baseline}
+h1{font-size:clamp(1.05rem,3.5vw,1.5rem);margin:0}
+.badge{font:600 11px system-ui;color:var(--red);border:1px solid var(--red);border-radius:10px;padding:4px 9px}
+main{max-width:1180px;margin:0 auto;padding:14px 16px 40px}
+a{color:var(--blue);text-decoration:none}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:14px;align-items:start}
+@media(max-width:840px){.grid2{grid-template-columns:1fr}}
+.vp{position:relative;background:#0d1118;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+canvas{display:block;width:100%;height:auto;touch-action:none}
+.hud{position:absolute;left:10px;top:8px;font:11px ui-monospace,monospace;color:var(--dim);background:rgba(11,14,20,.55);padding:3px 8px;border-radius:6px}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+button{background:#151a26;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:6px 12px;cursor:pointer;font-size:13px}
+button:hover{border-color:var(--acc)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px}
+.panel h2{font-size:13px;color:var(--dim);margin:2px 0 8px}
+.clip{padding:6px 10px;border-bottom:1px solid #1a2030;cursor:pointer;font-size:13px}
+.clip:hover{background:#131a28}.clip.cur{background:#1a2233;outline:1px solid var(--acc)}
+table{width:100%;border-collapse:collapse;font-size:12.5px;margin:8px 0}
+td,th{border:1px solid var(--line);padding:5px 8px;text-align:left}
+th{color:var(--dim);font-weight:600}
+.wrap{overflow-x:auto}
+.note{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px;color:var(--dim);font-size:12px;margin:14px 0}
+.note b{color:var(--txt)}.note code{color:var(--blue)}
+.rec{color:var(--red);font-weight:600}
+.meter{height:14px;background:#0d1118;border:1px solid var(--line);border-radius:7px;overflow:hidden;margin:6px 0}
+.meter>div{height:100%;background:linear-gradient(90deg,var(--blue),var(--acc));width:0%}
+</style>
+</head>
+<body>
+<header>
+  <h1>OverPeak — Combat Mechanics</h1>
+  <span class="badge">RECREATION · approximated behavior from extracted data</span>
+  <a href="./index.html" style="align-self:center">← viewer</a>
+</header>
+<main>
+  <div class="note">
+    <b>What this page is.</b> The animations below are the game's own extracted clips (PeakController, baked root motion).
+    The <span class="rec">chain playback and charge meter are recreations</span> — approximations of the game's combat flow assembled from
+    extracted constants and the animator's state graph; they are not the game's code. Extracted assets and recreated mechanics are kept separate.
+    <b>Extracted combat constants</b> (from <code>dump.cs</code> + MonoBehaviour typetree pass, attribution [D] = disassembly-derived):
+    <code>MaxHealth=100</code>, <code>Energy 0–100</code>, <code>CHARGE_PUNCH=40</code> energy,
+    <code>ENERGY_RECOVERY_SPEED=10/s</code>, laser energy ladder <code>[60,55,50,45,35,30]</code>,
+    charge timing ladder <code>[0.12,0.135,0.145,0.16,0.18,0.2]s</code> (+5%…+25%),
+    flight boost ladder <code>[50,45,40,35,30,25]</code>, <code>GRAVITY=20</code> (not 9.81),
+    Nullem boss: <code>nearAttackRange 3.25, nearAttackCooldown 2, groundSlamForce 35, footstepDamageRadius 5, protectedDamageMultiplier 0.1</code>.
+  </div>
+  <div class="grid2">
+    <div>
+      <div class="vp"><canvas id="cv" width="840" height="560"></canvas><div class="hud" id="hud">loading…</div></div>
+      <div class="toolbar">
+        <button id="bChain">▶ play combo chain (punch2→3→4→5)</button>
+        <button id="bReset">↺ reset</button>
+        <label style="color:var(--dim);font-size:12px">speed <input type="range" id="speed" min="0.3" max="2" step="0.05" value="1"><span id="speedV">1.00×</span></label>
+      </div>
+      <div class="note" style="margin:10px 0">
+        <b>Charge punch meter</b> <span class="rec">[recreation]</span> — hold the button to charge: each
+        <code>CHARGE_PUNCH_LEVEL</code> step costs <code>0.12…0.2 s</code> and drains <code>40</code> energy
+        (recovery <code>10/s</code>). Release fires the punch (clip: <code>ChargePunch 2</code>).
+        <div class="meter"><div id="chargeBar"></div></div>
+        <div class="toolbar" style="margin:0">
+          <button id="bCharge">⏺ hold to charge</button>
+          <span style="color:var(--dim);font-size:12px" id="chargeLbl">level 0 · energy 100/100</span>
+        </div>
+      </div>
+    </div>
+    <div class="panel">
+      <h2>Executions & attacks (single clips)</h2>
+      <div id="clipList"></div>
+    </div>
+  </div>
+  <div class="wrap">
+  <table>
+    <tr><th>Family</th><th>Clips (extracted, in the GLB)</th><th>Game constant ties (extracted)</th></tr>
+    <tr><td>Ground combo</td><td>punch2 → punch3 → punch4 → punch5 (+ kick3, kick4, uppercut2, slam1)</td><td>combo chain via <code>Attack.*</code> states (10 layers / 230 states)</td></tr>
+    <tr><td>Air combo</td><td>AirAttackCombo_1..5 (+ v2 variants 2/4/5)</td><td>flight state family <code>Air.Flight.*</code></td></tr>
+    <tr><td>Charge punch</td><td>ChargePunch 2, SuperPunchStart</td><td><code>CHARGE_PUNCH=40</code> energy; timing ladder [D]</td></tr>
+    <tr><td>Laser</td><td>LaserStart, LaserEye_Lp, Laser_A</td><td>laser types Normal/Air/Fire/Freeze/Poison (typo shipped); energy ladder 60→30</td></tr>
+    <tr><td>Executions</td><td>Laser_A, Slice_A, SliceHead_A, HeadSmash_A, Lift_NPC_Smash, Smash_Fixed, SmashNPCGround_Fixed (2)</td><td>execution moves per <code>Attack.*</code> state family</td></tr>
+  </table>
+  </div>
+</main>
+<script type="importmap">
+{"imports":{"three":"./vendor/three.module.js","srgb-linear":"./vendor/three.module.js","three/addons/loaders/GLTFLoader.js":"./vendor/GLTFLoader.js"}}
+</script>
+<script type="module">
+import * as THREE from "three";
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+
+const canvas = document.getElementById("cv");
+const renderer = new THREE.WebGLRenderer({canvas, antialias: true});
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+const scene = new THREE.Scene(); scene.background = new THREE.Color(0x0d1118);
+const cam = new THREE.PerspectiveCamera(42, 1.5, 0.01, 4000);
+scene.add(new THREE.GridHelper(6, 24, 0x2a3348, 0x1a2233));
+scene.add(new THREE.HemisphereLight(0xffffff, 0x1a2233, 1.35));
+const dl = new THREE.DirectionalLight(0xffffff, 1.6); dl.position.set(2.5, 6, 4); scene.add(dl);
+function resize(){ const w = canvas.clientWidth || 600, h = Math.round(w * 0.66);
+  if (canvas.width !== Math.round(w * renderer.getPixelRatio())) { canvas.width = Math.round(w * renderer.getPixelRatio()); canvas.height = Math.round(h * renderer.getPixelRatio()); renderer.setSize(w, h, false); } }
+
+let theta = 0.6, phi = 1.25, radius = 3.1, target = new THREE.Vector3(0, 0.9, 0);
+function applyCam(){ cam.position.set(target.x + radius*Math.sin(phi)*Math.sin(theta), target.y + radius*Math.cos(phi), target.z + radius*Math.sin(phi)*Math.cos(theta)); cam.lookAt(target); }
+applyCam();
+let drag = null;
+canvas.addEventListener("pointerdown", e => drag = {x: e.clientX, y: e.clientY});
+addEventListener("pointermove", e => { if(!drag) return; theta -= (e.clientX-drag.x)*0.008; phi = Math.min(1.5, Math.max(0.2, phi-(e.clientY-drag.y)*0.006)); drag = {x:e.clientX, y:e.clientY}; applyCam(); });
+addEventListener("pointerup", () => drag = null);
+canvas.addEventListener("wheel", e => { e.preventDefault(); radius = Math.min(30, Math.max(0.4, radius*(e.deltaY>0?1.12:0.89))); applyCam(); }, {passive:false});
+
+const SINGLE = ["ChargePunch 2","SuperPunchStart","LaserStart","LaserEye_Lp","Laser_A","Slice_A","SliceHead_A","HeadSmash_A","slam1","uppercut2","kick3","kick4","Lift_NPC_Smash","Smash_Fixed"];
+const CHAIN = ["punch2","punch3","punch4","punch5"];
+let mixer = null, actions = {}, cur = null, chainIdx = -1, speed = 1, onChainEnd = null;
+const hud = document.getElementById("hud");
+let PT = {};
+try { PT = (await (await fetch("./assets/data.json")).json()).playerTextures ?? {}; } catch {}
+
+new GLTFLoader().load("./assets/overpeak-animations.glb", g => {
+  const model = g.scene; scene.add(model);
+  const bb = new THREE.Box3().setFromObject(model);
+  const size = bb.getSize(new THREE.Vector3()), bc = bb.getCenter(new THREE.Vector3());
+  const psc = 1.7 / Math.max(size.x, size.y, size.z, 1e-9);
+  model.scale.multiplyScalar(psc);
+  model.position.set(-bc.x*psc, -bb.min.y*psc, -bc.z*psc);
+  model.traverse(o => { if (o.isMesh && PT[o.name]) { (Array.isArray(o.material)?o.material:[o.material]).forEach(mm => { new THREE.TextureLoader().load(PT[o.name], tex => { tex.colorSpace = THREE.SRGBColorSpace; tex.flipY = true; mm.map = tex; mm.color.set(0xffffff); mm.needsUpdate = true; }); }); } });
+  mixer = new THREE.AnimationMixer(model);
+  g.animations.forEach(a => actions[a.name] = mixer.clipAction(a));
+  hud.textContent = `mesh ok — ${g.animations.length} clips`;
+  const list = document.getElementById("clipList");
+  SINGLE.filter(n => actions[n]).forEach(n => {
+    const d = document.createElement("div"); d.className = "clip"; d.textContent = n;
+    d.onclick = () => playOne(n);
+    list.appendChild(d);
+  });
+  document.getElementById("bChain").onclick = playChain;
+  document.getElementById("bReset").onclick = () => { chainIdx = -1; if (cur) cur.stop(); hud.textContent = "reset"; };
+}, undefined, () => { hud.textContent = "ERROR loading model"; });
+
+function playOne(name){
+  chainIdx = -1;
+  if (!actions[name]) return;
+  if (cur) cur.stop();
+  cur = actions[name]; cur.reset(); cur.setLoop(THREE.LoopOnce); cur.clampWhenFinished = true;
+  cur.timeScale = speed; cur.play();
+  hud.textContent = name;
+}
+function playChain(){
+  chainIdx = 0; stepChain();
+}
+function stepChain(){
+  const name = CHAIN[chainIdx];
+  if (!name || !actions[name]) { chainIdx = -1; return; }
+  if (cur) cur.stop();
+  cur = actions[name]; cur.reset(); cur.setLoop(THREE.LoopOnce); cur.clampWhenFinished = true;
+  cur.timeScale = speed; cur.play();
+  hud.textContent = `chain ${chainIdx+1}/${CHAIN.length}: ${name}`;
+  mixer.removeEventListener("finished", onFinished);
+  mixer.addEventListener("finished", onFinished);
+}
+function onFinished(){
+  mixer.removeEventListener("finished", onFinished);
+  if (chainIdx >= 0 && chainIdx < CHAIN.length - 1) { chainIdx++; stepChain(); }
+  else { chainIdx = -1; if (cur) { cur.stop(); playOne(CHAIN[0]); } }
+}
+document.getElementById("speed").oninput = e => { speed = +e.target.value; document.getElementById("speedV").textContent = speed.toFixed(2)+"×"; if (cur) cur.timeScale = speed; };
+
+/* charge meter recreation */
+let energy = 100, charging = false, chargeT = 0;
+const LADDER = [0.12, 0.135, 0.145, 0.16, 0.18, 0.2];
+const bar = document.getElementById("chargeBar"), lbl = document.getElementById("chargeLbl");
+const bCharge = document.getElementById("bCharge");
+bCharge.addEventListener("pointerdown", () => { if (energy >= 40) { charging = true; chargeT = 0; } });
+addEventListener("pointerup", () => {
+  if (!charging) return;
+  charging = false;
+  const level = Math.min(LADDER.filter(t2 => chargeT >= t2).length, 6);
+  if (level > 0) { energy = Math.max(0, energy - 40); playOne("ChargePunch 2"); }
+  lbl.textContent = `level ${level} · energy ${Math.round(energy)}/100`;
+});
+setInterval(() => {
+  if (charging) chargeT += 0.05;
+  else energy = Math.min(100, energy + 10 * 0.05 * (energy < 100 ? 1 : 0));
+  const level = LADDER.filter(t2 => chargeT >= t2).length;
+  bar.style.width = Math.min(100, chargeT / 0.2 * 100) + "%";
+  if (!charging) lbl.textContent = `level ${level} · energy ${Math.round(energy)}/100`;
+  else lbl.textContent = `charging… level ${level} · energy ${Math.round(energy)}/100`;
+}, 50);
+
+const clock = new THREE.Clock();
+function frame(){ requestAnimationFrame(frame); resize(); mixer?.update(clock.getDelta()); renderer.render(scene, cam); }
+frame();
+</script>
+</body>
+</html>

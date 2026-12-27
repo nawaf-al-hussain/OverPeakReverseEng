@@ -1,0 +1,599 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OverPeak Reverse Engineering — Asset Showcase</title>
+<style>
+:root{--bg:#0b0e14;--panel:#11151f;--panel2:#151a26;--line:#232a3a;--txt:#cdd6f4;--dim:#7b879e;--acc:#f5c542;--acc2:#7ee787;--blue:#79b8ff}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--txt);font:14px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+header{padding:14px 18px 10px;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:10px;align-items:baseline}
+header h1{font-size:clamp(1.05rem,3.5vw,1.5rem);margin:0;font-weight:650}
+.badge{font:600 11px/1 system-ui;color:var(--acc);border:1px solid var(--acc);border-radius:10px;padding:4px 9px;white-space:nowrap}
+.stats{color:var(--dim);font-size:12px}
+main{max-width:1180px;margin:0 auto;padding:14px 16px 40px}
+.tabs{display:flex;gap:8px;margin:10px 0 14px}
+.tabs button{background:var(--panel);border:1px solid var(--line);color:var(--dim);border-radius:8px;padding:8px 16px;font:600 13px system-ui;cursor:pointer}
+.tabs button.on{color:var(--txt);border-color:var(--acc);background:var(--panel2)}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:14px;align-items:start}
+@media(max-width:840px){.grid2{grid-template-columns:1fr}}
+#viewportWrap{position:relative;background:#0d1118;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+canvas{display:block;width:100%;height:auto;touch-action:none}
+.hud{position:absolute;left:10px;top:8px;font:11px ui-monospace,monospace;color:var(--dim);background:rgba(11,14,20,.55);padding:3px 8px;border-radius:6px;pointer-events:none}
+.rmbadge{position:absolute;right:10px;top:8px;font:600 11px system-ui;color:var(--acc2);background:rgba(11,14,20,.55);border:1px solid var(--acc2);border-radius:8px;padding:3px 8px;pointer-events:none;display:none}
+#load{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--dim);background:rgba(11,14,20,.7)}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
+.toolbar button{background:var(--panel2);border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:6px 12px;cursor:pointer;font-size:13px}
+.toolbar button:hover{border-color:var(--acc)}
+.toolbar label{display:flex;gap:5px;align-items:center;color:var(--dim);font-size:12px}
+.toolbar input[type=range]{width:90px}
+.toggles{display:flex;flex-wrap:wrap;gap:12px;margin:6px 0;color:var(--dim);font-size:12px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px}
+.panel h2{font-size:13px;margin:2px 0 8px;color:var(--dim);font-weight:600}
+#q{width:100%;background:#0d1118;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:8px 10px;font-size:13px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+.chips button{background:#0d1118;border:1px solid var(--line);color:var(--dim);border-radius:12px;padding:4px 10px;font-size:12px;cursor:pointer}
+.chips button.on{color:var(--acc);border-color:var(--acc)}
+#clipList{max-height:420px;overflow-y:auto;border:1px solid var(--line);border-radius:8px;background:#0d1118}
+.clip{display:flex;justify-content:space-between;gap:8px;padding:7px 10px;border-bottom:1px solid #1a2030;cursor:pointer;font-size:13px}
+.clip:hover{background:#131a28}
+.clip.cur{background:#1a2233;outline:1px solid var(--acc)}
+.clip .t{color:var(--dim);font-size:11px;white-space:nowrap}
+.bound,.cat{border:1px solid var(--acc);color:var(--acc);border-radius:8px;padding:0 6px;font-size:10px;margin-left:4px}
+.rm{border-color:var(--acc2);color:var(--acc2)}
+.rm.pend{border-style:dashed;color:var(--dim);border-color:var(--dim)}
+.note{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px;color:var(--dim);font-size:12px;margin:14px 0}
+.note b{color:var(--txt)}
+.note code{color:var(--blue)}
+.models{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.mcard{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px;cursor:pointer;font-size:12px}
+.mcard:hover,.mcard.on{border-color:var(--acc)}
+.mcard .n{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mcard .b{color:var(--dim);font-size:11px;margin-top:3px}
+.cover{display:inline-block;border-radius:8px;padding:0 6px;font-size:10px;margin-top:5px;border:1px solid var(--dim);color:var(--dim)}
+footer{border-top:1px solid var(--line);margin-top:30px;padding:14px 18px;color:var(--dim);font-size:12px}
+.hidden{display:none!important}
+</style>
+</head>
+<body>
+<header>
+  <h1>OverPeak Reverse Engineering — Asset Showcase</h1>
+  <span class="badge" id="buildTag">build …</span>
+  <span class="stats" id="hdrStats"></span>
+</header>
+<main>
+  <div class="tabs">
+    <button id="tabAnims" class="on">Animations</button>
+    <button id="tabModels">Models</button>
+    <a class="stats" href="./combat.html" style="align-self:center">combat ↗ <span style="color:var(--red)">rec</span></a>
+    <a class="stats" href="./flight.html" style="align-self:center">flight/vehicle ↗ <span style="color:var(--red)">rec</span></a>
+    <a class="stats" href="https://github.com/nawaf-al-hussain/OverPeakReverseEng" style="align-self:center">repo ↗</a>
+  </div>
+
+  <section id="secAnims">
+    <div class="grid2">
+      <div>
+        <div id="viewportWrap">
+          <canvas id="cv" width="840" height="560"></canvas>
+          <div class="hud" id="hud">loading…</div>
+          <div class="rmbadge" id="rmBadge">RM</div>
+          <div id="load">loading model…</div>
+        </div>
+        <div class="toolbar">
+          <button id="bPlay">▶ play</button>
+          <button id="bPrev">←</button>
+          <button id="bNext">→</button>
+          <label>speed <input type="range" id="speed" min="0.1" max="2" step="0.05" value="1"><span id="speedV">1.00×</span></label>
+          <label><input type="checkbox" id="loop" checked>loop</label>
+          <label title="Play the clip without its root translation track (RootT)"><input type="checkbox" id="inplace">in place</label>
+        </div>
+        <div class="toggles">
+          <label><input type="checkbox" id="skel">skeleton</label>
+          <label><input type="checkbox" id="wire">wireframe</label>
+          <label><input type="checkbox" id="grid" checked>grid</label>
+          <label><input type="checkbox" id="rot">turntable</label>
+          <label title="The hero's cape is cloth-simulated in the game (ClothCollider); the clips carry no cape motion, so the static skinned state is shown here. Off by default."><input type="checkbox" id="capeT">cape*</label>
+        </div>
+      </div>
+      <div class="panel">
+        <h2 id="clipHdr">Clips — MC / Jason Fieldway (PeakController)</h2>
+        <div class="chips" id="rigBtns" style="margin:4px 0 2px"></div>
+        <select id="costumeSel" title="Hero costume textures — bound by name evidence from the pack manifest (RUSRTEX1 TextureBundle bindings), not per-UV validated" style="width:100%;background:#0d1118;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:7px 9px;font-size:13px;margin:6px 0"></select>
+        <input id="q" placeholder="Search clips… (e.g. punch, fly, land)">
+        <div class="chips" id="cats"></div>
+        <div id="clipList"></div>
+        <div class="stats" id="libNote" style="margin-top:8px"></div>
+      </div>
+    </div>
+    <div class="note" id="rmNote">
+      <b>Root motion.</b> <code>RootT × avatar humanScale</code> (the game's own Avatar carries
+      <code>m_Scale</code> = 1.2363975) is treated as the body's centre of mass; the rig root is placed so
+      the posed body lands there, with the body→hips offset (from the Avatar's own T-pose skeleton) rotated by
+      <code>RootQ</code>. Height stays absolute (a crouch clip starts crouched); only the starting X/Z is removed,
+      so ground clips keep their authored spot while jumps keep their true arc. RM chips mark exactly the clips
+      whose authored <code>RootT</code> curves move; partial-axis clips hold absent axes at the T-pose neutral.
+      The hero's cape is <b>cloth-simulated in the game</b> (ClothCollider) — the clips carry no cape motion, so its static skinned state is hidden behind the <code>cape*</code> toggle. <span id="rmStatus"></span>
+    </div>
+  </section>
+
+  <section id="secModels" class="hidden">
+    <div class="grid2">
+      <div>
+        <div id="viewportWrap2" style="position:relative;background:#0d1118;border:1px solid var(--line);border-radius:10px;overflow:hidden">
+          <canvas id="cv2" width="840" height="560"></canvas>
+          <div class="hud" id="hud2">pick a model</div>
+          <div id="load2" style="position:absolute;inset:0;display:none;align-items:center;justify-content:center;color:var(--dim);background:rgba(11,14,20,.7)">loading model…</div>
+        </div>
+        <div class="toolbar">
+          <label><input type="checkbox" id="wire2" checked>wireframe</label>
+          <label><input type="checkbox" id="grid2" checked>grid</label>
+        </div>
+      </div>
+      <div class="panel">
+        <h2>Model browser <span class="stats" id="modelStats"></span></h2>
+        <input id="q2" placeholder="Search models… (e.g. car, bridge, nullem)">
+        <div class="chips" id="mcats"></div>
+        <div id="modelGrid" class="models" style="max-height:430px;overflow-y:auto"></div>
+      </div>
+    </div>
+    <div class="note" id="modelNote"></div>
+  </section>
+</main>
+<footer>
+  Research/educational. OverPeak: Action Game © R-USER Games. Extracted from the game's own
+  serialized data with the approved npm pipeline (unity-asset-reader 2.1.0 + unity-asset-reader-animation 2.0.1).
+  <span id="footLib"></span>
+</footer>
+
+<script type="importmap">
+{"imports":{"three":"./vendor/three.module.js","srgb-linear":"./vendor/three.module.js","three/addons/loaders/GLTFLoader.js":"./vendor/GLTFLoader.js"}}
+</script>
+<script type="module">
+import * as THREE from "three";
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+
+/* ---------- graceful JSON loads ---------- */
+async function loadJSON(url, fallback){
+  try{ const r = await fetch(url); if(!r.ok) throw 0; return await r.json(); }
+  catch{ console.warn('missing optional file, using fallback:', url); return fallback; }
+}
+
+const DATA = await loadJSON('./assets/data.json', {clips: [], modelsTotal: 0, modelsShipped: 0, libraryCount: 0, libraryCategories: {}});
+const MODELS = await loadJSON('./assets/models_index.json', {models: [], modelsShipped: 0, modelsTotal: 0, textured: 0});
+const ROOT = await loadJSON('./assets/root_curves.json', null);   // {baked:true} once the root-motion pass has run
+
+const BUILD_TAG = 'v2-e5d00b07'; // sha256 prefix of the GLB; bump on every re-export
+document.getElementById('buildTag').textContent = 'build ' + BUILD_TAG;
+document.getElementById('hdrStats').textContent =
+  `${DATA.bakedCount ?? 0} clips · library ${DATA.libraryCount ?? '?'} · models ${MODELS.modelsShipped ?? 0}/${MODELS.modelsTotal ?? '?'}`;
+document.getElementById('libNote').textContent =
+  `library census: ${DATA.libraryCount ?? '?'} clips in the build (${Object.entries(DATA.libraryCategories ?? {}).map(([k,v])=>k+' '+v).join(', ')||'—'})`;
+document.getElementById('footLib').textContent =
+  ` Character clip set: ${DATA.bakedCount ?? 0} of PeakController's 105 bound references (99 unique objects).`;
+document.getElementById('rmStatus').innerHTML = (ROOT && ROOT.baked)
+  ? ' Root translation tracks are baked into this GLB (RootT×humanScale + RootQ-rotated body→hips offset); the in-place toggle strips them.'
+  : ' <i>Root translation injection pending — until then every clip plays in place and RM chips are shown pending.</i>';
+
+/* rig switcher + costume picker */
+const rigBtnsEl = document.getElementById("rigBtns");
+(DATA.rigs ?? []).forEach((r) => {
+  const b = document.createElement("button"); b.textContent = r.name;
+  if (r === (DATA.rigs ?? [])[0]) b.classList.add("on");
+  b.onclick = () => { [...rigBtnsEl.children].forEach(x => x.classList.toggle("on", x === b)); loadRig(r); };
+  rigBtnsEl.appendChild(b);
+});
+const costumeSel = document.getElementById("costumeSel");
+(DATA.playerCostumes ?? []).forEach((c, i) => {
+  const o = document.createElement("option"); o.value = i; o.textContent = c.name;
+  costumeSel.appendChild(o);
+});
+costumeSel.onchange = () => applyCostume();
+
+/* ---------- viewer ---------- */
+const canvas = document.getElementById('cv');
+const renderer = new THREE.WebGLRenderer({canvas, antialias: true});
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+const scene = new THREE.Scene(); scene.background = new THREE.Color(0x0d1118);
+const cam = new THREE.PerspectiveCamera(42, 1.5, 0.01, 4000);
+const grid = new THREE.GridHelper(6, 24, 0x2a3348, 0x1a2233); scene.add(grid);
+scene.add(new THREE.HemisphereLight(0xffffff, 0x1a2233, 1.35));
+const dl = new THREE.DirectionalLight(0xffffff, 1.6); dl.position.set(2.5, 6, 4); scene.add(dl);
+function resize(c, r){
+  const w = c.clientWidth || 600, h = Math.round(w * 0.66);
+  if (c.width !== Math.round(w * r.getPixelRatio())) { c.width = Math.round(w * r.getPixelRatio()); c.height = Math.round(h * r.getPixelRatio()); r.setSize(w, h, false); }
+}
+
+/* orbit — drag = orbit, wheel = zoom */
+let theta = 0.6, phi = 1.25, radius = 3.2, target = new THREE.Vector3(0, 0.9, 0);
+function applyCam(){
+  cam.position.set(target.x + radius * Math.sin(phi) * Math.sin(theta), target.y + radius * Math.cos(phi), target.z + radius * Math.sin(phi) * Math.cos(theta));
+  cam.lookAt(target);
+}
+applyCam();
+let drag = null;
+canvas.addEventListener('pointerdown', e => drag = {x: e.clientX, y: e.clientY});
+addEventListener('pointermove', e => { if(!drag) return; theta -= (e.clientX - drag.x) * 0.008; phi = Math.min(1.55, Math.max(0.15, phi - (e.clientY - drag.y) * 0.006)); drag = {x: e.clientX, y: e.clientY}; applyCam(); });
+addEventListener('pointerup', () => drag = null);
+canvas.addEventListener('wheel', e => { e.preventDefault(); radius = Math.min(40, Math.max(0.3, radius * (e.deltaY > 0 ? 1.12 : 0.89))); applyCam(); }, {passive: false});
+
+let rotating = false, rotT = 0;
+const clock = new THREE.Clock();
+
+/* ---------- textures (Stage 5: recovered from Material/_MainTex + RUSRTEX1 bindings) ---------- */
+const texLoader = new THREE.TextureLoader();
+function applyTexture(meshObj, url, flipY){
+  (Array.isArray(meshObj.material) ? meshObj.material : [meshObj.material]).forEach(mm => {
+    texLoader.load(url, tex => {
+      tex.colorSpace = THREE.SRGBColorSpace;
+      tex.flipY = flipY;
+      tex.needsUpdate = true;
+      mm.map = tex; mm.color.set(0xffffff); mm.needsUpdate = true;
+    });
+  });
+}
+
+/* ---------- player + rigs (stage8 per-rig pipeline) ---------- */
+const loader = new GLTFLoader();
+let model = null, mixer = null, curAction = null, actions = {}, actionsIP = {}, meshList = [], skelH = null;
+let paused = false, speed = 1;
+let currentRig = null;
+let catalog = [];
+const byName = {};
+const hud = document.getElementById('hud');
+const rmBadge = document.getElementById('rmBadge');
+
+function rigCatalog(r) {
+  if (r.name === "MC") return (DATA.clips ?? []).slice().sort((a, b) => a.name.toLowerCase() < b.name.toLowerCase() ? -1 : 1);
+  return (r.clips ?? []).slice().sort((a, b) => a.toLowerCase() < b.toLowerCase() ? -1 : 1)
+    .map(n => ({ name: n, bound: true, layerName: r.display, duration: actions[n] ? actions[n].getClip().duration : 0, rootMotion: "RootT" }));
+}
+function loadRig(r) {
+  currentRig = r;
+  if (model) { scene.remove(model); model = null; }
+  if (skelH) { scene.remove(skelH); skelH = null; document.getElementById('skel').checked = false; }
+  actions = {}; actionsIP = {}; meshList = [];
+  for (const k of Object.keys(byName)) delete byName[k];
+  curAction = null;
+  document.getElementById('load').style.display = 'flex';
+  hud.textContent = "loading " + r.display + "…";
+  document.getElementById("costumeSel").style.display = r.name === "MC" ? "inline-block" : "none";
+  loader.load(r.file + "?v=" + BUILD_TAG, g => {
+    model = g.scene; scene.add(model);
+    const bb = new THREE.Box3().setFromObject(model);
+    const size = bb.getSize(new THREE.Vector3()), bc = bb.getCenter(new THREE.Vector3());
+    const psc = 1.7 / Math.max(size.x, size.y, size.z, 1e-9);
+    model.scale.multiplyScalar(psc);
+    model.position.set(-bc.x * psc, -bb.min.y * psc, -bc.z * psc);
+    mixer = new THREE.AnimationMixer(model);
+    mixer.addEventListener('finished', () => { document.getElementById('bPlay').textContent = '▶ play'; });
+    g.animations.forEach(a => {
+      actions[a.name] = mixer.clipAction(a);
+      const rootTrack = a.tracks.find(t => t.name === r.rootTrack);
+      if (rootTrack) {
+        const ip = a.clone(); ip.tracks = a.tracks.filter(t => t !== rootTrack);
+        actionsIP[a.name] = mixer.clipAction(ip);
+      }
+    });
+    model.traverse(o => { if (o.isMesh) { meshList.push(o); o.frustumCulled = false; } });
+    if (r.name === "MC") {
+      model.traverse(o => { if (o.isMesh && o.name === 'Cape') o.visible = !document.getElementById('capeT').checked; });
+      const PT = DATA.playerTextures ?? {};
+      model.traverse(o => { if (o.isMesh && PT[o.name]) applyTexture(o, PT[o.name], true); });
+      applyCostume();
+    }
+    catalog = rigCatalog(r);
+    catalog.forEach(c => { byName[c.name] = c; });
+    hud.textContent = `mesh ok — ${r.display}: ${g.animations.length} clips, ${meshList.length} meshes`;
+    document.getElementById('clipHdr').textContent = r.name === "MC" ? "Clips — MC / Jason Fieldway (PeakController)" : "Clips — " + r.display;
+    document.getElementById('wire').checked = false;
+    meshList.forEach(m => (Array.isArray(m.material) ? m.material : [m.material]).forEach(mm => mm.wireframe = false));
+    resetCam(); buildClipList();
+    document.getElementById('load').style.display = 'none';
+    playClip(firstPlayable());
+  }, p => { if (p.total) hud.textContent = `loading model ${(p.loaded / p.total * 100 | 0)}%`; },
+     (err) => { hud.textContent = 'ERROR loading ' + r.file; console.error('LOADFAIL', r.file, String(err && err.message || err).slice(0, 300)); document.getElementById('load').style.display = 'none'; });
+}
+function applyCostume() {
+  if (!model || currentRig?.name !== "MC") return;
+  const c = (DATA.playerCostumes ?? [])[+document.getElementById("costumeSel").value] ?? null;
+  if (!c) return;
+  model.traverse(o => {
+    if (!o.isMesh) return;
+    const t = o.name === "Torso" ? c.torso : o.name === "Skin" ? c.skin : o.name === "Cape" ? c.cape : o.name === "Hair" ? c.hair : null;
+    if (t) applyTexture(o, "assets/textures/" + t + ".webp", true);
+  });
+}
+function firstPlayable() {
+  const c = catalog.find(c => actions[c.name] && /idle/i.test(c.name)) || catalog.find(c => actions[c.name]);
+  return c ? c.name : null;
+}
+function resetCam(){
+  radius = 3.2; theta = 0.6; phi = 1.25;
+  const bb = model ? new THREE.Box3().setFromObject(model) : null;
+  target = bb ? bb.getCenter(new THREE.Vector3()) : new THREE.Vector3(0, 0.9, 0);
+  applyCam();
+}
+loadRig((DATA.rigs ?? [])[0]);
+
+/* clip list UI */
+let curCat = 'all', curQ = '';
+const CATS = [['all','all'],['locomotion','locomotion'],['combat','combat'],['air','air'],['lift','lift'],['finisher','finisher'],['additive','additive'],['menu','menu'],['other','other']];
+function clipCat(name){
+  const n = name.toLowerCase();
+  if (/^(walk|run|sprint|jog|idle|crouch|stand|slide|stop|turn|land|hero)/.test(n)) return 'locomotion';
+  if (/(punch|kick|uppercut|slam|attack|combo|guard|charge|laser|slice|smash|hit|hitfly)/.test(n)) return 'combat';
+  if (/(fly|hover|boost|brake|wall|air|glide)/.test(n)) return 'air';
+  if (/(lift|car|throw|grab)/.test(n)) return 'lift';
+  if (/(hug|dap|hifi)/.test(n)) return 'finisher';
+  if (/^(lean|i|f|b|r|l|u|d)$/.test(n) || /lean/.test(n) || /add/.test(n)) return 'additive';
+  if (/(menu|outfit|powerup)/.test(n)) return 'menu';
+  return 'other';
+}
+const listEl = document.getElementById('clipList');
+function buildClipList(){
+  const q = curQ.toLowerCase();
+  const items = catalog.filter(c => (curCat === 'all' || clipCat(c.name) === curCat) && (!q || c.name.toLowerCase().includes(q)));
+  listEl.innerHTML = '';
+  items.forEach(c => {
+    const d = document.createElement('div'); d.className = 'clip'; d.dataset.n = c.name;
+    const b = document.createElement('div'); b.textContent = c.name;
+    const rm = c.rootMotion === 'RootT';
+    if (rm) b.innerHTML += ` <span class="bound rm ${ROOT && ROOT.baked ? '' : 'pend'}" title="${c.rootNote || 'authored RootT curves that move'}">RM</span>`;
+    const t = document.createElement('div'); t.className = 't';
+    t.innerHTML = `${(c.duration || 0).toFixed(2)}s ${c.bound ? '<span class="bound">bound</span>' : ''}`;
+    d.appendChild(b); d.appendChild(t);
+    d.onclick = () => playClip(c.name);
+    listEl.appendChild(d);
+  });
+  if (!items.length) listEl.innerHTML = '<div class="clip"><div style="color:var(--dim)">no match</div></div>';
+}
+const catsEl = document.getElementById('cats');
+CATS.forEach(([k, label]) => {
+  const b = document.createElement('button'); b.textContent = label; if (k === 'all') b.classList.add('on');
+  b.onclick = () => { curCat = k; [...catsEl.children].forEach(x => x.classList.toggle('on', x === b)); buildClipList(); };
+  catsEl.appendChild(b);
+});
+document.getElementById('q').oninput = e => { curQ = e.target.value; buildClipList(); };
+
+function playClip(name){
+  if (!name) return;
+  const inPlace = document.getElementById('inplace').checked;
+  const action = (inPlace ? (actionsIP[name] || actions[name]) : actions[name]);
+  if (!action) return;
+  if (curAction) curAction.stop();
+  curAction = action; curAction.reset();
+  curAction.setLoop(document.getElementById('loop').checked ? THREE.LoopRepeat : THREE.LoopOnce);
+  curAction.timeScale = speed; curAction.play();
+  paused = false; document.getElementById('bPlay').textContent = '⏸ pause';
+  const meta = byName[name] || {};
+  const rm = meta.rootMotion === 'RootT' && !inPlace && !!actionsIP[name];
+  rmBadge.style.display = rm ? 'block' : 'none';
+  hud.textContent = `${name} · ${meta.layerName ?? ''} · ${(meta.duration || 0).toFixed(2)}s${rm ? ' · RM' : ''}`;
+  [...listEl.children].forEach(el => el.classList.toggle('cur', el.dataset.n === name));
+  const cur = [...listEl.children].find(el => el.dataset.n === name);
+  if (cur) cur.scrollIntoView({block: 'nearest'});
+}
+document.getElementById('bPlay').onclick = () => { if(!curAction) return; paused = !paused; curAction.paused = paused; document.getElementById('bPlay').textContent = paused ? '▶ play' : '⏸ pause'; };
+function step(dir){
+  const items = [...listEl.children].filter(el => actions[el.dataset.n]);
+  const i = items.findIndex(el => el.dataset.n === (curAction ? curAction.getClip().name : ''));
+  const nx = items[(i + dir + items.length) % items.length];
+  if (nx) playClip(nx.dataset.n);
+}
+document.getElementById('bNext').onclick = () => step(1);
+document.getElementById('bPrev').onclick = () => step(-1);
+document.getElementById('speed').oninput = e => { speed = +e.target.value; document.getElementById('speedV').textContent = speed.toFixed(2) + '×'; if (curAction) curAction.timeScale = speed; };
+document.getElementById('loop').onchange = e => { if (curAction) curAction.setLoop(e.target.checked ? THREE.LoopRepeat : THREE.LoopOnce); };
+document.getElementById('inplace').onchange = () => { if (curAction){ const n = curAction.getClip().name; const t = curAction.time; playClip(n); curAction.time = Math.min(t, curAction.getClip().duration - 0.001); mixer.update(0); } };
+
+/* toggles */
+document.getElementById('skel').onchange = e => { if (e.target.checked && !skelH){ skelH = new THREE.SkeletonHelper(model); scene.add(skelH); } if (!e.target.checked && skelH){ scene.remove(skelH); skelH = null; } };
+document.getElementById('wire').onchange = e => { meshList.forEach(m => (Array.isArray(m.material) ? m.material : [m.material]).forEach(mm => mm.wireframe = e.target.checked)); };
+document.getElementById('grid').onchange = e => { grid.visible = e.target.checked; };
+document.getElementById('rot').onchange = e => { rotating = e.target.checked; };
+document.getElementById('capeT').onchange = e => { model && model.traverse(o => { if (o.isMesh && o.name === 'Cape') o.visible = e.target.checked; }); };
+addEventListener('keydown', e => {
+  if (e.target.tagName === 'INPUT' && e.target.type === 'text') return;
+  if (e.code === 'Space'){ e.preventDefault(); document.getElementById('bPlay').click(); }
+  if (e.code === 'ArrowRight') step(1);
+  if (e.code === 'ArrowLeft') step(-1);
+  if (e.code === 'KeyR') resetCam();
+});
+
+/* ---------- model browser ---------- */
+const canvas2 = document.getElementById('cv2');
+const renderer2 = new THREE.WebGLRenderer({canvas: canvas2, antialias: true});
+renderer2.setPixelRatio(Math.min(devicePixelRatio, 2));
+const scene2 = new THREE.Scene(); scene2.background = new THREE.Color(0x0d1118);
+const cam2 = new THREE.PerspectiveCamera(42, 1.5, 0.01, 4000);
+const grid2 = new THREE.GridHelper(10, 40, 0x2a3348, 0x1a2233); scene2.add(grid2);
+scene2.add(new THREE.HemisphereLight(0xffffff, 0x1a2233, 1.35));
+const dl2 = new THREE.DirectionalLight(0xffffff, 1.6); dl2.position.set(3, 8, 4); scene2.add(dl2);
+let theta2 = 0.7, phi2 = 1.2, radius2 = 4, target2 = new THREE.Vector3();
+let drag2 = null;
+canvas2.addEventListener('pointerdown', e => drag2 = {x: e.clientX, y: e.clientY});
+addEventListener('pointermove', e => { if(!drag2) return; theta2 -= (e.clientX - drag2.x) * 0.008; phi2 = Math.min(1.5, Math.max(0.2, phi2 - (e.clientY - drag2.y) * 0.006)); drag2 = {x: e.clientX, y: e.clientY}; applyCam2(); });
+addEventListener('pointerup', () => drag2 = null);
+canvas2.addEventListener('wheel', e => { e.preventDefault(); radius2 = Math.min(60, Math.max(0.3, radius2 * (e.deltaY > 0 ? 1.12 : 0.89))); applyCam2(); }, {passive: false});
+function applyCam2(){
+  cam2.position.set(target2.x + radius2 * Math.sin(phi2) * Math.sin(theta2), target2.y + radius2 * Math.cos(phi2), target2.z + radius2 * Math.sin(phi2) * Math.cos(theta2));
+  cam2.lookAt(target2);
+}
+applyCam2();
+
+const modelList = MODELS.models ?? [];
+let curMCat = 'all', curMQ = '', curModel = null;
+const MCATS = [['all','all'],['environment','environment'],['vehicles','vehicles'],['props','props'],['characters/enemies','characters']];
+const mGrid = document.getElementById('modelGrid');
+function fmtB(n){ return n > 1048576 ? (n / 1048576).toFixed(1) + ' MB' : Math.round(n / 1024) + ' KB'; }
+function buildModelGrid(){
+  const q = curMQ.toLowerCase();
+  const items = modelList.filter(m => (curMCat === 'all' || m.category === curMCat) && (!q || m.name.toLowerCase().includes(q)));
+  mGrid.innerHTML = '';
+  items.forEach(m => {
+    const d = document.createElement('div'); d.className = 'mcard' + (curModel === m.name ? ' on' : '');
+    const n = document.createElement('div'); n.className = 'n'; n.textContent = m.name; n.title = m.name;
+    const b = document.createElement('div'); b.className = 'b'; b.textContent = fmtB(m.bytes) + ' · ' + m.category;
+    const c = document.createElement('span'); c.className = 'cover'; c.textContent = m.textured ? 'textured' : 'neutral tint';
+    d.appendChild(n); d.appendChild(b); d.appendChild(document.createElement('br')); d.appendChild(c);
+    d.onclick = () => showModel(m);
+    mGrid.appendChild(d);
+  });
+  if (!items.length) mGrid.innerHTML = '<div style="color:var(--dim);padding:8px">no match</div>';
+}
+const mcatsEl = document.getElementById('mcats');
+MCATS.forEach(([k, label]) => {
+  const b = document.createElement('button'); b.textContent = label; if (k === 'all') b.classList.add('on');
+  b.onclick = () => { curMCat = k; [...mcatsEl.children].forEach(x => x.classList.toggle('on', x === b)); buildModelGrid(); };
+  mcatsEl.appendChild(b);
+});
+document.getElementById('q2').oninput = e => { curMQ = e.target.value; buildModelGrid(); };
+document.getElementById('modelStats').textContent = `— ${MODELS.modelsShipped ?? 0} of ${MODELS.modelsTotal ?? '?'} shipped`;
+document.getElementById('modelNote').innerHTML =
+  `${MODELS.modelsShipped ?? 0} of the ${MODELS.modelsTotal ?? '?'} web-converted meshes ship here (collision <code>_COL</code> and empty <code>cs_*</code> rig helpers excluded, LOD1/2 collapsed to the main variant). ` +
+  `Materials render as neutral tint until the per-renderer texture pass attaches the game's <code>_MainTex</code> bindings.`;
+buildModelGrid();
+
+const load2 = document.getElementById('load2'), hud2 = document.getElementById('hud2');
+let model2 = null;
+function showModel(m){
+  curModel = m.name;
+  [...mGrid.children].forEach(el => el.classList.toggle('on', el.querySelector('.n')?.textContent === m.name));
+  load2.style.display = 'flex'; hud2.textContent = 'loading ' + m.name + '…';
+  const url = './' + m.file + '?v=' + BUILD_TAG;
+  new GLTFLoader().load(url, g => {
+    if (model2) scene2.remove(model2);
+    model2 = g.scene; scene2.add(model2);
+    model2.traverse(o => { if (o.isMesh && o.material && !o.material.map){ (Array.isArray(o.material) ? o.material : [o.material]).forEach(mm => { mm.color = new THREE.Color(0x8fa0b8); }); } });
+    if (m.textured && m.texture) model2.traverse(o => { if (o.isMesh) applyTexture(o, m.texture, true); });
+    const bb = new THREE.Box3().setFromObject(model2);
+    const size = bb.getSize(new THREE.Vector3()), bc = bb.getCenter(new THREE.Vector3());
+    const psc = 1.7 / Math.max(size.x, size.y, size.z, 1e-9);
+    model2.scale.multiplyScalar(psc);
+    model2.position.set(-bc.x * psc, -bb.min.y * psc, -bc.z * psc);
+    grid2.position.y = -bb.min.y * psc;
+    radius2 = 3.2; theta2 = 0.7; phi2 = 1.2; target2 = new THREE.Vector3(0, (bb.max.y - bb.min.y) * psc * 0.5, 0);
+    applyCam2();
+    document.getElementById('wire2').checked = false;
+    model2.traverse(o => { if (o.isMesh) (Array.isArray(o.material) ? o.material : [o.material]).forEach(mm => mm.wireframe = false); });
+    hud2.textContent = `${m.name} · ${fmtB(m.bytes)} · ${m.textured ? 'textured' : 'neutral tint'}`;
+    load2.style.display = 'none';
+  }, undefined, () => { hud2.textContent = 'failed to load ' + m.file; load2.style.display = 'none'; });
+}
+document.getElementById('wire2').onchange = e => { if (model2) model2.traverse(o => { if (o.isMesh) (Array.isArray(o.material) ? o.material : [o.material]).forEach(mm => mm.wireframe = e.target.checked); }); };
+document.getElementById('grid2').onchange = e => { grid2.visible = e.target.checked; };
+
+/* ---------- tabs + render loop ---------- */
+function setTab(which){
+  const anims = which === 'anims';
+  document.getElementById('tabAnims').classList.toggle('on', anims);
+  document.getElementById('tabModels').classList.toggle('on', !anims);
+  document.getElementById('secAnims').classList.toggle('hidden', !anims);
+  document.getElementById('secModels').classList.toggle('hidden', anims);
+}
+document.getElementById('tabAnims').onclick = () => setTab('anims');
+document.getElementById('tabModels').onclick = () => setTab('models');
+
+function frame(){
+  requestAnimationFrame(frame);
+  const dt = clock.getDelta();
+  resize(canvas, renderer);
+  if (mixer && !paused) mixer.update(dt);
+  if (rotating){ rotT += dt; theta = rotT; applyCam(); }
+  renderer.render(scene, cam);
+  if (!document.getElementById('secModels').classList.contains('hidden')){
+    resize(canvas2, renderer2);
+    renderer2.render(scene2, cam2);
+  }
+}
+frame();
+
+/* test hooks (used by the automated verify harness; harmless in the browser) */
+window.__test = {
+  ready: () => !!model && Object.keys(actions).length > 0,
+  clipNames: () => Object.keys(actions),
+  play(name, inPlace){
+    document.getElementById('inplace').checked = !!inPlace;
+    playClip(name);
+  },
+  seek(t){ if (curAction){ curAction.paused = true; curAction.time = Math.min(t, curAction.getClip().duration - 0.001); mixer.update(0); } },
+  duration(name){ const a = actions[name] ?? actionsIP[name]; return a ? a.getClip().duration : null; },
+  boneY(name){
+    const o = model.getObjectByName(name);
+    if (!o) return null;
+    const v = new THREE.Vector3(); o.getWorldPosition(v);
+    return { y: v.y, x: v.x, z: v.z };
+  },
+  setCam(th, ph, rad){ theta = th; phi = ph; radius = rad; applyCam(); },
+  objNames(){ const a = []; model.traverse(o => a.push(o.name)); return a; },
+  meshBoxes(){
+    const out = [];
+    model.traverse(o => {
+      if (o.isMesh) {
+        const b = new THREE.Box3().setFromObject(o);
+        out.push({ name: o.name, size: b.getSize(new THREE.Vector3()).toArray().map(v => Math.round(v * 1000) / 1000) });
+      }
+    });
+    return out;
+  },
+  setNodeQuat(name, wxyz){
+    const o = model.getObjectByName(name);
+    if (!o) return false;
+    o.quaternion.set(wxyz[1], wxyz[2], wxyz[3], wxyz[0]);
+    return true;
+  },
+  capeXform(rule){
+    // rule: null = restore, else [fx, fy, fz] with entries 'x','y','z','-x','-y','-z' applied as v' = (±axis swap)
+    const cap = model.getObjectByName('Cape');
+    if (!cap) return false;
+    if (!cap.geometry.userData._orig) {
+      cap.geometry.userData._orig = cap.geometry.attributes.position.array.slice();
+      cap.geometry.userData._origN = cap.geometry.attributes.normal ? cap.geometry.attributes.normal.array.slice() : null;
+    }
+    const pos = cap.geometry.attributes.position;
+    const nor = cap.geometry.attributes.normal;
+    const orig = cap.geometry.userData._orig;
+    const origN = cap.geometry.userData._origN;
+    const n = pos.count;
+    const pick = (arr, i, rule) => {
+      if (!rule) return arr[i * 3 + 0];
+      const t = rule; const sgn = t.startsWith('-') ? -1 : 1;
+      const ax = t.replace('-', '');
+      const base = ax === 'x' ? 0 : ax === 'y' ? 1 : 2;
+      return sgn * arr[i * 3 + base];
+    };
+    for (let i = 0; i < n; i++) {
+      pos.array[i * 3 + 0] = rule ? pick(orig, i, rule[0]) : orig[i * 3 + 0];
+      pos.array[i * 3 + 1] = rule ? pick(orig, i, rule[1]) : orig[i * 3 + 1];
+      pos.array[i * 3 + 2] = rule ? pick(orig, i, rule[2]) : orig[i * 3 + 2];
+      if (nor && origN) {
+        nor.array[i * 3 + 0] = rule ? pick(origN, i, rule[0]) : origN[i * 3 + 0];
+        nor.array[i * 3 + 1] = rule ? pick(origN, i, rule[1]) : origN[i * 3 + 1];
+        nor.array[i * 3 + 2] = rule ? pick(origN, i, rule[2]) : origN[i * 3 + 2];
+      }
+    }
+    pos.needsUpdate = true;
+    if (nor) nor.needsUpdate = true;
+    cap.geometry.computeBoundingSphere();
+    return true;
+  },
+  meshVisible(name, vis){
+    let n = 0;
+    model.traverse(o => { if (o.isMesh && (o.name === name || o.name.startsWith(name))) { o.visible = vis; n++; } });
+    return n;
+  },
+  rmBadgeState(){ return { inPlaceChecked: document.getElementById('inplace').checked, badgeShown: document.getElementById('rmBadge').style.display !== 'none' }; },
+  nodeWorld(name){
+    const o = model.getObjectByName(name);
+    if (!o) return null;
+    const v = new THREE.Vector3(); o.getWorldPosition(v);
+    const q = new THREE.Quaternion(); o.getWorldQuaternion(q);
+    return { t: v.toArray().map(x => Math.round(x * 1000) / 1000), q: [q.w, q.x, q.y, q.z].map(x => Math.round(x * 10000) / 10000) };
+  },
+
+};
+</script>
+</body>
+</html>
